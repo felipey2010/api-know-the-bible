@@ -1,0 +1,57 @@
+{
+  "name": "api-know-the-bible",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bible learning app API",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "prisma:pull": "prisma db pull",
+    "prisma:generate": "prisma generate",
+    "prisma:validate": "prisma validate",
+    "prisma:migrate:dev": "prisma migrate dev",
+    "prisma:migrate:deploy": "prisma migrate deploy",
+    "prisma:studio": "prisma studio",
+    "build": "prisma generate && tsc -p tsconfig.build.json",
+    "test": "tsx --test tests/*.test.ts",
+    "check": "npm run build && npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@getbrevo/brevo": "^6.5.0",
+    "@prisma/adapter-pg": "^7.7.0",
+    "@prisma/client": "^7.7.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.0",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.2.1",
+    "google-auth-library": "^10.0.0",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.2",
+    "nodemailer": "^10.6.10",
+    "pg": "^8.20.0",
+    "resend": "^6.50.1"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.21",
+    "@types/node": "^24.10.1",
+    "@types/nodemailer": "^7.0.12",
+    "@types/pg": "^8.15.6",
+    "@types/supertest": "^6.0.3",
+    "prettier": "^3.7.4",
+    "prisma": "^7.7.0",
+    "supertest": "^7.1.4",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "effect": "3.22.1"
+  }
+}

@@ -1,12 +1,18 @@
 import { config } from 'dotenv'
 import Joi from 'joi'
 import { parseList } from '../utils/env'
+import { logLevels, type LogLevel } from '../common/utils/logger'
 
 config({ quiet: true })
 
 const optional = Joi.string().trim().empty('')
 const timeout = Joi.number().integer().min(1000)
 const schema = Joi.object({
+  LOG_LEVEL: Joi.string()
+    .trim()
+    .lowercase()
+    .valid(...logLevels)
+    .default('info'),
   NODE_ENV: Joi.string().valid('development', 'production', 'test').default('development'),
   HOST: Joi.string().default('0.0.0.0'),
   PORT: Joi.number().port().default(5000),
@@ -51,6 +57,7 @@ export function loadEnv(source: NodeJS.ProcessEnv = process.env) {
     )
   return {
     nodeEnv: String(v.NODE_ENV),
+    logLevel: v.LOG_LEVEL as LogLevel,
     host: String(v.HOST),
     port: Number(v.PORT),
     databaseUrl: String(v.DATABASE_URL),

@@ -2,6 +2,8 @@ import nodemailer from 'nodemailer'
 import { BrevoClient } from '@getbrevo/brevo'
 import { Resend } from 'resend'
 import { env, type Env } from '../../config/env'
+import { logger } from '../../config/logger'
+import { errorFields } from '../utils/logger'
 
 export interface EmailMessage {
   to: string
@@ -14,6 +16,22 @@ export interface EmailService {
 }
 
 export function createEmailService(config: Env): EmailService {
+  const transport = createTransport(config)
+  const provider = config.provider
+  return {
+    async send(message) {
+      try {
+        await transport.send(message)
+        logger.info('email.accepted', { provider })
+      } catch (error) {
+        logger.error('email.delivery_failed', { provider, ...errorFields(error) })
+        throw error
+      }
+    },
+  }
+}
+
+function createTransport(config: Env): EmailService {
   const { from } = config
   switch (config.provider) {
     case 'SMTP': {

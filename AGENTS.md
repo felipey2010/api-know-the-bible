@@ -8,3 +8,4 @@
 - Put reusable helpers in `src/utils/`. Keep feature-specific helpers, validation, types and provider integrations in the feature folder, using descriptive filenames such as `auth.validation.ts` and `auth.google.ts`.
 - Return every successful controller response through `successResponse(response, statusCode, message, data?)` from `src/utils/api-response.ts`. Use a 200 confirmation when there is no payload. Forward failures to the central error middleware for `success`, `code`, `message` and optional `errors`. Test the response body as well as the HTTP status.
 - Run `npm run check` against a migrated development or test database. Verify schema changes with Prisma migrate diff.
+- Use the shared logger from `src/config/logger.ts` with fixed event names and allowlisted operational metadata. Keep credentials, tokens, codes, personal data, raw URLs, payloads and raw exceptions out of logs.

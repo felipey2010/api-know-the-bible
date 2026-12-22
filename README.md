@@ -17,6 +17,12 @@ npm run dev
 
 The example uses port 5000. Check the database connection with `GET /healthz`. For a compiled server, run `npm run build` then `npm start`. For web clients set CORS_ORIGINS to a comma-separated list of exact origins. Native clients can send requests directly. Use HTTPS outside local development.
 
+## Logging
+
+Set `LOG_LEVEL` to `trace`, `debug`, `http`, `info` (default), `warn`, `error`, `fatal` or `silent`. Each level includes more severe events. Use `http` to include successful requests. Client errors log at `warn` and server errors at `error`.
+
+Each line is JSON. Errors and fatal events go to stderr and other levels go to stdout. Use the response's `X-Request-Id` to find related events by `requestId`. HTTP logs use the matched route template and omit raw URLs, headers and bodies. Email logs record the provider and outcome without recipient addresses or message content.
+
 ## Email configuration
 
 Set `EMAIL_PROVIDER` and `EMAIL_FROM` in `.env`, then restart the API. Use a sender authorized by the selected provider. The example points to a local SMTP server that must be running to receive messages.

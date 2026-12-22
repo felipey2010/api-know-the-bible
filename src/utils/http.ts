@@ -1,4 +1,6 @@
 import { env } from '../config/env'
+import { logger } from '../config/logger'
+import { errorFields } from '../common/utils/logger'
 import { ErrorRequestHandler, Request, Response, RequestHandler } from 'express'
 import Joi from 'joi'
 
@@ -70,19 +72,20 @@ function normalizeError(err: unknown): HttpError {
         return new HttpError(400, 'invalid_request')
     }
   }
-  console.error('Request failed', err instanceof Error ? err.name : 'Unknown error')
+  logger.error('request.failed', errorFields(err))
   return new HttpError(500, 'internal_server_error')
 }
 
 export const errors: ErrorRequestHandler = (err, _req, res, _next) => {
   const error = normalizeError(err)
+  res.locals.errorCode = error.code.toUpperCase()
   const message =
     error.status >= 500 && env.nodeEnv === 'production'
       ? messages.internal_server_error
       : error.message
   res.status(error.status).json({
     success: false,
-    code: error.code.toUpperCase(),
+    code: res.locals.errorCode,
     message,
     ...(error.details !== undefined && { errors: error.details }),
   })

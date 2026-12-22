@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto'
 import { Prisma } from '../../../generated/prisma/client'
-import { prisma } from '../../../db'
+import { prisma } from '../../../config/db'
 import type { Profile, SessionData } from './auth.types'
 
 const userFields = { id: true, email: true, nickname: true, locale: true } as const

@@ -6,9 +6,11 @@ import assert from 'node:assert/strict'
 import { randomUUID, generateKeyPairSync, sign } from 'node:crypto'
 import request from 'supertest'
 import { OAuth2Client } from 'google-auth-library'
-import { prisma as db } from '../src/db'
+import { database, prisma as db } from '../src/config/db'
+import { logger } from '../src/config/logger'
 import { app } from '../src/app'
 
+database.configure(env.databaseUrl, logger)
 const root = '/api/v1/auth'
 const api = request(app)
 const email = randomUUID() + '@example.com'
@@ -18,7 +20,7 @@ after(async () => {
   try {
     await db.user.deleteMany({ where: { email: { in: [email, googleEmail] } } })
   } finally {
-    await db.$disconnect()
+    await database.disconnect()
   }
 })
 
@@ -181,6 +183,11 @@ test('Google verifies signature, audience, issuer, expiry and email before creat
     .post(root + '/login')
     .send({ ...credentials, email: googleEmail })
     .expect(401)
+  const clientId = env.googleClientId
+  env.googleClientId = undefined
+  t.after(() => {
+    env.googleClientId = clientId
+  })
   await api
     .post(root + '/google')
     .send({ id_token: token() })

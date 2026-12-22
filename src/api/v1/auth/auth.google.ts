@@ -6,7 +6,7 @@ const client = new OAuth2Client()
 
 export async function verifyGoogle(idToken: string) {
   const audiences = env.googleClientId
-  if (!audiences.length) throw new HttpError(503, 'google_not_configured')
+  if (!audiences?.length) throw new HttpError(503, 'google_not_configured')
   try {
     const ticket = await client.verifyIdToken({ idToken, audience: audiences })
     return ticket.getPayload()

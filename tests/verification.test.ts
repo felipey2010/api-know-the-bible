@@ -4,14 +4,17 @@ import assert from 'node:assert/strict'
 import { randomUUID } from 'node:crypto'
 import request from 'supertest'
 import { app } from '../src/app'
-import { prisma } from '../src/db'
+import { database, prisma } from '../src/config/db'
+import { env } from '../src/config/env'
+import { logger } from '../src/config/logger'
 import { emailService, type EmailMessage } from '../src/common/email/email'
 
 test('failed delivery can be retried and expired or exhausted codes cannot verify', async (t) => {
+  database.configure(env.databaseUrl, logger)
   const email = randomUUID() + '@example.com'
   t.after(async () => {
     await prisma.user.deleteMany({ where: { email } })
-    await prisma.$disconnect()
+    await database.disconnect()
   })
   const api = request(app)
   const root = '/api/v1/auth'

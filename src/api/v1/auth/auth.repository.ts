@@ -3,12 +3,12 @@ import { Prisma } from '../../../generated/prisma/client'
 import { prisma } from '../../../config/db'
 import type { Profile, SessionData } from './auth.types'
 
-const userFields = { id: true, email: true, nickname: true, locale: true } as const
+const userFields = { id: true, email: true, nickname: true, locale: true, role: true } as const
 export async function createPendingAccount(
   data: Profile & { email: string; passwordHash: string }
 ) {
   try {
-    return await prisma.user.create({ data, select: { id: true } })
+    return await prisma.users.create({ data, select: { id: true } })
   } catch (error) {
     if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2002') return null
     throw error
@@ -24,13 +24,13 @@ export async function createGoogleSession(
       // The candidate ID identifies a new account without a separate lookup.
       const id = randomUUID()
       // Only Google's stable subject can resume an existing account.
-      const user = await tx.user.upsert({
+      const user = await tx.users.upsert({
         where: { googleSub: data.googleSub },
         update: {},
         create: { ...data, id, emailVerifiedAt: new Date() },
         select: userFields,
       })
-      await tx.session.create({ data: { userId: user.id, ...session } })
+      await tx.sessions.create({ data: { userId: user.id, ...session } })
       return { user, created: user.id === id }
     })
   } catch (error) {
@@ -40,14 +40,14 @@ export async function createGoogleSession(
 }
 
 export function findCredentials(email: string) {
-  return prisma.user.findUnique({
+  return prisma.users.findUnique({
     where: { email },
     select: { id: true, passwordHash: true, emailVerifiedAt: true },
   })
 }
 
 export async function createSession(userId: string, data: SessionData) {
-  const { user } = await prisma.session.create({
+  const { user } = await prisma.sessions.create({
     data: { userId, ...data },
     select: { user: { select: userFields } },
   })
@@ -55,7 +55,7 @@ export async function createSession(userId: string, data: SessionData) {
 }
 
 export async function rotate(refreshHash: string, data: SessionData) {
-  const result = await prisma.session.updateMany({
+  const result = await prisma.sessions.updateMany({
     where: { user: { emailVerifiedAt: { not: null } }, refreshHash, expiresAt: { gt: new Date() } },
     data,
   })
@@ -63,30 +63,32 @@ export async function rotate(refreshHash: string, data: SessionData) {
 }
 
 export function revoke(accessHash: string) {
-  return prisma.session.deleteMany({ where: { accessHash } })
+  return prisma.sessions.deleteMany({ where: { accessHash } })
 }
 
 export function findActiveSession(accessHash: string) {
-  return prisma.session.findUnique({
+  return prisma.sessions.findUnique({
     where: {
       user: { emailVerifiedAt: { not: null } },
       accessHash,
       accessUntil: { gt: new Date() },
+      expiresAt: { gt: new Date() },
     },
     select: { user: { select: userFields } },
   })
 }
 
 export function updateProfile(id: string, data: Partial<Profile>) {
-  return prisma.user.update({ where: { id }, data, select: userFields })
+  const { nickname, locale } = data
+  return prisma.users.update({ where: { id }, data: { nickname, locale }, select: userFields })
 }
 
 export function deleteExpired() {
-  return prisma.session.deleteMany({ where: { expiresAt: { lte: new Date() } } })
+  return prisma.sessions.deleteMany({ where: { expiresAt: { lte: new Date() } } })
 }
 
 export function pendingAccount(email: string) {
-  return prisma.user.findFirst({
+  return prisma.users.findFirst({
     where: { email, emailVerifiedAt: null, passwordHash: { not: null } },
     select: {
       id: true,
@@ -100,7 +102,7 @@ export function pendingAccount(email: string) {
 }
 
 export async function reserveCode(id: string, hash: string, expiresAt: Date, cutoff: Date) {
-  const { count } = await prisma.user.updateMany({
+  const { count } = await prisma.users.updateMany({
     where: {
       id,
       emailVerifiedAt: null,
@@ -123,12 +125,12 @@ const clearCode = {
   verificationAttempts: 0,
 }
 export function cancelCode(id: string, hash: string) {
-  return prisma.user.updateMany({ where: { id, verificationHash: hash }, data: clearCode })
+  return prisma.users.updateMany({ where: { id, verificationHash: hash }, data: clearCode })
 }
 
 export async function recordAttempt(id: string, hash: string, maxAttempts: number, valid: boolean) {
   const now = new Date()
-  const { count } = await prisma.user.updateMany({
+  const { count } = await prisma.users.updateMany({
     where: {
       id,
       emailVerifiedAt: null,

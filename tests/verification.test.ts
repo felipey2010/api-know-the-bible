@@ -13,7 +13,7 @@ test('failed delivery can be retried and expired or exhausted codes cannot verif
   database.configure(env.databaseUrl, logger)
   const email = randomUUID() + '@example.com'
   t.after(async () => {
-    await prisma.user.deleteMany({ where: { email } })
+    await prisma.users.deleteMany({ where: { email } })
     await database.disconnect()
   })
   const api = request(app)
@@ -40,7 +40,7 @@ test('failed delivery can be retried and expired or exhausted codes cannot verif
     api.post(root + '/email-verification/confirm').send({ email, code: value })
   await resend()
   assert.match(code, /^\d{6}$/)
-  await prisma.user.update({
+  await prisma.users.update({
     where: { email },
     data: { verificationExpiresAt: new Date(0), verificationSentAt: new Date(0) },
   })
@@ -48,5 +48,5 @@ test('failed delivery can be retried and expired or exhausted codes cannot verif
   await resend()
   for (let i = 0; i < 5; i++) await confirm(code === '000000' ? '111111' : '000000').expect(400)
   await confirm(code).expect(400)
-  assert.equal((await prisma.user.findUniqueOrThrow({ where: { email } })).emailVerifiedAt, null)
+  assert.equal((await prisma.users.findUniqueOrThrow({ where: { email } })).emailVerifiedAt, null)
 })

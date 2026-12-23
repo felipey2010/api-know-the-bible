@@ -1,6 +1,6 @@
 # Project conventions
 
-- Name every application table in lowercase plural snake_case, such as `users`, `sessions` and `audit_logs`. Use singular PascalCase Prisma models with explicit `@@map` table names. Review plural forms when adding models.
+- Name every application table in lowercase plural snake_case, such as `users`, `sessions` and `audit_logs`. Use the same lowercase plural snake_case names directly for Prisma models and client delegates. Update the approved table list in `tests/schema.test.ts` when adding a model.
 - Preserve applied migrations. Rename existing tables, indexes and constraints in a new migration that keeps existing rows and relationships intact.
 - Keep `src/app.ts` focused on Express setup and middleware. Mount API versions in `src/api/route.ts` and register all v1 features through `src/api/v1/route.ts`.
 - Organize each feature under `src/api/v1/<feature>/`. Use separate `<feature>.route.ts`, `<feature>.controller.ts`, `<feature>.service.ts` and `<feature>.repository.ts` modules. Routes wire middleware and handlers. Controllers handle HTTP input and responses. Services own business rules. Repositories own Prisma queries and transactions.
@@ -9,3 +9,4 @@
 - Return every successful controller response through `successResponse(response, statusCode, message, data?)` from `src/utils/api-response.ts`. Use a 200 confirmation when there is no payload. Forward failures to the central error middleware for `success`, `code`, `message` and optional `errors`. Test the response body as well as the HTTP status.
 - Run `npm run check` against a migrated development or test database. Verify schema changes with Prisma migrate diff.
 - Use the shared logger from `src/config/logger.ts` with fixed event names and allowlisted operational metadata. Keep credentials, tokens, codes, personal data, raw URLs, payloads and raw exceptions out of logs.
+- Mount administrator operations behind the shared guard in `src/api/v1/admin/admin.route.ts`. Only an authenticated ADMIN may change another user's role. Never accept roles in registration, sign-in or self-service profile input.

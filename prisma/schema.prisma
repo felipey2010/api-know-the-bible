@@ -8,7 +8,7 @@ datasource db {
   provider = "postgresql"
 }
 
-model Session {
+model sessions {
   id          String   @id @default(uuid()) @db.Uuid
   userId      String   @db.Uuid
   accessHash  String   @unique
@@ -16,28 +16,31 @@ model Session {
   accessUntil DateTime
   expiresAt   DateTime
   createdAt   DateTime @default(now())
-  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  user        users    @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([expiresAt])
   @@index([userId])
-  @@map("sessions")
 }
 
-model User {
-  id                    String    @id @default(uuid()) @db.Uuid
-  email                 String    @unique
+enum user_roles {
+  USER
+  ADMIN
+}
+
+model users {
+  role                  user_roles   @default(USER)
+  id                    String     @id @default(uuid()) @db.Uuid
+  email                 String     @unique
   nickname              String
-  locale                String    @default("en")
+  locale                String     @default("en")
   passwordHash          String?
-  googleSub             String?   @unique
-  createdAt             DateTime  @default(now())
-  updatedAt             DateTime  @updatedAt
+  googleSub             String?    @unique
+  createdAt             DateTime   @default(now())
+  updatedAt             DateTime   @updatedAt
   emailVerifiedAt       DateTime?
   verificationHash      String?
   verificationExpiresAt DateTime?
   verificationSentAt    DateTime?
-  verificationAttempts  Int       @default(0)
-  sessions              Session[]
-
-  @@map("users")
+  verificationAttempts  Int        @default(0)
+  sessions              sessions[]
 }

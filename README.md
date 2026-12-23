@@ -70,6 +70,21 @@ The backend uses Google's library to verify the token and requires a verified em
 
 Errors include a stable code and a message, for example `{"success":false,"code":"INVALID_SESSION","message":"Invalid or expired session"}`. Validation failures can include an `errors` array. Expect 400 for invalid input, 401 for rejected credentials or tokens, 409 for account conflicts and 429 for rate limits.
 
+## Administrator access
+
+All existing accounts and new registrations default to `USER`. Sign-in and profile responses include `role`. Registration, Google sign-in and profile edits reject client-supplied roles.
+
+Use a bearer access token for both admin endpoints. The API checks the current database role on each request, so a role change takes effect on existing sessions.
+
+| Method | Path | Result |
+| --- | --- | --- |
+| GET | /api/v1/admin/access | Returns the authenticated administrator's ID |
+| PATCH | /api/v1/admin/users/:userId/role | Sets another user's role and returns their ID and role |
+
+Send `{"role":"ADMIN"}` to promote or `{"role":"USER"}` to demote. Use the target account's UUID. Self-directed changes and non-admin requests return 403. Invalid sessions return 401. Invalid IDs and roles return 400, and a missing user returns 404.
+
+On a fresh deployment, a trusted database operator must provision the first administrator using a verified account. There is no first-user exception or public bootstrap endpoint. All subsequent role changes go through the admin endpoint.
+
 ## Verification
 
 Run `npm run check` to generate Prisma Client, compile, type-check and run the HTTP integration tests. Tests use TEST_DATABASE_URL if provided, otherwise DATABASE_URL. Use a migrated development or test database only. Tests create randomly named accounts and remove them afterward. Delivery tests intercept the provider clients without sending email. Google tests use a local signing key in place of Google's public certificate service and exercise the real verifier without a network request.

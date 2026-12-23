@@ -18,7 +18,7 @@ const googleEmail = randomUUID() + '@example.com'
 const credentials = { email, password: 'Example password 123' }
 after(async () => {
   try {
-    await db.user.deleteMany({ where: { email: { in: [email, googleEmail] } } })
+    await db.users.deleteMany({ where: { email: { in: [email, googleEmail] } } })
   } finally {
     await database.disconnect()
   }
@@ -51,7 +51,7 @@ test('registration, credentials, persistent profile, rotation and logout', async
   assert.equal(outbox[0]!.to, email)
   assert.match(outbox[0]!.text, /código/)
   const code = outbox[0]!.text.match(/\d{6}/)![0]
-  const pending = await db.user.findUniqueOrThrow({ where: { email }, include: { sessions: true } })
+  const pending = await db.users.findUniqueOrThrow({ where: { email }, include: { sessions: true } })
   assert.equal(pending.sessions.length, 0)
   assert.notEqual(pending.verificationHash, code)
   await api
@@ -75,8 +75,14 @@ test('registration, credentials, persistent profile, rotation and logout', async
       .send(credentials)
       .expect(200)
   ).body.data
-  assert.deepEqual(body.user, { id: body.user.id, nickname: 'Ruth', locale: 'pt-BR', email })
-  const stored = await db.user.findUniqueOrThrow({ where: { email }, include: { sessions: true } })
+  assert.deepEqual(body.user, {
+    id: body.user.id,
+    nickname: 'Ruth',
+    locale: 'pt-BR',
+    email,
+    role: 'USER',
+  })
+  const stored = await db.users.findUniqueOrThrow({ where: { email }, include: { sessions: true } })
   assert.match(stored.passwordHash!, /^\$2/)
   assert.equal(JSON.stringify(stored).includes(body.refresh_token), false)
   await api
@@ -121,7 +127,7 @@ test('registration, credentials, persistent profile, rotation and logout', async
     .send({ refresh_token: rotated.refresh_token })
     .expect(401)
   await me(login.body.data.access_token).expect(200)
-  await db.session.updateMany({
+  await db.sessions.updateMany({
     where: { userId: stored.id },
     data: { accessUntil: new Date(0), expiresAt: new Date(0) },
   })
@@ -168,12 +174,13 @@ test('Google verifies signature, audience, issuer, expiry and email before creat
   const first = await google(token()).expect(201)
   const again = await google(token()).expect(200)
   assert.equal(mail.mock.callCount(), 0)
-  assert.ok((await db.user.findUniqueOrThrow({ where: { email: googleEmail } })).emailVerifiedAt)
+  assert.ok((await db.users.findUniqueOrThrow({ where: { email: googleEmail } })).emailVerifiedAt)
   assert.equal(first.body.success, true)
   assert.equal(first.body.message, 'Account created with Google')
   assert.equal(again.body.message, 'Authentication successful')
   assert.equal(first.body.data.user.id, again.body.data.user.id)
   assert.equal(first.body.data.user.locale, 'pt-BR')
+  assert.equal(first.body.data.user.role, 'USER')
   await api
     .get(root + '/me')
     .auth(first.body.data.access_token, { type: 'bearer' })

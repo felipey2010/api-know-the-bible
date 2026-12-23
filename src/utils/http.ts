@@ -5,6 +5,9 @@ import { ErrorRequestHandler, Request, Response, RequestHandler } from 'express'
 import Joi from 'joi'
 
 const messages = {
+  admin_required: 'Administrator access required',
+  self_role_change: 'You cannot change your own role',
+  user_not_found: 'User not found',
   email_verification_required: 'Verify your email before signing in',
   invalid_verification_code: 'Invalid or expired verification code',
   email_delivery_failed: 'Email delivery failed. Request another code.',

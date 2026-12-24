@@ -20,7 +20,7 @@ console.log(book.name['pt-BR'], fact.reference, fact.copy['pt-BR'].fact)
 
 - Read the English version from `copy.en.fact`. Both versions share the same inclusive, one-based passage range. For a single verse, `from` equals `to`.
 - Keep IDs stable across translation and wording edits. Use the lowercase book code, three-digit chapter and three-digit first verse. For additional facts starting at the same verse, append `-02`, `-03` and so on.
-- Keep new entries in passage order and update the book and collection totals in the index. Run `npm run check` with a migrated test database. To check just the files, run `npx tsx --test tests/facts.test.ts`.
+- Keep new entries in passage order and update the book and collection totals in the index. Select facts on the strength of the passage, without a quota per book or chapter. Track verse review separately in the [audit reports](../reports/bible-facts/SUMMARY.md). Run `npm run check` with a migrated test database. To check just the files, run `npx tsx --test tests/facts.test.ts`.
 
 ## Sources and review
 
@@ -28,4 +28,4 @@ The primary texts consulted were the [World English Bible](https://github.com/th
 
 Verse numbering can differ by edition. For example, the Portuguese AA data shifts verse positions in Matthew 27. Check the surrounding passage when a verse appears misaligned. Matthew 27:32 follows the numbering in ACF for Simon of Cyrene.
 
-All entries start as `draft`. Before approving a fact for quizzes, a human reviewer should compare both paraphrases with the cited passage in context, check names and numbers, and confirm the intended answer is unambiguous. Automated checks cover structure, uniqueness, chapter coverage and reference bounds. They cannot establish meaning or translation accuracy.
+All entries start as `draft`. Before approving a fact for quizzes, a human reviewer should compare both paraphrases with the cited passage in context, check names and numbers, and confirm the intended answer is unambiguous. Automated checks cover structure, uniqueness, passage order and reference bounds. They cannot establish meaning or translation accuracy.

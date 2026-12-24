@@ -1,0 +1,3 @@
+# The repository ignores test coverage directories. These CSV files are audit records.
+!coverage/
+!coverage/*.csv

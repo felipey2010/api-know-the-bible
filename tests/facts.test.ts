@@ -47,26 +47,28 @@ test('the catalog covers the 66 books and all 1,189 chapters', () => {
   }
 })
 
-test('facts have unique IDs, valid passages and distinct bilingual copy in every chapter', () => {
+test('facts have unique IDs, ordered passages and distinct bilingual copy', () => {
   const ids = new Set<string>()
   const texts = new Set<string>()
   for (const book of catalog.books) {
     const facts = JSON.parse(readFileSync(join(directory, book.file), 'utf8')) as Fact[]
     assert.equal(facts.length, book.factCount, book.code)
-    assert.ok(facts.length >= 10, book.code)
-    const chapters = new Set<number>()
+    let lastChapter = 0
+    let lastVerse = 0
     for (const { id, reference, review, copy } of facts) {
       const { chapter, from, to } = reference
       assert.equal(reference.book, book.code, id)
       assert.ok([chapter, from, to].every(Number.isInteger), id)
       assert.ok(from >= 1 && from <= to && to <= (book.verseCounts[chapter - 1] ?? 0), id)
-      chapters.add(chapter)
+      assert.ok(chapter > lastChapter || (chapter === lastChapter && from >= lastVerse), id)
+      lastChapter = chapter
+      lastVerse = from
       const prefix = [
         book.code.toLowerCase(),
         String(chapter).padStart(3, '0'),
         String(from).padStart(3, '0'),
       ].join('-')
-      assert.match(id, new RegExp('^' + prefix + '(?:-[0-9]{2})?$'))
+      assert.match(id, new RegExp('^' + prefix + '(?:-(?:0[2-9]|[1-9][0-9]+))?$'))
       assert.ok(!ids.has(id), id)
       ids.add(id)
       assert.ok(['draft', 'approved'].includes(review), id)
@@ -79,7 +81,6 @@ test('facts have unique IDs, valid passages and distinct bilingual copy in every
         texts.add(key)
       }
     }
-    assert.equal(chapters.size, book.chapterCount, book.code)
   }
   assert.equal(ids.size, catalog.factCount)
 })

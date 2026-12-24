@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1ti-001-003",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul asked Timothy to stay in Ephesus to address false teaching."
+      },
+      "pt-BR": {
+        "fact": "Paulo pediu a Timóteo que ficasse em Éfeso para combater ensinamentos falsos."
+      }
+    }
+  },
+  {
+    "id": "1ti-001-015",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul counts himself foremost among the sinners Christ came to save."
+      },
+      "pt-BR": {
+        "fact": "Paulo se considera o principal dos pecadores que Cristo veio salvar."
+      }
+    }
+  },
+  {
+    "id": "1ti-002-001",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Timothy is urged to include kings and authorities in prayer."
+      },
+      "pt-BR": {
+        "fact": "Timóteo é incentivado a incluir reis e autoridades nas orações."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-002",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hospitality and ability to teach are among the qualifications for an overseer."
+      },
+      "pt-BR": {
+        "fact": "Hospitalidade e capacidade de ensinar estão entre as qualificações de um líder da igreja."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-012",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Timothy's youth need not prevent him from setting an example in conduct and speech."
+      },
+      "pt-BR": {
+        "fact": "A juventude de Timóteo não o impedia de ser exemplo na conduta e nas palavras."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-013",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Timothy is urged to devote himself to public reading and teaching."
+      },
+      "pt-BR": {
+        "fact": "Timóteo é incentivado a se dedicar à leitura pública e ao ensino."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-001",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Timothy is told to treat older people as parents and younger people as siblings."
+      },
+      "pt-BR": {
+        "fact": "Timóteo é orientado a tratar os mais velhos como pais e os mais jovens como irmãos."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-023",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul advised Timothy to use a little wine for his stomach and frequent illnesses."
+      },
+      "pt-BR": {
+        "fact": "Paulo aconselhou Timóteo a tomar um pouco de vinho por causa do estômago e das frequentes enfermidades."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-010",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The warning concerns the love of money as a root of many evils."
+      },
+      "pt-BR": {
+        "fact": "A advertência aponta o amor ao dinheiro como raiz de muitos males."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-017",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 17,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Wealthy believers are urged to be generous and ready to share."
+      },
+      "pt-BR": {
+        "fact": "Os fiéis ricos são incentivados a ser generosos e dispostos a repartir."
+      }
+    }
+  }
+]

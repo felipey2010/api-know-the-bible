@@ -1,0 +1,380 @@
+[
+  {
+    "id": "1co-001-011",
+    "reference": {
+      "book": "1CO",
+      "chapter": 1,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Members of Chloe's household told Paul about divisions in Corinth."
+      },
+      "pt-BR": {
+        "fact": "Pessoas da casa de Cloe contaram a Paulo sobre divisões em Corinto."
+      }
+    }
+  },
+  {
+    "id": "1co-001-012",
+    "reference": {
+      "book": "1CO",
+      "chapter": 1,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul challenges divisions among those claiming allegiance to Paul, Apollos, Cephas or Christ."
+      },
+      "pt-BR": {
+        "fact": "Paulo questiona as divisões entre os que diziam seguir Paulo, Apolo, Cefas ou Cristo."
+      }
+    }
+  },
+  {
+    "id": "1co-002-002",
+    "reference": {
+      "book": "1CO",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says he focused on Jesus Christ crucified among the Corinthians."
+      },
+      "pt-BR": {
+        "fact": "Paulo diz que se concentrou em Jesus Cristo crucificado entre os coríntios."
+      }
+    }
+  },
+  {
+    "id": "1co-003-006",
+    "reference": {
+      "book": "1CO",
+      "chapter": 3,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul planted and Apollos watered, but God made the growth possible."
+      },
+      "pt-BR": {
+        "fact": "Paulo plantou e Apolo regou, mas Deus fez crescer."
+      }
+    }
+  },
+  {
+    "id": "1co-004-001",
+    "reference": {
+      "book": "1CO",
+      "chapter": 4,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Those entrusted with God's mysteries are expected to be faithful."
+      },
+      "pt-BR": {
+        "fact": "Espera-se fidelidade de quem recebe a responsabilidade pelos mistérios de Deus."
+      }
+    }
+  },
+  {
+    "id": "1co-005-006",
+    "reference": {
+      "book": "1CO",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul warns that a little yeast affects a whole batch of dough."
+      },
+      "pt-BR": {
+        "fact": "Paulo alerta que um pouco de fermento afeta toda a massa."
+      }
+    }
+  },
+  {
+    "id": "1co-006-019",
+    "reference": {
+      "book": "1CO",
+      "chapter": 6,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul calls the body a temple of the Holy Spirit."
+      },
+      "pt-BR": {
+        "fact": "Paulo chama o corpo de templo do Espírito Santo."
+      }
+    }
+  },
+  {
+    "id": "1co-007-003",
+    "reference": {
+      "book": "1CO",
+      "chapter": 7,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says a husband and wife should agree together before abstaining from intimacy for a time of prayer."
+      },
+      "pt-BR": {
+        "fact": "Paulo diz que marido e mulher devem entrar em acordo antes de interromper a intimidade por um período de oração."
+      }
+    }
+  },
+  {
+    "id": "1co-008-001",
+    "reference": {
+      "book": "1CO",
+      "chapter": 8,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul contrasts knowledge that inflates pride with love that builds up."
+      },
+      "pt-BR": {
+        "fact": "Paulo contrasta o conhecimento que alimenta o orgulho com o amor que edifica."
+      }
+    }
+  },
+  {
+    "id": "1co-009-024",
+    "reference": {
+      "book": "1CO",
+      "chapter": 9,
+      "from": 24,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul compares a disciplined life to an athlete training for a race."
+      },
+      "pt-BR": {
+        "fact": "Paulo compara a vida disciplinada ao treino de um atleta para uma corrida."
+      }
+    }
+  },
+  {
+    "id": "1co-010-004",
+    "reference": {
+      "book": "1CO",
+      "chapter": 10,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul identifies the spiritual rock that accompanied the Israelites with Christ."
+      },
+      "pt-BR": {
+        "fact": "Paulo identifica a rocha espiritual que acompanhava os israelitas com Cristo."
+      }
+    }
+  },
+  {
+    "id": "1co-010-031",
+    "reference": {
+      "book": "1CO",
+      "chapter": 10,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul includes eating and drinking among activities that can honor God."
+      },
+      "pt-BR": {
+        "fact": "Paulo inclui comer e beber entre as atividades que podem honrar a Deus."
+      }
+    }
+  },
+  {
+    "id": "1co-011-023",
+    "reference": {
+      "book": "1CO",
+      "chapter": 11,
+      "from": 23,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul recalls Jesus sharing bread and the cup and asking to be remembered."
+      },
+      "pt-BR": {
+        "fact": "Paulo recorda Jesus repartindo o pão e o cálice e pedindo que se lembrassem dele."
+      }
+    }
+  },
+  {
+    "id": "1co-012-014",
+    "reference": {
+      "book": "1CO",
+      "chapter": 12,
+      "from": 14,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul imagines a foot and an ear questioning their place in the body."
+      },
+      "pt-BR": {
+        "fact": "Paulo imagina um pé e uma orelha questionando seu lugar no corpo."
+      }
+    }
+  },
+  {
+    "id": "1co-013-004",
+    "reference": {
+      "book": "1CO",
+      "chapter": 13,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul describes love as patient and kind, free from envy and boasting."
+      },
+      "pt-BR": {
+        "fact": "Paulo descreve o amor como paciente e bondoso, sem inveja nem ostentação."
+      }
+    }
+  },
+  {
+    "id": "1co-013-013",
+    "reference": {
+      "book": "1CO",
+      "chapter": 13,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Of faith, hope and love, Paul names love as the greatest."
+      },
+      "pt-BR": {
+        "fact": "Entre fé, esperança e amor, Paulo aponta o amor como o maior."
+      }
+    }
+  },
+  {
+    "id": "1co-014-019",
+    "reference": {
+      "book": "1CO",
+      "chapter": 14,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul prefers five understandable words in church to ten thousand in an unfamiliar tongue."
+      },
+      "pt-BR": {
+        "fact": "Na igreja Paulo prefere cinco palavras compreensíveis a dez mil numa língua desconhecida."
+      }
+    }
+  },
+  {
+    "id": "1co-015-003",
+    "reference": {
+      "book": "1CO",
+      "chapter": 15,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul reports that Christ rose on the third day and appeared to Cephas and then to the twelve."
+      },
+      "pt-BR": {
+        "fact": "Paulo relata que Cristo ressuscitou ao terceiro dia e apareceu a Cefas e depois aos doze."
+      }
+    }
+  },
+  {
+    "id": "1co-015-006",
+    "reference": {
+      "book": "1CO",
+      "chapter": 15,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul reports that the risen Christ appeared to more than five hundred believers at once."
+      },
+      "pt-BR": {
+        "fact": "Paulo relata que Cristo ressuscitado apareceu a mais de quinhentos irmãos de uma só vez."
+      }
+    }
+  },
+  {
+    "id": "1co-015-035",
+    "reference": {
+      "book": "1CO",
+      "chapter": 15,
+      "from": 35,
+      "to": 38
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul uses a seed growing into a plant to explain resurrection."
+      },
+      "pt-BR": {
+        "fact": "Paulo usa uma semente que se torna planta para explicar a ressurreição."
+      }
+    }
+  },
+  {
+    "id": "1co-016-001",
+    "reference": {
+      "book": "1CO",
+      "chapter": 16,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul asks believers to set money aside on the first day of each week."
+      },
+      "pt-BR": {
+        "fact": "Paulo pede aos fiéis que reservem dinheiro no primeiro dia de cada semana."
+      }
+    }
+  }
+]

@@ -1,0 +1,704 @@
+[
+  {
+    "id": "deu-001-002",
+    "reference": {
+      "book": "DEU",
+      "chapter": 1,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses addressed Israel in the fortieth year of the journey."
+      },
+      "pt-BR": {
+        "fact": "Moisés falou a Israel no quadragésimo ano da viagem."
+      }
+    }
+  },
+  {
+    "id": "deu-002-007",
+    "reference": {
+      "book": "DEU",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses recalled that Israel had lacked nothing during forty years in the wilderness."
+      },
+      "pt-BR": {
+        "fact": "Moisés lembrou que nada faltou a Israel durante quarenta anos no deserto."
+      }
+    }
+  },
+  {
+    "id": "deu-003-011",
+    "reference": {
+      "book": "DEU",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "King Og's iron bed measured nine cubits by four."
+      },
+      "pt-BR": {
+        "fact": "A cama de ferro do rei Ogue media nove côvados por quatro."
+      }
+    }
+  },
+  {
+    "id": "deu-004-041",
+    "reference": {
+      "book": "DEU",
+      "chapter": 4,
+      "from": 41,
+      "to": 43
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses set aside three cities of refuge east of the Jordan."
+      },
+      "pt-BR": {
+        "fact": "Moisés separou três cidades de refúgio a leste do Jordão."
+      }
+    }
+  },
+  {
+    "id": "deu-005-014",
+    "reference": {
+      "book": "DEU",
+      "chapter": 5,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Sabbath gave servants rest and reminded Israel of slavery in Egypt."
+      },
+      "pt-BR": {
+        "fact": "O sábado dava descanso aos servos e lembrava Israel da escravidão no Egito."
+      }
+    }
+  },
+  {
+    "id": "deu-006-004",
+    "reference": {
+      "book": "DEU",
+      "chapter": 6,
+      "from": 4,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Parents were to teach God's commands at home and along the road."
+      },
+      "pt-BR": {
+        "fact": "Os pais deviam ensinar os mandamentos de Deus em casa e pelo caminho."
+      }
+    }
+  },
+  {
+    "id": "deu-006-008",
+    "reference": {
+      "book": "DEU",
+      "chapter": 6,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's words were to be written on doorposts and gates."
+      },
+      "pt-BR": {
+        "fact": "As palavras de Deus deviam ser escritas nos batentes das portas e nos portões."
+      }
+    }
+  },
+  {
+    "id": "deu-007-007",
+    "reference": {
+      "book": "DEU",
+      "chapter": 7,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses said God chose Israel out of love despite its small size."
+      },
+      "pt-BR": {
+        "fact": "Moisés disse que Deus escolheu Israel por amor, apesar de ser um povo pequeno."
+      }
+    }
+  },
+  {
+    "id": "deu-008-003",
+    "reference": {
+      "book": "DEU",
+      "chapter": 8,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses used manna to teach that people need more than bread to live."
+      },
+      "pt-BR": {
+        "fact": "Moisés usou o maná para ensinar que as pessoas precisam de mais do que pão para viver."
+      }
+    }
+  },
+  {
+    "id": "deu-008-007",
+    "reference": {
+      "book": "DEU",
+      "chapter": 8,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Wheat, barley, figs, olives and honey are among the foods listed in the promised land."
+      },
+      "pt-BR": {
+        "fact": "Trigo, cevada, figos, azeitonas e mel estão entre os alimentos citados na terra prometida."
+      }
+    }
+  },
+  {
+    "id": "deu-009-009",
+    "reference": {
+      "book": "DEU",
+      "chapter": 9,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses spent forty days on the mountain without food or water."
+      },
+      "pt-BR": {
+        "fact": "Moisés passou quarenta dias no monte sem comida nem água."
+      }
+    }
+  },
+  {
+    "id": "deu-010-001",
+    "reference": {
+      "book": "DEU",
+      "chapter": 10,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses put the replacement stone tablets in an ark of acacia wood."
+      },
+      "pt-BR": {
+        "fact": "Moisés guardou as novas tábuas de pedra numa arca de madeira de acácia."
+      }
+    }
+  },
+  {
+    "id": "deu-011-026",
+    "reference": {
+      "book": "DEU",
+      "chapter": 11,
+      "from": 26,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mount Gerizim was associated with blessing and Mount Ebal with a curse."
+      },
+      "pt-BR": {
+        "fact": "O monte Gerizim foi associado à bênção e o monte Ebal à maldição."
+      }
+    }
+  },
+  {
+    "id": "deu-012-023",
+    "reference": {
+      "book": "DEU",
+      "chapter": 12,
+      "from": 23,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel was forbidden to consume blood because it represented life."
+      },
+      "pt-BR": {
+        "fact": "Israel não podia consumir sangue porque ele representava a vida."
+      }
+    }
+  },
+  {
+    "id": "deu-013-001",
+    "reference": {
+      "book": "DEU",
+      "chapter": 13,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Even a fulfilled sign could not justify following other gods."
+      },
+      "pt-BR": {
+        "fact": "Nem mesmo um sinal que se cumprisse justificava seguir outros deuses."
+      }
+    }
+  },
+  {
+    "id": "deu-014-028",
+    "reference": {
+      "book": "DEU",
+      "chapter": 14,
+      "from": 28,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Every third year the tithe was stored locally to feed people in need."
+      },
+      "pt-BR": {
+        "fact": "A cada três anos o dízimo era guardado nas cidades para alimentar os necessitados."
+      }
+    }
+  },
+  {
+    "id": "deu-015-001",
+    "reference": {
+      "book": "DEU",
+      "chapter": 15,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Debts between fellow Israelites were to be released every seven years."
+      },
+      "pt-BR": {
+        "fact": "As dívidas entre israelitas deviam ser perdoadas a cada sete anos."
+      }
+    }
+  },
+  {
+    "id": "deu-015-007",
+    "reference": {
+      "book": "DEU",
+      "chapter": 15,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israelites were urged to open their hands to neighbors in need."
+      },
+      "pt-BR": {
+        "fact": "Os israelitas foram incentivados a abrir a mão aos vizinhos necessitados."
+      }
+    }
+  },
+  {
+    "id": "deu-016-016",
+    "reference": {
+      "book": "DEU",
+      "chapter": 16,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Three annual festivals brought Israelite men before the Lord."
+      },
+      "pt-BR": {
+        "fact": "Três festas anuais reuniam os homens israelitas diante do Senhor."
+      }
+    }
+  },
+  {
+    "id": "deu-017-018",
+    "reference": {
+      "book": "DEU",
+      "chapter": 17,
+      "from": 18,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A king was to copy the law and read it throughout his life."
+      },
+      "pt-BR": {
+        "fact": "O rei devia copiar a lei e lê-la durante toda a vida."
+      }
+    }
+  },
+  {
+    "id": "deu-018-015",
+    "reference": {
+      "book": "DEU",
+      "chapter": 18,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses announced that God would raise up a prophet like him from among the people."
+      },
+      "pt-BR": {
+        "fact": "Moisés anunciou que Deus levantaria entre o povo um profeta semelhante a ele."
+      }
+    }
+  },
+  {
+    "id": "deu-019-015",
+    "reference": {
+      "book": "DEU",
+      "chapter": 19,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A single witness could not establish someone's guilt."
+      },
+      "pt-BR": {
+        "fact": "Uma só testemunha não bastava para provar a culpa de alguém."
+      }
+    }
+  },
+  {
+    "id": "deu-020-019",
+    "reference": {
+      "book": "DEU",
+      "chapter": 20,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Fruit trees were protected during a siege."
+      },
+      "pt-BR": {
+        "fact": "As árvores frutíferas eram protegidas durante um cerco."
+      }
+    }
+  },
+  {
+    "id": "deu-021-015",
+    "reference": {
+      "book": "DEU",
+      "chapter": 21,
+      "from": 15,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A father could not transfer the firstborn's double share to a favored wife's son."
+      },
+      "pt-BR": {
+        "fact": "O pai não podia passar a porção dobrada do primogênito ao filho da esposa preferida."
+      }
+    }
+  },
+  {
+    "id": "deu-022-008",
+    "reference": {
+      "book": "DEU",
+      "chapter": 22,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A new house needed a railing around its roof to prevent falls."
+      },
+      "pt-BR": {
+        "fact": "Uma casa nova precisava de uma proteção no terraço para evitar quedas."
+      }
+    }
+  },
+  {
+    "id": "deu-023-024",
+    "reference": {
+      "book": "DEU",
+      "chapter": 23,
+      "from": 24,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A visitor could eat grapes in a neighbor's vineyard but could not fill a basket."
+      },
+      "pt-BR": {
+        "fact": "Quem entrasse na vinha do próximo podia comer uvas, mas não encher um cesto."
+      }
+    }
+  },
+  {
+    "id": "deu-024-019",
+    "reference": {
+      "book": "DEU",
+      "chapter": 24,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A forgotten sheaf was left for foreigners, orphans and widows."
+      },
+      "pt-BR": {
+        "fact": "Um feixe esquecido ficava para estrangeiros, órfãos e viúvas."
+      }
+    }
+  },
+  {
+    "id": "deu-025-004",
+    "reference": {
+      "book": "DEU",
+      "chapter": 25,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An ox threshing grain could not be muzzled."
+      },
+      "pt-BR": {
+        "fact": "Não se podia amordaçar o boi enquanto debulhava o cereal."
+      }
+    }
+  },
+  {
+    "id": "deu-026-001",
+    "reference": {
+      "book": "DEU",
+      "chapter": 26,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The first fruits of the harvest were brought to the priest in a basket."
+      },
+      "pt-BR": {
+        "fact": "Os primeiros frutos da colheita eram levados ao sacerdote num cesto."
+      }
+    }
+  },
+  {
+    "id": "deu-027-002",
+    "reference": {
+      "book": "DEU",
+      "chapter": 27,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel was to write the law on plastered stones after crossing the Jordan."
+      },
+      "pt-BR": {
+        "fact": "Israel devia escrever a lei em pedras revestidas de cal depois de atravessar o Jordão."
+      }
+    }
+  },
+  {
+    "id": "deu-028-001",
+    "reference": {
+      "book": "DEU",
+      "chapter": 28,
+      "from": 1,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The promised blessings included both city life and country life."
+      },
+      "pt-BR": {
+        "fact": "As bênçãos prometidas abrangiam a vida na cidade e no campo."
+      }
+    }
+  },
+  {
+    "id": "deu-029-005",
+    "reference": {
+      "book": "DEU",
+      "chapter": 29,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses recalled that the people's clothes and sandals had not worn out in the wilderness."
+      },
+      "pt-BR": {
+        "fact": "Moisés lembrou que as roupas e sandálias do povo não se gastaram no deserto."
+      }
+    }
+  },
+  {
+    "id": "deu-030-019",
+    "reference": {
+      "book": "DEU",
+      "chapter": 30,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses urged Israel to choose life for themselves and their descendants."
+      },
+      "pt-BR": {
+        "fact": "Moisés incentivou Israel a escolher a vida para si e seus descendentes."
+      }
+    }
+  },
+  {
+    "id": "deu-031-007",
+    "reference": {
+      "book": "DEU",
+      "chapter": 31,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses encouraged Joshua before all Israel and promised that the Lord would go ahead of him."
+      },
+      "pt-BR": {
+        "fact": "Moisés encorajou Josué diante de todo o Israel e prometeu que o Senhor iria à frente dele."
+      }
+    }
+  },
+  {
+    "id": "deu-031-010",
+    "reference": {
+      "book": "DEU",
+      "chapter": 31,
+      "from": 10,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The law was to be read publicly every seven years at the Festival of Shelters."
+      },
+      "pt-BR": {
+        "fact": "A lei devia ser lida em público a cada sete anos na Festa das Cabanas."
+      }
+    }
+  },
+  {
+    "id": "deu-032-002",
+    "reference": {
+      "book": "DEU",
+      "chapter": 32,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses compared his teaching to rain and dew."
+      },
+      "pt-BR": {
+        "fact": "Moisés comparou seu ensino à chuva e ao orvalho."
+      }
+    }
+  },
+  {
+    "id": "deu-033-001",
+    "reference": {
+      "book": "DEU",
+      "chapter": 33,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses blessed the tribes of Israel before his death."
+      },
+      "pt-BR": {
+        "fact": "Moisés abençoou as tribos de Israel antes de morrer."
+      }
+    }
+  },
+  {
+    "id": "deu-034-001",
+    "reference": {
+      "book": "DEU",
+      "chapter": 34,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses saw the promised land from Mount Nebo but died in Moab."
+      },
+      "pt-BR": {
+        "fact": "Moisés viu a terra prometida do monte Nebo, mas morreu em Moabe."
+      }
+    }
+  },
+  {
+    "id": "deu-034-007",
+    "reference": {
+      "book": "DEU",
+      "chapter": 34,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses was 120 years old when he died, and his eyesight was still strong."
+      },
+      "pt-BR": {
+        "fact": "Moisés morreu aos 120 anos e ainda enxergava bem."
+      }
+    }
+  }
+]

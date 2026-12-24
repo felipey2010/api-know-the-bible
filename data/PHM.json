@@ -1,0 +1,182 @@
+[
+  {
+    "id": "phm-001-001",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter greets Philemon and the church meeting in his house."
+      },
+      "pt-BR": {
+        "fact": "A carta saúda Filemom e a igreja que se reúne na casa dele."
+      }
+    }
+  },
+  {
+    "id": "phm-001-004",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul thanks God when he remembers Philemon in prayer."
+      },
+      "pt-BR": {
+        "fact": "Paulo agradece a Deus quando se lembra de Filemom em oração."
+      }
+    }
+  },
+  {
+    "id": "phm-001-009",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul appeals for Onesimus while imprisoned."
+      },
+      "pt-BR": {
+        "fact": "Paulo intercede por Onésimo enquanto está preso."
+      }
+    }
+  },
+  {
+    "id": "phm-001-011",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says Onesimus has become useful both to him and to Philemon."
+      },
+      "pt-BR": {
+        "fact": "Paulo diz que Onésimo se tornou útil tanto para ele quanto para Filemom."
+      }
+    }
+  },
+  {
+    "id": "phm-001-014",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul wanted Philemon's good deed to be voluntary."
+      },
+      "pt-BR": {
+        "fact": "Paulo queria que a boa ação de Filemom fosse voluntária."
+      }
+    }
+  },
+  {
+    "id": "phm-001-015",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul asks Philemon to receive Onesimus as a beloved brother beyond his status as a slave."
+      },
+      "pt-BR": {
+        "fact": "Paulo pede que Filemom receba Onésimo como irmão amado, além de sua condição de escravo."
+      }
+    }
+  },
+  {
+    "id": "phm-001-017",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 17,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul offers to pay any debt Onesimus owes Philemon."
+      },
+      "pt-BR": {
+        "fact": "Paulo se oferece para pagar qualquer dívida de Onésimo com Filemom."
+      }
+    }
+  },
+  {
+    "id": "phm-001-022",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul asks Philemon to prepare a guest room for him."
+      },
+      "pt-BR": {
+        "fact": "Paulo pede a Filemom que lhe prepare um quarto de hóspedes."
+      }
+    }
+  },
+  {
+    "id": "phm-001-023",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 23,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Epaphras sends greetings as Paul's fellow prisoner."
+      },
+      "pt-BR": {
+        "fact": "Epafras envia saudações como companheiro de prisão de Paulo."
+      }
+    }
+  },
+  {
+    "id": "phm-001-024",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul names Mark, Aristarchus, Demas and Luke as fellow workers."
+      },
+      "pt-BR": {
+        "fact": "Paulo menciona Marcos, Aristarco, Demas e Lucas como colaboradores."
+      }
+    }
+  }
+]

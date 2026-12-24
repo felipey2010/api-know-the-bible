@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mal-001-006",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Malachi challenges priests who offer blind or sick animals."
+      },
+      "pt-BR": {
+        "fact": "Malaquias confronta os sacerdotes que oferecem animais cegos ou doentes."
+      }
+    }
+  },
+  {
+    "id": "mal-001-011",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord's name is honored among nations from sunrise to sunset."
+      },
+      "pt-BR": {
+        "fact": "O nome do Senhor é honrado entre as nações do nascer ao pôr do sol."
+      }
+    }
+  },
+  {
+    "id": "mal-002-007",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The priest's lips are expected to preserve knowledge."
+      },
+      "pt-BR": {
+        "fact": "Espera-se que os lábios do sacerdote preservem o conhecimento."
+      }
+    }
+  },
+  {
+    "id": "mal-002-010",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Malachi asks whether one God created them all."
+      },
+      "pt-BR": {
+        "fact": "Malaquias pergunta se um só Deus criou a todos."
+      }
+    }
+  },
+  {
+    "id": "mal-003-001",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A coming messenger is announced, and purification is compared to refining silver."
+      },
+      "pt-BR": {
+        "fact": "Um mensageiro é anunciado, e a purificação é comparada ao refino da prata."
+      }
+    }
+  },
+  {
+    "id": "mal-003-010",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people are asked to bring the whole tithe into the storehouse."
+      },
+      "pt-BR": {
+        "fact": "O povo é chamado a levar o dízimo completo ao depósito."
+      }
+    }
+  },
+  {
+    "id": "mal-003-016",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A book of remembrance was written for those who feared the Lord and honored his name."
+      },
+      "pt-BR": {
+        "fact": "Um livro de memórias foi escrito para os que temiam o Senhor e honravam seu nome."
+      }
+    }
+  },
+  {
+    "id": "mal-004-002",
+    "reference": {
+      "book": "MAL",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The sun of righteousness is pictured rising with healing in its wings."
+      },
+      "pt-BR": {
+        "fact": "O sol da justiça é retratado nascendo com cura em suas asas."
+      }
+    }
+  },
+  {
+    "id": "mal-004-004",
+    "reference": {
+      "book": "MAL",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Malachi urges the people to remember the law given to Moses at Horeb."
+      },
+      "pt-BR": {
+        "fact": "Malaquias exorta o povo a lembrar a lei dada a Moisés em Horebe."
+      }
+    }
+  },
+  {
+    "id": "mal-004-005",
+    "reference": {
+      "book": "MAL",
+      "chapter": 4,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Malachi announces Elijah's coming before the day of the Lord."
+      },
+      "pt-BR": {
+        "fact": "Malaquias anuncia a vinda de Elias antes do dia do Senhor."
+      }
+    }
+  }
+]

@@ -1,0 +1,560 @@
+[
+  {
+    "id": "lev-001-014",
+    "reference": {
+      "book": "LEV",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A bird offered as a burnt offering had to be a turtledove or a young pigeon."
+      },
+      "pt-BR": {
+        "fact": "Uma ave oferecida em holocausto devia ser uma rola ou um pombinho."
+      }
+    }
+  },
+  {
+    "id": "lev-002-013",
+    "reference": {
+      "book": "LEV",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Every grain offering was to include salt."
+      },
+      "pt-BR": {
+        "fact": "Toda oferta de cereais devia incluir sal."
+      }
+    }
+  },
+  {
+    "id": "lev-003-001",
+    "reference": {
+      "book": "LEV",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A peace offering from the herd could be male or female."
+      },
+      "pt-BR": {
+        "fact": "A oferta pacífica de gado bovino podia ser macho ou fêmea."
+      }
+    }
+  },
+  {
+    "id": "lev-004-013",
+    "reference": {
+      "book": "LEV",
+      "chapter": 4,
+      "from": 13,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The elders laid their hands on a bull for an unintentional sin of the community."
+      },
+      "pt-BR": {
+        "fact": "Os anciãos punham as mãos sobre um novilho por um pecado involuntário da comunidade."
+      }
+    }
+  },
+  {
+    "id": "lev-005-007",
+    "reference": {
+      "book": "LEV",
+      "chapter": 5,
+      "from": 7,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Someone unable to afford birds could bring fine flour as a sin offering."
+      },
+      "pt-BR": {
+        "fact": "Quem não pudesse oferecer aves podia levar farinha fina como oferta pelo pecado."
+      }
+    }
+  },
+  {
+    "id": "lev-006-012",
+    "reference": {
+      "book": "LEV",
+      "chapter": 6,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The priests had to keep the altar fire burning continuously."
+      },
+      "pt-BR": {
+        "fact": "Os sacerdotes deviam manter o fogo do altar sempre aceso."
+      }
+    }
+  },
+  {
+    "id": "lev-007-015",
+    "reference": {
+      "book": "LEV",
+      "chapter": 7,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Meat from a thanksgiving sacrifice was eaten on the day it was offered."
+      },
+      "pt-BR": {
+        "fact": "A carne do sacrifício de gratidão era consumida no dia da oferta."
+      }
+    }
+  },
+  {
+    "id": "lev-008-006",
+    "reference": {
+      "book": "LEV",
+      "chapter": 8,
+      "from": 6,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses washed Aaron and his sons before dressing Aaron in priestly garments."
+      },
+      "pt-BR": {
+        "fact": "Moisés lavou Arão e seus filhos antes de vestir Arão com as roupas sacerdotais."
+      }
+    }
+  },
+  {
+    "id": "lev-009-023",
+    "reference": {
+      "book": "LEV",
+      "chapter": 9,
+      "from": 23,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Fire from the Lord consumed the offering, and the people fell facedown."
+      },
+      "pt-BR": {
+        "fact": "Fogo vindo do Senhor consumiu a oferta, e o povo se prostrou."
+      }
+    }
+  },
+  {
+    "id": "lev-010-001",
+    "reference": {
+      "book": "LEV",
+      "chapter": 10,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nadab and Abihu offered fire that God had not commanded."
+      },
+      "pt-BR": {
+        "fact": "Nadabe e Abiú ofereceram fogo que Deus não havia ordenado."
+      }
+    }
+  },
+  {
+    "id": "lev-011-009",
+    "reference": {
+      "book": "LEV",
+      "chapter": 11,
+      "from": 9,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Aquatic creatures had to have both fins and scales to be permitted as food."
+      },
+      "pt-BR": {
+        "fact": "Para servir de alimento, os animais aquáticos precisavam ter barbatanas e escamas."
+      }
+    }
+  },
+  {
+    "id": "lev-012-003",
+    "reference": {
+      "book": "LEV",
+      "chapter": 12,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The law prescribed circumcision for boys on the eighth day."
+      },
+      "pt-BR": {
+        "fact": "A lei determinava a circuncisão dos meninos no oitavo dia."
+      }
+    }
+  },
+  {
+    "id": "lev-013-002",
+    "reference": {
+      "book": "LEV",
+      "chapter": 13,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A priest examined skin marks to determine whether a person was ritually unclean."
+      },
+      "pt-BR": {
+        "fact": "Um sacerdote examinava manchas na pele para determinar se havia impureza ritual."
+      }
+    }
+  },
+  {
+    "id": "lev-014-033",
+    "reference": {
+      "book": "LEV",
+      "chapter": 14,
+      "from": 33,
+      "to": 36
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A house had to be emptied before the priest inspected a suspected spreading stain."
+      },
+      "pt-BR": {
+        "fact": "A casa devia ser esvaziada antes que o sacerdote examinasse uma possível mancha contagiosa."
+      }
+    }
+  },
+  {
+    "id": "lev-015-013",
+    "reference": {
+      "book": "LEV",
+      "chapter": 15,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A man recovering from a discharge counted seven days and bathed in fresh water."
+      },
+      "pt-BR": {
+        "fact": "Ao se recuperar de um fluxo, o homem contava sete dias e se banhava em água corrente."
+      }
+    }
+  },
+  {
+    "id": "lev-016-007",
+    "reference": {
+      "book": "LEV",
+      "chapter": 16,
+      "from": 7,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Lots determined which goat would be offered and which would be sent away alive."
+      },
+      "pt-BR": {
+        "fact": "Um sorteio determinava qual bode seria oferecido e qual seria enviado vivo ao deserto."
+      }
+    }
+  },
+  {
+    "id": "lev-016-020",
+    "reference": {
+      "book": "LEV",
+      "chapter": 16,
+      "from": 20,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Aaron confessed Israel's sins over a live goat sent into the wilderness."
+      },
+      "pt-BR": {
+        "fact": "Arão confessava os pecados de Israel sobre um bode vivo enviado ao deserto."
+      }
+    }
+  },
+  {
+    "id": "lev-017-013",
+    "reference": {
+      "book": "LEV",
+      "chapter": 17,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hunters had to cover the blood of permitted game with earth."
+      },
+      "pt-BR": {
+        "fact": "Os caçadores deviam cobrir com terra o sangue da caça permitida."
+      }
+    }
+  },
+  {
+    "id": "lev-018-001",
+    "reference": {
+      "book": "LEV",
+      "chapter": 18,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel was warned against copying the practices of Egypt and Canaan."
+      },
+      "pt-BR": {
+        "fact": "Israel foi advertido a não imitar os costumes do Egito e de Canaã."
+      }
+    }
+  },
+  {
+    "id": "lev-019-009",
+    "reference": {
+      "book": "LEV",
+      "chapter": 19,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Farmers left the edges of fields and fallen grapes for the poor and foreigners."
+      },
+      "pt-BR": {
+        "fact": "Os agricultores deixavam as bordas dos campos e as uvas caídas para os pobres e estrangeiros."
+      }
+    }
+  },
+  {
+    "id": "lev-019-018",
+    "reference": {
+      "book": "LEV",
+      "chapter": 19,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The command to love one's neighbor appears alongside a ban on revenge."
+      },
+      "pt-BR": {
+        "fact": "O mandamento de amar o próximo aparece junto à proibição da vingança."
+      }
+    }
+  },
+  {
+    "id": "lev-019-033",
+    "reference": {
+      "book": "LEV",
+      "chapter": 19,
+      "from": 33,
+      "to": 34
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel was commanded to love resident foreigners, remembering life as foreigners in Egypt."
+      },
+      "pt-BR": {
+        "fact": "Israel recebeu a ordem de amar os estrangeiros residentes, lembrando que havia sido estrangeiro no Egito."
+      }
+    }
+  },
+  {
+    "id": "lev-020-026",
+    "reference": {
+      "book": "LEV",
+      "chapter": 20,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God described Israel as a people set apart to belong to him."
+      },
+      "pt-BR": {
+        "fact": "Deus descreveu Israel como um povo separado para lhe pertencer."
+      }
+    }
+  },
+  {
+    "id": "lev-021-010",
+    "reference": {
+      "book": "LEV",
+      "chapter": 21,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The high priest could not approach a dead body even when a parent died."
+      },
+      "pt-BR": {
+        "fact": "O sumo sacerdote não podia se aproximar de um cadáver nem quando morria seu pai ou sua mãe."
+      }
+    }
+  },
+  {
+    "id": "lev-022-027",
+    "reference": {
+      "book": "LEV",
+      "chapter": 22,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A newborn calf, lamb or kid stayed with its mother for seven days before it could be offered."
+      },
+      "pt-BR": {
+        "fact": "Um bezerro, cordeiro ou cabrito ficava sete dias com a mãe antes de poder ser oferecido."
+      }
+    }
+  },
+  {
+    "id": "lev-023-042",
+    "reference": {
+      "book": "LEV",
+      "chapter": 23,
+      "from": 42,
+      "to": 43
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Living in shelters for seven days reminded Israel of the journey out of Egypt."
+      },
+      "pt-BR": {
+        "fact": "Morar em cabanas por sete dias lembrava a Israel a saída do Egito."
+      }
+    }
+  },
+  {
+    "id": "lev-024-005",
+    "reference": {
+      "book": "LEV",
+      "chapter": 24,
+      "from": 5,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Twelve loaves were arranged in two groups of six before the Lord."
+      },
+      "pt-BR": {
+        "fact": "Doze pães eram dispostos em dois grupos de seis diante do Senhor."
+      }
+    }
+  },
+  {
+    "id": "lev-025-003",
+    "reference": {
+      "book": "LEV",
+      "chapter": 25,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The land was to rest from sowing and pruning every seventh year."
+      },
+      "pt-BR": {
+        "fact": "A cada sete anos a terra devia descansar da semeadura e da poda."
+      }
+    }
+  },
+  {
+    "id": "lev-025-008",
+    "reference": {
+      "book": "LEV",
+      "chapter": 25,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The fiftieth year was proclaimed a Jubilee when people returned to their family property."
+      },
+      "pt-BR": {
+        "fact": "O quinquagésimo ano era proclamado jubileu, quando as pessoas voltavam às terras da família."
+      }
+    }
+  },
+  {
+    "id": "lev-026-003",
+    "reference": {
+      "book": "LEV",
+      "chapter": 26,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Timely rain and abundant harvests were promised to those who followed God's commands."
+      },
+      "pt-BR": {
+        "fact": "Chuvas na época certa e colheitas fartas foram prometidas a quem obedecesse aos mandamentos de Deus."
+      }
+    }
+  },
+  {
+    "id": "lev-027-030",
+    "reference": {
+      "book": "LEV",
+      "chapter": 27,
+      "from": 30,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A tenth of the land's produce belonged to the Lord."
+      },
+      "pt-BR": {
+        "fact": "A décima parte da produção da terra pertencia ao Senhor."
+      }
+    }
+  }
+]

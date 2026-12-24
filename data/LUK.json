@@ -1,0 +1,974 @@
+[
+  {
+    "id": "luk-001-001",
+    "reference": {
+      "book": "LUK",
+      "chapter": 1,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Luke addresses his orderly account to Theophilus."
+      },
+      "pt-BR": {
+        "fact": "Lucas dirige seu relato organizado a Teófilo."
+      }
+    }
+  },
+  {
+    "id": "luk-001-011",
+    "reference": {
+      "book": "LUK",
+      "chapter": 1,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An angel appeared beside the incense altar and told Zechariah to name his son John."
+      },
+      "pt-BR": {
+        "fact": "Um anjo apareceu junto ao altar de incenso e disse a Zacarias que chamasse o filho de João."
+      }
+    }
+  },
+  {
+    "id": "luk-001-026",
+    "reference": {
+      "book": "LUK",
+      "chapter": 1,
+      "from": 26,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God sent Gabriel to Mary in Nazareth to announce the birth of Jesus."
+      },
+      "pt-BR": {
+        "fact": "Deus enviou Gabriel a Maria em Nazaré para anunciar o nascimento de Jesus."
+      }
+    }
+  },
+  {
+    "id": "luk-001-039",
+    "reference": {
+      "book": "LUK",
+      "chapter": 1,
+      "from": 39,
+      "to": 44
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elizabeth's baby leaped when she heard Mary's greeting."
+      },
+      "pt-BR": {
+        "fact": "O bebê de Isabel saltou quando ela ouviu a saudação de Maria."
+      }
+    }
+  },
+  {
+    "id": "luk-001-059",
+    "reference": {
+      "book": "LUK",
+      "chapter": 1,
+      "from": 59,
+      "to": 64
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zechariah confirmed his son's name on a writing tablet and regained his speech."
+      },
+      "pt-BR": {
+        "fact": "Zacarias confirmou o nome do filho numa tabuinha e voltou a falar."
+      }
+    }
+  },
+  {
+    "id": "luk-002-004",
+    "reference": {
+      "book": "LUK",
+      "chapter": 2,
+      "from": 4,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph traveled from Nazareth to Bethlehem, where Mary laid her newborn in a manger."
+      },
+      "pt-BR": {
+        "fact": "José viajou de Nazaré a Belém, onde Maria deitou seu recém-nascido numa manjedoura."
+      }
+    }
+  },
+  {
+    "id": "luk-002-008",
+    "reference": {
+      "book": "LUK",
+      "chapter": 2,
+      "from": 8,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Shepherds guarding their flocks at night heard an angel announce the Savior's birth."
+      },
+      "pt-BR": {
+        "fact": "Pastores que guardavam os rebanhos à noite ouviram um anjo anunciar o nascimento do Salvador."
+      }
+    }
+  },
+  {
+    "id": "luk-002-025",
+    "reference": {
+      "book": "LUK",
+      "chapter": 2,
+      "from": 25,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Simeon took the child Jesus in his arms and praised God."
+      },
+      "pt-BR": {
+        "fact": "Simeão tomou o menino Jesus nos braços e louvou a Deus."
+      }
+    }
+  },
+  {
+    "id": "luk-002-036",
+    "reference": {
+      "book": "LUK",
+      "chapter": 2,
+      "from": 36,
+      "to": 38
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Anna, a prophetess, spoke about the child to people awaiting Jerusalem's redemption."
+      },
+      "pt-BR": {
+        "fact": "Ana, uma profetisa, falou do menino aos que aguardavam a redenção de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "luk-002-042",
+    "reference": {
+      "book": "LUK",
+      "chapter": 2,
+      "from": 42,
+      "to": 47
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At twelve Jesus listened to teachers and asked questions in the temple."
+      },
+      "pt-BR": {
+        "fact": "Aos doze anos Jesus ouvia os mestres e fazia perguntas no templo."
+      }
+    }
+  },
+  {
+    "id": "luk-003-010",
+    "reference": {
+      "book": "LUK",
+      "chapter": 3,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John told anyone with two tunics to share with someone who had none."
+      },
+      "pt-BR": {
+        "fact": "João orientou quem tivesse duas túnicas a repartir com quem não tinha nenhuma."
+      }
+    }
+  },
+  {
+    "id": "luk-003-023",
+    "reference": {
+      "book": "LUK",
+      "chapter": 3,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus was about thirty when he began his ministry."
+      },
+      "pt-BR": {
+        "fact": "Jesus tinha cerca de trinta anos quando iniciou seu ministério."
+      }
+    }
+  },
+  {
+    "id": "luk-004-016",
+    "reference": {
+      "book": "LUK",
+      "chapter": 4,
+      "from": 16,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In Nazareth Jesus read from Isaiah in the synagogue on the Sabbath."
+      },
+      "pt-BR": {
+        "fact": "Em Nazaré Jesus leu um trecho de Isaías na sinagoga no sábado."
+      }
+    }
+  },
+  {
+    "id": "luk-005-004",
+    "reference": {
+      "book": "LUK",
+      "chapter": 5,
+      "from": 4,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Simon obeyed Jesus after a fruitless night and caught enough fish to fill two boats."
+      },
+      "pt-BR": {
+        "fact": "Depois de uma noite sem pesca, Simão obedeceu a Jesus e apanhou peixes suficientes para encher dois barcos."
+      }
+    }
+  },
+  {
+    "id": "luk-005-027",
+    "reference": {
+      "book": "LUK",
+      "chapter": 5,
+      "from": 27,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Levi left his tax booth and later held a large banquet for Jesus."
+      },
+      "pt-BR": {
+        "fact": "Levi deixou a coletoria e depois ofereceu um grande banquete a Jesus."
+      }
+    }
+  },
+  {
+    "id": "luk-006-012",
+    "reference": {
+      "book": "LUK",
+      "chapter": 6,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus spent the night praying before choosing the twelve apostles."
+      },
+      "pt-BR": {
+        "fact": "Jesus passou a noite orando antes de escolher os doze apóstolos."
+      }
+    }
+  },
+  {
+    "id": "luk-006-031",
+    "reference": {
+      "book": "LUK",
+      "chapter": 6,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus taught people to treat others as they wished to be treated."
+      },
+      "pt-BR": {
+        "fact": "Jesus ensinou as pessoas a tratar os outros como gostariam de ser tratadas."
+      }
+    }
+  },
+  {
+    "id": "luk-007-011",
+    "reference": {
+      "book": "LUK",
+      "chapter": 7,
+      "from": 11,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Nain Jesus restored a widow's only son to life."
+      },
+      "pt-BR": {
+        "fact": "Em Naim Jesus devolveu a vida ao filho único de uma viúva."
+      }
+    }
+  },
+  {
+    "id": "luk-007-037",
+    "reference": {
+      "book": "LUK",
+      "chapter": 7,
+      "from": 37,
+      "to": 38
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A woman wet Jesus' feet with tears and dried them with her hair."
+      },
+      "pt-BR": {
+        "fact": "Uma mulher molhou os pés de Jesus com lágrimas e os enxugou com os cabelos."
+      }
+    }
+  },
+  {
+    "id": "luk-008-001",
+    "reference": {
+      "book": "LUK",
+      "chapter": 8,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joanna, Susanna and other women supported Jesus' ministry from their own resources."
+      },
+      "pt-BR": {
+        "fact": "Joana, Susana e outras mulheres sustentavam o ministério de Jesus com seus próprios recursos."
+      }
+    }
+  },
+  {
+    "id": "luk-008-011",
+    "reference": {
+      "book": "LUK",
+      "chapter": 8,
+      "from": 11,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In the explanation of the sower's story, the seed represents God's word."
+      },
+      "pt-BR": {
+        "fact": "Na explicação da história do semeador, a semente representa a palavra de Deus."
+      }
+    }
+  },
+  {
+    "id": "luk-009-014",
+    "reference": {
+      "book": "LUK",
+      "chapter": 9,
+      "from": 14,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus had the crowd sit in groups of about fifty before the meal."
+      },
+      "pt-BR": {
+        "fact": "Jesus mandou a multidão se sentar em grupos de cerca de cinquenta antes da refeição."
+      }
+    }
+  },
+  {
+    "id": "luk-009-028",
+    "reference": {
+      "book": "LUK",
+      "chapter": 9,
+      "from": 28,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses and Elijah spoke with Jesus about what he would accomplish in Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Moisés e Elias falaram com Jesus sobre o que ele realizaria em Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "luk-010-030",
+    "reference": {
+      "book": "LUK",
+      "chapter": 10,
+      "from": 30,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A priest and a Levite passed a wounded traveler before a Samaritan stopped to help."
+      },
+      "pt-BR": {
+        "fact": "Um sacerdote e um levita passaram pelo viajante ferido antes que um samaritano parasse para ajudar."
+      }
+    }
+  },
+  {
+    "id": "luk-010-034",
+    "reference": {
+      "book": "LUK",
+      "chapter": 10,
+      "from": 34,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Samaritan bandaged the traveler's wounds and paid an innkeeper two denarii."
+      },
+      "pt-BR": {
+        "fact": "O samaritano enfaixou as feridas do viajante e pagou dois denários ao hospedeiro."
+      }
+    }
+  },
+  {
+    "id": "luk-010-038",
+    "reference": {
+      "book": "LUK",
+      "chapter": 10,
+      "from": 38,
+      "to": 42
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mary sat listening at Jesus' feet while Martha was busy serving."
+      },
+      "pt-BR": {
+        "fact": "Maria se sentou aos pés de Jesus para ouvi-lo enquanto Marta se ocupava em servir."
+      }
+    }
+  },
+  {
+    "id": "luk-011-001",
+    "reference": {
+      "book": "LUK",
+      "chapter": 11,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A disciple asked Jesus to teach them to pray after watching him pray."
+      },
+      "pt-BR": {
+        "fact": "Depois de ver Jesus orar, um discípulo pediu que os ensinasse a orar."
+      }
+    }
+  },
+  {
+    "id": "luk-011-005",
+    "reference": {
+      "book": "LUK",
+      "chapter": 11,
+      "from": 5,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In Jesus' story, a man asks a friend for three loaves at midnight."
+      },
+      "pt-BR": {
+        "fact": "Na história de Jesus, um homem pede três pães a um amigo à meia-noite."
+      }
+    }
+  },
+  {
+    "id": "luk-012-016",
+    "reference": {
+      "book": "LUK",
+      "chapter": 12,
+      "from": 16,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A rich farmer planned bigger barns without knowing he would die that night."
+      },
+      "pt-BR": {
+        "fact": "Um agricultor rico planejou celeiros maiores sem saber que morreria naquela noite."
+      }
+    }
+  },
+  {
+    "id": "luk-012-024",
+    "reference": {
+      "book": "LUK",
+      "chapter": 12,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus used ravens as an example of God feeding creatures that neither sow nor reap."
+      },
+      "pt-BR": {
+        "fact": "Jesus usou os corvos como exemplo de que Deus alimenta criaturas que não semeiam nem colhem."
+      }
+    }
+  },
+  {
+    "id": "luk-013-006",
+    "reference": {
+      "book": "LUK",
+      "chapter": 13,
+      "from": 6,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A gardener asked for another year to care for a fruitless fig tree."
+      },
+      "pt-BR": {
+        "fact": "Um jardineiro pediu mais um ano para cuidar de uma figueira sem frutos."
+      }
+    }
+  },
+  {
+    "id": "luk-013-010",
+    "reference": {
+      "book": "LUK",
+      "chapter": 13,
+      "from": 10,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus straightened a woman who had been bent over for eighteen years."
+      },
+      "pt-BR": {
+        "fact": "Jesus endireitou uma mulher que vivia encurvada havia dezoito anos."
+      }
+    }
+  },
+  {
+    "id": "luk-014-007",
+    "reference": {
+      "book": "LUK",
+      "chapter": 14,
+      "from": 7,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus advised wedding guests to choose the least prominent place."
+      },
+      "pt-BR": {
+        "fact": "Jesus aconselhou os convidados de um casamento a escolher o lugar de menor destaque."
+      }
+    }
+  },
+  {
+    "id": "luk-014-028",
+    "reference": {
+      "book": "LUK",
+      "chapter": 14,
+      "from": 28,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus illustrated planning ahead with a builder calculating the cost of a tower."
+      },
+      "pt-BR": {
+        "fact": "Jesus ilustrou o planejamento com um construtor calculando o custo de uma torre."
+      }
+    }
+  },
+  {
+    "id": "luk-015-004",
+    "reference": {
+      "book": "LUK",
+      "chapter": 15,
+      "from": 4,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A shepherd leaves ninety-nine sheep to search for one that is lost."
+      },
+      "pt-BR": {
+        "fact": "Um pastor deixa noventa e nove ovelhas para procurar uma perdida."
+      }
+    }
+  },
+  {
+    "id": "luk-015-008",
+    "reference": {
+      "book": "LUK",
+      "chapter": 15,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A woman lights a lamp and sweeps her house to find one of ten coins."
+      },
+      "pt-BR": {
+        "fact": "Uma mulher acende uma lamparina e varre a casa para encontrar uma de suas dez moedas."
+      }
+    }
+  },
+  {
+    "id": "luk-015-020",
+    "reference": {
+      "book": "LUK",
+      "chapter": 15,
+      "from": 20,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A father runs to meet his returning son and orders a robe, a ring and sandals."
+      },
+      "pt-BR": {
+        "fact": "Um pai corre ao encontro do filho que volta e manda trazer uma roupa, um anel e sandálias."
+      }
+    }
+  },
+  {
+    "id": "luk-015-025",
+    "reference": {
+      "book": "LUK",
+      "chapter": 15,
+      "from": 25,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The older son refuses to enter the celebration for his brother."
+      },
+      "pt-BR": {
+        "fact": "O filho mais velho se recusa a entrar na festa do irmão."
+      }
+    }
+  },
+  {
+    "id": "luk-016-019",
+    "reference": {
+      "book": "LUK",
+      "chapter": 16,
+      "from": 19,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In Jesus' story, a poor man named Lazarus lay at a rich man's gate."
+      },
+      "pt-BR": {
+        "fact": "Na história de Jesus, um pobre chamado Lázaro ficava à porta de um homem rico."
+      }
+    }
+  },
+  {
+    "id": "luk-017-012",
+    "reference": {
+      "book": "LUK",
+      "chapter": 17,
+      "from": 12,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Of ten men healed, only one returned to thank Jesus, and he was a Samaritan."
+      },
+      "pt-BR": {
+        "fact": "Dos dez homens curados, só um voltou para agradecer a Jesus, e ele era samaritano."
+      }
+    }
+  },
+  {
+    "id": "luk-018-001",
+    "reference": {
+      "book": "LUK",
+      "chapter": 18,
+      "from": 1,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A persistent widow kept asking a judge for justice."
+      },
+      "pt-BR": {
+        "fact": "Uma viúva persistente continuou pedindo justiça a um juiz."
+      }
+    }
+  },
+  {
+    "id": "luk-018-010",
+    "reference": {
+      "book": "LUK",
+      "chapter": 18,
+      "from": 10,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A tax collector prayed for mercy while a Pharisee listed his achievements."
+      },
+      "pt-BR": {
+        "fact": "Um cobrador de impostos pediu misericórdia enquanto um fariseu enumerava seus feitos."
+      }
+    }
+  },
+  {
+    "id": "luk-019-001",
+    "reference": {
+      "book": "LUK",
+      "chapter": 19,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zacchaeus climbed a sycamore tree in Jericho to see Jesus."
+      },
+      "pt-BR": {
+        "fact": "Zaqueu subiu numa figueira brava em Jericó para ver Jesus."
+      }
+    }
+  },
+  {
+    "id": "luk-019-008",
+    "reference": {
+      "book": "LUK",
+      "chapter": 19,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zacchaeus pledged half his possessions to the poor and fourfold repayment for fraud."
+      },
+      "pt-BR": {
+        "fact": "Zaqueu prometeu metade dos bens aos pobres e restituição em quatro vezes a quem tivesse enganado."
+      }
+    }
+  },
+  {
+    "id": "luk-020-009",
+    "reference": {
+      "book": "LUK",
+      "chapter": 20,
+      "from": 9,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In the vineyard story, the tenants killed the owner's beloved son."
+      },
+      "pt-BR": {
+        "fact": "Na história da vinha, os lavradores mataram o filho amado do proprietário."
+      }
+    }
+  },
+  {
+    "id": "luk-021-001",
+    "reference": {
+      "book": "LUK",
+      "chapter": 21,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus said the widow's small gift represented everything she had to live on."
+      },
+      "pt-BR": {
+        "fact": "Jesus disse que a pequena oferta da viúva representava todo o seu sustento."
+      }
+    }
+  },
+  {
+    "id": "luk-022-007",
+    "reference": {
+      "book": "LUK",
+      "chapter": 22,
+      "from": 7,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus sent Peter and John to prepare the Passover meal."
+      },
+      "pt-BR": {
+        "fact": "Jesus enviou Pedro e João para preparar a refeição da Páscoa."
+      }
+    }
+  },
+  {
+    "id": "luk-022-050",
+    "reference": {
+      "book": "LUK",
+      "chapter": 22,
+      "from": 50,
+      "to": 51
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus healed the ear of the high priest's servant during his arrest."
+      },
+      "pt-BR": {
+        "fact": "Jesus curou a orelha do servo do sumo sacerdote durante sua prisão."
+      }
+    }
+  },
+  {
+    "id": "luk-022-060",
+    "reference": {
+      "book": "LUK",
+      "chapter": 22,
+      "from": 60,
+      "to": 62
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter remembered Jesus' warning when the rooster crowed and Jesus looked at him."
+      },
+      "pt-BR": {
+        "fact": "Pedro se lembrou do aviso de Jesus quando o galo cantou e Jesus olhou para ele."
+      }
+    }
+  },
+  {
+    "id": "luk-023-006",
+    "reference": {
+      "book": "LUK",
+      "chapter": 23,
+      "from": 6,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Pilate sent Jesus to Herod after learning that Jesus was from Galilee."
+      },
+      "pt-BR": {
+        "fact": "Pilatos enviou Jesus a Herodes ao saber que ele era da Galileia."
+      }
+    }
+  },
+  {
+    "id": "luk-023-039",
+    "reference": {
+      "book": "LUK",
+      "chapter": 23,
+      "from": 39,
+      "to": 43
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus promised paradise to one of the criminals crucified beside him."
+      },
+      "pt-BR": {
+        "fact": "Jesus prometeu o paraíso a um dos criminosos crucificados ao seu lado."
+      }
+    }
+  },
+  {
+    "id": "luk-024-013",
+    "reference": {
+      "book": "LUK",
+      "chapter": 24,
+      "from": 13,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Cleopas was one of two travelers who met Jesus on the road to Emmaus."
+      },
+      "pt-BR": {
+        "fact": "Cleopas era um dos dois viajantes que encontraram Jesus no caminho de Emaús."
+      }
+    }
+  },
+  {
+    "id": "luk-024-030",
+    "reference": {
+      "book": "LUK",
+      "chapter": 24,
+      "from": 30,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The travelers recognized Jesus when he broke bread."
+      },
+      "pt-BR": {
+        "fact": "Os viajantes reconheceram Jesus quando ele partiu o pão."
+      }
+    }
+  },
+  {
+    "id": "luk-024-041",
+    "reference": {
+      "book": "LUK",
+      "chapter": 24,
+      "from": 41,
+      "to": 43
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus ate a piece of broiled fish in front of the disciples."
+      },
+      "pt-BR": {
+        "fact": "Jesus comeu um pedaço de peixe assado diante dos discípulos."
+      }
+    }
+  }
+]

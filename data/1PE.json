@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1pe-001-001",
+    "reference": {
+      "book": "1PE",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The opening greeting names five regions, including Pontus and Galatia."
+      },
+      "pt-BR": {
+        "fact": "A saudação inicial cita cinco regiões, entre elas Ponto e Galácia."
+      }
+    }
+  },
+  {
+    "id": "1pe-001-006",
+    "reference": {
+      "book": "1PE",
+      "chapter": 1,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Tested faith is compared with gold refined by fire."
+      },
+      "pt-BR": {
+        "fact": "A fé provada é comparada ao ouro refinado pelo fogo."
+      }
+    }
+  },
+  {
+    "id": "1pe-002-002",
+    "reference": {
+      "book": "1PE",
+      "chapter": 2,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter compares the desire for spiritual nourishment to a newborn baby's longing for milk."
+      },
+      "pt-BR": {
+        "fact": "Pedro compara o desejo de alimento espiritual ao anseio de um recém-nascido pelo leite."
+      }
+    }
+  },
+  {
+    "id": "1pe-002-005",
+    "reference": {
+      "book": "1PE",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter compares believers to living stones being built into a spiritual house."
+      },
+      "pt-BR": {
+        "fact": "A carta compara os fiéis a pedras vivas que formam uma casa espiritual."
+      }
+    }
+  },
+  {
+    "id": "1pe-002-021",
+    "reference": {
+      "book": "1PE",
+      "chapter": 2,
+      "from": 21,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Christ's refusal to retaliate when insulted is presented as an example."
+      },
+      "pt-BR": {
+        "fact": "A recusa de Cristo em revidar insultos é apresentada como exemplo."
+      }
+    }
+  },
+  {
+    "id": "1pe-003-015",
+    "reference": {
+      "book": "1PE",
+      "chapter": 3,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Readers are urged to explain their hope with gentleness and respect."
+      },
+      "pt-BR": {
+        "fact": "Os leitores são incentivados a explicar sua esperança com mansidão e respeito."
+      }
+    }
+  },
+  {
+    "id": "1pe-003-020",
+    "reference": {
+      "book": "1PE",
+      "chapter": 3,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter recalls eight people saved through water in Noah's ark."
+      },
+      "pt-BR": {
+        "fact": "A carta recorda oito pessoas salvas através da água na arca de Noé."
+      }
+    }
+  },
+  {
+    "id": "1pe-004-009",
+    "reference": {
+      "book": "1PE",
+      "chapter": 4,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hospitality without complaining and using gifts to serve others are encouraged."
+      },
+      "pt-BR": {
+        "fact": "A carta incentiva a hospitalidade sem reclamações e o uso dos dons para servir aos outros."
+      }
+    }
+  },
+  {
+    "id": "1pe-005-002",
+    "reference": {
+      "book": "1PE",
+      "chapter": 5,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elders are called to shepherd willingly and lead by example."
+      },
+      "pt-BR": {
+        "fact": "Os presbíteros são chamados a pastorear de boa vontade e liderar pelo exemplo."
+      }
+    }
+  },
+  {
+    "id": "1pe-005-008",
+    "reference": {
+      "book": "1PE",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The devil is compared to a roaring lion searching for prey."
+      },
+      "pt-BR": {
+        "fact": "O diabo é comparado a um leão que ruge à procura de presa."
+      }
+    }
+  }
+]

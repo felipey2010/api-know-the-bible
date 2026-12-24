@@ -1,0 +1,182 @@
+[
+  {
+    "id": "jol-001-003",
+    "reference": {
+      "book": "JOL",
+      "chapter": 1,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joel urges parents to tell future generations about the devastating locusts."
+      },
+      "pt-BR": {
+        "fact": "Joel pede aos pais que contem às gerações futuras sobre os gafanhotos devastadores."
+      }
+    }
+  },
+  {
+    "id": "jol-001-010",
+    "reference": {
+      "book": "JOL",
+      "chapter": 1,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Grain, wine and oil were all affected by the devastation."
+      },
+      "pt-BR": {
+        "fact": "A devastação atingiu os cereais, o vinho e o azeite."
+      }
+    }
+  },
+  {
+    "id": "jol-001-014",
+    "reference": {
+      "book": "JOL",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joel calls the elders and the people to a fast at the Lord's house."
+      },
+      "pt-BR": {
+        "fact": "Joel convoca os anciãos e o povo para um jejum na casa do Senhor."
+      }
+    }
+  },
+  {
+    "id": "jol-002-012",
+    "reference": {
+      "book": "JOL",
+      "chapter": 2,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God calls the people to tear their hearts instead of just their clothes."
+      },
+      "pt-BR": {
+        "fact": "Deus chama o povo a rasgar o coração em vez de apenas as roupas."
+      }
+    }
+  },
+  {
+    "id": "jol-002-016",
+    "reference": {
+      "book": "JOL",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joel includes children, nursing infants and newlyweds in the public gathering."
+      },
+      "pt-BR": {
+        "fact": "Joel inclui crianças, bebês de colo e recém-casados na reunião do povo."
+      }
+    }
+  },
+  {
+    "id": "jol-002-025",
+    "reference": {
+      "book": "JOL",
+      "chapter": 2,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promises to restore the years the locusts consumed."
+      },
+      "pt-BR": {
+        "fact": "Deus promete compensar os anos consumidos pelos gafanhotos."
+      }
+    }
+  },
+  {
+    "id": "jol-002-028",
+    "reference": {
+      "book": "JOL",
+      "chapter": 2,
+      "from": 28,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joel foresees sons and daughters prophesying when God pours out his Spirit."
+      },
+      "pt-BR": {
+        "fact": "Joel prevê filhos e filhas profetizando quando Deus derramar seu Espírito."
+      }
+    }
+  },
+  {
+    "id": "jol-003-002",
+    "reference": {
+      "book": "JOL",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The nations are gathered in the Valley of Jehoshaphat for judgment."
+      },
+      "pt-BR": {
+        "fact": "As nações são reunidas no vale de Josafá para julgamento."
+      }
+    }
+  },
+  {
+    "id": "jol-003-010",
+    "reference": {
+      "book": "JOL",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joel calls for plowshares to become swords and pruning hooks to become spears."
+      },
+      "pt-BR": {
+        "fact": "Joel pede que lâminas de arado se tornem espadas e podadeiras se tornem lanças."
+      }
+    }
+  },
+  {
+    "id": "jol-003-018",
+    "reference": {
+      "book": "JOL",
+      "chapter": 3,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joel's vision includes a spring flowing from the Lord's house."
+      },
+      "pt-BR": {
+        "fact": "A visão de Joel inclui uma fonte que sai da casa do Senhor."
+      }
+    }
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "rut-001-001",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A famine drove a family from Bethlehem to Moab."
+      },
+      "pt-BR": {
+        "fact": "Uma fome levou uma família de Belém para Moabe."
+      }
+    }
+  },
+  {
+    "id": "rut-001-014",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 14,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Orpah said goodbye, but Ruth chose to stay with Naomi."
+      },
+      "pt-BR": {
+        "fact": "Orfa se despediu, mas Rute decidiu ficar com Noemi."
+      }
+    }
+  },
+  {
+    "id": "rut-001-022",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Naomi and Ruth reached Bethlehem as the barley harvest began."
+      },
+      "pt-BR": {
+        "fact": "Noemi e Rute chegaram a Belém no início da colheita da cevada."
+      }
+    }
+  },
+  {
+    "id": "rut-002-002",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ruth gathered leftover grain in a field belonging to Boaz."
+      },
+      "pt-BR": {
+        "fact": "Rute recolheu as espigas que sobraram num campo de Boaz."
+      }
+    }
+  },
+  {
+    "id": "rut-002-008",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Boaz invited Ruth to drink water drawn by his workers."
+      },
+      "pt-BR": {
+        "fact": "Boaz convidou Rute a beber da água tirada por seus trabalhadores."
+      }
+    }
+  },
+  {
+    "id": "rut-002-015",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Boaz ordered his workers to leave extra stalks for Ruth."
+      },
+      "pt-BR": {
+        "fact": "Boaz mandou seus trabalhadores deixarem espigas extras para Rute."
+      }
+    }
+  },
+  {
+    "id": "rut-003-008",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At midnight Boaz found Ruth lying at his feet."
+      },
+      "pt-BR": {
+        "fact": "À meia-noite Boaz encontrou Rute deitada a seus pés."
+      }
+    }
+  },
+  {
+    "id": "rut-003-012",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Boaz told Ruth another relative had a prior right to redeem her."
+      },
+      "pt-BR": {
+        "fact": "Boaz disse a Rute que outro parente tinha prioridade no direito de resgate."
+      }
+    }
+  },
+  {
+    "id": "rut-003-015",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Boaz measured out six portions of barley for Ruth to carry."
+      },
+      "pt-BR": {
+        "fact": "Boaz mediu seis porções de cevada para Rute levar."
+      }
+    }
+  },
+  {
+    "id": "rut-004-001",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Boaz gathered ten elders at the town gate."
+      },
+      "pt-BR": {
+        "fact": "Boaz reuniu dez anciãos à porta da cidade."
+      }
+    }
+  },
+  {
+    "id": "rut-004-007",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Removing a sandal confirmed the transfer of the right of redemption."
+      },
+      "pt-BR": {
+        "fact": "Tirar uma sandália confirmava a transferência do direito de resgate."
+      }
+    }
+  },
+  {
+    "id": "rut-004-013",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 13,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ruth and Boaz became the parents of Obed, grandfather of David."
+      },
+      "pt-BR": {
+        "fact": "Rute e Boaz se tornaram pais de Obede, avô de Davi."
+      }
+    }
+  }
+]

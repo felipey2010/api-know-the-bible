@@ -1,0 +1,308 @@
+[
+  {
+    "id": "ecc-001-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer observes that rivers flow into the sea without filling it."
+      },
+      "pt-BR": {
+        "fact": "O autor observa que os rios correm para o mar sem enchê-lo."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Teacher describes familiar events recurring under the sun."
+      },
+      "pt-BR": {
+        "fact": "O Mestre descreve acontecimentos conhecidos que se repetem debaixo do sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 4,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Teacher describes planting vineyards and building pools to irrigate trees."
+      },
+      "pt-BR": {
+        "fact": "O Mestre descreve como plantou vinhas e construiu reservatórios para irrigar árvores."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The poem gives both weeping and laughter a time of their own."
+      },
+      "pt-BR": {
+        "fact": "O poema reserva um tempo para chorar e outro para rir."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The poem gives silence and speech their own appropriate times."
+      },
+      "pt-BR": {
+        "fact": "O poema apresenta um tempo adequado para o silêncio e outro para a fala."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Two companions have an advantage because one can lift the other after a fall."
+      },
+      "pt-BR": {
+        "fact": "Dois companheiros levam vantagem porque um pode levantar o outro depois de uma queda."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A cord of three strands illustrates strength through companionship."
+      },
+      "pt-BR": {
+        "fact": "Um cordão de três fios ilustra a força do companheirismo."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer prefers making no vow to making one and breaking it."
+      },
+      "pt-BR": {
+        "fact": "O autor considera melhor não fazer voto do que fazê-lo e descumpri-lo."
+      }
+    }
+  },
+  {
+    "id": "ecc-006-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer observes that work feeds the mouth without satisfying every desire."
+      },
+      "pt-BR": {
+        "fact": "O autor observa que o trabalho alimenta a boca sem satisfazer todos os desejos."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A good name is compared favorably with fine perfume."
+      },
+      "pt-BR": {
+        "fact": "O bom nome é considerado melhor que um perfume precioso."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Delayed punishment can encourage further wrongdoing."
+      },
+      "pt-BR": {
+        "fact": "A demora em punir pode incentivar a prática de novos males."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The fastest runner does not always win the race."
+      },
+      "pt-BR": {
+        "fact": "O corredor mais rápido nem sempre vence a corrida."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Dead flies spoiling perfume illustrate the damage a little foolishness can do."
+      },
+      "pt-BR": {
+        "fact": "Moscas mortas estragando perfume ilustram o dano que um pouco de insensatez pode causar."
+      }
+    }
+  },
+  {
+    "id": "ecc-011-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 11,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Someone always watching the wind never sows."
+      },
+      "pt-BR": {
+        "fact": "Quem fica sempre observando o vento nunca semeia."
+      }
+    }
+  },
+  {
+    "id": "ecc-011-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 11,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer encourages sowing in the morning and continuing to work in the evening because the outcome is uncertain."
+      },
+      "pt-BR": {
+        "fact": "O autor incentiva a semear pela manhã e continuar trabalhando à tarde porque o resultado é incerto."
+      }
+    }
+  },
+  {
+    "id": "ecc-012-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Young people are urged to remember their Creator before difficult days come."
+      },
+      "pt-BR": {
+        "fact": "Os jovens são incentivados a lembrar do Criador antes que cheguem os dias difíceis."
+      }
+    }
+  },
+  {
+    "id": "ecc-012-013",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The conclusion calls readers to revere God and keep his commandments."
+      },
+      "pt-BR": {
+        "fact": "A conclusão convida os leitores a temer a Deus e guardar seus mandamentos."
+      }
+    }
+  }
+]

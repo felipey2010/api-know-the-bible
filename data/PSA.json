@@ -1,0 +1,3044 @@
+[
+  {
+    "id": "psa-001-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 1,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Those who delight in God's law are compared to a tree beside streams."
+      },
+      "pt-BR": {
+        "fact": "Quem se alegra na lei de Deus é comparado a uma árvore junto a correntes de água."
+      }
+    }
+  },
+  {
+    "id": "psa-002-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God declares that he installed his king on Zion."
+      },
+      "pt-BR": {
+        "fact": "Deus declara que estabeleceu seu rei em Sião."
+      }
+    }
+  },
+  {
+    "id": "psa-003-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalmist calls the Lord a shield around him."
+      },
+      "pt-BR": {
+        "fact": "O salmista chama o Senhor de escudo ao seu redor."
+      }
+    }
+  },
+  {
+    "id": "psa-004-008",
+    "reference": {
+      "book": "PSA",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalmist can sleep peacefully because the Lord keeps him safe."
+      },
+      "pt-BR": {
+        "fact": "O salmista pode dormir em paz porque o Senhor o protege."
+      }
+    }
+  },
+  {
+    "id": "psa-005-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalmist presents his prayer in the morning and waits."
+      },
+      "pt-BR": {
+        "fact": "O salmista apresenta sua oração pela manhã e espera."
+      }
+    }
+  },
+  {
+    "id": "psa-006-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 6,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer describes soaking his bed with tears each night."
+      },
+      "pt-BR": {
+        "fact": "O cantor descreve como encharca a cama de lágrimas toda noite."
+      }
+    }
+  },
+  {
+    "id": "psa-007-015",
+    "reference": {
+      "book": "PSA",
+      "chapter": 7,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The person who digs a pit falls into it."
+      },
+      "pt-BR": {
+        "fact": "Quem cava uma cova cai nela."
+      }
+    }
+  },
+  {
+    "id": "psa-008-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 8,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The moon and stars lead the psalmist to wonder why God cares for humans."
+      },
+      "pt-BR": {
+        "fact": "A lua e as estrelas levam o salmista a perguntar por que Deus cuida dos seres humanos."
+      }
+    }
+  },
+  {
+    "id": "psa-009-009",
+    "reference": {
+      "book": "PSA",
+      "chapter": 9,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord is described as a refuge for the oppressed."
+      },
+      "pt-BR": {
+        "fact": "O Senhor é descrito como refúgio para os oprimidos."
+      }
+    }
+  },
+  {
+    "id": "psa-010-014",
+    "reference": {
+      "book": "PSA",
+      "chapter": 10,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm calls God a helper of orphans."
+      },
+      "pt-BR": {
+        "fact": "O salmo apresenta Deus como defensor dos órfãos."
+      }
+    }
+  },
+  {
+    "id": "psa-011-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 11,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer is advised to flee like a bird to the mountains."
+      },
+      "pt-BR": {
+        "fact": "O cantor recebe o conselho de fugir como ave para os montes."
+      }
+    }
+  },
+  {
+    "id": "psa-012-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 12,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord's words are likened to silver refined seven times."
+      },
+      "pt-BR": {
+        "fact": "As palavras do Senhor são comparadas à prata refinada sete vezes."
+      }
+    }
+  },
+  {
+    "id": "psa-013-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 13,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prayer repeatedly asks how long suffering will last."
+      },
+      "pt-BR": {
+        "fact": "A oração pergunta várias vezes até quando durará o sofrimento."
+      }
+    }
+  },
+  {
+    "id": "psa-014-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 14,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm describes a fool denying God in his heart."
+      },
+      "pt-BR": {
+        "fact": "O salmo descreve o insensato negando Deus em seu coração."
+      }
+    }
+  },
+  {
+    "id": "psa-015-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 15,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A guest on God's holy mountain speaks truth and avoids slander."
+      },
+      "pt-BR": {
+        "fact": "Quem habita no monte santo de Deus fala a verdade e evita a calúnia."
+      }
+    }
+  },
+  {
+    "id": "psa-016-011",
+    "reference": {
+      "book": "PSA",
+      "chapter": 16,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalmist finds fullness of joy in God's presence."
+      },
+      "pt-BR": {
+        "fact": "O salmista encontra alegria plena na presença de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-017-008",
+    "reference": {
+      "book": "PSA",
+      "chapter": 17,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer asks for shelter in the shadow of God's wings."
+      },
+      "pt-BR": {
+        "fact": "O cantor pede abrigo à sombra das asas de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-018-029",
+    "reference": {
+      "book": "PSA",
+      "chapter": 18,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalmist credits God with enabling him to leap over a wall."
+      },
+      "pt-BR": {
+        "fact": "O salmista atribui a Deus sua capacidade de saltar uma muralha."
+      }
+    }
+  },
+  {
+    "id": "psa-019-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 19,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The heavens proclaim God's glory day after day."
+      },
+      "pt-BR": {
+        "fact": "Os céus anunciam a glória de Deus dia após dia."
+      }
+    }
+  },
+  {
+    "id": "psa-019-010",
+    "reference": {
+      "book": "PSA",
+      "chapter": 19,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's judgments are described as sweeter than honey."
+      },
+      "pt-BR": {
+        "fact": "Os juízos de Deus são descritos como mais doces que o mel."
+      }
+    }
+  },
+  {
+    "id": "psa-019-014",
+    "reference": {
+      "book": "PSA",
+      "chapter": 19,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm closes by asking that both spoken words and inward thoughts please God."
+      },
+      "pt-BR": {
+        "fact": "O salmo termina pedindo que as palavras e os pensamentos agradem a Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-020-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 20,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singers trust in the Lord while others rely on horses and chariots."
+      },
+      "pt-BR": {
+        "fact": "Os cantores confiam no Senhor enquanto outros dependem de cavalos e carros de guerra."
+      }
+    }
+  },
+  {
+    "id": "psa-021-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 21,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God places a crown of fine gold on the king's head."
+      },
+      "pt-BR": {
+        "fact": "Deus coloca uma coroa de ouro puro na cabeça do rei."
+      }
+    }
+  },
+  {
+    "id": "psa-022-018",
+    "reference": {
+      "book": "PSA",
+      "chapter": 22,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker describes his clothes being divided and lots being cast for his garment."
+      },
+      "pt-BR": {
+        "fact": "O narrador descreve suas roupas sendo repartidas e sua veste sendo sorteada."
+      }
+    }
+  },
+  {
+    "id": "psa-023-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 23,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord is pictured as a shepherd leading his flock to grass and quiet water."
+      },
+      "pt-BR": {
+        "fact": "O Senhor é retratado como pastor que conduz o rebanho a pastos e águas tranquilas."
+      }
+    }
+  },
+  {
+    "id": "psa-023-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 23,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A shepherd's rod and staff comfort the traveler in the dark valley."
+      },
+      "pt-BR": {
+        "fact": "A vara e o cajado do pastor consolam o viajante no vale escuro."
+      }
+    }
+  },
+  {
+    "id": "psa-023-005",
+    "reference": {
+      "book": "PSA",
+      "chapter": 23,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The host prepares a table in the presence of enemies."
+      },
+      "pt-BR": {
+        "fact": "O anfitrião prepara uma mesa diante dos inimigos."
+      }
+    }
+  },
+  {
+    "id": "psa-023-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 23,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer expects goodness and mercy to accompany him throughout his life."
+      },
+      "pt-BR": {
+        "fact": "O cantor espera que a bondade e a misericórdia o acompanhem por toda a vida."
+      }
+    }
+  },
+  {
+    "id": "psa-024-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 24,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Clean hands and a pure heart qualify someone to climb the Lord's mountain."
+      },
+      "pt-BR": {
+        "fact": "Mãos limpas e coração puro permitem subir ao monte do Senhor."
+      }
+    }
+  },
+  {
+    "id": "psa-025-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 25,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer asks God to teach him his paths."
+      },
+      "pt-BR": {
+        "fact": "O cantor pede que Deus lhe ensine seus caminhos."
+      }
+    }
+  },
+  {
+    "id": "psa-026-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 26,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalmist pictures washing his hands before approaching the altar."
+      },
+      "pt-BR": {
+        "fact": "O salmista descreve lavar as mãos antes de se aproximar do altar."
+      }
+    }
+  },
+  {
+    "id": "psa-027-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 27,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer calls the Lord his light and salvation."
+      },
+      "pt-BR": {
+        "fact": "O cantor chama o Senhor de sua luz e salvação."
+      }
+    }
+  },
+  {
+    "id": "psa-028-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 28,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Trust in God turns the singer's heart toward joyful song."
+      },
+      "pt-BR": {
+        "fact": "A confiança em Deus leva o cantor a cantar de alegria."
+      }
+    }
+  },
+  {
+    "id": "psa-029-005",
+    "reference": {
+      "book": "PSA",
+      "chapter": 29,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord's voice is said to break the cedars of Lebanon."
+      },
+      "pt-BR": {
+        "fact": "A voz do Senhor é descrita quebrando os cedros do Líbano."
+      }
+    }
+  },
+  {
+    "id": "psa-030-005",
+    "reference": {
+      "book": "PSA",
+      "chapter": 30,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nighttime tears give way to morning joy."
+      },
+      "pt-BR": {
+        "fact": "As lágrimas da noite dão lugar à alegria da manhã."
+      }
+    }
+  },
+  {
+    "id": "psa-030-011",
+    "reference": {
+      "book": "PSA",
+      "chapter": 30,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer says God turned mourning into dancing."
+      },
+      "pt-BR": {
+        "fact": "O cantor diz que Deus transformou seu luto em dança."
+      }
+    }
+  },
+  {
+    "id": "psa-031-005",
+    "reference": {
+      "book": "PSA",
+      "chapter": 31,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalmist entrusts his spirit to God's hands."
+      },
+      "pt-BR": {
+        "fact": "O salmista entrega seu espírito nas mãos de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-032-005",
+    "reference": {
+      "book": "PSA",
+      "chapter": 32,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer describes receiving forgiveness after confessing his sin."
+      },
+      "pt-BR": {
+        "fact": "O cantor descreve receber perdão depois de confessar seu pecado."
+      }
+    }
+  },
+  {
+    "id": "psa-033-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 33,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm attributes the making of the heavens to the Lord's word."
+      },
+      "pt-BR": {
+        "fact": "O salmo atribui a criação dos céus à palavra do Senhor."
+      }
+    }
+  },
+  {
+    "id": "psa-034-008",
+    "reference": {
+      "book": "PSA",
+      "chapter": 34,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The listener is invited to taste and discover the Lord's goodness."
+      },
+      "pt-BR": {
+        "fact": "O ouvinte é convidado a experimentar e descobrir a bondade do Senhor."
+      }
+    }
+  },
+  {
+    "id": "psa-034-018",
+    "reference": {
+      "book": "PSA",
+      "chapter": 34,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord is described as near to people with broken hearts."
+      },
+      "pt-BR": {
+        "fact": "O Senhor é descrito como próximo de quem tem o coração quebrantado."
+      }
+    }
+  },
+  {
+    "id": "psa-035-013",
+    "reference": {
+      "book": "PSA",
+      "chapter": 35,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker fasted and mourned when his opponents were sick."
+      },
+      "pt-BR": {
+        "fact": "O narrador jejuou e lamentou quando seus adversários adoeceram."
+      }
+    }
+  },
+  {
+    "id": "psa-036-009",
+    "reference": {
+      "book": "PSA",
+      "chapter": 36,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God is described as the fountain of life."
+      },
+      "pt-BR": {
+        "fact": "Deus é descrito como a fonte da vida."
+      }
+    }
+  },
+  {
+    "id": "psa-037-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 37,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Wrongdoers are compared to grass that soon withers."
+      },
+      "pt-BR": {
+        "fact": "Os malfeitores são comparados à erva que logo murcha."
+      }
+    }
+  },
+  {
+    "id": "psa-038-011",
+    "reference": {
+      "book": "PSA",
+      "chapter": 38,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The sufferer's friends and relatives keep their distance."
+      },
+      "pt-BR": {
+        "fact": "Amigos e parentes de quem sofre mantêm distância."
+      }
+    }
+  },
+  {
+    "id": "psa-039-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 39,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalmist asks to understand how short his life is."
+      },
+      "pt-BR": {
+        "fact": "O salmista pede para compreender como sua vida é breve."
+      }
+    }
+  },
+  {
+    "id": "psa-040-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 40,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God lifts the speaker from mud and sets his feet on rock."
+      },
+      "pt-BR": {
+        "fact": "Deus tira o narrador da lama e firma seus pés na rocha."
+      }
+    }
+  },
+  {
+    "id": "psa-041-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 41,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm opens by blessing those who care for the poor."
+      },
+      "pt-BR": {
+        "fact": "O salmo começa declarando feliz quem cuida dos pobres."
+      }
+    }
+  },
+  {
+    "id": "psa-042-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 42,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A thirsty deer illustrates the singer's longing for God."
+      },
+      "pt-BR": {
+        "fact": "Um cervo sedento ilustra o anseio do cantor por Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-043-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 43,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer asks God's light and truth to guide him to the holy mountain."
+      },
+      "pt-BR": {
+        "fact": "O cantor pede que a luz e a verdade de Deus o guiem ao monte santo."
+      }
+    }
+  },
+  {
+    "id": "psa-044-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 44,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The community credits God's power with its ancestors' victories."
+      },
+      "pt-BR": {
+        "fact": "A comunidade atribui ao poder de Deus as vitórias de seus antepassados."
+      }
+    }
+  },
+  {
+    "id": "psa-045-008",
+    "reference": {
+      "book": "PSA",
+      "chapter": 45,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king's garments carry the fragrance of myrrh, aloes and cassia."
+      },
+      "pt-BR": {
+        "fact": "As vestes do rei têm perfume de mirra, aloés e cássia."
+      }
+    }
+  },
+  {
+    "id": "psa-046-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 46,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God is a refuge even if mountains collapse into the sea."
+      },
+      "pt-BR": {
+        "fact": "Deus é refúgio mesmo que os montes desabem no mar."
+      }
+    }
+  },
+  {
+    "id": "psa-046-009",
+    "reference": {
+      "book": "PSA",
+      "chapter": 46,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm pictures God ending wars by breaking bows and cutting spears."
+      },
+      "pt-BR": {
+        "fact": "O salmo retrata Deus pondo fim às guerras ao quebrar arcos e cortar lanças."
+      }
+    }
+  },
+  {
+    "id": "psa-047-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 47,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "All peoples are invited to clap and shout for joy."
+      },
+      "pt-BR": {
+        "fact": "Todos os povos são convidados a bater palmas e gritar de alegria."
+      }
+    }
+  },
+  {
+    "id": "psa-048-012",
+    "reference": {
+      "book": "PSA",
+      "chapter": 48,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singers urge visitors to count Zion's towers and tell the next generation."
+      },
+      "pt-BR": {
+        "fact": "Os cantores convidam os visitantes a contar as torres de Sião e falar delas à próxima geração."
+      }
+    }
+  },
+  {
+    "id": "psa-049-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 49,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Wealth cannot pay enough to keep a person alive forever."
+      },
+      "pt-BR": {
+        "fact": "Nenhuma riqueza pode pagar o suficiente para manter alguém vivo para sempre."
+      }
+    }
+  },
+  {
+    "id": "psa-050-010",
+    "reference": {
+      "book": "PSA",
+      "chapter": 50,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God claims the forest animals and the cattle on a thousand hills."
+      },
+      "pt-BR": {
+        "fact": "Deus declara que lhe pertencem os animais da floresta e o gado de mil colinas."
+      }
+    }
+  },
+  {
+    "id": "psa-051-010",
+    "reference": {
+      "book": "PSA",
+      "chapter": 51,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prayer asks God for a clean heart and a steadfast spirit."
+      },
+      "pt-BR": {
+        "fact": "A oração pede a Deus um coração puro e um espírito firme."
+      }
+    }
+  },
+  {
+    "id": "psa-051-017",
+    "reference": {
+      "book": "PSA",
+      "chapter": 51,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A broken and repentant heart is described as a sacrifice God accepts."
+      },
+      "pt-BR": {
+        "fact": "Um coração quebrantado e arrependido é descrito como sacrifício que Deus aceita."
+      }
+    }
+  },
+  {
+    "id": "psa-052-008",
+    "reference": {
+      "book": "PSA",
+      "chapter": 52,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer compares himself to a flourishing olive tree in God's house."
+      },
+      "pt-BR": {
+        "fact": "O cantor se compara a uma oliveira viçosa na casa de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-053-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 53,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God looks down to see whether anyone seeks him."
+      },
+      "pt-BR": {
+        "fact": "Deus olha do céu para ver se alguém o busca."
+      }
+    }
+  },
+  {
+    "id": "psa-054-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 54,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer identifies God as the one who sustains his life."
+      },
+      "pt-BR": {
+        "fact": "O cantor reconhece Deus como quem sustenta sua vida."
+      }
+    }
+  },
+  {
+    "id": "psa-055-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 55,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker longs for a dove's wings to fly away and rest."
+      },
+      "pt-BR": {
+        "fact": "O narrador deseja asas de pomba para voar para longe e descansar."
+      }
+    }
+  },
+  {
+    "id": "psa-056-008",
+    "reference": {
+      "book": "PSA",
+      "chapter": 56,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalmist asks God to collect his tears in a bottle."
+      },
+      "pt-BR": {
+        "fact": "O salmista pede que Deus recolha suas lágrimas num recipiente."
+      }
+    }
+  },
+  {
+    "id": "psa-057-008",
+    "reference": {
+      "book": "PSA",
+      "chapter": 57,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer calls on harp and lyre to awaken the dawn."
+      },
+      "pt-BR": {
+        "fact": "O cantor convoca a harpa e a lira para despertar a alvorada."
+      }
+    }
+  },
+  {
+    "id": "psa-058-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 58,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The wicked are compared to a snake that ignores the charmer."
+      },
+      "pt-BR": {
+        "fact": "Os perversos são comparados a uma cobra que ignora o encantador."
+      }
+    }
+  },
+  {
+    "id": "psa-059-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 59,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Enemies are pictured prowling the city like dogs at evening."
+      },
+      "pt-BR": {
+        "fact": "Os inimigos são retratados rondando a cidade como cães ao anoitecer."
+      }
+    }
+  },
+  {
+    "id": "psa-060-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 60,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prayer pictures the land shaking and asks God to heal its cracks."
+      },
+      "pt-BR": {
+        "fact": "A oração descreve a terra tremendo e pede que Deus feche suas fendas."
+      }
+    }
+  },
+  {
+    "id": "psa-061-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 61,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker asks to be led to a rock higher than himself."
+      },
+      "pt-BR": {
+        "fact": "O narrador pede para ser levado a uma rocha mais alta que ele."
+      }
+    }
+  },
+  {
+    "id": "psa-062-010",
+    "reference": {
+      "book": "PSA",
+      "chapter": 62,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm warns against setting the heart on growing riches."
+      },
+      "pt-BR": {
+        "fact": "O salmo adverte contra apegar o coração às riquezas que aumentam."
+      }
+    }
+  },
+  {
+    "id": "psa-063-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 63,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A dry land without water illustrates the singer's thirst for God."
+      },
+      "pt-BR": {
+        "fact": "Uma terra seca e sem água ilustra a sede de Deus que o cantor sente."
+      }
+    }
+  },
+  {
+    "id": "psa-064-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 64,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Cruel words are compared to arrows and sharpened swords."
+      },
+      "pt-BR": {
+        "fact": "Palavras cruéis são comparadas a flechas e espadas afiadas."
+      }
+    }
+  },
+  {
+    "id": "psa-065-009",
+    "reference": {
+      "book": "PSA",
+      "chapter": 65,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God waters the soil and prepares grain for people."
+      },
+      "pt-BR": {
+        "fact": "Deus rega o solo e prepara o cereal para as pessoas."
+      }
+    }
+  },
+  {
+    "id": "psa-066-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 66,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singers recall a sea turning into dry land."
+      },
+      "pt-BR": {
+        "fact": "Os cantores recordam um mar que se transformou em terra seca."
+      }
+    }
+  },
+  {
+    "id": "psa-067-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 67,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prayer asks for blessing so every nation may know God's ways."
+      },
+      "pt-BR": {
+        "fact": "A oração pede bênção para que todas as nações conheçam os caminhos de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-068-005",
+    "reference": {
+      "book": "PSA",
+      "chapter": 68,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God is called a father to orphans and a defender of widows."
+      },
+      "pt-BR": {
+        "fact": "Deus é chamado de pai dos órfãos e defensor das viúvas."
+      }
+    }
+  },
+  {
+    "id": "psa-069-021",
+    "reference": {
+      "book": "PSA",
+      "chapter": 69,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The thirsty speaker was given vinegar to drink."
+      },
+      "pt-BR": {
+        "fact": "O narrador sedento recebeu vinagre para beber."
+      }
+    }
+  },
+  {
+    "id": "psa-070-005",
+    "reference": {
+      "book": "PSA",
+      "chapter": 70,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker calls himself poor and asks God to hurry to his aid."
+      },
+      "pt-BR": {
+        "fact": "O narrador se declara pobre e pede que Deus venha depressa ajudá-lo."
+      }
+    }
+  },
+  {
+    "id": "psa-071-018",
+    "reference": {
+      "book": "PSA",
+      "chapter": 71,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The aging singer wants to tell the next generation about God's power."
+      },
+      "pt-BR": {
+        "fact": "O cantor já idoso quer contar à próxima geração sobre o poder de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-072-012",
+    "reference": {
+      "book": "PSA",
+      "chapter": 72,
+      "from": 12,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The ideal king rescues the poor from violence and oppression."
+      },
+      "pt-BR": {
+        "fact": "O rei ideal livra os pobres da violência e da opressão."
+      }
+    }
+  },
+  {
+    "id": "psa-073-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 73,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Envy of prosperous wrongdoers nearly made the singer stumble."
+      },
+      "pt-BR": {
+        "fact": "A inveja dos perversos prósperos quase fez o cantor tropeçar."
+      }
+    }
+  },
+  {
+    "id": "psa-074-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 74,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prayer recalls enemies setting the sanctuary on fire."
+      },
+      "pt-BR": {
+        "fact": "A oração recorda inimigos que incendiaram o santuário."
+      }
+    }
+  },
+  {
+    "id": "psa-075-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 75,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God is pictured as a judge who lowers one person and raises another."
+      },
+      "pt-BR": {
+        "fact": "Deus é retratado como juiz que rebaixa uma pessoa e exalta outra."
+      }
+    }
+  },
+  {
+    "id": "psa-076-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 76,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Zion God breaks the weapons of war."
+      },
+      "pt-BR": {
+        "fact": "Em Sião Deus quebra as armas de guerra."
+      }
+    }
+  },
+  {
+    "id": "psa-077-019",
+    "reference": {
+      "book": "PSA",
+      "chapter": 77,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God led his people like a flock through Moses and Aaron."
+      },
+      "pt-BR": {
+        "fact": "Deus conduziu seu povo como rebanho por meio de Moisés e Arão."
+      }
+    }
+  },
+  {
+    "id": "psa-078-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 78,
+      "from": 4,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Parents are called to pass on God's deeds so future generations will trust him."
+      },
+      "pt-BR": {
+        "fact": "Os pais são chamados a contar os feitos de Deus para que as gerações futuras confiem nele."
+      }
+    }
+  },
+  {
+    "id": "psa-078-070",
+    "reference": {
+      "book": "PSA",
+      "chapter": 78,
+      "from": 70,
+      "to": 72
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God chose David from the sheepfolds to shepherd Israel."
+      },
+      "pt-BR": {
+        "fact": "Deus escolheu Davi entre os currais para pastorear Israel."
+      }
+    }
+  },
+  {
+    "id": "psa-079-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 79,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The community mourns a defiled temple and a ruined Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "A comunidade lamenta o templo profanado e Jerusalém em ruínas."
+      }
+    }
+  },
+  {
+    "id": "psa-080-008",
+    "reference": {
+      "book": "PSA",
+      "chapter": 80,
+      "from": 8,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel is pictured as a vine transplanted from Egypt."
+      },
+      "pt-BR": {
+        "fact": "Israel é retratado como uma videira transplantada do Egito."
+      }
+    }
+  },
+  {
+    "id": "psa-081-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 81,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The trumpet sounded at the new moon and the full moon."
+      },
+      "pt-BR": {
+        "fact": "A trombeta soava na lua nova e na lua cheia."
+      }
+    }
+  },
+  {
+    "id": "psa-082-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 82,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm calls for justice for the weak and the orphan."
+      },
+      "pt-BR": {
+        "fact": "O salmo pede justiça para o fraco e o órfão."
+      }
+    }
+  },
+  {
+    "id": "psa-083-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 83,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel's enemies plan to erase its name as a nation."
+      },
+      "pt-BR": {
+        "fact": "Os inimigos de Israel planejam apagar seu nome como nação."
+      }
+    }
+  },
+  {
+    "id": "psa-084-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 84,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A sparrow finds a home and a swallow nests near God's altars."
+      },
+      "pt-BR": {
+        "fact": "Um pardal encontra casa e uma andorinha faz ninho perto dos altares de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-085-010",
+    "reference": {
+      "book": "PSA",
+      "chapter": 85,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Righteousness and peace are pictured greeting each other with a kiss."
+      },
+      "pt-BR": {
+        "fact": "A justiça e a paz são retratadas se saudando com um beijo."
+      }
+    }
+  },
+  {
+    "id": "psa-086-011",
+    "reference": {
+      "book": "PSA",
+      "chapter": 86,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker asks for an undivided heart to honor God's name."
+      },
+      "pt-BR": {
+        "fact": "O narrador pede um coração sem divisões para honrar o nome de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-087-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 87,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord loves Zion's gates more than all Jacob's other dwellings."
+      },
+      "pt-BR": {
+        "fact": "O Senhor ama as portas de Sião mais do que todas as outras moradas de Jacó."
+      }
+    }
+  },
+  {
+    "id": "psa-088-013",
+    "reference": {
+      "book": "PSA",
+      "chapter": 88,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The sufferer prays to the Lord in the morning."
+      },
+      "pt-BR": {
+        "fact": "Quem sofre dirige sua oração ao Senhor pela manhã."
+      }
+    }
+  },
+  {
+    "id": "psa-089-035",
+    "reference": {
+      "book": "PSA",
+      "chapter": 89,
+      "from": 35,
+      "to": 37
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The sun and moon illustrate the endurance of David's throne."
+      },
+      "pt-BR": {
+        "fact": "O sol e a lua ilustram a permanência do trono de Davi."
+      }
+    }
+  },
+  {
+    "id": "psa-090-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 90,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A thousand years in God's sight are compared to a passing day."
+      },
+      "pt-BR": {
+        "fact": "Mil anos aos olhos de Deus são comparados a um dia que passou."
+      }
+    }
+  },
+  {
+    "id": "psa-090-012",
+    "reference": {
+      "book": "PSA",
+      "chapter": 90,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prayer connects counting our days with gaining wisdom."
+      },
+      "pt-BR": {
+        "fact": "A oração associa contar nossos dias a alcançar sabedoria."
+      }
+    }
+  },
+  {
+    "id": "psa-091-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 91,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's protection is compared to shelter under a bird's wings."
+      },
+      "pt-BR": {
+        "fact": "A proteção de Deus é comparada ao abrigo sob as asas de uma ave."
+      }
+    }
+  },
+  {
+    "id": "psa-092-012",
+    "reference": {
+      "book": "PSA",
+      "chapter": 92,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The righteous are compared to a palm tree and a cedar of Lebanon."
+      },
+      "pt-BR": {
+        "fact": "Os justos são comparados à palmeira e ao cedro do Líbano."
+      }
+    }
+  },
+  {
+    "id": "psa-093-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 93,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord is described as mightier than roaring waves."
+      },
+      "pt-BR": {
+        "fact": "O Senhor é descrito como mais poderoso que o rugido das ondas."
+      }
+    }
+  },
+  {
+    "id": "psa-094-009",
+    "reference": {
+      "book": "PSA",
+      "chapter": 94,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm asks whether the maker of the ear can hear."
+      },
+      "pt-BR": {
+        "fact": "O salmo pergunta se aquele que fez o ouvido pode ouvir."
+      }
+    }
+  },
+  {
+    "id": "psa-095-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 95,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The depths of the earth and the mountain peaks belong to God."
+      },
+      "pt-BR": {
+        "fact": "As profundezas da terra e os cumes dos montes pertencem a Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-096-011",
+    "reference": {
+      "book": "PSA",
+      "chapter": 96,
+      "from": 11,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Fields and forest trees are invited to rejoice."
+      },
+      "pt-BR": {
+        "fact": "Os campos e as árvores da floresta são convidados a se alegrar."
+      }
+    }
+  },
+  {
+    "id": "psa-097-005",
+    "reference": {
+      "book": "PSA",
+      "chapter": 97,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mountains melt like wax in the Lord's presence."
+      },
+      "pt-BR": {
+        "fact": "Os montes derretem como cera na presença do Senhor."
+      }
+    }
+  },
+  {
+    "id": "psa-098-008",
+    "reference": {
+      "book": "PSA",
+      "chapter": 98,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rivers are pictured clapping while mountains sing."
+      },
+      "pt-BR": {
+        "fact": "Os rios são retratados batendo palmas enquanto os montes cantam."
+      }
+    }
+  },
+  {
+    "id": "psa-099-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 99,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses, Aaron and Samuel are named among those God answered."
+      },
+      "pt-BR": {
+        "fact": "Moisés, Arão e Samuel estão entre os que receberam resposta de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-100-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 100,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The worshipers describe themselves as sheep in God's pasture."
+      },
+      "pt-BR": {
+        "fact": "Os adoradores se descrevem como ovelhas do pasto de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-100-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 100,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Worshipers are invited to enter God's gates with thanksgiving."
+      },
+      "pt-BR": {
+        "fact": "Os adoradores são convidados a entrar pelos portões de Deus com gratidão."
+      }
+    }
+  },
+  {
+    "id": "psa-101-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 101,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer refuses to give deceit a place in his household."
+      },
+      "pt-BR": {
+        "fact": "O cantor se recusa a dar lugar ao engano em sua casa."
+      }
+    }
+  },
+  {
+    "id": "psa-102-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 102,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Sleepless loneliness is compared to a solitary bird on a roof."
+      },
+      "pt-BR": {
+        "fact": "A solidão de uma noite sem sono é comparada a uma ave sozinha no telhado."
+      }
+    }
+  },
+  {
+    "id": "psa-103-012",
+    "reference": {
+      "book": "PSA",
+      "chapter": 103,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The distance between east and west illustrates how far God removes sins."
+      },
+      "pt-BR": {
+        "fact": "A distância entre o oriente e o ocidente ilustra quanto Deus afasta os pecados."
+      }
+    }
+  },
+  {
+    "id": "psa-103-013",
+    "reference": {
+      "book": "PSA",
+      "chapter": 103,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A father's compassion illustrates the Lord's care for those who fear him."
+      },
+      "pt-BR": {
+        "fact": "A compaixão de um pai ilustra o cuidado do Senhor por quem o teme."
+      }
+    }
+  },
+  {
+    "id": "psa-104-014",
+    "reference": {
+      "book": "PSA",
+      "chapter": 104,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm links grass to livestock and cultivated plants to human food."
+      },
+      "pt-BR": {
+        "fact": "O salmo associa a relva ao gado e as plantas cultivadas ao alimento humano."
+      }
+    }
+  },
+  {
+    "id": "psa-105-017",
+    "reference": {
+      "book": "PSA",
+      "chapter": 105,
+      "from": 17,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm recalls Joseph's rise from slavery to managing a royal household."
+      },
+      "pt-BR": {
+        "fact": "O salmo recorda a passagem de José da escravidão à administração da casa real."
+      }
+    }
+  },
+  {
+    "id": "psa-106-019",
+    "reference": {
+      "book": "PSA",
+      "chapter": 106,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people at Horeb exchanged their glory for the image of a calf."
+      },
+      "pt-BR": {
+        "fact": "Em Horebe o povo trocou sua glória pela imagem de um bezerro."
+      }
+    }
+  },
+  {
+    "id": "psa-107-023",
+    "reference": {
+      "book": "PSA",
+      "chapter": 107,
+      "from": 23,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Sailors in a storm cry out to the Lord and reach a safe harbor."
+      },
+      "pt-BR": {
+        "fact": "Marinheiros numa tempestade clamam ao Senhor e chegam a um porto seguro."
+      }
+    }
+  },
+  {
+    "id": "psa-108-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 108,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer plans to praise God among the nations."
+      },
+      "pt-BR": {
+        "fact": "O cantor pretende louvar a Deus entre as nações."
+      }
+    }
+  },
+  {
+    "id": "psa-109-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 109,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker responds to accusations with prayer."
+      },
+      "pt-BR": {
+        "fact": "O narrador responde às acusações com oração."
+      }
+    }
+  },
+  {
+    "id": "psa-110-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 110,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm speaks of a lasting priesthood in the order of Melchizedek."
+      },
+      "pt-BR": {
+        "fact": "O salmo fala de um sacerdócio permanente segundo a ordem de Melquisedeque."
+      }
+    }
+  },
+  {
+    "id": "psa-111-010",
+    "reference": {
+      "book": "PSA",
+      "chapter": 111,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Reverence for the Lord is called the beginning of wisdom."
+      },
+      "pt-BR": {
+        "fact": "O temor do Senhor é chamado de princípio da sabedoria."
+      }
+    }
+  },
+  {
+    "id": "psa-112-005",
+    "reference": {
+      "book": "PSA",
+      "chapter": 112,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm praises generosity in lending and fairness in business."
+      },
+      "pt-BR": {
+        "fact": "O salmo elogia a generosidade ao emprestar e a justiça nos negócios."
+      }
+    }
+  },
+  {
+    "id": "psa-113-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 113,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God lifts the poor from dust to sit with princes."
+      },
+      "pt-BR": {
+        "fact": "Deus levanta o pobre do pó para se sentar com príncipes."
+      }
+    }
+  },
+  {
+    "id": "psa-114-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 114,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Jordan turns back and mountains leap like rams."
+      },
+      "pt-BR": {
+        "fact": "O Jordão recua e os montes saltam como carneiros."
+      }
+    }
+  },
+  {
+    "id": "psa-115-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 115,
+      "from": 4,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Silver and gold idols have mouths but cannot speak."
+      },
+      "pt-BR": {
+        "fact": "Ídolos de prata e ouro têm boca, mas não falam."
+      }
+    }
+  },
+  {
+    "id": "psa-116-012",
+    "reference": {
+      "book": "PSA",
+      "chapter": 116,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer plans to raise the cup of salvation in gratitude for God's kindness."
+      },
+      "pt-BR": {
+        "fact": "O cantor pretende erguer o cálice da salvação em gratidão pela bondade de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-117-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 117,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "All nations are invited to praise the Lord for his love and faithfulness."
+      },
+      "pt-BR": {
+        "fact": "Todas as nações são convidadas a louvar o Senhor por seu amor e fidelidade."
+      }
+    }
+  },
+  {
+    "id": "psa-118-022",
+    "reference": {
+      "book": "PSA",
+      "chapter": 118,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A stone rejected by builders becomes the cornerstone."
+      },
+      "pt-BR": {
+        "fact": "Uma pedra rejeitada pelos construtores se torna a pedra angular."
+      }
+    }
+  },
+  {
+    "id": "psa-119-009",
+    "reference": {
+      "book": "PSA",
+      "chapter": 119,
+      "from": 9,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer treasures God's word in his heart to avoid sin."
+      },
+      "pt-BR": {
+        "fact": "O cantor guarda a palavra de Deus no coração para evitar o pecado."
+      }
+    }
+  },
+  {
+    "id": "psa-119-103",
+    "reference": {
+      "book": "PSA",
+      "chapter": 119,
+      "from": 103,
+      "to": 103
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer compares the sweetness of God's words to honey."
+      },
+      "pt-BR": {
+        "fact": "O cantor compara a doçura das palavras de Deus ao mel."
+      }
+    }
+  },
+  {
+    "id": "psa-119-105",
+    "reference": {
+      "book": "PSA",
+      "chapter": 119,
+      "from": 105,
+      "to": 105
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's word is compared to a lamp for the feet and a light for the path."
+      },
+      "pt-BR": {
+        "fact": "A palavra de Deus é comparada a uma lâmpada para os pés e uma luz para o caminho."
+      }
+    }
+  },
+  {
+    "id": "psa-120-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 120,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer seeks peace while others want war."
+      },
+      "pt-BR": {
+        "fact": "O cantor busca a paz enquanto outros querem guerra."
+      }
+    }
+  },
+  {
+    "id": "psa-121-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 121,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Looking toward the hills, the singer identifies the maker of heaven and earth as his helper."
+      },
+      "pt-BR": {
+        "fact": "Ao olhar para os montes, o cantor identifica o Criador do céu e da terra como seu socorro."
+      }
+    }
+  },
+  {
+    "id": "psa-121-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 121,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel's guardian neither dozes nor sleeps."
+      },
+      "pt-BR": {
+        "fact": "O guarda de Israel não cochila nem dorme."
+      }
+    }
+  },
+  {
+    "id": "psa-122-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 122,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm calls for prayer for Jerusalem's peace."
+      },
+      "pt-BR": {
+        "fact": "O salmo pede que se ore pela paz de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "psa-123-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 123,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Servants watching a master's hand illustrate waiting for God's mercy."
+      },
+      "pt-BR": {
+        "fact": "Servos atentos à mão do senhor ilustram a espera pela misericórdia de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-124-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 124,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Escape from danger is likened to a bird escaping a broken trap."
+      },
+      "pt-BR": {
+        "fact": "Escapar do perigo é comparado a uma ave que foge de uma armadilha quebrada."
+      }
+    }
+  },
+  {
+    "id": "psa-125-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 125,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mountains surrounding Jerusalem illustrate the Lord surrounding his people."
+      },
+      "pt-BR": {
+        "fact": "Os montes ao redor de Jerusalém ilustram como o Senhor cerca seu povo."
+      }
+    }
+  },
+  {
+    "id": "psa-126-005",
+    "reference": {
+      "book": "PSA",
+      "chapter": 126,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Those sowing with tears return joyfully carrying sheaves."
+      },
+      "pt-BR": {
+        "fact": "Os que semeiam com lágrimas voltam alegres trazendo feixes."
+      }
+    }
+  },
+  {
+    "id": "psa-127-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 127,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The builders' work is futile unless the Lord builds the house."
+      },
+      "pt-BR": {
+        "fact": "O trabalho dos construtores é inútil se o Senhor não edificar a casa."
+      }
+    }
+  },
+  {
+    "id": "psa-128-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 128,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Children around the table are compared to young olive shoots."
+      },
+      "pt-BR": {
+        "fact": "Os filhos ao redor da mesa são comparados a brotos de oliveira."
+      }
+    }
+  },
+  {
+    "id": "psa-129-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 129,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm compares Zion's enemies to grass withering on rooftops."
+      },
+      "pt-BR": {
+        "fact": "O salmo compara os inimigos de Sião à erva que seca nos telhados."
+      }
+    }
+  },
+  {
+    "id": "psa-130-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 130,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker waits for the Lord more eagerly than guards await morning."
+      },
+      "pt-BR": {
+        "fact": "O narrador espera pelo Senhor com mais ansiedade do que os vigias esperam pela manhã."
+      }
+    }
+  },
+  {
+    "id": "psa-131-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 131,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A quiet soul is compared to a weaned child with its mother."
+      },
+      "pt-BR": {
+        "fact": "A alma tranquila é comparada a uma criança desmamada junto da mãe."
+      }
+    }
+  },
+  {
+    "id": "psa-132-013",
+    "reference": {
+      "book": "PSA",
+      "chapter": 132,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord chooses Zion as his dwelling place."
+      },
+      "pt-BR": {
+        "fact": "O Senhor escolhe Sião como sua morada."
+      }
+    }
+  },
+  {
+    "id": "psa-133-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 133,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Harmony among brothers is compared to precious oil and the dew of Hermon."
+      },
+      "pt-BR": {
+        "fact": "A união entre irmãos é comparada ao óleo precioso e ao orvalho do Hermom."
+      }
+    }
+  },
+  {
+    "id": "psa-134-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 134,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Those serving at night in the temple are called to raise their hands in praise."
+      },
+      "pt-BR": {
+        "fact": "Os que servem à noite no templo são chamados a erguer as mãos em louvor."
+      }
+    }
+  },
+  {
+    "id": "psa-135-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 135,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The psalm pictures God bringing wind out of his storehouses."
+      },
+      "pt-BR": {
+        "fact": "O salmo retrata Deus tirando o vento de seus depósitos."
+      }
+    }
+  },
+  {
+    "id": "psa-136-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 136,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Each opening call to give thanks repeats that God's love endures."
+      },
+      "pt-BR": {
+        "fact": "Cada convite inicial à gratidão repete que o amor de Deus permanece."
+      }
+    }
+  },
+  {
+    "id": "psa-137-001",
+    "reference": {
+      "book": "PSA",
+      "chapter": 137,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The exiles hung their harps on trees beside Babylon's rivers."
+      },
+      "pt-BR": {
+        "fact": "Os exilados penduraram suas harpas nas árvores junto aos rios da Babilônia."
+      }
+    }
+  },
+  {
+    "id": "psa-137-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 137,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The captors asked the exiles to sing songs of Zion in a foreign land."
+      },
+      "pt-BR": {
+        "fact": "Os captores pediram aos exilados que cantassem canções de Sião em terra estrangeira."
+      }
+    }
+  },
+  {
+    "id": "psa-138-006",
+    "reference": {
+      "book": "PSA",
+      "chapter": 138,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The exalted Lord takes notice of the lowly."
+      },
+      "pt-BR": {
+        "fact": "O Senhor, mesmo nas alturas, dá atenção aos humildes."
+      }
+    }
+  },
+  {
+    "id": "psa-139-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 139,
+      "from": 7,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The poet imagines traveling to the far side of the sea and finding God's hand there too."
+      },
+      "pt-BR": {
+        "fact": "O poeta imagina viajar até o outro lado do mar e encontrar ali também a mão de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-139-013",
+    "reference": {
+      "book": "PSA",
+      "chapter": 139,
+      "from": 13,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer describes God forming him in his mother's womb."
+      },
+      "pt-BR": {
+        "fact": "O autor descreve Deus formando seu corpo no ventre da mãe."
+      }
+    }
+  },
+  {
+    "id": "psa-139-023",
+    "reference": {
+      "book": "PSA",
+      "chapter": 139,
+      "from": 23,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prayer ends by asking God to search the heart and guide the way."
+      },
+      "pt-BR": {
+        "fact": "A oração termina pedindo a Deus que examine o coração e guie o caminho."
+      }
+    }
+  },
+  {
+    "id": "psa-140-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 140,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Violent people's words are compared to snake venom."
+      },
+      "pt-BR": {
+        "fact": "As palavras de pessoas violentas são comparadas ao veneno de serpentes."
+      }
+    }
+  },
+  {
+    "id": "psa-141-002",
+    "reference": {
+      "book": "PSA",
+      "chapter": 141,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The singer asks that his prayer rise like incense."
+      },
+      "pt-BR": {
+        "fact": "O cantor pede que sua oração suba como incenso."
+      }
+    }
+  },
+  {
+    "id": "psa-142-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 142,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Feeling abandoned, the speaker calls the Lord his refuge."
+      },
+      "pt-BR": {
+        "fact": "Sentindo-se abandonado, o narrador chama o Senhor de seu refúgio."
+      }
+    }
+  },
+  {
+    "id": "psa-143-010",
+    "reference": {
+      "book": "PSA",
+      "chapter": 143,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer asks God to teach him to do his will."
+      },
+      "pt-BR": {
+        "fact": "O autor pede que Deus o ensine a fazer sua vontade."
+      }
+    }
+  },
+  {
+    "id": "psa-144-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 144,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Human life is compared to a breath and a passing shadow."
+      },
+      "pt-BR": {
+        "fact": "A vida humana é comparada a um sopro e a uma sombra passageira."
+      }
+    }
+  },
+  {
+    "id": "psa-145-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 145,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "One generation tells the next about God's mighty deeds."
+      },
+      "pt-BR": {
+        "fact": "Uma geração conta à seguinte os grandes feitos de Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-146-007",
+    "reference": {
+      "book": "PSA",
+      "chapter": 146,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord feeds the hungry and watches over foreigners."
+      },
+      "pt-BR": {
+        "fact": "O Senhor alimenta os famintos e protege os estrangeiros."
+      }
+    }
+  },
+  {
+    "id": "psa-147-004",
+    "reference": {
+      "book": "PSA",
+      "chapter": 147,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God counts the stars and calls each one by name."
+      },
+      "pt-BR": {
+        "fact": "Deus conta as estrelas e chama cada uma pelo nome."
+      }
+    }
+  },
+  {
+    "id": "psa-148-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 148,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Sun, moon and shining stars are invited to praise God."
+      },
+      "pt-BR": {
+        "fact": "Sol, lua e estrelas brilhantes são convidados a louvar a Deus."
+      }
+    }
+  },
+  {
+    "id": "psa-149-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 149,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people are encouraged to praise God with dancing and tambourines."
+      },
+      "pt-BR": {
+        "fact": "O povo é incentivado a louvar a Deus com danças e tamborins."
+      }
+    }
+  },
+  {
+    "id": "psa-150-003",
+    "reference": {
+      "book": "PSA",
+      "chapter": 150,
+      "from": 3,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The final psalm names trumpets, strings and cymbals before inviting every breathing creature to praise God."
+      },
+      "pt-BR": {
+        "fact": "O último salmo menciona trombetas, cordas e címbalos antes de convidar todo ser que respira a louvar a Deus."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "job-001-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 1,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job lived in Uz and had seven sons and three daughters."
+      },
+      "pt-BR": {
+        "fact": "Jó morava em Uz e tinha sete filhos e três filhas."
+      }
+    }
+  },
+  {
+    "id": "job-001-008",
+    "reference": {
+      "book": "JOB",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God described Job to the accuser as upright and committed to avoiding evil."
+      },
+      "pt-BR": {
+        "fact": "Deus descreveu Jó ao acusador como um homem íntegro que se afastava do mal."
+      }
+    }
+  },
+  {
+    "id": "job-001-020",
+    "reference": {
+      "book": "JOB",
+      "chapter": 1,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "After losing his children, Job tore his robe, shaved his head and worshiped."
+      },
+      "pt-BR": {
+        "fact": "Depois de perder os filhos, Jó rasgou o manto, raspou a cabeça e adorou a Deus."
+      }
+    }
+  },
+  {
+    "id": "job-002-007",
+    "reference": {
+      "book": "JOB",
+      "chapter": 2,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job sat among ashes and used a broken piece of pottery to scrape his sores."
+      },
+      "pt-BR": {
+        "fact": "Jó se sentou nas cinzas e usou um caco de cerâmica para raspar suas feridas."
+      }
+    }
+  },
+  {
+    "id": "job-002-011",
+    "reference": {
+      "book": "JOB",
+      "chapter": 2,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job's three friends sat with him in silence for seven days and nights."
+      },
+      "pt-BR": {
+        "fact": "Os três amigos de Jó ficaram em silêncio com ele por sete dias e sete noites."
+      }
+    }
+  },
+  {
+    "id": "job-003-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 3,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job broke the silence by cursing the day he was born."
+      },
+      "pt-BR": {
+        "fact": "Jó quebrou o silêncio amaldiçoando o dia em que nasceu."
+      }
+    }
+  },
+  {
+    "id": "job-004-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 4,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Eliphaz reminded Job that his words had strengthened others."
+      },
+      "pt-BR": {
+        "fact": "Elifaz lembrou a Jó que suas palavras haviam fortalecido outras pessoas."
+      }
+    }
+  },
+  {
+    "id": "job-005-007",
+    "reference": {
+      "book": "JOB",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Eliphaz compared human troubles to sparks flying upward."
+      },
+      "pt-BR": {
+        "fact": "Elifaz comparou as dificuldades humanas a faíscas que sobem."
+      }
+    }
+  },
+  {
+    "id": "job-006-002",
+    "reference": {
+      "book": "JOB",
+      "chapter": 6,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job said his grief would outweigh the sand of the seas."
+      },
+      "pt-BR": {
+        "fact": "Jó disse que sua dor pesaria mais que a areia dos mares."
+      }
+    }
+  },
+  {
+    "id": "job-007-006",
+    "reference": {
+      "book": "JOB",
+      "chapter": 7,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job compared his passing days to a weaver's shuttle."
+      },
+      "pt-BR": {
+        "fact": "Jó comparou a rapidez de seus dias à lançadeira de um tecelão."
+      }
+    }
+  },
+  {
+    "id": "job-008-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 8,
+      "from": 1,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Bildad urged Job to seek God and plead for mercy."
+      },
+      "pt-BR": {
+        "fact": "Bildade aconselhou Jó a buscar a Deus e implorar misericórdia."
+      }
+    }
+  },
+  {
+    "id": "job-009-009",
+    "reference": {
+      "book": "JOB",
+      "chapter": 9,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job named the Bear, Orion and the Pleiades among God's works."
+      },
+      "pt-BR": {
+        "fact": "Jó citou a Ursa, o Órion e as Plêiades entre as obras de Deus."
+      }
+    }
+  },
+  {
+    "id": "job-010-009",
+    "reference": {
+      "book": "JOB",
+      "chapter": 10,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job reminded God that he had shaped him like clay."
+      },
+      "pt-BR": {
+        "fact": "Jó lembrou a Deus que o havia moldado como barro."
+      }
+    }
+  },
+  {
+    "id": "job-011-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 11,
+      "from": 1,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zophar wished God would speak directly to Job."
+      },
+      "pt-BR": {
+        "fact": "Zofar desejou que Deus falasse diretamente com Jó."
+      }
+    }
+  },
+  {
+    "id": "job-012-007",
+    "reference": {
+      "book": "JOB",
+      "chapter": 12,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job invited his listeners to learn from animals, birds and fish."
+      },
+      "pt-BR": {
+        "fact": "Jó convidou seus ouvintes a aprender com animais, aves e peixes."
+      }
+    }
+  },
+  {
+    "id": "job-013-003",
+    "reference": {
+      "book": "JOB",
+      "chapter": 13,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job wanted to present his case to the Almighty."
+      },
+      "pt-BR": {
+        "fact": "Jó queria apresentar sua causa ao Todo-Poderoso."
+      }
+    }
+  },
+  {
+    "id": "job-014-007",
+    "reference": {
+      "book": "JOB",
+      "chapter": 14,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job described a felled tree sprouting again at the scent of water."
+      },
+      "pt-BR": {
+        "fact": "Jó descreveu uma árvore cortada que brota de novo ao sentir a água."
+      }
+    }
+  },
+  {
+    "id": "job-015-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 15,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Eliphaz compared empty arguments to the east wind."
+      },
+      "pt-BR": {
+        "fact": "Elifaz comparou argumentos vazios ao vento leste."
+      }
+    }
+  },
+  {
+    "id": "job-016-002",
+    "reference": {
+      "book": "JOB",
+      "chapter": 16,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job called his friends miserable comforters."
+      },
+      "pt-BR": {
+        "fact": "Jó chamou seus amigos de consoladores que só traziam aflição."
+      }
+    }
+  },
+  {
+    "id": "job-017-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 17,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job felt his days were ending and the grave was near."
+      },
+      "pt-BR": {
+        "fact": "Jó sentia que seus dias estavam chegando ao fim e que a sepultura estava próxima."
+      }
+    }
+  },
+  {
+    "id": "job-018-005",
+    "reference": {
+      "book": "JOB",
+      "chapter": 18,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Bildad pictured the wicked person's lamp going out."
+      },
+      "pt-BR": {
+        "fact": "Bildade descreveu a lâmpada do perverso se apagando."
+      }
+    }
+  },
+  {
+    "id": "job-019-023",
+    "reference": {
+      "book": "JOB",
+      "chapter": 19,
+      "from": 23,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job wished his words could be engraved in rock with an iron pen."
+      },
+      "pt-BR": {
+        "fact": "Jó desejou que suas palavras fossem gravadas na rocha com uma ponta de ferro."
+      }
+    }
+  },
+  {
+    "id": "job-019-025",
+    "reference": {
+      "book": "JOB",
+      "chapter": 19,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job expressed confidence that his redeemer was alive."
+      },
+      "pt-BR": {
+        "fact": "Jó expressou confiança de que seu redentor estava vivo."
+      }
+    }
+  },
+  {
+    "id": "job-020-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 20,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zophar argued that the joy of the wicked was brief."
+      },
+      "pt-BR": {
+        "fact": "Zofar afirmou que a alegria dos perversos durava pouco."
+      }
+    }
+  },
+  {
+    "id": "job-021-007",
+    "reference": {
+      "book": "JOB",
+      "chapter": 21,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job asked why wicked people sometimes live long and grow powerful."
+      },
+      "pt-BR": {
+        "fact": "Jó perguntou por que os perversos às vezes vivem muito e se tornam poderosos."
+      }
+    }
+  },
+  {
+    "id": "job-022-021",
+    "reference": {
+      "book": "JOB",
+      "chapter": 22,
+      "from": 21,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Eliphaz urged Job to return to the Almighty."
+      },
+      "pt-BR": {
+        "fact": "Elifaz aconselhou Jó a voltar ao Todo-Poderoso."
+      }
+    }
+  },
+  {
+    "id": "job-023-010",
+    "reference": {
+      "book": "JOB",
+      "chapter": 23,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job compared the testing of his life to the refining of gold."
+      },
+      "pt-BR": {
+        "fact": "Jó comparou a prova pela qual passava ao refinamento do ouro."
+      }
+    }
+  },
+  {
+    "id": "job-024-002",
+    "reference": {
+      "book": "JOB",
+      "chapter": 24,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job described people who moved boundary stones and seized an orphan's donkey."
+      },
+      "pt-BR": {
+        "fact": "Jó descreveu pessoas que mudavam marcos de divisa e tomavam o jumento do órfão."
+      }
+    }
+  },
+  {
+    "id": "job-025-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 25,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Bildad asked how a human could be righteous before God."
+      },
+      "pt-BR": {
+        "fact": "Bildade perguntou como um ser humano poderia ser justo diante de Deus."
+      }
+    }
+  },
+  {
+    "id": "job-026-007",
+    "reference": {
+      "book": "JOB",
+      "chapter": 26,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job described God suspending the earth over nothing."
+      },
+      "pt-BR": {
+        "fact": "Jó descreveu Deus suspendendo a terra sobre o nada."
+      }
+    }
+  },
+  {
+    "id": "job-027-005",
+    "reference": {
+      "book": "JOB",
+      "chapter": 27,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job refused to abandon his integrity."
+      },
+      "pt-BR": {
+        "fact": "Jó se recusou a abandonar sua integridade."
+      }
+    }
+  },
+  {
+    "id": "job-028-015",
+    "reference": {
+      "book": "JOB",
+      "chapter": 28,
+      "from": 15,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The poem says wisdom cannot be bought with gold or precious stones."
+      },
+      "pt-BR": {
+        "fact": "O poema afirma que a sabedoria não se compra com ouro nem pedras preciosas."
+      }
+    }
+  },
+  {
+    "id": "job-028-028",
+    "reference": {
+      "book": "JOB",
+      "chapter": 28,
+      "from": 28,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The poem connects wisdom with reverence for the Lord and understanding with avoiding evil."
+      },
+      "pt-BR": {
+        "fact": "O poema relaciona a sabedoria ao temor do Senhor e o entendimento a evitar o mal."
+      }
+    }
+  },
+  {
+    "id": "job-029-015",
+    "reference": {
+      "book": "JOB",
+      "chapter": 29,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job recalled being eyes for the blind and feet for those unable to walk."
+      },
+      "pt-BR": {
+        "fact": "Jó lembrou que servia de olhos ao cego e de pés a quem não podia andar."
+      }
+    }
+  },
+  {
+    "id": "job-030-031",
+    "reference": {
+      "book": "JOB",
+      "chapter": 30,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job pictured his harp turning to mourning and his flute to weeping."
+      },
+      "pt-BR": {
+        "fact": "Jó descreveu sua harpa em luto e sua flauta em pranto."
+      }
+    }
+  },
+  {
+    "id": "job-031-016",
+    "reference": {
+      "book": "JOB",
+      "chapter": 31,
+      "from": 16,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job spoke of sharing food with orphans and clothing the needy with wool."
+      },
+      "pt-BR": {
+        "fact": "Jó falou de repartir comida com órfãos e vestir necessitados com lã."
+      }
+    }
+  },
+  {
+    "id": "job-032-004",
+    "reference": {
+      "book": "JOB",
+      "chapter": 32,
+      "from": 4,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elihu waited to speak because the others were older."
+      },
+      "pt-BR": {
+        "fact": "Eliú esperou para falar porque os outros eram mais velhos."
+      }
+    }
+  },
+  {
+    "id": "job-033-014",
+    "reference": {
+      "book": "JOB",
+      "chapter": 33,
+      "from": 14,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elihu said God could speak to people through dreams."
+      },
+      "pt-BR": {
+        "fact": "Eliú disse que Deus podia falar às pessoas por meio de sonhos."
+      }
+    }
+  },
+  {
+    "id": "job-034-010",
+    "reference": {
+      "book": "JOB",
+      "chapter": 34,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elihu insisted that God never perverts justice."
+      },
+      "pt-BR": {
+        "fact": "Eliú afirmou que Deus nunca perverte a justiça."
+      }
+    }
+  },
+  {
+    "id": "job-035-005",
+    "reference": {
+      "book": "JOB",
+      "chapter": 35,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elihu told Job to look up at the vast sky above him."
+      },
+      "pt-BR": {
+        "fact": "Eliú disse a Jó que contemplasse a imensidão do céu acima dele."
+      }
+    }
+  },
+  {
+    "id": "job-036-027",
+    "reference": {
+      "book": "JOB",
+      "chapter": 36,
+      "from": 27,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elihu described water droplets falling from clouds as rain."
+      },
+      "pt-BR": {
+        "fact": "Eliú descreveu gotas de água que caem das nuvens como chuva."
+      }
+    }
+  },
+  {
+    "id": "job-037-002",
+    "reference": {
+      "book": "JOB",
+      "chapter": 37,
+      "from": 2,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elihu compared thunder to the sound of God's voice."
+      },
+      "pt-BR": {
+        "fact": "Eliú comparou o trovão ao som da voz de Deus."
+      }
+    }
+  },
+  {
+    "id": "job-038-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 38,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord spoke from a whirlwind and asked where Job was when the earth was founded."
+      },
+      "pt-BR": {
+        "fact": "O Senhor falou de um redemoinho e perguntou onde Jó estava quando a terra foi fundada."
+      }
+    }
+  },
+  {
+    "id": "job-038-031",
+    "reference": {
+      "book": "JOB",
+      "chapter": 38,
+      "from": 31,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God asked Job whether he could bind the Pleiades or loosen Orion's cords."
+      },
+      "pt-BR": {
+        "fact": "Deus perguntou a Jó se ele podia prender as Plêiades ou soltar os laços de Órion."
+      }
+    }
+  },
+  {
+    "id": "job-039-026",
+    "reference": {
+      "book": "JOB",
+      "chapter": 39,
+      "from": 26,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God asked Job whether his wisdom directed the hawk's flight."
+      },
+      "pt-BR": {
+        "fact": "Deus perguntou a Jó se era sua sabedoria que orientava o voo do falcão."
+      }
+    }
+  },
+  {
+    "id": "job-040-015",
+    "reference": {
+      "book": "JOB",
+      "chapter": 40,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Behemoth is described as eating grass like an ox."
+      },
+      "pt-BR": {
+        "fact": "O texto descreve o Beemote comendo capim como um boi."
+      }
+    }
+  },
+  {
+    "id": "job-041-001",
+    "reference": {
+      "book": "JOB",
+      "chapter": 41,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God asked whether Job could catch Leviathan with a fishhook."
+      },
+      "pt-BR": {
+        "fact": "Deus perguntou se Jó conseguiria pescar o Leviatã com um anzol."
+      }
+    }
+  },
+  {
+    "id": "job-042-007",
+    "reference": {
+      "book": "JOB",
+      "chapter": 42,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God instructed Job's friends to bring seven bulls and seven rams and have Job pray for them."
+      },
+      "pt-BR": {
+        "fact": "Deus mandou os amigos de Jó levarem sete novilhos e sete carneiros para que Jó orasse por eles."
+      }
+    }
+  },
+  {
+    "id": "job-042-010",
+    "reference": {
+      "book": "JOB",
+      "chapter": 42,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord restored Job's fortunes after he prayed for his friends."
+      },
+      "pt-BR": {
+        "fact": "O Senhor restaurou a prosperidade de Jó depois que ele orou por seus amigos."
+      }
+    }
+  },
+  {
+    "id": "job-042-016",
+    "reference": {
+      "book": "JOB",
+      "chapter": 42,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Job lived another 140 years and saw four generations of descendants."
+      },
+      "pt-BR": {
+        "fact": "Jó viveu mais 140 anos e viu quatro gerações de descendentes."
+      }
+    }
+  }
+]

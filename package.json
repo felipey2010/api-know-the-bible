@@ -10,6 +10,8 @@
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "start": "node dist/index.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit",
     "prisma:pull": "prisma db pull",
     "prisma:generate": "prisma generate",
@@ -19,7 +21,7 @@
     "prisma:studio": "prisma studio",
     "build": "prisma generate && tsc -p tsconfig.build.json",
     "test": "tsx --test tests/*.test.ts",
-    "check": "npm run build && npm run typecheck && npm test"
+    "check": "npm run format:check && npm run build && npm run typecheck && npm test"
   },
   "dependencies": {
     "@getbrevo/brevo": "^6.5.0",

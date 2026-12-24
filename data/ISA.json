@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "isa-001-017",
+    "reference": {
+      "book": "ISA",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah urges people to defend orphans and plead for widows."
+      },
+      "pt-BR": {
+        "fact": "Isaías exorta o povo a defender os órfãos e a causa das viúvas."
+      }
+    }
+  },
+  {
+    "id": "isa-001-018",
+    "reference": {
+      "book": "ISA",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Scarlet sins are contrasted with the whiteness of snow."
+      },
+      "pt-BR": {
+        "fact": "O vermelho dos pecados é contrastado com a brancura da neve."
+      }
+    }
+  },
+  {
+    "id": "isa-002-004",
+    "reference": {
+      "book": "ISA",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah pictures swords being forged into plowshares and spears into pruning hooks."
+      },
+      "pt-BR": {
+        "fact": "Isaías descreve espadas transformadas em lâminas de arado e lanças em podadeiras."
+      }
+    }
+  },
+  {
+    "id": "isa-003-014",
+    "reference": {
+      "book": "ISA",
+      "chapter": 3,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God confronts leaders for crushing the poor."
+      },
+      "pt-BR": {
+        "fact": "Deus confronta os líderes por oprimirem os pobres."
+      }
+    }
+  },
+  {
+    "id": "isa-004-005",
+    "reference": {
+      "book": "ISA",
+      "chapter": 4,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A cloud by day and a fiery glow at night shelter Zion."
+      },
+      "pt-BR": {
+        "fact": "Uma nuvem de dia e um clarão de fogo à noite protegem Sião."
+      }
+    }
+  },
+  {
+    "id": "isa-005-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 5,
+      "from": 1,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah's vineyard song identifies the vineyard as the house of Israel."
+      },
+      "pt-BR": {
+        "fact": "O cântico da vinha de Isaías identifica a vinha como a casa de Israel."
+      }
+    }
+  },
+  {
+    "id": "isa-006-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 6,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah saw six-winged seraphim above the throne in the year King Uzziah died."
+      },
+      "pt-BR": {
+        "fact": "Isaías viu serafins de seis asas acima do trono no ano em que morreu o rei Uzias."
+      }
+    }
+  },
+  {
+    "id": "isa-006-006",
+    "reference": {
+      "book": "ISA",
+      "chapter": 6,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A seraph touched Isaiah's lips with a burning coal from the altar."
+      },
+      "pt-BR": {
+        "fact": "Um serafim tocou os lábios de Isaías com uma brasa do altar."
+      }
+    }
+  },
+  {
+    "id": "isa-006-008",
+    "reference": {
+      "book": "ISA",
+      "chapter": 6,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah volunteered when the Lord asked whom to send."
+      },
+      "pt-BR": {
+        "fact": "Isaías se ofereceu quando o Senhor perguntou quem enviaria."
+      }
+    }
+  },
+  {
+    "id": "isa-007-014",
+    "reference": {
+      "book": "ISA",
+      "chapter": 7,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The sign announced to the house of David included a child called Immanuel."
+      },
+      "pt-BR": {
+        "fact": "O sinal anunciado à casa de Davi incluía uma criança chamada Emanuel."
+      }
+    }
+  },
+  {
+    "id": "isa-008-003",
+    "reference": {
+      "book": "ISA",
+      "chapter": 8,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah's son received a name linked to the coming plunder of Damascus and Samaria."
+      },
+      "pt-BR": {
+        "fact": "O filho de Isaías recebeu um nome ligado ao futuro saque de Damasco e Samaria."
+      }
+    }
+  },
+  {
+    "id": "isa-009-006",
+    "reference": {
+      "book": "ISA",
+      "chapter": 9,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The announced child receives titles including Prince of Peace."
+      },
+      "pt-BR": {
+        "fact": "A criança anunciada recebe títulos como Príncipe da Paz."
+      }
+    }
+  },
+  {
+    "id": "isa-010-015",
+    "reference": {
+      "book": "ISA",
+      "chapter": 10,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah asks whether an ax can boast over the one who swings it."
+      },
+      "pt-BR": {
+        "fact": "Isaías pergunta se o machado pode se exaltar acima de quem o maneja."
+      }
+    }
+  },
+  {
+    "id": "isa-011-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 11,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A new shoot grows from Jesse's stump in Isaiah's imagery."
+      },
+      "pt-BR": {
+        "fact": "Na imagem de Isaías, um broto nasce do tronco de Jessé."
+      }
+    }
+  },
+  {
+    "id": "isa-011-006",
+    "reference": {
+      "book": "ISA",
+      "chapter": 11,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The vision pairs a wolf with a lamb and a leopard with a young goat."
+      },
+      "pt-BR": {
+        "fact": "A visão reúne o lobo e o cordeiro, o leopardo e o cabrito."
+      }
+    }
+  },
+  {
+    "id": "isa-011-008",
+    "reference": {
+      "book": "ISA",
+      "chapter": 11,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A child playing safely near a snake's den illustrates peace on God's holy mountain."
+      },
+      "pt-BR": {
+        "fact": "Uma criança brincando em segurança junto à toca de uma cobra ilustra a paz no monte santo de Deus."
+      }
+    }
+  },
+  {
+    "id": "isa-012-003",
+    "reference": {
+      "book": "ISA",
+      "chapter": 12,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joy is pictured as drawing water from the wells of salvation."
+      },
+      "pt-BR": {
+        "fact": "A alegria é retratada no ato de tirar água das fontes da salvação."
+      }
+    }
+  },
+  {
+    "id": "isa-013-017",
+    "reference": {
+      "book": "ISA",
+      "chapter": 13,
+      "from": 17,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah names the Medes in a prophecy against Babylon."
+      },
+      "pt-BR": {
+        "fact": "Isaías menciona os medos numa profecia contra a Babilônia."
+      }
+    }
+  },
+  {
+    "id": "isa-014-004",
+    "reference": {
+      "book": "ISA",
+      "chapter": 14,
+      "from": 4,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A song against Babylon's king celebrates the end of oppression."
+      },
+      "pt-BR": {
+        "fact": "Um cântico contra o rei da Babilônia celebra o fim da opressão."
+      }
+    }
+  },
+  {
+    "id": "isa-015-002",
+    "reference": {
+      "book": "ISA",
+      "chapter": 15,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moab's mourning includes shaved heads and clothes of sackcloth."
+      },
+      "pt-BR": {
+        "fact": "O luto de Moabe inclui cabeças raspadas e roupas de pano de saco."
+      }
+    }
+  },
+  {
+    "id": "isa-016-008",
+    "reference": {
+      "book": "ISA",
+      "chapter": 16,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prophecy describes singing disappearing from Moab's vineyards."
+      },
+      "pt-BR": {
+        "fact": "A profecia descreve o fim dos cânticos nas vinhas de Moabe."
+      }
+    }
+  },
+  {
+    "id": "isa-017-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 17,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Damascus is pictured becoming a heap of ruins."
+      },
+      "pt-BR": {
+        "fact": "Damasco é retratada como um monte de ruínas."
+      }
+    }
+  },
+  {
+    "id": "isa-018-002",
+    "reference": {
+      "book": "ISA",
+      "chapter": 18,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Messengers travel over water in vessels made of papyrus."
+      },
+      "pt-BR": {
+        "fact": "Mensageiros viajam pelas águas em embarcações de papiro."
+      }
+    }
+  },
+  {
+    "id": "isa-019-023",
+    "reference": {
+      "book": "ISA",
+      "chapter": 19,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah foresees a highway connecting Egypt and Assyria."
+      },
+      "pt-BR": {
+        "fact": "Isaías prevê uma estrada ligando o Egito à Assíria."
+      }
+    }
+  },
+  {
+    "id": "isa-020-002",
+    "reference": {
+      "book": "ISA",
+      "chapter": 20,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah walked barefoot for three years as a sign concerning Egypt and Cush."
+      },
+      "pt-BR": {
+        "fact": "Isaías andou descalço por três anos como sinal sobre o Egito e Cuxe."
+      }
+    }
+  },
+  {
+    "id": "isa-021-006",
+    "reference": {
+      "book": "ISA",
+      "chapter": 21,
+      "from": 6,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A watchman announces the fall of Babylon."
+      },
+      "pt-BR": {
+        "fact": "Um vigia anuncia a queda da Babilônia."
+      }
+    }
+  },
+  {
+    "id": "isa-022-020",
+    "reference": {
+      "book": "ISA",
+      "chapter": 22,
+      "from": 20,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Eliakim is entrusted with the key of David's house."
+      },
+      "pt-BR": {
+        "fact": "Eliaquim recebe a chave da casa de Davi."
+      }
+    }
+  },
+  {
+    "id": "isa-023-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 23,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The ships of Tarshish are called to mourn the destruction of Tyre."
+      },
+      "pt-BR": {
+        "fact": "Os navios de Társis são chamados a lamentar a destruição de Tiro."
+      }
+    }
+  },
+  {
+    "id": "isa-024-019",
+    "reference": {
+      "book": "ISA",
+      "chapter": 24,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The shaken earth is compared to a swaying hut."
+      },
+      "pt-BR": {
+        "fact": "A terra abalada é comparada a uma cabana que balança."
+      }
+    }
+  },
+  {
+    "id": "isa-025-006",
+    "reference": {
+      "book": "ISA",
+      "chapter": 25,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah pictures a feast for all peoples and God wiping tears from every face."
+      },
+      "pt-BR": {
+        "fact": "Isaías descreve um banquete para todos os povos e Deus enxugando as lágrimas de cada rosto."
+      }
+    }
+  },
+  {
+    "id": "isa-026-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 26,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A song in Judah calls for the gates to open for a righteous nation."
+      },
+      "pt-BR": {
+        "fact": "Um cântico em Judá pede que as portas se abram para uma nação justa."
+      }
+    }
+  },
+  {
+    "id": "isa-026-003",
+    "reference": {
+      "book": "ISA",
+      "chapter": 26,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The song links lasting peace with steadfast trust in God."
+      },
+      "pt-BR": {
+        "fact": "O cântico relaciona a paz duradoura à confiança firme em Deus."
+      }
+    }
+  },
+  {
+    "id": "isa-027-002",
+    "reference": {
+      "book": "ISA",
+      "chapter": 27,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord is pictured guarding and watering a vineyard day and night."
+      },
+      "pt-BR": {
+        "fact": "O Senhor é retratado protegendo uma vinha dia e noite e regando-a sempre."
+      }
+    }
+  },
+  {
+    "id": "isa-028-016",
+    "reference": {
+      "book": "ISA",
+      "chapter": 28,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God lays a tested cornerstone in Zion."
+      },
+      "pt-BR": {
+        "fact": "Deus coloca em Sião uma pedra angular já provada."
+      }
+    }
+  },
+  {
+    "id": "isa-029-013",
+    "reference": {
+      "book": "ISA",
+      "chapter": 29,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people honor God with their lips while their hearts remain distant."
+      },
+      "pt-BR": {
+        "fact": "O povo honra a Deus com os lábios, mas mantém o coração distante."
+      }
+    }
+  },
+  {
+    "id": "isa-030-021",
+    "reference": {
+      "book": "ISA",
+      "chapter": 30,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A voice behind the travelers guides them when they turn right or left."
+      },
+      "pt-BR": {
+        "fact": "Uma voz atrás dos viajantes os orienta quando viram à direita ou à esquerda."
+      }
+    }
+  },
+  {
+    "id": "isa-031-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 31,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah warns against trusting Egypt's horses and chariots for help."
+      },
+      "pt-BR": {
+        "fact": "Isaías adverte contra confiar na ajuda dos cavalos e carros do Egito."
+      }
+    }
+  },
+  {
+    "id": "isa-032-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 32,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Just rulers are compared to shelter from a storm and streams in a desert."
+      },
+      "pt-BR": {
+        "fact": "Governantes justos são comparados a abrigo na tempestade e riachos no deserto."
+      }
+    }
+  },
+  {
+    "id": "isa-033-022",
+    "reference": {
+      "book": "ISA",
+      "chapter": 33,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord is called judge, lawgiver and king."
+      },
+      "pt-BR": {
+        "fact": "O Senhor é chamado de juiz, legislador e rei."
+      }
+    }
+  },
+  {
+    "id": "isa-034-013",
+    "reference": {
+      "book": "ISA",
+      "chapter": 34,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Thorns and nettles overrun Edom's palaces and fortresses."
+      },
+      "pt-BR": {
+        "fact": "Espinhos e urtigas invadem os palácios e fortalezas de Edom."
+      }
+    }
+  },
+  {
+    "id": "isa-035-005",
+    "reference": {
+      "book": "ISA",
+      "chapter": 35,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah envisions deaf people hearing and those unable to walk leaping like deer."
+      },
+      "pt-BR": {
+        "fact": "Isaías prevê surdos ouvindo e pessoas que não andavam saltando como cervos."
+      }
+    }
+  },
+  {
+    "id": "isa-036-011",
+    "reference": {
+      "book": "ISA",
+      "chapter": 36,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The officials ask the Assyrian spokesman to use Aramaic so the people on the wall will not understand."
+      },
+      "pt-BR": {
+        "fact": "Os oficiais pedem ao porta-voz assírio que fale aramaico para que o povo na muralha não entenda."
+      }
+    }
+  },
+  {
+    "id": "isa-037-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 37,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hezekiah put on sackcloth and sent messengers to Isaiah."
+      },
+      "pt-BR": {
+        "fact": "Ezequias vestiu pano de saco e enviou mensageiros a Isaías."
+      }
+    }
+  },
+  {
+    "id": "isa-038-007",
+    "reference": {
+      "book": "ISA",
+      "chapter": 38,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The shadow moved backward ten steps as a sign to Hezekiah."
+      },
+      "pt-BR": {
+        "fact": "A sombra recuou dez degraus como sinal para Ezequias."
+      }
+    }
+  },
+  {
+    "id": "isa-039-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 39,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hezekiah showed the Babylonian envoys his treasures and weapons."
+      },
+      "pt-BR": {
+        "fact": "Ezequias mostrou aos enviados da Babilônia seus tesouros e armas."
+      }
+    }
+  },
+  {
+    "id": "isa-040-003",
+    "reference": {
+      "book": "ISA",
+      "chapter": 40,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A voice calls for a road through the wilderness with valleys raised and mountains lowered."
+      },
+      "pt-BR": {
+        "fact": "Uma voz pede uma estrada no deserto com vales elevados e montes rebaixados."
+      }
+    }
+  },
+  {
+    "id": "isa-040-008",
+    "reference": {
+      "book": "ISA",
+      "chapter": 40,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Grass withers and flowers fade, but God's word endures."
+      },
+      "pt-BR": {
+        "fact": "A erva seca e a flor murcha, mas a palavra de Deus permanece."
+      }
+    }
+  },
+  {
+    "id": "isa-040-011",
+    "reference": {
+      "book": "ISA",
+      "chapter": 40,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God is compared to a shepherd carrying lambs close to his chest."
+      },
+      "pt-BR": {
+        "fact": "Deus é comparado a um pastor que carrega cordeiros junto ao peito."
+      }
+    }
+  },
+  {
+    "id": "isa-040-031",
+    "reference": {
+      "book": "ISA",
+      "chapter": 40,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Those who hope in the Lord are compared to eagles taking flight."
+      },
+      "pt-BR": {
+        "fact": "Os que esperam no Senhor são comparados a águias que levantam voo."
+      }
+    }
+  },
+  {
+    "id": "isa-041-018",
+    "reference": {
+      "book": "ISA",
+      "chapter": 41,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promises rivers on barren heights and springs in valleys."
+      },
+      "pt-BR": {
+        "fact": "Deus promete rios nos altos desertos e fontes nos vales."
+      }
+    }
+  },
+  {
+    "id": "isa-042-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 42,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's servant is described as gentle enough to spare a damaged reed."
+      },
+      "pt-BR": {
+        "fact": "O servo de Deus é descrito como alguém que poupa até uma cana machucada."
+      }
+    }
+  },
+  {
+    "id": "isa-043-002",
+    "reference": {
+      "book": "ISA",
+      "chapter": 43,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Water and fire illustrate dangers through which God promises to accompany his people."
+      },
+      "pt-BR": {
+        "fact": "Água e fogo ilustram perigos em meio aos quais Deus promete acompanhar seu povo."
+      }
+    }
+  },
+  {
+    "id": "isa-043-019",
+    "reference": {
+      "book": "ISA",
+      "chapter": 43,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God announces a road through the wilderness and rivers in the desert."
+      },
+      "pt-BR": {
+        "fact": "Deus anuncia um caminho pelo deserto e rios na terra seca."
+      }
+    }
+  },
+  {
+    "id": "isa-044-028",
+    "reference": {
+      "book": "ISA",
+      "chapter": 44,
+      "from": 28,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God calls Cyrus his shepherd and speaks of rebuilding Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Deus chama Ciro de seu pastor e fala da reconstrução de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "isa-045-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 45,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Cyrus is identified by name as the Lord's anointed."
+      },
+      "pt-BR": {
+        "fact": "Ciro é identificado pelo nome como ungido do Senhor."
+      }
+    }
+  },
+  {
+    "id": "isa-046-003",
+    "reference": {
+      "book": "ISA",
+      "chapter": 46,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promises to carry his people even into old age."
+      },
+      "pt-BR": {
+        "fact": "Deus promete carregar seu povo até a velhice."
+      }
+    }
+  },
+  {
+    "id": "isa-047-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 47,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Babylon is pictured leaving its throne to sit in the dust."
+      },
+      "pt-BR": {
+        "fact": "A Babilônia é retratada deixando o trono para se sentar no pó."
+      }
+    }
+  },
+  {
+    "id": "isa-048-018",
+    "reference": {
+      "book": "ISA",
+      "chapter": 48,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peace is compared to a river and righteousness to sea waves."
+      },
+      "pt-BR": {
+        "fact": "A paz é comparada a um rio e a justiça às ondas do mar."
+      }
+    }
+  },
+  {
+    "id": "isa-049-015",
+    "reference": {
+      "book": "ISA",
+      "chapter": 49,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God compares his remembrance of Zion with a mother's care for her baby."
+      },
+      "pt-BR": {
+        "fact": "Deus compara sua lembrança de Sião ao cuidado de uma mãe com o bebê."
+      }
+    }
+  },
+  {
+    "id": "isa-050-004",
+    "reference": {
+      "book": "ISA",
+      "chapter": 50,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker describes being taught each morning how to encourage the weary."
+      },
+      "pt-BR": {
+        "fact": "O narrador descreve como aprende a cada manhã a animar quem está cansado."
+      }
+    }
+  },
+  {
+    "id": "isa-051-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 51,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Those seeking righteousness are reminded of Abraham and Sarah."
+      },
+      "pt-BR": {
+        "fact": "Quem busca a justiça é convidado a lembrar de Abraão e Sara."
+      }
+    }
+  },
+  {
+    "id": "isa-052-007",
+    "reference": {
+      "book": "ISA",
+      "chapter": 52,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The messenger on the mountains announces peace and salvation."
+      },
+      "pt-BR": {
+        "fact": "O mensageiro nos montes anuncia paz e salvação."
+      }
+    }
+  },
+  {
+    "id": "isa-053-007",
+    "reference": {
+      "book": "ISA",
+      "chapter": 53,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The silent sufferer is compared to a lamb led to slaughter."
+      },
+      "pt-BR": {
+        "fact": "Aquele que sofre em silêncio é comparado a um cordeiro levado ao abate."
+      }
+    }
+  },
+  {
+    "id": "isa-054-010",
+    "reference": {
+      "book": "ISA",
+      "chapter": 54,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's faithful love is described as more lasting than the mountains."
+      },
+      "pt-BR": {
+        "fact": "O amor fiel de Deus é descrito como mais duradouro que os montes."
+      }
+    }
+  },
+  {
+    "id": "isa-055-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 55,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The thirsty are invited to receive water even if they have no money."
+      },
+      "pt-BR": {
+        "fact": "Os sedentos são convidados a receber água mesmo sem dinheiro."
+      }
+    }
+  },
+  {
+    "id": "isa-055-010",
+    "reference": {
+      "book": "ISA",
+      "chapter": 55,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rain watering the earth illustrates how God's word fulfills its purpose."
+      },
+      "pt-BR": {
+        "fact": "A chuva que rega a terra ilustra como a palavra de Deus cumpre seu propósito."
+      }
+    }
+  },
+  {
+    "id": "isa-056-007",
+    "reference": {
+      "book": "ISA",
+      "chapter": 56,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's house is called a house of prayer for all peoples."
+      },
+      "pt-BR": {
+        "fact": "A casa de Deus é chamada de casa de oração para todos os povos."
+      }
+    }
+  },
+  {
+    "id": "isa-057-020",
+    "reference": {
+      "book": "ISA",
+      "chapter": 57,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The restless sea illustrates the turmoil of the wicked."
+      },
+      "pt-BR": {
+        "fact": "O mar agitado ilustra a inquietação dos perversos."
+      }
+    }
+  },
+  {
+    "id": "isa-058-006",
+    "reference": {
+      "book": "ISA",
+      "chapter": 58,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The fast God desires includes freeing the oppressed and feeding the hungry."
+      },
+      "pt-BR": {
+        "fact": "O jejum desejado por Deus inclui libertar os oprimidos e alimentar os famintos."
+      }
+    }
+  },
+  {
+    "id": "isa-059-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 59,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaiah attributes separation from God to the people's sins."
+      },
+      "pt-BR": {
+        "fact": "Isaías atribui a separação entre o povo e Deus aos pecados do povo."
+      }
+    }
+  },
+  {
+    "id": "isa-060-019",
+    "reference": {
+      "book": "ISA",
+      "chapter": 60,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord becomes the city's lasting light in place of sun and moon."
+      },
+      "pt-BR": {
+        "fact": "O Senhor se torna a luz permanente da cidade no lugar do sol e da lua."
+      }
+    }
+  },
+  {
+    "id": "isa-061-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 61,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The anointed speaker announces good news to the poor and freedom to captives."
+      },
+      "pt-BR": {
+        "fact": "O mensageiro ungido anuncia boas notícias aos pobres e liberdade aos cativos."
+      }
+    }
+  },
+  {
+    "id": "isa-062-006",
+    "reference": {
+      "book": "ISA",
+      "chapter": 62,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Watchmen on Jerusalem's walls are told to keep calling on God."
+      },
+      "pt-BR": {
+        "fact": "Vigias nos muros de Jerusalém são orientados a continuar clamando a Deus."
+      }
+    }
+  },
+  {
+    "id": "isa-063-001",
+    "reference": {
+      "book": "ISA",
+      "chapter": 63,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A figure in red garments is compared to someone treading grapes."
+      },
+      "pt-BR": {
+        "fact": "Uma figura com roupas vermelhas é comparada a alguém que pisa uvas."
+      }
+    }
+  },
+  {
+    "id": "isa-064-008",
+    "reference": {
+      "book": "ISA",
+      "chapter": 64,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people call themselves clay and God their potter."
+      },
+      "pt-BR": {
+        "fact": "O povo se apresenta como barro e chama Deus de oleiro."
+      }
+    }
+  },
+  {
+    "id": "isa-065-017",
+    "reference": {
+      "book": "ISA",
+      "chapter": 65,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God announces new heavens and a new earth."
+      },
+      "pt-BR": {
+        "fact": "Deus anuncia novos céus e uma nova terra."
+      }
+    }
+  },
+  {
+    "id": "isa-065-025",
+    "reference": {
+      "book": "ISA",
+      "chapter": 65,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A wolf and a lamb feeding together illustrate the promised peace."
+      },
+      "pt-BR": {
+        "fact": "Um lobo e um cordeiro se alimentando juntos ilustram a paz prometida."
+      }
+    }
+  },
+  {
+    "id": "isa-066-013",
+    "reference": {
+      "book": "ISA",
+      "chapter": 66,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God compares his comfort to a mother comforting her child."
+      },
+      "pt-BR": {
+        "fact": "Deus compara seu consolo ao de uma mãe que consola o filho."
+      }
+    }
+  }
+]

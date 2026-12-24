@@ -1,0 +1,560 @@
+[
+  {
+    "id": "2ki-001-002",
+    "reference": {
+      "book": "2KI",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ahaziah fell through a lattice and sent messengers to consult the god of Ekron."
+      },
+      "pt-BR": {
+        "fact": "Acazias caiu por uma grade e enviou mensageiros para consultar o deus de Ecrom."
+      }
+    }
+  },
+  {
+    "id": "2ki-002-009",
+    "reference": {
+      "book": "2KI",
+      "chapter": 2,
+      "from": 9,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elisha asked for a double share of Elijah's spirit before a whirlwind took Elijah away."
+      },
+      "pt-BR": {
+        "fact": "Eliseu pediu uma porção dobrada do espírito de Elias antes que um redemoinho levasse Elias."
+      }
+    }
+  },
+  {
+    "id": "2ki-002-013",
+    "reference": {
+      "book": "2KI",
+      "chapter": 2,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elisha struck the Jordan with Elijah's cloak and the waters divided."
+      },
+      "pt-BR": {
+        "fact": "Eliseu bateu no Jordão com a capa de Elias e as águas se dividiram."
+      }
+    }
+  },
+  {
+    "id": "2ki-002-019",
+    "reference": {
+      "book": "2KI",
+      "chapter": 2,
+      "from": 19,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elisha threw salt from a new bowl into the spring to heal the water."
+      },
+      "pt-BR": {
+        "fact": "Eliseu lançou sal de uma tigela nova na nascente para tornar a água saudável."
+      }
+    }
+  },
+  {
+    "id": "2ki-003-015",
+    "reference": {
+      "book": "2KI",
+      "chapter": 3,
+      "from": 15,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elisha called for a musician before announcing that the valley would fill with water."
+      },
+      "pt-BR": {
+        "fact": "Eliseu pediu um músico antes de anunciar que o vale se encheria de água."
+      }
+    }
+  },
+  {
+    "id": "2ki-004-001",
+    "reference": {
+      "book": "2KI",
+      "chapter": 4,
+      "from": 1,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A widow's oil kept flowing until she ran out of empty containers."
+      },
+      "pt-BR": {
+        "fact": "O azeite de uma viúva continuou a correr até acabarem as vasilhas vazias."
+      }
+    }
+  },
+  {
+    "id": "2ki-004-008",
+    "reference": {
+      "book": "2KI",
+      "chapter": 4,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A woman in Shunem furnished a room for Elisha with a bed, table, chair and lampstand."
+      },
+      "pt-BR": {
+        "fact": "Uma mulher de Suném preparou para Eliseu um quarto com cama, mesa, cadeira e candelabro."
+      }
+    }
+  },
+  {
+    "id": "2ki-005-001",
+    "reference": {
+      "book": "2KI",
+      "chapter": 5,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A young Israelite captive told Naaman's wife about the prophet in Samaria."
+      },
+      "pt-BR": {
+        "fact": "Uma jovem israelita cativa falou à esposa de Naamã sobre o profeta em Samaria."
+      }
+    }
+  },
+  {
+    "id": "2ki-005-010",
+    "reference": {
+      "book": "2KI",
+      "chapter": 5,
+      "from": 10,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Naaman washed seven times in the Jordan and his skin was restored."
+      },
+      "pt-BR": {
+        "fact": "Naamã se lavou sete vezes no Jordão e sua pele foi restaurada."
+      }
+    }
+  },
+  {
+    "id": "2ki-006-005",
+    "reference": {
+      "book": "2KI",
+      "chapter": 6,
+      "from": 5,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elisha threw a stick into the water and a lost iron ax head floated."
+      },
+      "pt-BR": {
+        "fact": "Eliseu jogou um pedaço de madeira na água e o ferro perdido de um machado flutuou."
+      }
+    }
+  },
+  {
+    "id": "2ki-006-015",
+    "reference": {
+      "book": "2KI",
+      "chapter": 6,
+      "from": 15,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elisha's servant saw the mountain full of horses and chariots of fire after Elisha prayed."
+      },
+      "pt-BR": {
+        "fact": "Depois que Eliseu orou, seu servo viu o monte cheio de cavalos e carros de fogo."
+      }
+    }
+  },
+  {
+    "id": "2ki-007-003",
+    "reference": {
+      "book": "2KI",
+      "chapter": 7,
+      "from": 3,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Four men with a skin disease discovered the abandoned enemy camp."
+      },
+      "pt-BR": {
+        "fact": "Quatro homens com uma doença de pele descobriram o acampamento inimigo abandonado."
+      }
+    }
+  },
+  {
+    "id": "2ki-008-001",
+    "reference": {
+      "book": "2KI",
+      "chapter": 8,
+      "from": 1,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king restored the Shunammite woman's land after seven years away."
+      },
+      "pt-BR": {
+        "fact": "O rei devolveu as terras da sunamita depois de sete anos de ausência."
+      }
+    }
+  },
+  {
+    "id": "2ki-009-001",
+    "reference": {
+      "book": "2KI",
+      "chapter": 9,
+      "from": 1,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A young prophet anointed Jehu king in a private room."
+      },
+      "pt-BR": {
+        "fact": "Um jovem profeta ungiu Jeú rei numa sala reservada."
+      }
+    }
+  },
+  {
+    "id": "2ki-010-018",
+    "reference": {
+      "book": "2KI",
+      "chapter": 10,
+      "from": 18,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jehu gathered Baal's worshipers by pretending to plan a great sacrifice."
+      },
+      "pt-BR": {
+        "fact": "Jeú reuniu os adoradores de Baal fingindo planejar um grande sacrifício."
+      }
+    }
+  },
+  {
+    "id": "2ki-011-002",
+    "reference": {
+      "book": "2KI",
+      "chapter": 11,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joash was hidden in the temple for six years to escape Athaliah."
+      },
+      "pt-BR": {
+        "fact": "Joás ficou escondido no templo por seis anos para escapar de Atalia."
+      }
+    }
+  },
+  {
+    "id": "2ki-012-009",
+    "reference": {
+      "book": "2KI",
+      "chapter": 12,
+      "from": 9,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A chest with a hole in its lid collected money for temple repairs."
+      },
+      "pt-BR": {
+        "fact": "Um cofre com um furo na tampa recebia dinheiro para os reparos do templo."
+      }
+    }
+  },
+  {
+    "id": "2ki-013-018",
+    "reference": {
+      "book": "2KI",
+      "chapter": 13,
+      "from": 18,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king struck the ground three times with arrows, disappointing Elisha."
+      },
+      "pt-BR": {
+        "fact": "O rei bateu no chão três vezes com flechas, decepcionando Eliseu."
+      }
+    }
+  },
+  {
+    "id": "2ki-014-005",
+    "reference": {
+      "book": "2KI",
+      "chapter": 14,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amaziah punished his father's killers but spared their children."
+      },
+      "pt-BR": {
+        "fact": "Amazias puniu os assassinos de seu pai, mas poupou os filhos deles."
+      }
+    }
+  },
+  {
+    "id": "2ki-015-005",
+    "reference": {
+      "book": "2KI",
+      "chapter": 15,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jotham governed while his father lived in isolation with a skin disease."
+      },
+      "pt-BR": {
+        "fact": "Jotão governou enquanto seu pai vivia isolado por causa de uma doença de pele."
+      }
+    }
+  },
+  {
+    "id": "2ki-016-010",
+    "reference": {
+      "book": "2KI",
+      "chapter": 16,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ahaz sent the priest Uriah a model of an altar he saw in Damascus."
+      },
+      "pt-BR": {
+        "fact": "Acaz enviou ao sacerdote Urias o modelo de um altar que viu em Damasco."
+      }
+    }
+  },
+  {
+    "id": "2ki-017-005",
+    "reference": {
+      "book": "2KI",
+      "chapter": 17,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Assyria captured Samaria after a three-year siege."
+      },
+      "pt-BR": {
+        "fact": "A Assíria conquistou Samaria após três anos de cerco."
+      }
+    }
+  },
+  {
+    "id": "2ki-018-004",
+    "reference": {
+      "book": "2KI",
+      "chapter": 18,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hezekiah broke the bronze snake because people were burning incense to it."
+      },
+      "pt-BR": {
+        "fact": "Ezequias destruiu a serpente de bronze porque o povo lhe queimava incenso."
+      }
+    }
+  },
+  {
+    "id": "2ki-019-014",
+    "reference": {
+      "book": "2KI",
+      "chapter": 19,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hezekiah spread the threatening letter before the Lord in the temple."
+      },
+      "pt-BR": {
+        "fact": "Ezequias abriu a carta de ameaça diante do Senhor no templo."
+      }
+    }
+  },
+  {
+    "id": "2ki-020-005",
+    "reference": {
+      "book": "2KI",
+      "chapter": 20,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promised Hezekiah fifteen more years of life."
+      },
+      "pt-BR": {
+        "fact": "Deus prometeu a Ezequias mais quinze anos de vida."
+      }
+    }
+  },
+  {
+    "id": "2ki-021-003",
+    "reference": {
+      "book": "2KI",
+      "chapter": 21,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Manasseh rebuilt the shrines his father Hezekiah had destroyed."
+      },
+      "pt-BR": {
+        "fact": "Manassés reconstruiu os santuários que seu pai Ezequias havia destruído."
+      }
+    }
+  },
+  {
+    "id": "2ki-022-001",
+    "reference": {
+      "book": "2KI",
+      "chapter": 22,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Josiah became king at eight and ruled for thirty-one years in Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Josias se tornou rei aos oito anos e reinou trinta e um anos em Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "2ki-022-008",
+    "reference": {
+      "book": "2KI",
+      "chapter": 22,
+      "from": 8,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hilkiah found the Book of the Law during Josiah's reign."
+      },
+      "pt-BR": {
+        "fact": "Hilquias encontrou o Livro da Lei durante o reinado de Josias."
+      }
+    }
+  },
+  {
+    "id": "2ki-023-021",
+    "reference": {
+      "book": "2KI",
+      "chapter": 23,
+      "from": 21,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Josiah ordered the people to celebrate Passover as prescribed in the covenant book."
+      },
+      "pt-BR": {
+        "fact": "Josias mandou o povo celebrar a Páscoa conforme o livro da aliança."
+      }
+    }
+  },
+  {
+    "id": "2ki-024-014",
+    "reference": {
+      "book": "2KI",
+      "chapter": 24,
+      "from": 14,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Babylon deported Jerusalem's leaders, soldiers and skilled workers."
+      },
+      "pt-BR": {
+        "fact": "A Babilônia deportou líderes, soldados e artesãos de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "2ki-025-008",
+    "reference": {
+      "book": "2KI",
+      "chapter": 25,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nebuzaradan burned the temple and the royal palace in Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Nebuzaradã incendiou o templo e o palácio real em Jerusalém."
+      }
+    }
+  }
+]

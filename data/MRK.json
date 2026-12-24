@@ -1,0 +1,542 @@
+[
+  {
+    "id": "mrk-001-009",
+    "reference": {
+      "book": "MRK",
+      "chapter": 1,
+      "from": 9,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mark locates Jesus' baptism by John in the Jordan River."
+      },
+      "pt-BR": {
+        "fact": "Marcos situa o batismo de Jesus por João no rio Jordão."
+      }
+    }
+  },
+  {
+    "id": "mrk-001-012",
+    "reference": {
+      "book": "MRK",
+      "chapter": 1,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mark mentions wild animals and angels during Jesus' time in the wilderness."
+      },
+      "pt-BR": {
+        "fact": "Marcos menciona animais selvagens e anjos durante a permanência de Jesus no deserto."
+      }
+    }
+  },
+  {
+    "id": "mrk-001-029",
+    "reference": {
+      "book": "MRK",
+      "chapter": 1,
+      "from": 29,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus took Simon's mother-in-law by the hand and her fever left."
+      },
+      "pt-BR": {
+        "fact": "Jesus tomou a sogra de Simão pela mão e a febre passou."
+      }
+    }
+  },
+  {
+    "id": "mrk-002-003",
+    "reference": {
+      "book": "MRK",
+      "chapter": 2,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Four people carried a paralyzed man and lowered his mat through an opening in the roof."
+      },
+      "pt-BR": {
+        "fact": "Quatro pessoas carregaram um paralítico e baixaram sua maca por uma abertura no teto."
+      }
+    }
+  },
+  {
+    "id": "mrk-002-014",
+    "reference": {
+      "book": "MRK",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus called Levi, son of Alphaeus, while Levi sat at the tax booth."
+      },
+      "pt-BR": {
+        "fact": "Jesus chamou Levi, filho de Alfeu, enquanto ele estava na coletoria."
+      }
+    }
+  },
+  {
+    "id": "mrk-003-001",
+    "reference": {
+      "book": "MRK",
+      "chapter": 3,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus healed a man's withered hand in a synagogue on the Sabbath."
+      },
+      "pt-BR": {
+        "fact": "Jesus curou a mão atrofiada de um homem numa sinagoga no sábado."
+      }
+    }
+  },
+  {
+    "id": "mrk-003-016",
+    "reference": {
+      "book": "MRK",
+      "chapter": 3,
+      "from": 16,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus gave James and John a nickname meaning sons of thunder."
+      },
+      "pt-BR": {
+        "fact": "Jesus deu a Tiago e João um apelido que significa filhos do trovão."
+      }
+    }
+  },
+  {
+    "id": "mrk-004-026",
+    "reference": {
+      "book": "MRK",
+      "chapter": 4,
+      "from": 26,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In Mark's seed parable the farmer sleeps and rises while the grain grows in stages."
+      },
+      "pt-BR": {
+        "fact": "Na parábola da semente em Marcos, o agricultor dorme e se levanta enquanto o cereal cresce por etapas."
+      }
+    }
+  },
+  {
+    "id": "mrk-004-037",
+    "reference": {
+      "book": "MRK",
+      "chapter": 4,
+      "from": 37,
+      "to": 39
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "During the storm Jesus slept on a cushion at the back of the boat."
+      },
+      "pt-BR": {
+        "fact": "Durante a tempestade Jesus dormia numa almofada na parte de trás do barco."
+      }
+    }
+  },
+  {
+    "id": "mrk-005-018",
+    "reference": {
+      "book": "MRK",
+      "chapter": 5,
+      "from": 18,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus sent the healed man home to tell what the Lord had done for him."
+      },
+      "pt-BR": {
+        "fact": "Jesus mandou o homem curado voltar para casa e contar o que o Senhor fizera por ele."
+      }
+    }
+  },
+  {
+    "id": "mrk-005-041",
+    "reference": {
+      "book": "MRK",
+      "chapter": 5,
+      "from": 41,
+      "to": 43
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus took a twelve-year-old girl by the hand and told her to get up."
+      },
+      "pt-BR": {
+        "fact": "Jesus tomou uma menina de doze anos pela mão e mandou que se levantasse."
+      }
+    }
+  },
+  {
+    "id": "mrk-006-007",
+    "reference": {
+      "book": "MRK",
+      "chapter": 6,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus sent the twelve out in pairs and allowed them to carry a staff."
+      },
+      "pt-BR": {
+        "fact": "Jesus enviou os doze em duplas e permitiu que levassem um cajado."
+      }
+    }
+  },
+  {
+    "id": "mrk-006-039",
+    "reference": {
+      "book": "MRK",
+      "chapter": 6,
+      "from": 39,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The crowd sat on green grass in groups of hundreds and fifties."
+      },
+      "pt-BR": {
+        "fact": "A multidão se sentou na grama verde em grupos de cem e de cinquenta."
+      }
+    }
+  },
+  {
+    "id": "mrk-007-032",
+    "reference": {
+      "book": "MRK",
+      "chapter": 7,
+      "from": 32,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus used an Aramaic word meaning “Be opened” when healing a deaf man."
+      },
+      "pt-BR": {
+        "fact": "Jesus usou uma palavra aramaica que significa “Abra-se” ao curar um surdo."
+      }
+    }
+  },
+  {
+    "id": "mrk-008-022",
+    "reference": {
+      "book": "MRK",
+      "chapter": 8,
+      "from": 22,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Bethsaida a man first saw people like walking trees before seeing clearly."
+      },
+      "pt-BR": {
+        "fact": "Em Betsaida um homem viu primeiro pessoas como árvores andando antes de enxergar com clareza."
+      }
+    }
+  },
+  {
+    "id": "mrk-008-034",
+    "reference": {
+      "book": "MRK",
+      "chapter": 8,
+      "from": 34,
+      "to": 34
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus told anyone wishing to follow him to take up their cross."
+      },
+      "pt-BR": {
+        "fact": "Jesus disse a quem desejasse segui-lo que tomasse sua cruz."
+      }
+    }
+  },
+  {
+    "id": "mrk-009-023",
+    "reference": {
+      "book": "MRK",
+      "chapter": 9,
+      "from": 23,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A boy's father expressed faith and asked Jesus to help his unbelief."
+      },
+      "pt-BR": {
+        "fact": "O pai de um menino declarou sua fé e pediu que Jesus o ajudasse em sua incredulidade."
+      }
+    }
+  },
+  {
+    "id": "mrk-009-033",
+    "reference": {
+      "book": "MRK",
+      "chapter": 9,
+      "from": 33,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "When the disciples argued about greatness, Jesus said the first must serve everyone."
+      },
+      "pt-BR": {
+        "fact": "Quando os discípulos discutiram sobre grandeza, Jesus disse que o primeiro devia servir a todos."
+      }
+    }
+  },
+  {
+    "id": "mrk-010-013",
+    "reference": {
+      "book": "MRK",
+      "chapter": 10,
+      "from": 13,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus took children in his arms and blessed them."
+      },
+      "pt-BR": {
+        "fact": "Jesus tomou crianças nos braços e as abençoou."
+      }
+    }
+  },
+  {
+    "id": "mrk-010-046",
+    "reference": {
+      "book": "MRK",
+      "chapter": 10,
+      "from": 46,
+      "to": 52
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Bartimaeus threw off his cloak and went to Jesus to ask for sight."
+      },
+      "pt-BR": {
+        "fact": "Bartimeu deixou sua capa e foi até Jesus pedir para enxergar."
+      }
+    }
+  },
+  {
+    "id": "mrk-011-001",
+    "reference": {
+      "book": "MRK",
+      "chapter": 11,
+      "from": 1,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus sent two disciples to fetch a colt no one had ridden."
+      },
+      "pt-BR": {
+        "fact": "Jesus enviou dois discípulos para buscar um jumentinho que ninguém havia montado."
+      }
+    }
+  },
+  {
+    "id": "mrk-012-041",
+    "reference": {
+      "book": "MRK",
+      "chapter": 12,
+      "from": 41,
+      "to": 44
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A poor widow put two small coins into the temple treasury, giving all she had."
+      },
+      "pt-BR": {
+        "fact": "Uma viúva pobre pôs duas pequenas moedas no tesouro do templo, dando tudo o que tinha."
+      }
+    }
+  },
+  {
+    "id": "mrk-013-003",
+    "reference": {
+      "book": "MRK",
+      "chapter": 13,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter, James, John and Andrew questioned Jesus privately on the Mount of Olives."
+      },
+      "pt-BR": {
+        "fact": "Pedro, Tiago, João e André fizeram perguntas a Jesus em particular no monte das Oliveiras."
+      }
+    }
+  },
+  {
+    "id": "mrk-014-003",
+    "reference": {
+      "book": "MRK",
+      "chapter": 14,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A woman broke an alabaster jar and poured perfume on Jesus' head at Bethany."
+      },
+      "pt-BR": {
+        "fact": "Uma mulher quebrou um frasco de alabastro e derramou perfume sobre a cabeça de Jesus em Betânia."
+      }
+    }
+  },
+  {
+    "id": "mrk-014-012",
+    "reference": {
+      "book": "MRK",
+      "chapter": 14,
+      "from": 12,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A man carrying a water jar would lead two disciples to the Passover room."
+      },
+      "pt-BR": {
+        "fact": "Um homem carregando um jarro de água guiaria dois discípulos à sala da Páscoa."
+      }
+    }
+  },
+  {
+    "id": "mrk-014-066",
+    "reference": {
+      "book": "MRK",
+      "chapter": 14,
+      "from": 66,
+      "to": 72
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter denied knowing Jesus three times before the rooster crowed a second time."
+      },
+      "pt-BR": {
+        "fact": "Pedro negou conhecer Jesus três vezes antes de o galo cantar pela segunda vez."
+      }
+    }
+  },
+  {
+    "id": "mrk-015-021",
+    "reference": {
+      "book": "MRK",
+      "chapter": 15,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mark identifies Simon of Cyrene as the father of Alexander and Rufus."
+      },
+      "pt-BR": {
+        "fact": "Marcos identifica Simão de Cirene como pai de Alexandre e Rufo."
+      }
+    }
+  },
+  {
+    "id": "mrk-015-037",
+    "reference": {
+      "book": "MRK",
+      "chapter": 15,
+      "from": 37,
+      "to": 39
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A centurion facing Jesus called him God's Son after seeing him die."
+      },
+      "pt-BR": {
+        "fact": "Um centurião diante de Jesus o chamou de Filho de Deus depois de vê-lo morrer."
+      }
+    }
+  },
+  {
+    "id": "mrk-016-001",
+    "reference": {
+      "book": "MRK",
+      "chapter": 16,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Three women brought spices and found the large tombstone already moved."
+      },
+      "pt-BR": {
+        "fact": "Três mulheres levaram especiarias e encontraram a grande pedra do túmulo já removida."
+      }
+    }
+  },
+  {
+    "id": "mrk-016-005",
+    "reference": {
+      "book": "MRK",
+      "chapter": 16,
+      "from": 5,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A young man in white told the women to take the news to the disciples and Peter."
+      },
+      "pt-BR": {
+        "fact": "Um jovem vestido de branco mandou as mulheres levarem a notícia aos discípulos e a Pedro."
+      }
+    }
+  }
+]

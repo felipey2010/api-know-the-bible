@@ -1,0 +1,740 @@
+[
+  {
+    "id": "2ch-001-006",
+    "reference": {
+      "book": "2CH",
+      "chapter": 1,
+      "from": 6,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Gibeon Solomon asked God for wisdom to govern."
+      },
+      "pt-BR": {
+        "fact": "Em Gibeão Salomão pediu a Deus sabedoria para governar."
+      }
+    }
+  },
+  {
+    "id": "2ch-002-007",
+    "reference": {
+      "book": "2CH",
+      "chapter": 2,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon requested a skilled craftsman and timber from Lebanon."
+      },
+      "pt-BR": {
+        "fact": "Salomão pediu um artesão habilidoso e madeira do Líbano."
+      }
+    }
+  },
+  {
+    "id": "2ch-003-001",
+    "reference": {
+      "book": "2CH",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon built the temple on Mount Moriah in Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Salomão construiu o templo no monte Moriá em Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "2ch-004-007",
+    "reference": {
+      "book": "2CH",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ten gold lampstands stood in the temple, five on each side."
+      },
+      "pt-BR": {
+        "fact": "Dez candelabros de ouro ficavam no templo, cinco de cada lado."
+      }
+    }
+  },
+  {
+    "id": "2ch-005-012",
+    "reference": {
+      "book": "2CH",
+      "chapter": 5,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A hundred and twenty priests sounded trumpets alongside the singers."
+      },
+      "pt-BR": {
+        "fact": "Cento e vinte sacerdotes tocaram trombetas junto aos cantores."
+      }
+    }
+  },
+  {
+    "id": "2ch-006-012",
+    "reference": {
+      "book": "2CH",
+      "chapter": 6,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon knelt on a bronze platform and raised his hands toward heaven."
+      },
+      "pt-BR": {
+        "fact": "Salomão se ajoelhou numa plataforma de bronze e ergueu as mãos para o céu."
+      }
+    }
+  },
+  {
+    "id": "2ch-007-001",
+    "reference": {
+      "book": "2CH",
+      "chapter": 7,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Fire came from heaven when Solomon finished praying."
+      },
+      "pt-BR": {
+        "fact": "Fogo desceu do céu quando Salomão terminou de orar."
+      }
+    }
+  },
+  {
+    "id": "2ch-007-014",
+    "reference": {
+      "book": "2CH",
+      "chapter": 7,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promises to hear, forgive and heal when his people humble themselves, pray and turn from evil."
+      },
+      "pt-BR": {
+        "fact": "Deus promete ouvir, perdoar e curar a terra quando seu povo se humilhar, orar e abandonar o mal."
+      }
+    }
+  },
+  {
+    "id": "2ch-008-011",
+    "reference": {
+      "book": "2CH",
+      "chapter": 8,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon moved Pharaoh's daughter out of the City of David."
+      },
+      "pt-BR": {
+        "fact": "Salomão transferiu a filha do faraó para fora da Cidade de Davi."
+      }
+    }
+  },
+  {
+    "id": "2ch-009-001",
+    "reference": {
+      "book": "2CH",
+      "chapter": 9,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The queen of Sheba traveled to Jerusalem with camels carrying spices, gold and precious stones."
+      },
+      "pt-BR": {
+        "fact": "A rainha de Sabá viajou a Jerusalém com camelos carregados de especiarias, ouro e pedras preciosas."
+      }
+    }
+  },
+  {
+    "id": "2ch-009-017",
+    "reference": {
+      "book": "2CH",
+      "chapter": 9,
+      "from": 17,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon's ivory throne had six steps and twelve lions along them."
+      },
+      "pt-BR": {
+        "fact": "O trono de marfim de Salomão tinha seis degraus com doze leões ao longo deles."
+      }
+    }
+  },
+  {
+    "id": "2ch-010-006",
+    "reference": {
+      "book": "2CH",
+      "chapter": 10,
+      "from": 6,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rehoboam rejected the elders' advice and consulted his childhood companions."
+      },
+      "pt-BR": {
+        "fact": "Roboão rejeitou o conselho dos anciãos e consultou seus companheiros de infância."
+      }
+    }
+  },
+  {
+    "id": "2ch-011-002",
+    "reference": {
+      "book": "2CH",
+      "chapter": 11,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Shemaiah stopped Judah from fighting fellow Israelites."
+      },
+      "pt-BR": {
+        "fact": "Semaías impediu Judá de lutar contra os outros israelitas."
+      }
+    }
+  },
+  {
+    "id": "2ch-012-009",
+    "reference": {
+      "book": "2CH",
+      "chapter": 12,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rehoboam replaced the stolen gold shields with bronze ones."
+      },
+      "pt-BR": {
+        "fact": "Roboão substituiu os escudos de ouro roubados por escudos de bronze."
+      }
+    }
+  },
+  {
+    "id": "2ch-013-013",
+    "reference": {
+      "book": "2CH",
+      "chapter": 13,
+      "from": 13,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Judah cried out to the Lord when surrounded on two sides."
+      },
+      "pt-BR": {
+        "fact": "Judá clamou ao Senhor ao se ver cercado por dois lados."
+      }
+    }
+  },
+  {
+    "id": "2ch-014-011",
+    "reference": {
+      "book": "2CH",
+      "chapter": 14,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Asa prayed for help against a much larger army."
+      },
+      "pt-BR": {
+        "fact": "Asa orou por ajuda contra um exército muito maior."
+      }
+    }
+  },
+  {
+    "id": "2ch-015-008",
+    "reference": {
+      "book": "2CH",
+      "chapter": 15,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Asa repaired the Lord's altar after hearing the prophecy."
+      },
+      "pt-BR": {
+        "fact": "Asa restaurou o altar do Senhor depois de ouvir a profecia."
+      }
+    }
+  },
+  {
+    "id": "2ch-016-007",
+    "reference": {
+      "book": "2CH",
+      "chapter": 16,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hanani rebuked Asa for relying on the king of Syria."
+      },
+      "pt-BR": {
+        "fact": "Hanani repreendeu Asa por confiar no rei da Síria."
+      }
+    }
+  },
+  {
+    "id": "2ch-017-007",
+    "reference": {
+      "book": "2CH",
+      "chapter": 17,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jehoshaphat sent teachers through Judah with the Book of the Law."
+      },
+      "pt-BR": {
+        "fact": "Josafá enviou mestres por Judá com o Livro da Lei."
+      }
+    }
+  },
+  {
+    "id": "2ch-018-006",
+    "reference": {
+      "book": "2CH",
+      "chapter": 18,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jehoshaphat asked to hear another prophet, so Micaiah was summoned."
+      },
+      "pt-BR": {
+        "fact": "Josafá pediu para ouvir outro profeta, e Micaías foi chamado."
+      }
+    }
+  },
+  {
+    "id": "2ch-019-005",
+    "reference": {
+      "book": "2CH",
+      "chapter": 19,
+      "from": 5,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jehoshaphat warned judges against favoritism and bribery."
+      },
+      "pt-BR": {
+        "fact": "Josafá advertiu os juízes contra o favoritismo e o suborno."
+      }
+    }
+  },
+  {
+    "id": "2ch-020-003",
+    "reference": {
+      "book": "2CH",
+      "chapter": 20,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jehoshaphat proclaimed a fast throughout Judah when danger approached."
+      },
+      "pt-BR": {
+        "fact": "Josafá proclamou um jejum em todo o Judá quando o perigo se aproximou."
+      }
+    }
+  },
+  {
+    "id": "2ch-020-021",
+    "reference": {
+      "book": "2CH",
+      "chapter": 20,
+      "from": 21,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Singers went ahead of Jehoshaphat's army praising the Lord."
+      },
+      "pt-BR": {
+        "fact": "Cantores marcharam à frente do exército de Josafá louvando o Senhor."
+      }
+    }
+  },
+  {
+    "id": "2ch-021-012",
+    "reference": {
+      "book": "2CH",
+      "chapter": 21,
+      "from": 12,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jehoram received a letter of warning from Elijah."
+      },
+      "pt-BR": {
+        "fact": "Jeorão recebeu uma carta de advertência de Elias."
+      }
+    }
+  },
+  {
+    "id": "2ch-022-011",
+    "reference": {
+      "book": "2CH",
+      "chapter": 22,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jehoshabeath hid Joash and his nurse in a bedroom."
+      },
+      "pt-BR": {
+        "fact": "Jeosabeate escondeu Joás e sua ama num quarto."
+      }
+    }
+  },
+  {
+    "id": "2ch-023-011",
+    "reference": {
+      "book": "2CH",
+      "chapter": 23,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jehoiada and his sons crowned and anointed the young king."
+      },
+      "pt-BR": {
+        "fact": "Joiada e seus filhos coroaram e ungiram o jovem rei."
+      }
+    }
+  },
+  {
+    "id": "2ch-024-001",
+    "reference": {
+      "book": "2CH",
+      "chapter": 24,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joash was seven when his reign began."
+      },
+      "pt-BR": {
+        "fact": "Joás tinha sete anos quando começou a reinar."
+      }
+    }
+  },
+  {
+    "id": "2ch-025-005",
+    "reference": {
+      "book": "2CH",
+      "chapter": 25,
+      "from": 5,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amaziah dismissed hired troops after a warning from a man of God."
+      },
+      "pt-BR": {
+        "fact": "Amazias dispensou tropas contratadas após o aviso de um homem de Deus."
+      }
+    }
+  },
+  {
+    "id": "2ch-026-010",
+    "reference": {
+      "book": "2CH",
+      "chapter": 26,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Uzziah dug many cisterns and took an interest in farming."
+      },
+      "pt-BR": {
+        "fact": "Uzias cavou muitas cisternas e se interessava pela agricultura."
+      }
+    }
+  },
+  {
+    "id": "2ch-026-016",
+    "reference": {
+      "book": "2CH",
+      "chapter": 26,
+      "from": 16,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Priests confronted Uzziah when he entered the temple to burn incense."
+      },
+      "pt-BR": {
+        "fact": "Os sacerdotes confrontaram Uzias quando ele entrou no templo para queimar incenso."
+      }
+    }
+  },
+  {
+    "id": "2ch-027-003",
+    "reference": {
+      "book": "2CH",
+      "chapter": 27,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jotham built towns in the hills and towers in the forests."
+      },
+      "pt-BR": {
+        "fact": "Jotão construiu cidades nos montes e torres nas florestas."
+      }
+    }
+  },
+  {
+    "id": "2ch-028-015",
+    "reference": {
+      "book": "2CH",
+      "chapter": 28,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Released captives received clothing, food and transport to Jericho."
+      },
+      "pt-BR": {
+        "fact": "Os prisioneiros libertados receberam roupas, comida e transporte até Jericó."
+      }
+    }
+  },
+  {
+    "id": "2ch-029-003",
+    "reference": {
+      "book": "2CH",
+      "chapter": 29,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hezekiah reopened and repaired the temple doors in his first month as king."
+      },
+      "pt-BR": {
+        "fact": "Ezequias reabriu e consertou as portas do templo em seu primeiro mês como rei."
+      }
+    }
+  },
+  {
+    "id": "2ch-030-001",
+    "reference": {
+      "book": "2CH",
+      "chapter": 30,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hezekiah invited Israel and Judah to celebrate Passover in the second month."
+      },
+      "pt-BR": {
+        "fact": "Ezequias convidou Israel e Judá a celebrar a Páscoa no segundo mês."
+      }
+    }
+  },
+  {
+    "id": "2ch-031-005",
+    "reference": {
+      "book": "2CH",
+      "chapter": 31,
+      "from": 5,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people's contributions accumulated in heaps for several months."
+      },
+      "pt-BR": {
+        "fact": "As contribuições do povo formaram montes ao longo de vários meses."
+      }
+    }
+  },
+  {
+    "id": "2ch-032-030",
+    "reference": {
+      "book": "2CH",
+      "chapter": 32,
+      "from": 30,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hezekiah redirected the waters of Gihon toward the City of David."
+      },
+      "pt-BR": {
+        "fact": "Ezequias desviou as águas de Giom para a Cidade de Davi."
+      }
+    }
+  },
+  {
+    "id": "2ch-033-011",
+    "reference": {
+      "book": "2CH",
+      "chapter": 33,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Manasseh humbled himself in captivity and returned to Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Manassés se humilhou no cativeiro e voltou a Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "2ch-034-001",
+    "reference": {
+      "book": "2CH",
+      "chapter": 34,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Josiah began seeking God in the eighth year of his reign."
+      },
+      "pt-BR": {
+        "fact": "Josias começou a buscar a Deus no oitavo ano de seu reinado."
+      }
+    }
+  },
+  {
+    "id": "2ch-034-022",
+    "reference": {
+      "book": "2CH",
+      "chapter": 34,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king's representatives consulted the prophetess Huldah."
+      },
+      "pt-BR": {
+        "fact": "Os representantes do rei consultaram a profetisa Hulda."
+      }
+    }
+  },
+  {
+    "id": "2ch-035-025",
+    "reference": {
+      "book": "2CH",
+      "chapter": 35,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jeremiah composed a lament for Josiah."
+      },
+      "pt-BR": {
+        "fact": "Jeremias compôs uma lamentação por Josias."
+      }
+    }
+  },
+  {
+    "id": "2ch-036-022",
+    "reference": {
+      "book": "2CH",
+      "chapter": 36,
+      "from": 22,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Cyrus authorized the rebuilding of the temple in Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Ciro autorizou a reconstrução do templo em Jerusalém."
+      }
+    }
+  }
+]

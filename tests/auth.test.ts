@@ -51,7 +51,10 @@ test('registration, credentials, persistent profile, rotation and logout', async
   assert.equal(outbox[0]!.to, email)
   assert.match(outbox[0]!.text, /código/)
   const code = outbox[0]!.text.match(/\d{6}/)![0]
-  const pending = await db.users.findUniqueOrThrow({ where: { email }, include: { sessions: true } })
+  const pending = await db.users.findUniqueOrThrow({
+    where: { email },
+    include: { sessions: true },
+  })
   assert.equal(pending.sessions.length, 0)
   assert.notEqual(pending.verificationHash, code)
   await api

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "hab-001-002",
+    "reference": {
+      "book": "HAB",
+      "chapter": 1,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Habakkuk asks why God allows violence and injustice to continue."
+      },
+      "pt-BR": {
+        "fact": "Habacuque pergunta por que Deus permite que a violência e a injustiça continuem."
+      }
+    }
+  },
+  {
+    "id": "hab-001-006",
+    "reference": {
+      "book": "HAB",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God announces the rise of the Chaldeans."
+      },
+      "pt-BR": {
+        "fact": "Deus anuncia a ascensão dos caldeus."
+      }
+    }
+  },
+  {
+    "id": "hab-001-014",
+    "reference": {
+      "book": "HAB",
+      "chapter": 1,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Habakkuk compares people to fish caught with hooks and nets."
+      },
+      "pt-BR": {
+        "fact": "Habacuque compara as pessoas a peixes apanhados com anzóis e redes."
+      }
+    }
+  },
+  {
+    "id": "hab-002-001",
+    "reference": {
+      "book": "HAB",
+      "chapter": 2,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Habakkuk waits at his watchpost and is told to write the vision on tablets."
+      },
+      "pt-BR": {
+        "fact": "Habacuque espera no posto de vigia e recebe a ordem de escrever a visão em tábuas."
+      }
+    }
+  },
+  {
+    "id": "hab-002-003",
+    "reference": {
+      "book": "HAB",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord tells Habakkuk to wait for the vision to be fulfilled at its appointed time."
+      },
+      "pt-BR": {
+        "fact": "O Senhor diz a Habacuque que espere o cumprimento da visão no tempo determinado."
+      }
+    }
+  },
+  {
+    "id": "hab-002-011",
+    "reference": {
+      "book": "HAB",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Habakkuk depicts a stone crying out from a wall and a wooden beam answering it."
+      },
+      "pt-BR": {
+        "fact": "Habacuque descreve uma pedra que clama da parede e uma viga de madeira que lhe responde."
+      }
+    }
+  },
+  {
+    "id": "hab-002-014",
+    "reference": {
+      "book": "HAB",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Knowledge of God's glory is compared to waters covering the sea."
+      },
+      "pt-BR": {
+        "fact": "O conhecimento da glória de Deus é comparado às águas que cobrem o mar."
+      }
+    }
+  },
+  {
+    "id": "hab-002-020",
+    "reference": {
+      "book": "HAB",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Habakkuk calls the whole earth to silence before the Lord in his holy temple."
+      },
+      "pt-BR": {
+        "fact": "Habacuque convoca toda a terra a se calar diante do Senhor em seu santo templo."
+      }
+    }
+  },
+  {
+    "id": "hab-003-017",
+    "reference": {
+      "book": "HAB",
+      "chapter": 3,
+      "from": 17,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Habakkuk chooses joy in God even if crops and livestock fail."
+      },
+      "pt-BR": {
+        "fact": "Habacuque decide se alegrar em Deus mesmo que faltem colheitas e rebanhos."
+      }
+    }
+  },
+  {
+    "id": "hab-003-019",
+    "reference": {
+      "book": "HAB",
+      "chapter": 3,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prophet compares his steady feet to those of a deer on high ground."
+      },
+      "pt-BR": {
+        "fact": "O profeta compara seus pés firmes aos de um cervo nas alturas."
+      }
+    }
+  }
+]

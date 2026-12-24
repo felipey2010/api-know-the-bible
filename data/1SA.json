@@ -1,0 +1,704 @@
+[
+  {
+    "id": "1sa-001-012",
+    "reference": {
+      "book": "1SA",
+      "chapter": 1,
+      "from": 12,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Eli mistook Hannah's silent prayer for drunkenness."
+      },
+      "pt-BR": {
+        "fact": "Eli confundiu a oração silenciosa de Ana com embriaguez."
+      }
+    }
+  },
+  {
+    "id": "1sa-001-020",
+    "reference": {
+      "book": "1SA",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hannah named her son Samuel because she had asked the Lord for him."
+      },
+      "pt-BR": {
+        "fact": "Ana chamou seu filho de Samuel porque o havia pedido ao Senhor."
+      }
+    }
+  },
+  {
+    "id": "1sa-001-024",
+    "reference": {
+      "book": "1SA",
+      "chapter": 1,
+      "from": 24,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hannah brought Samuel to Shiloh and dedicated him to the Lord after weaning him."
+      },
+      "pt-BR": {
+        "fact": "Depois de desmamar Samuel, Ana o levou a Siló e o dedicou ao Senhor."
+      }
+    }
+  },
+  {
+    "id": "1sa-002-018",
+    "reference": {
+      "book": "1SA",
+      "chapter": 2,
+      "from": 18,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hannah brought Samuel a little robe each year."
+      },
+      "pt-BR": {
+        "fact": "Ana levava uma pequena túnica para Samuel todos os anos."
+      }
+    }
+  },
+  {
+    "id": "1sa-003-004",
+    "reference": {
+      "book": "1SA",
+      "chapter": 3,
+      "from": 4,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Samuel went to Eli three times before Eli realized the Lord was calling."
+      },
+      "pt-BR": {
+        "fact": "Samuel foi até Eli três vezes antes que Eli percebesse que o Senhor o chamava."
+      }
+    }
+  },
+  {
+    "id": "1sa-004-010",
+    "reference": {
+      "book": "1SA",
+      "chapter": 4,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Philistines captured the ark and Eli's two sons died in battle."
+      },
+      "pt-BR": {
+        "fact": "Os filisteus capturaram a arca e os dois filhos de Eli morreram na batalha."
+      }
+    }
+  },
+  {
+    "id": "1sa-005-001",
+    "reference": {
+      "book": "1SA",
+      "chapter": 5,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The statue of Dagon fell facedown before the ark in Ashdod."
+      },
+      "pt-BR": {
+        "fact": "A estátua de Dagom caiu de rosto em terra diante da arca em Asdode."
+      }
+    }
+  },
+  {
+    "id": "1sa-006-007",
+    "reference": {
+      "book": "1SA",
+      "chapter": 6,
+      "from": 7,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Two cows that had never worn a yoke pulled the ark toward Beth Shemesh."
+      },
+      "pt-BR": {
+        "fact": "Duas vacas que nunca haviam usado jugo puxaram a arca rumo a Bete-Semes."
+      }
+    }
+  },
+  {
+    "id": "1sa-007-012",
+    "reference": {
+      "book": "1SA",
+      "chapter": 7,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Samuel named a stone Ebenezer to remember the Lord's help."
+      },
+      "pt-BR": {
+        "fact": "Samuel chamou uma pedra de Ebenézer para lembrar a ajuda do Senhor."
+      }
+    }
+  },
+  {
+    "id": "1sa-008-004",
+    "reference": {
+      "book": "1SA",
+      "chapter": 8,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel's elders asked Samuel for a king like those of other nations."
+      },
+      "pt-BR": {
+        "fact": "Os anciãos de Israel pediram a Samuel um rei como os das outras nações."
+      }
+    }
+  },
+  {
+    "id": "1sa-008-007",
+    "reference": {
+      "book": "1SA",
+      "chapter": 8,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God told Samuel that the people's demand for a king meant rejecting God as their king."
+      },
+      "pt-BR": {
+        "fact": "Deus disse a Samuel que, ao exigir um rei, o povo rejeitava o próprio Deus como rei."
+      }
+    }
+  },
+  {
+    "id": "1sa-009-003",
+    "reference": {
+      "book": "1SA",
+      "chapter": 9,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Saul went looking for his father's lost donkeys."
+      },
+      "pt-BR": {
+        "fact": "Saul saiu à procura das jumentas perdidas de seu pai."
+      }
+    }
+  },
+  {
+    "id": "1sa-010-021",
+    "reference": {
+      "book": "1SA",
+      "chapter": 10,
+      "from": 21,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Saul hid among the baggage when he was chosen as king."
+      },
+      "pt-BR": {
+        "fact": "Saul se escondeu entre as bagagens quando foi escolhido rei."
+      }
+    }
+  },
+  {
+    "id": "1sa-011-014",
+    "reference": {
+      "book": "1SA",
+      "chapter": 11,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people confirmed Saul's kingship at Gilgal."
+      },
+      "pt-BR": {
+        "fact": "O povo confirmou a realeza de Saul em Gilgal."
+      }
+    }
+  },
+  {
+    "id": "1sa-012-016",
+    "reference": {
+      "book": "1SA",
+      "chapter": 12,
+      "from": 16,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Thunder and rain came during the wheat harvest after Samuel prayed."
+      },
+      "pt-BR": {
+        "fact": "Depois que Samuel orou, houve trovões e chuva durante a colheita do trigo."
+      }
+    }
+  },
+  {
+    "id": "1sa-013-019",
+    "reference": {
+      "book": "1SA",
+      "chapter": 13,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Israelites depended on Philistine craftsmen to sharpen their farming tools."
+      },
+      "pt-BR": {
+        "fact": "Os israelitas dependiam dos ferreiros filisteus para afiar suas ferramentas agrícolas."
+      }
+    }
+  },
+  {
+    "id": "1sa-014-024",
+    "reference": {
+      "book": "1SA",
+      "chapter": 14,
+      "from": 24,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jonathan tasted honey without knowing Saul had forbidden the troops to eat."
+      },
+      "pt-BR": {
+        "fact": "Jônatas provou mel sem saber que Saul proibira os soldados de comer."
+      }
+    }
+  },
+  {
+    "id": "1sa-015-022",
+    "reference": {
+      "book": "1SA",
+      "chapter": 15,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Samuel told Saul that obedience mattered more than sacrifices."
+      },
+      "pt-BR": {
+        "fact": "Samuel disse a Saul que obedecer era mais importante do que oferecer sacrifícios."
+      }
+    }
+  },
+  {
+    "id": "1sa-016-006",
+    "reference": {
+      "book": "1SA",
+      "chapter": 16,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God told Samuel that people see outward appearance while he sees the heart."
+      },
+      "pt-BR": {
+        "fact": "Deus disse a Samuel que as pessoas veem a aparência, mas ele vê o coração."
+      }
+    }
+  },
+  {
+    "id": "1sa-016-011",
+    "reference": {
+      "book": "1SA",
+      "chapter": 16,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David was tending sheep before Samuel called for him and anointed him."
+      },
+      "pt-BR": {
+        "fact": "Davi cuidava das ovelhas antes de Samuel mandar chamá-lo e ungi-lo."
+      }
+    }
+  },
+  {
+    "id": "1sa-016-023",
+    "reference": {
+      "book": "1SA",
+      "chapter": 16,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David played a stringed instrument to bring Saul relief."
+      },
+      "pt-BR": {
+        "fact": "Davi tocava um instrumento de cordas para aliviar a angústia de Saul."
+      }
+    }
+  },
+  {
+    "id": "1sa-017-034",
+    "reference": {
+      "book": "1SA",
+      "chapter": 17,
+      "from": 34,
+      "to": 36
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David told Saul he had defended his father's flock against lions and bears."
+      },
+      "pt-BR": {
+        "fact": "Davi contou a Saul que havia defendido o rebanho do pai contra leões e ursos."
+      }
+    }
+  },
+  {
+    "id": "1sa-017-038",
+    "reference": {
+      "book": "1SA",
+      "chapter": 17,
+      "from": 38,
+      "to": 39
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David took off Saul's armor because he was not used to it."
+      },
+      "pt-BR": {
+        "fact": "Davi tirou a armadura de Saul porque não estava acostumado a usá-la."
+      }
+    }
+  },
+  {
+    "id": "1sa-017-040",
+    "reference": {
+      "book": "1SA",
+      "chapter": 17,
+      "from": 40,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David chose five smooth stones from a stream."
+      },
+      "pt-BR": {
+        "fact": "Davi escolheu cinco pedras lisas de um riacho."
+      }
+    }
+  },
+  {
+    "id": "1sa-017-048",
+    "reference": {
+      "book": "1SA",
+      "chapter": 17,
+      "from": 48,
+      "to": 50
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David defeated Goliath with a sling and a stone."
+      },
+      "pt-BR": {
+        "fact": "Davi derrotou Golias com uma funda e uma pedra."
+      }
+    }
+  },
+  {
+    "id": "1sa-018-001",
+    "reference": {
+      "book": "1SA",
+      "chapter": 18,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jonathan gave David his robe, sword, bow and belt."
+      },
+      "pt-BR": {
+        "fact": "Jônatas deu a Davi sua capa, espada, arco e cinto."
+      }
+    }
+  },
+  {
+    "id": "1sa-019-011",
+    "reference": {
+      "book": "1SA",
+      "chapter": 19,
+      "from": 11,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Michal helped David escape through a window."
+      },
+      "pt-BR": {
+        "fact": "Mical ajudou Davi a fugir por uma janela."
+      }
+    }
+  },
+  {
+    "id": "1sa-020-018",
+    "reference": {
+      "book": "1SA",
+      "chapter": 20,
+      "from": 18,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jonathan arranged to use arrows to signal whether David was safe."
+      },
+      "pt-BR": {
+        "fact": "Jônatas combinou usar flechas para avisar se Davi estava em segurança."
+      }
+    }
+  },
+  {
+    "id": "1sa-021-008",
+    "reference": {
+      "book": "1SA",
+      "chapter": 21,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Nob the priest offered David Goliath's sword."
+      },
+      "pt-BR": {
+        "fact": "Em Nobe o sacerdote ofereceu a Davi a espada de Golias."
+      }
+    }
+  },
+  {
+    "id": "1sa-022-001",
+    "reference": {
+      "book": "1SA",
+      "chapter": 22,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "About four hundred men gathered around David at the cave of Adullam."
+      },
+      "pt-BR": {
+        "fact": "Cerca de quatrocentos homens se reuniram com Davi na caverna de Adulão."
+      }
+    }
+  },
+  {
+    "id": "1sa-023-016",
+    "reference": {
+      "book": "1SA",
+      "chapter": 23,
+      "from": 16,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jonathan encouraged David to trust God and predicted he would become king."
+      },
+      "pt-BR": {
+        "fact": "Jônatas fortaleceu a confiança de Davi em Deus e previu que ele seria rei."
+      }
+    }
+  },
+  {
+    "id": "1sa-024-003",
+    "reference": {
+      "book": "1SA",
+      "chapter": 24,
+      "from": 3,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David secretly cut off a corner of Saul's robe in a cave."
+      },
+      "pt-BR": {
+        "fact": "Davi cortou às escondidas uma ponta do manto de Saul numa caverna."
+      }
+    }
+  },
+  {
+    "id": "1sa-025-018",
+    "reference": {
+      "book": "1SA",
+      "chapter": 25,
+      "from": 18,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Abigail loaded donkeys with provisions for David without telling Nabal."
+      },
+      "pt-BR": {
+        "fact": "Abigail carregou jumentos com provisões para Davi sem avisar Nabal."
+      }
+    }
+  },
+  {
+    "id": "1sa-026-011",
+    "reference": {
+      "book": "1SA",
+      "chapter": 26,
+      "from": 11,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David took Saul's spear and water jug while the camp slept."
+      },
+      "pt-BR": {
+        "fact": "Davi levou a lança e o jarro de água de Saul enquanto o acampamento dormia."
+      }
+    }
+  },
+  {
+    "id": "1sa-027-005",
+    "reference": {
+      "book": "1SA",
+      "chapter": 27,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Achish gave David the town of Ziklag."
+      },
+      "pt-BR": {
+        "fact": "Aquis deu a Davi a cidade de Ziclague."
+      }
+    }
+  },
+  {
+    "id": "1sa-028-007",
+    "reference": {
+      "book": "1SA",
+      "chapter": 28,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Saul disguised himself to visit a medium at Endor."
+      },
+      "pt-BR": {
+        "fact": "Saul se disfarçou para visitar uma médium em En-Dor."
+      }
+    }
+  },
+  {
+    "id": "1sa-029-004",
+    "reference": {
+      "book": "1SA",
+      "chapter": 29,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Philistine commanders feared David might turn against them in battle."
+      },
+      "pt-BR": {
+        "fact": "Os comandantes filisteus temiam que Davi se voltasse contra eles na batalha."
+      }
+    }
+  },
+  {
+    "id": "1sa-030-023",
+    "reference": {
+      "book": "1SA",
+      "chapter": 30,
+      "from": 23,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David gave equal shares of the spoils to fighters and baggage guards."
+      },
+      "pt-BR": {
+        "fact": "Davi dividiu os despojos igualmente entre os combatentes e os guardas da bagagem."
+      }
+    }
+  },
+  {
+    "id": "1sa-031-002",
+    "reference": {
+      "book": "1SA",
+      "chapter": 31,
+      "from": 2,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Saul and three of his sons died on the same day in battle against the Philistines."
+      },
+      "pt-BR": {
+        "fact": "Saul e três de seus filhos morreram no mesmo dia na batalha contra os filisteus."
+      }
+    }
+  }
+]

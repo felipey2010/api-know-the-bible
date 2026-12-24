@@ -1,0 +1,308 @@
+[
+  {
+    "id": "neh-001-003",
+    "reference": {
+      "book": "NEH",
+      "chapter": 1,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nehemiah wept when he heard that Jerusalem's walls lay in ruins."
+      },
+      "pt-BR": {
+        "fact": "Neemias chorou ao saber que os muros de Jerusalém estavam em ruínas."
+      }
+    }
+  },
+  {
+    "id": "neh-001-011",
+    "reference": {
+      "book": "NEH",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nehemiah served as the king's cupbearer."
+      },
+      "pt-BR": {
+        "fact": "Neemias servia como copeiro do rei."
+      }
+    }
+  },
+  {
+    "id": "neh-002-007",
+    "reference": {
+      "book": "NEH",
+      "chapter": 2,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nehemiah asked the king for letters granting safe passage and access to timber."
+      },
+      "pt-BR": {
+        "fact": "Neemias pediu ao rei cartas que garantissem passagem segura e acesso à madeira."
+      }
+    }
+  },
+  {
+    "id": "neh-002-011",
+    "reference": {
+      "book": "NEH",
+      "chapter": 2,
+      "from": 11,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nehemiah inspected Jerusalem's damaged walls at night."
+      },
+      "pt-BR": {
+        "fact": "Neemias inspecionou à noite os muros danificados de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "neh-003-012",
+    "reference": {
+      "book": "NEH",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Shallum and his daughters helped repair the wall."
+      },
+      "pt-BR": {
+        "fact": "Salum e suas filhas ajudaram a reparar o muro."
+      }
+    }
+  },
+  {
+    "id": "neh-004-009",
+    "reference": {
+      "book": "NEH",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The builders responded to threats with prayer and a guard posted day and night."
+      },
+      "pt-BR": {
+        "fact": "Os construtores reagiram às ameaças com oração e vigilância dia e noite."
+      }
+    }
+  },
+  {
+    "id": "neh-004-017",
+    "reference": {
+      "book": "NEH",
+      "chapter": 4,
+      "from": 17,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Builders worked with swords strapped to their sides."
+      },
+      "pt-BR": {
+        "fact": "Os construtores trabalhavam com espadas presas à cintura."
+      }
+    }
+  },
+  {
+    "id": "neh-005-010",
+    "reference": {
+      "book": "NEH",
+      "chapter": 5,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nehemiah persuaded creditors to return fields, vineyards and houses."
+      },
+      "pt-BR": {
+        "fact": "Neemias convenceu os credores a devolver campos, vinhas e casas."
+      }
+    }
+  },
+  {
+    "id": "neh-006-015",
+    "reference": {
+      "book": "NEH",
+      "chapter": 6,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The wall was completed in fifty-two days."
+      },
+      "pt-BR": {
+        "fact": "O muro ficou pronto em cinquenta e dois dias."
+      }
+    }
+  },
+  {
+    "id": "neh-007-003",
+    "reference": {
+      "book": "NEH",
+      "chapter": 7,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nehemiah ordered that the gates remain closed until the sun was hot."
+      },
+      "pt-BR": {
+        "fact": "Neemias ordenou que as portas ficassem fechadas até o sol esquentar."
+      }
+    }
+  },
+  {
+    "id": "neh-008-001",
+    "reference": {
+      "book": "NEH",
+      "chapter": 8,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezra read the law aloud from daybreak until noon near the Water Gate."
+      },
+      "pt-BR": {
+        "fact": "Esdras leu a lei em voz alta do amanhecer ao meio-dia perto da Porta das Águas."
+      }
+    }
+  },
+  {
+    "id": "neh-008-007",
+    "reference": {
+      "book": "NEH",
+      "chapter": 8,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Levites helped the people understand the meaning of the law as it was read."
+      },
+      "pt-BR": {
+        "fact": "Levitas ajudaram o povo a entender o sentido da lei durante a leitura."
+      }
+    }
+  },
+  {
+    "id": "neh-009-001",
+    "reference": {
+      "book": "NEH",
+      "chapter": 9,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people fasted, heard the law and confessed their sins."
+      },
+      "pt-BR": {
+        "fact": "O povo jejuou, ouviu a lei e confessou seus pecados."
+      }
+    }
+  },
+  {
+    "id": "neh-010-034",
+    "reference": {
+      "book": "NEH",
+      "chapter": 10,
+      "from": 34,
+      "to": 34
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Families drew lots to determine when to supply wood for the altar."
+      },
+      "pt-BR": {
+        "fact": "As famílias sortearam as datas para fornecer lenha ao altar."
+      }
+    }
+  },
+  {
+    "id": "neh-011-001",
+    "reference": {
+      "book": "NEH",
+      "chapter": 11,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "One person in ten was chosen by lot to live in Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Uma em cada dez pessoas foi sorteada para morar em Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "neh-012-031",
+    "reference": {
+      "book": "NEH",
+      "chapter": 12,
+      "from": 31,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Two choirs marched along the wall in opposite directions."
+      },
+      "pt-BR": {
+        "fact": "Dois corais marcharam sobre o muro em direções opostas."
+      }
+    }
+  },
+  {
+    "id": "neh-013-019",
+    "reference": {
+      "book": "NEH",
+      "chapter": 13,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nehemiah closed Jerusalem's gates before the Sabbath to stop deliveries."
+      },
+      "pt-BR": {
+        "fact": "Neemias fechou as portas de Jerusalém antes do sábado para impedir entregas."
+      }
+    }
+  }
+]

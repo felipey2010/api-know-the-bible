@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "ezk-001-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 1,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel received visions among exiles beside the Chebar River."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel recebeu visões entre os exilados junto ao rio Quebar."
+      }
+    }
+  },
+  {
+    "id": "ezk-001-005",
+    "reference": {
+      "book": "EZK",
+      "chapter": 1,
+      "from": 5,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Each of four living creatures had faces like a human, lion, ox and eagle."
+      },
+      "pt-BR": {
+        "fact": "Cada um dos quatro seres vivos tinha rostos de homem, leão, boi e águia."
+      }
+    }
+  },
+  {
+    "id": "ezk-001-026",
+    "reference": {
+      "book": "EZK",
+      "chapter": 1,
+      "from": 26,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel compared the radiance around the throne to a rainbow after rain."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel comparou o brilho ao redor do trono a um arco-íris depois da chuva."
+      }
+    }
+  },
+  {
+    "id": "ezk-002-009",
+    "reference": {
+      "book": "EZK",
+      "chapter": 2,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A hand extended a scroll covered on both sides with words of mourning."
+      },
+      "pt-BR": {
+        "fact": "Uma mão estendeu um rolo escrito dos dois lados com palavras de lamentação."
+      }
+    }
+  },
+  {
+    "id": "ezk-003-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 3,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The scroll Ezekiel ate tasted as sweet as honey."
+      },
+      "pt-BR": {
+        "fact": "O rolo que Ezequiel comeu tinha sabor doce como mel."
+      }
+    }
+  },
+  {
+    "id": "ezk-003-017",
+    "reference": {
+      "book": "EZK",
+      "chapter": 3,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God appointed Ezekiel as a watchman for Israel."
+      },
+      "pt-BR": {
+        "fact": "Deus nomeou Ezequiel como sentinela de Israel."
+      }
+    }
+  },
+  {
+    "id": "ezk-004-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 4,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel was to draw Jerusalem on a brick and stage a siege."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel devia desenhar Jerusalém num tijolo e simular um cerco."
+      }
+    }
+  },
+  {
+    "id": "ezk-005-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel used a sword as a razor and weighed the cut hair."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel usou uma espada como navalha e pesou os cabelos cortados."
+      }
+    }
+  },
+  {
+    "id": "ezk-006-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 6,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel addressed a prophecy to Israel's mountains and announced the destruction of altars."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel dirigiu uma profecia aos montes de Israel e anunciou a destruição dos altares."
+      }
+    }
+  },
+  {
+    "id": "ezk-007-019",
+    "reference": {
+      "book": "EZK",
+      "chapter": 7,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Silver and gold would be unable to save the people or satisfy their hunger."
+      },
+      "pt-BR": {
+        "fact": "Prata e ouro não poderiam salvar o povo nem saciar sua fome."
+      }
+    }
+  },
+  {
+    "id": "ezk-008-016",
+    "reference": {
+      "book": "EZK",
+      "chapter": 8,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel saw about twenty-five men facing east to worship the sun."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel viu cerca de vinte e cinco homens voltados para o leste para adorar o sol."
+      }
+    }
+  },
+  {
+    "id": "ezk-009-004",
+    "reference": {
+      "book": "EZK",
+      "chapter": 9,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Those grieving over Jerusalem's wrongdoing were marked on the forehead."
+      },
+      "pt-BR": {
+        "fact": "Os que lamentavam os males de Jerusalém receberam uma marca na testa."
+      }
+    }
+  },
+  {
+    "id": "ezk-010-009",
+    "reference": {
+      "book": "EZK",
+      "chapter": 10,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel saw four wheels beside the cherubim, each like a wheel within a wheel."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel viu quatro rodas junto aos querubins, cada uma como uma roda dentro de outra."
+      }
+    }
+  },
+  {
+    "id": "ezk-011-019",
+    "reference": {
+      "book": "EZK",
+      "chapter": 11,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promises to replace a heart of stone with a heart of flesh."
+      },
+      "pt-BR": {
+        "fact": "Deus promete substituir o coração de pedra por um coração de carne."
+      }
+    }
+  },
+  {
+    "id": "ezk-012-003",
+    "reference": {
+      "book": "EZK",
+      "chapter": 12,
+      "from": 3,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel packed belongings and dug through a wall to portray exile."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel preparou a bagagem e abriu um buraco na parede para representar o exílio."
+      }
+    }
+  },
+  {
+    "id": "ezk-012-017",
+    "reference": {
+      "book": "EZK",
+      "chapter": 12,
+      "from": 17,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel was told to eat trembling and drink anxiously as a sign to Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel devia comer tremendo e beber com inquietação como sinal para Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "ezk-013-010",
+    "reference": {
+      "book": "EZK",
+      "chapter": 13,
+      "from": 10,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "False assurances of peace are compared to whitewashing an unstable wall."
+      },
+      "pt-BR": {
+        "fact": "Falsas garantias de paz são comparadas a passar cal numa parede instável."
+      }
+    }
+  },
+  {
+    "id": "ezk-014-014",
+    "reference": {
+      "book": "EZK",
+      "chapter": 14,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Noah, Daniel and Job are named as examples of righteousness."
+      },
+      "pt-BR": {
+        "fact": "Noé, Daniel e Jó são citados como exemplos de justiça."
+      }
+    }
+  },
+  {
+    "id": "ezk-015-002",
+    "reference": {
+      "book": "EZK",
+      "chapter": 15,
+      "from": 2,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel asks whether vine wood can even make a peg for hanging things."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel pergunta se a madeira da videira serve sequer para fazer uma estaca onde pendurar objetos."
+      }
+    }
+  },
+  {
+    "id": "ezk-016-002",
+    "reference": {
+      "book": "EZK",
+      "chapter": 16,
+      "from": 2,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jerusalem is portrayed as an abandoned newborn rescued by God."
+      },
+      "pt-BR": {
+        "fact": "Jerusalém é retratada como um bebê abandonado que Deus socorreu."
+      }
+    }
+  },
+  {
+    "id": "ezk-017-002",
+    "reference": {
+      "book": "EZK",
+      "chapter": 17,
+      "from": 2,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel's riddle features two large eagles and a vine."
+      },
+      "pt-BR": {
+        "fact": "O enigma de Ezequiel apresenta duas grandes águias e uma videira."
+      }
+    }
+  },
+  {
+    "id": "ezk-018-020",
+    "reference": {
+      "book": "EZK",
+      "chapter": 18,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel says children do not bear the guilt of their parents' sins."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel afirma que os filhos não carregam a culpa pelos pecados dos pais."
+      }
+    }
+  },
+  {
+    "id": "ezk-018-031",
+    "reference": {
+      "book": "EZK",
+      "chapter": 18,
+      "from": 31,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God urges Israel to turn back and live, taking no pleasure in anyone's death."
+      },
+      "pt-BR": {
+        "fact": "Deus chama Israel a mudar de caminho e viver, pois não sente prazer na morte de ninguém."
+      }
+    }
+  },
+  {
+    "id": "ezk-019-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 19,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A lament for Israel's princes tells of a lion cub captured and taken to Egypt."
+      },
+      "pt-BR": {
+        "fact": "Uma lamentação pelos príncipes de Israel fala de um leãozinho capturado e levado ao Egito."
+      }
+    }
+  },
+  {
+    "id": "ezk-020-012",
+    "reference": {
+      "book": "EZK",
+      "chapter": 20,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God describes the Sabbaths as a sign between himself and Israel."
+      },
+      "pt-BR": {
+        "fact": "Deus descreve os sábados como sinal entre ele e Israel."
+      }
+    }
+  },
+  {
+    "id": "ezk-021-021",
+    "reference": {
+      "book": "EZK",
+      "chapter": 21,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Babylon's king uses divination at a fork in the road."
+      },
+      "pt-BR": {
+        "fact": "O rei da Babilônia consulta presságios numa bifurcação do caminho."
+      }
+    }
+  },
+  {
+    "id": "ezk-022-030",
+    "reference": {
+      "book": "EZK",
+      "chapter": 22,
+      "from": 30,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God sought someone to repair the wall and stand in the breach."
+      },
+      "pt-BR": {
+        "fact": "Deus procurou alguém que reparasse o muro e se colocasse na brecha."
+      }
+    }
+  },
+  {
+    "id": "ezk-023-004",
+    "reference": {
+      "book": "EZK",
+      "chapter": 23,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Two sisters in the allegory represent Samaria and Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Duas irmãs na alegoria representam Samaria e Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "ezk-024-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 24,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A boiling pot illustrates the siege that began that very day."
+      },
+      "pt-BR": {
+        "fact": "Uma panela fervente ilustra o cerco que começou naquele mesmo dia."
+      }
+    }
+  },
+  {
+    "id": "ezk-025-002",
+    "reference": {
+      "book": "EZK",
+      "chapter": 25,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ammon is condemned for rejoicing over the ruin of the sanctuary."
+      },
+      "pt-BR": {
+        "fact": "Amom é condenado por se alegrar com a ruína do santuário."
+      }
+    }
+  },
+  {
+    "id": "ezk-026-003",
+    "reference": {
+      "book": "EZK",
+      "chapter": 26,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nations attacking Tyre are compared to waves of the sea."
+      },
+      "pt-BR": {
+        "fact": "Nações que atacam Tiro são comparadas às ondas do mar."
+      }
+    }
+  },
+  {
+    "id": "ezk-027-005",
+    "reference": {
+      "book": "EZK",
+      "chapter": 27,
+      "from": 5,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The lament pictures Tyre as a ship with a mast of Lebanese cedar."
+      },
+      "pt-BR": {
+        "fact": "A lamentação retrata Tiro como um navio com mastro de cedro do Líbano."
+      }
+    }
+  },
+  {
+    "id": "ezk-028-002",
+    "reference": {
+      "book": "EZK",
+      "chapter": 28,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The ruler of Tyre is rebuked for claiming to be a god."
+      },
+      "pt-BR": {
+        "fact": "O governante de Tiro é repreendido por afirmar que era um deus."
+      }
+    }
+  },
+  {
+    "id": "ezk-029-003",
+    "reference": {
+      "book": "EZK",
+      "chapter": 29,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Pharaoh is compared to a great creature lying in the Nile."
+      },
+      "pt-BR": {
+        "fact": "O faraó é comparado a uma grande criatura deitada no Nilo."
+      }
+    }
+  },
+  {
+    "id": "ezk-030-021",
+    "reference": {
+      "book": "EZK",
+      "chapter": 30,
+      "from": 21,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Pharaoh's loss of power is pictured as broken arms."
+      },
+      "pt-BR": {
+        "fact": "A perda de poder do faraó é retratada como braços quebrados."
+      }
+    }
+  },
+  {
+    "id": "ezk-031-003",
+    "reference": {
+      "book": "EZK",
+      "chapter": 31,
+      "from": 3,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Assyria is compared to a cedar sheltering birds and animals."
+      },
+      "pt-BR": {
+        "fact": "A Assíria é comparada a um cedro que abriga aves e animais."
+      }
+    }
+  },
+  {
+    "id": "ezk-032-002",
+    "reference": {
+      "book": "EZK",
+      "chapter": 32,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Pharaoh is compared to a creature muddying the waters with its feet."
+      },
+      "pt-BR": {
+        "fact": "O faraó é comparado a uma criatura que turva as águas com os pés."
+      }
+    }
+  },
+  {
+    "id": "ezk-033-002",
+    "reference": {
+      "book": "EZK",
+      "chapter": 33,
+      "from": 2,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A watchman must blow a trumpet when danger approaches."
+      },
+      "pt-BR": {
+        "fact": "A sentinela deve tocar a trombeta quando o perigo se aproxima."
+      }
+    }
+  },
+  {
+    "id": "ezk-034-002",
+    "reference": {
+      "book": "EZK",
+      "chapter": 34,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel's leaders are criticized as shepherds who fed themselves and neglected sick sheep."
+      },
+      "pt-BR": {
+        "fact": "Os líderes de Israel são criticados como pastores que alimentavam a si mesmos e descuidavam das ovelhas doentes."
+      }
+    }
+  },
+  {
+    "id": "ezk-034-011",
+    "reference": {
+      "book": "EZK",
+      "chapter": 34,
+      "from": 11,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promises to search for scattered sheep and bind their wounds."
+      },
+      "pt-BR": {
+        "fact": "Deus promete procurar as ovelhas dispersas e tratar suas feridas."
+      }
+    }
+  },
+  {
+    "id": "ezk-035-002",
+    "reference": {
+      "book": "EZK",
+      "chapter": 35,
+      "from": 2,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mount Seir is condemned for lasting hostility toward Israel."
+      },
+      "pt-BR": {
+        "fact": "O monte Seir é condenado pela antiga hostilidade contra Israel."
+      }
+    }
+  },
+  {
+    "id": "ezk-036-025",
+    "reference": {
+      "book": "EZK",
+      "chapter": 36,
+      "from": 25,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promises cleansing water, a new heart and a new spirit."
+      },
+      "pt-BR": {
+        "fact": "Deus promete água purificadora, um coração novo e um espírito novo."
+      }
+    }
+  },
+  {
+    "id": "ezk-037-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 37,
+      "from": 1,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In Ezekiel's vision dry bones came together and stood as a great army."
+      },
+      "pt-BR": {
+        "fact": "Na visão de Ezequiel ossos secos se juntaram e se levantaram como um grande exército."
+      }
+    }
+  },
+  {
+    "id": "ezk-037-011",
+    "reference": {
+      "book": "EZK",
+      "chapter": 37,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The dry bones in the vision represent the people of Israel who had lost hope."
+      },
+      "pt-BR": {
+        "fact": "Os ossos secos da visão representam o povo de Israel que havia perdido a esperança."
+      }
+    }
+  },
+  {
+    "id": "ezk-037-016",
+    "reference": {
+      "book": "EZK",
+      "chapter": 37,
+      "from": 16,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Two sticks joined in Ezekiel's hand represent the reunion of Judah and Joseph."
+      },
+      "pt-BR": {
+        "fact": "Duas varas unidas na mão de Ezequiel representam a reunião de Judá e José."
+      }
+    }
+  },
+  {
+    "id": "ezk-038-015",
+    "reference": {
+      "book": "EZK",
+      "chapter": 38,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gog's advancing army is compared to a cloud covering the land."
+      },
+      "pt-BR": {
+        "fact": "O exército de Gogue em marcha é comparado a uma nuvem que cobre a terra."
+      }
+    }
+  },
+  {
+    "id": "ezk-039-009",
+    "reference": {
+      "book": "EZK",
+      "chapter": 39,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prophecy describes Israel burning discarded weapons for seven years."
+      },
+      "pt-BR": {
+        "fact": "A profecia descreve Israel queimando armas abandonadas durante sete anos."
+      }
+    }
+  },
+  {
+    "id": "ezk-040-003",
+    "reference": {
+      "book": "EZK",
+      "chapter": 40,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezekiel saw a man holding a linen cord and a measuring rod."
+      },
+      "pt-BR": {
+        "fact": "Ezequiel viu um homem segurando um cordão de linho e uma vara de medir."
+      }
+    }
+  },
+  {
+    "id": "ezk-041-018",
+    "reference": {
+      "book": "EZK",
+      "chapter": 41,
+      "from": 18,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Carved palm trees alternated with cherubim in the temple vision."
+      },
+      "pt-BR": {
+        "fact": "Na visão do templo, palmeiras esculpidas se alternavam com querubins."
+      }
+    }
+  },
+  {
+    "id": "ezk-042-020",
+    "reference": {
+      "book": "EZK",
+      "chapter": 42,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A wall separated the sacred area from ordinary ground."
+      },
+      "pt-BR": {
+        "fact": "Um muro separava a área sagrada do terreno de uso comum."
+      }
+    }
+  },
+  {
+    "id": "ezk-043-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 43,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's glory entered the temple through the eastern gate."
+      },
+      "pt-BR": {
+        "fact": "A glória de Deus entrou no templo pela porta oriental."
+      }
+    }
+  },
+  {
+    "id": "ezk-044-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 44,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The eastern gate remained shut because the Lord had entered through it."
+      },
+      "pt-BR": {
+        "fact": "A porta oriental permaneceu fechada porque o Senhor havia entrado por ela."
+      }
+    }
+  },
+  {
+    "id": "ezk-045-009",
+    "reference": {
+      "book": "EZK",
+      "chapter": 45,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel's rulers were told to abandon violence and use honest scales."
+      },
+      "pt-BR": {
+        "fact": "Os governantes de Israel foram orientados a abandonar a violência e usar balanças justas."
+      }
+    }
+  },
+  {
+    "id": "ezk-046-009",
+    "reference": {
+      "book": "EZK",
+      "chapter": 46,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Festival worshipers entering through one gate had to leave through the opposite gate."
+      },
+      "pt-BR": {
+        "fact": "Nas festas, quem entrasse por uma porta devia sair pela porta oposta."
+      }
+    }
+  },
+  {
+    "id": "ezk-047-001",
+    "reference": {
+      "book": "EZK",
+      "chapter": 47,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Water flowing from the temple deepened from ankle height to a river too deep to cross."
+      },
+      "pt-BR": {
+        "fact": "A água que saía do templo subiu dos tornozelos até formar um rio fundo demais para atravessar a pé."
+      }
+    }
+  },
+  {
+    "id": "ezk-047-008",
+    "reference": {
+      "book": "EZK",
+      "chapter": 47,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The river in the vision brings life to waters where fish become abundant."
+      },
+      "pt-BR": {
+        "fact": "O rio da visão leva vida às águas, onde os peixes se tornam abundantes."
+      }
+    }
+  },
+  {
+    "id": "ezk-047-012",
+    "reference": {
+      "book": "EZK",
+      "chapter": 47,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Trees beside the river bear fruit every month and have leaves for healing."
+      },
+      "pt-BR": {
+        "fact": "As árvores junto ao rio dão fruto todo mês e têm folhas que servem de remédio."
+      }
+    }
+  },
+  {
+    "id": "ezk-048-030",
+    "reference": {
+      "book": "EZK",
+      "chapter": 48,
+      "from": 30,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The city has twelve gates named after Israel's tribes."
+      },
+      "pt-BR": {
+        "fact": "A cidade tem doze portas com os nomes das tribos de Israel."
+      }
+    }
+  }
+]

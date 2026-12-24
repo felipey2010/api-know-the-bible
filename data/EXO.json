@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "exo-001-015",
+    "reference": {
+      "book": "EXO",
+      "chapter": 1,
+      "from": 15,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The midwives Shiphrah and Puah disobeyed Pharaoh to spare the Hebrew boys."
+      },
+      "pt-BR": {
+        "fact": "As parteiras Sifrá e Puá desobedeceram ao faraó para salvar os meninos hebreus."
+      }
+    }
+  },
+  {
+    "id": "exo-002-001",
+    "reference": {
+      "book": "EXO",
+      "chapter": 2,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses' mother hid him for three months before placing him in a waterproofed basket."
+      },
+      "pt-BR": {
+        "fact": "A mãe de Moisés o escondeu por três meses antes de colocá-lo num cesto impermeabilizado."
+      }
+    }
+  },
+  {
+    "id": "exo-002-003",
+    "reference": {
+      "book": "EXO",
+      "chapter": 2,
+      "from": 3,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Pharaoh's daughter found a crying baby in a basket among the reeds."
+      },
+      "pt-BR": {
+        "fact": "A filha do faraó encontrou um bebê chorando num cesto entre os juncos."
+      }
+    }
+  },
+  {
+    "id": "exo-002-007",
+    "reference": {
+      "book": "EXO",
+      "chapter": 2,
+      "from": 7,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The baby's own mother was paid to nurse him before Pharaoh's daughter named him Moses."
+      },
+      "pt-BR": {
+        "fact": "A própria mãe do bebê recebeu pagamento para amamentá-lo antes que a filha do faraó lhe desse o nome de Moisés."
+      }
+    }
+  },
+  {
+    "id": "exo-003-001",
+    "reference": {
+      "book": "EXO",
+      "chapter": 3,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Horeb, Moses saw a bush burning without being consumed."
+      },
+      "pt-BR": {
+        "fact": "No Horebe, Moisés viu uma sarça em chamas que não se consumia."
+      }
+    }
+  },
+  {
+    "id": "exo-003-005",
+    "reference": {
+      "book": "EXO",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God told Moses to remove his sandals because he stood on holy ground."
+      },
+      "pt-BR": {
+        "fact": "Deus mandou Moisés tirar as sandálias porque estava em terra santa."
+      }
+    }
+  },
+  {
+    "id": "exo-003-007",
+    "reference": {
+      "book": "EXO",
+      "chapter": 3,
+      "from": 7,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God sent Moses to Pharaoh to bring the Israelites out of Egypt."
+      },
+      "pt-BR": {
+        "fact": "Deus enviou Moisés ao faraó para tirar os israelitas do Egito."
+      }
+    }
+  },
+  {
+    "id": "exo-004-002",
+    "reference": {
+      "book": "EXO",
+      "chapter": 4,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses' staff became a snake and turned back into a staff when he grabbed its tail."
+      },
+      "pt-BR": {
+        "fact": "A vara de Moisés virou cobra e voltou a ser vara quando ele a pegou pela cauda."
+      }
+    }
+  },
+  {
+    "id": "exo-004-014",
+    "reference": {
+      "book": "EXO",
+      "chapter": 4,
+      "from": 14,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God chose Aaron to speak for his brother Moses."
+      },
+      "pt-BR": {
+        "fact": "Deus escolheu Arão para falar por seu irmão Moisés."
+      }
+    }
+  },
+  {
+    "id": "exo-005-006",
+    "reference": {
+      "book": "EXO",
+      "chapter": 5,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Pharaoh stopped supplying straw but kept the same brick quota."
+      },
+      "pt-BR": {
+        "fact": "O faraó parou de fornecer palha, mas manteve a mesma meta de produção de tijolos."
+      }
+    }
+  },
+  {
+    "id": "exo-006-020",
+    "reference": {
+      "book": "EXO",
+      "chapter": 6,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amram and Jochebed were the parents of Aaron and Moses."
+      },
+      "pt-BR": {
+        "fact": "Anrão e Joquebede eram os pais de Arão e Moisés."
+      }
+    }
+  },
+  {
+    "id": "exo-007-007",
+    "reference": {
+      "book": "EXO",
+      "chapter": 7,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses was eighty and Aaron eighty-three when they spoke to Pharaoh."
+      },
+      "pt-BR": {
+        "fact": "Moisés tinha oitenta anos e Arão, oitenta e três, quando falaram com o faraó."
+      }
+    }
+  },
+  {
+    "id": "exo-007-010",
+    "reference": {
+      "book": "EXO",
+      "chapter": 7,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Aaron's staff swallowed the staffs of Pharaoh's magicians."
+      },
+      "pt-BR": {
+        "fact": "A vara de Arão engoliu as varas dos magos do faraó."
+      }
+    }
+  },
+  {
+    "id": "exo-007-020",
+    "reference": {
+      "book": "EXO",
+      "chapter": 7,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Nile turned to blood and its fish died."
+      },
+      "pt-BR": {
+        "fact": "As águas do Nilo viraram sangue e os peixes morreram."
+      }
+    }
+  },
+  {
+    "id": "exo-008-005",
+    "reference": {
+      "book": "EXO",
+      "chapter": 8,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Frogs covered Egypt after Aaron stretched out his hand over the waters."
+      },
+      "pt-BR": {
+        "fact": "Rãs cobriram o Egito depois que Arão estendeu a mão sobre as águas."
+      }
+    }
+  },
+  {
+    "id": "exo-009-025",
+    "reference": {
+      "book": "EXO",
+      "chapter": 9,
+      "from": 25,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hail struck Egypt but spared the land of Goshen."
+      },
+      "pt-BR": {
+        "fact": "O granizo atingiu o Egito, mas poupou a terra de Gósen."
+      }
+    }
+  },
+  {
+    "id": "exo-010-013",
+    "reference": {
+      "book": "EXO",
+      "chapter": 10,
+      "from": 13,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An east wind brought locusts that devoured what the hail had spared."
+      },
+      "pt-BR": {
+        "fact": "Um vento leste trouxe gafanhotos que devoraram o que o granizo havia poupado."
+      }
+    }
+  },
+  {
+    "id": "exo-010-021",
+    "reference": {
+      "book": "EXO",
+      "chapter": 10,
+      "from": 21,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Darkness covered Egypt for three days while the Israelites had light."
+      },
+      "pt-BR": {
+        "fact": "As trevas cobriram o Egito por três dias, mas os israelitas tinham luz."
+      }
+    }
+  },
+  {
+    "id": "exo-011-004",
+    "reference": {
+      "book": "EXO",
+      "chapter": 11,
+      "from": 4,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses announced that the firstborn in Egypt would die around midnight."
+      },
+      "pt-BR": {
+        "fact": "Moisés anunciou que os primogênitos do Egito morreriam por volta da meia-noite."
+      }
+    }
+  },
+  {
+    "id": "exo-012-007",
+    "reference": {
+      "book": "EXO",
+      "chapter": 12,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Israelites were to mark the sides and tops of their doorways with blood."
+      },
+      "pt-BR": {
+        "fact": "Os israelitas deviam marcar com sangue as laterais e a parte superior das portas."
+      }
+    }
+  },
+  {
+    "id": "exo-012-011",
+    "reference": {
+      "book": "EXO",
+      "chapter": 12,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The blood on the houses was a sign that the Lord would pass over them."
+      },
+      "pt-BR": {
+        "fact": "O sangue nas casas era um sinal de que o Senhor passaria sem atingir seus moradores."
+      }
+    }
+  },
+  {
+    "id": "exo-012-037",
+    "reference": {
+      "book": "EXO",
+      "chapter": 12,
+      "from": 37,
+      "to": 39
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The departing Israelites baked unleavened bread because they had been hurried out of Egypt."
+      },
+      "pt-BR": {
+        "fact": "Ao sair do Egito às pressas, os israelitas assaram pães sem fermento."
+      }
+    }
+  },
+  {
+    "id": "exo-013-021",
+    "reference": {
+      "book": "EXO",
+      "chapter": 13,
+      "from": 21,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord guided the people with a cloud by day and fire by night."
+      },
+      "pt-BR": {
+        "fact": "O Senhor guiava o povo com uma nuvem de dia e fogo à noite."
+      }
+    }
+  },
+  {
+    "id": "exo-014-010",
+    "reference": {
+      "book": "EXO",
+      "chapter": 14,
+      "from": 10,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses told the frightened people that the Lord would fight for them."
+      },
+      "pt-BR": {
+        "fact": "Moisés disse ao povo assustado que o Senhor lutaria por ele."
+      }
+    }
+  },
+  {
+    "id": "exo-014-021",
+    "reference": {
+      "book": "EXO",
+      "chapter": 14,
+      "from": 21,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An east wind blew all night before Israel crossed the sea on dry ground."
+      },
+      "pt-BR": {
+        "fact": "Um vento do leste soprou a noite toda antes que Israel atravessasse o mar em terra seca."
+      }
+    }
+  },
+  {
+    "id": "exo-015-020",
+    "reference": {
+      "book": "EXO",
+      "chapter": 15,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Miriam led the women in dancing with tambourines."
+      },
+      "pt-BR": {
+        "fact": "Miriã conduziu as mulheres numa dança com tamborins."
+      }
+    }
+  },
+  {
+    "id": "exo-015-023",
+    "reference": {
+      "book": "EXO",
+      "chapter": 15,
+      "from": 23,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Marah, bitter water became sweet after Moses threw wood into it."
+      },
+      "pt-BR": {
+        "fact": "Em Mara, a água amarga ficou doce depois que Moisés lançou nela um pedaço de madeira."
+      }
+    }
+  },
+  {
+    "id": "exo-016-013",
+    "reference": {
+      "book": "EXO",
+      "chapter": 16,
+      "from": 13,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Quail arrived in the evening and food appeared with the morning dew."
+      },
+      "pt-BR": {
+        "fact": "À tarde chegaram codornizes e pela manhã apareceu alimento junto com o orvalho."
+      }
+    }
+  },
+  {
+    "id": "exo-016-031",
+    "reference": {
+      "book": "EXO",
+      "chapter": 16,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Israelites called the food manna and compared its taste to wafers made with honey."
+      },
+      "pt-BR": {
+        "fact": "Os israelitas chamaram o alimento de maná e compararam seu sabor ao de bolachas feitas com mel."
+      }
+    }
+  },
+  {
+    "id": "exo-017-005",
+    "reference": {
+      "book": "EXO",
+      "chapter": 17,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God instructed Moses to strike a rock at Horeb so the people could drink."
+      },
+      "pt-BR": {
+        "fact": "Deus orientou Moisés a bater numa rocha em Horebe para que o povo pudesse beber."
+      }
+    }
+  },
+  {
+    "id": "exo-017-010",
+    "reference": {
+      "book": "EXO",
+      "chapter": 17,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Aaron and Hur supported Moses' hands during the battle with Amalek."
+      },
+      "pt-BR": {
+        "fact": "Arão e Hur sustentaram as mãos de Moisés durante a batalha contra Amaleque."
+      }
+    }
+  },
+  {
+    "id": "exo-018-017",
+    "reference": {
+      "book": "EXO",
+      "chapter": 18,
+      "from": 17,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jethro advised Moses to appoint capable men to judge simpler cases."
+      },
+      "pt-BR": {
+        "fact": "Jetro aconselhou Moisés a nomear homens capazes para julgar as causas mais simples."
+      }
+    }
+  },
+  {
+    "id": "exo-019-016",
+    "reference": {
+      "book": "EXO",
+      "chapter": 19,
+      "from": 16,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Thunder, lightning and a loud trumpet accompanied the gathering at Sinai."
+      },
+      "pt-BR": {
+        "fact": "Trovões, relâmpagos e um forte som de trombeta acompanharam a reunião no Sinai."
+      }
+    }
+  },
+  {
+    "id": "exo-020-001",
+    "reference": {
+      "book": "EXO",
+      "chapter": 20,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Before forbidding other gods, the Lord reminded Israel of its rescue from Egypt."
+      },
+      "pt-BR": {
+        "fact": "Antes de proibir outros deuses, o Senhor lembrou a Israel que o havia libertado do Egito."
+      }
+    }
+  },
+  {
+    "id": "exo-020-008",
+    "reference": {
+      "book": "EXO",
+      "chapter": 20,
+      "from": 8,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Sabbath command connects the seventh day of rest to creation."
+      },
+      "pt-BR": {
+        "fact": "O mandamento do sábado liga o descanso do sétimo dia à criação."
+      }
+    }
+  },
+  {
+    "id": "exo-020-012",
+    "reference": {
+      "book": "EXO",
+      "chapter": 20,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "One commandment calls for honoring both father and mother."
+      },
+      "pt-BR": {
+        "fact": "Um dos mandamentos orienta a honrar pai e mãe."
+      }
+    }
+  },
+  {
+    "id": "exo-020-015",
+    "reference": {
+      "book": "EXO",
+      "chapter": 20,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The commandments prohibit stealing and giving false testimony against a neighbor."
+      },
+      "pt-BR": {
+        "fact": "Os mandamentos proíbem furtar e dar falso testemunho contra o próximo."
+      }
+    }
+  },
+  {
+    "id": "exo-021-002",
+    "reference": {
+      "book": "EXO",
+      "chapter": 21,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A Hebrew servant was to go free in the seventh year without paying."
+      },
+      "pt-BR": {
+        "fact": "Um servo hebreu devia sair livre no sétimo ano sem pagar."
+      }
+    }
+  },
+  {
+    "id": "exo-022-026",
+    "reference": {
+      "book": "EXO",
+      "chapter": 22,
+      "from": 26,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A neighbor's cloak taken as security had to be returned before sunset."
+      },
+      "pt-BR": {
+        "fact": "O manto do próximo recebido como garantia devia ser devolvido antes do pôr do sol."
+      }
+    }
+  },
+  {
+    "id": "exo-023-004",
+    "reference": {
+      "book": "EXO",
+      "chapter": 23,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The law required helping even an enemy's donkey struggling under its load."
+      },
+      "pt-BR": {
+        "fact": "A lei exigia ajudar até o jumento de um inimigo caído debaixo da carga."
+      }
+    }
+  },
+  {
+    "id": "exo-024-012",
+    "reference": {
+      "book": "EXO",
+      "chapter": 24,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses was called up the mountain to receive stone tablets."
+      },
+      "pt-BR": {
+        "fact": "Moisés foi chamado ao monte para receber tábuas de pedra."
+      }
+    }
+  },
+  {
+    "id": "exo-025-010",
+    "reference": {
+      "book": "EXO",
+      "chapter": 25,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The ark was to be made of acacia wood covered with gold inside and out."
+      },
+      "pt-BR": {
+        "fact": "A arca devia ser feita de madeira de acácia revestida de ouro por dentro e por fora."
+      }
+    }
+  },
+  {
+    "id": "exo-026-031",
+    "reference": {
+      "book": "EXO",
+      "chapter": 26,
+      "from": 31,
+      "to": 33
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A curtain separated the Holy Place from the Most Holy Place."
+      },
+      "pt-BR": {
+        "fact": "Uma cortina separava o Lugar Santo do Santo dos Santos."
+      }
+    }
+  },
+  {
+    "id": "exo-027-020",
+    "reference": {
+      "book": "EXO",
+      "chapter": 27,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Israelites were to supply pure olive oil for the lamps."
+      },
+      "pt-BR": {
+        "fact": "Os israelitas deviam fornecer azeite puro de oliva para as lâmpadas."
+      }
+    }
+  },
+  {
+    "id": "exo-028-015",
+    "reference": {
+      "book": "EXO",
+      "chapter": 28,
+      "from": 15,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The priest's breastpiece held twelve stones bearing the names of Israel's tribes."
+      },
+      "pt-BR": {
+        "fact": "O peitoral do sacerdote tinha doze pedras com os nomes das tribos de Israel."
+      }
+    }
+  },
+  {
+    "id": "exo-029-038",
+    "reference": {
+      "book": "EXO",
+      "chapter": 29,
+      "from": 38,
+      "to": 39
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Two lambs were offered daily, one in the morning and one at twilight."
+      },
+      "pt-BR": {
+        "fact": "Dois cordeiros eram oferecidos diariamente, um de manhã e outro ao entardecer."
+      }
+    }
+  },
+  {
+    "id": "exo-030-017",
+    "reference": {
+      "book": "EXO",
+      "chapter": 30,
+      "from": 17,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Aaron and his sons had to wash their hands and feet at a bronze basin."
+      },
+      "pt-BR": {
+        "fact": "Arão e seus filhos deviam lavar as mãos e os pés numa bacia de bronze."
+      }
+    }
+  },
+  {
+    "id": "exo-031-001",
+    "reference": {
+      "book": "EXO",
+      "chapter": 31,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God gave Bezalel skill in metalwork, stone cutting and wood carving."
+      },
+      "pt-BR": {
+        "fact": "Deus deu a Bezalel habilidade para trabalhar metais, lapidar pedras e entalhar madeira."
+      }
+    }
+  },
+  {
+    "id": "exo-031-018",
+    "reference": {
+      "book": "EXO",
+      "chapter": 31,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The two stone tablets are described as written by the finger of God."
+      },
+      "pt-BR": {
+        "fact": "As duas tábuas de pedra são descritas como escritas pelo dedo de Deus."
+      }
+    }
+  },
+  {
+    "id": "exo-032-002",
+    "reference": {
+      "book": "EXO",
+      "chapter": 32,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Aaron made a calf from the people's gold earrings."
+      },
+      "pt-BR": {
+        "fact": "Arão fez um bezerro com os brincos de ouro do povo."
+      }
+    }
+  },
+  {
+    "id": "exo-032-019",
+    "reference": {
+      "book": "EXO",
+      "chapter": 32,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses broke the tablets when he saw the calf and the dancing."
+      },
+      "pt-BR": {
+        "fact": "Moisés quebrou as tábuas quando viu o bezerro e as danças."
+      }
+    }
+  },
+  {
+    "id": "exo-033-007",
+    "reference": {
+      "book": "EXO",
+      "chapter": 33,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses pitched the tent of meeting outside the camp."
+      },
+      "pt-BR": {
+        "fact": "Moisés armou a tenda do encontro fora do acampamento."
+      }
+    }
+  },
+  {
+    "id": "exo-034-028",
+    "reference": {
+      "book": "EXO",
+      "chapter": 34,
+      "from": 28,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses stayed with the Lord forty days and nights as the Ten Commandments were recorded."
+      },
+      "pt-BR": {
+        "fact": "Moisés permaneceu com o Senhor quarenta dias e noites enquanto os Dez Mandamentos eram registrados."
+      }
+    }
+  },
+  {
+    "id": "exo-034-029",
+    "reference": {
+      "book": "EXO",
+      "chapter": 34,
+      "from": 29,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses did not realize his face was shining when he came down from Sinai."
+      },
+      "pt-BR": {
+        "fact": "Moisés não percebeu que seu rosto brilhava quando desceu do Sinai."
+      }
+    }
+  },
+  {
+    "id": "exo-035-025",
+    "reference": {
+      "book": "EXO",
+      "chapter": 35,
+      "from": 25,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Skilled women spun colored yarn and goat hair for the sanctuary."
+      },
+      "pt-BR": {
+        "fact": "Mulheres habilidosas produziram fios coloridos e fiaram pelos de cabra para o santuário."
+      }
+    }
+  },
+  {
+    "id": "exo-036-005",
+    "reference": {
+      "book": "EXO",
+      "chapter": 36,
+      "from": 5,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses halted the donations because the workers had more than enough materials."
+      },
+      "pt-BR": {
+        "fact": "Moisés suspendeu as doações porque os artesãos já tinham material de sobra."
+      }
+    }
+  },
+  {
+    "id": "exo-037-017",
+    "reference": {
+      "book": "EXO",
+      "chapter": 37,
+      "from": 17,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The gold lampstand had six branches, three on each side."
+      },
+      "pt-BR": {
+        "fact": "O candelabro de ouro tinha seis braços, três de cada lado."
+      }
+    }
+  },
+  {
+    "id": "exo-038-008",
+    "reference": {
+      "book": "EXO",
+      "chapter": 38,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The bronze basin was made from the mirrors of women who served at the tent entrance."
+      },
+      "pt-BR": {
+        "fact": "A bacia de bronze foi feita com os espelhos das mulheres que serviam à entrada da tenda."
+      }
+    }
+  },
+  {
+    "id": "exo-039-024",
+    "reference": {
+      "book": "EXO",
+      "chapter": 39,
+      "from": 24,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gold bells alternated with decorative pomegranates around the robe's hem."
+      },
+      "pt-BR": {
+        "fact": "Sininhos de ouro se alternavam com romãs decorativas na barra do manto."
+      }
+    }
+  },
+  {
+    "id": "exo-040-034",
+    "reference": {
+      "book": "EXO",
+      "chapter": 40,
+      "from": 34,
+      "to": 38
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Israelites set out whenever the cloud lifted from the tabernacle."
+      },
+      "pt-BR": {
+        "fact": "Os israelitas partiam sempre que a nuvem se erguia de cima do tabernáculo."
+      }
+    }
+  }
+]

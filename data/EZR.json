@@ -1,0 +1,236 @@
+[
+  {
+    "id": "ezr-001-007",
+    "reference": {
+      "book": "EZR",
+      "chapter": 1,
+      "from": 7,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Cyrus returned temple objects that Nebuchadnezzar had taken from Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Ciro devolveu objetos do templo que Nabucodonosor havia levado de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "ezr-002-064",
+    "reference": {
+      "book": "EZR",
+      "chapter": 2,
+      "from": 64,
+      "to": 65
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The returning assembly numbered 42,360 besides servants and singers."
+      },
+      "pt-BR": {
+        "fact": "A comunidade que voltou somava 42.360 pessoas, além de servos e cantores."
+      }
+    }
+  },
+  {
+    "id": "ezr-003-002",
+    "reference": {
+      "book": "EZR",
+      "chapter": 3,
+      "from": 2,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The returning community offered sacrifices before the temple foundations were laid."
+      },
+      "pt-BR": {
+        "fact": "A comunidade que voltou do exílio ofereceu sacrifícios antes de lançar os alicerces do templo."
+      }
+    }
+  },
+  {
+    "id": "ezr-003-012",
+    "reference": {
+      "book": "EZR",
+      "chapter": 3,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Shouts of joy mixed with weeping when the temple foundation was laid."
+      },
+      "pt-BR": {
+        "fact": "Gritos de alegria se misturaram ao choro quando o alicerce do templo foi lançado."
+      }
+    }
+  },
+  {
+    "id": "ezr-004-024",
+    "reference": {
+      "book": "EZR",
+      "chapter": 4,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Temple construction stopped until the second year of Darius."
+      },
+      "pt-BR": {
+        "fact": "A construção do templo parou até o segundo ano de Dario."
+      }
+    }
+  },
+  {
+    "id": "ezr-005-001",
+    "reference": {
+      "book": "EZR",
+      "chapter": 5,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Haggai and Zechariah supported those rebuilding the temple."
+      },
+      "pt-BR": {
+        "fact": "Ageu e Zacarias apoiaram os que reconstruíam o templo."
+      }
+    }
+  },
+  {
+    "id": "ezr-006-001",
+    "reference": {
+      "book": "EZR",
+      "chapter": 6,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A scroll containing Cyrus's decree was found at Ecbatana."
+      },
+      "pt-BR": {
+        "fact": "Um rolo com o decreto de Ciro foi encontrado em Ecbátana."
+      }
+    }
+  },
+  {
+    "id": "ezr-006-015",
+    "reference": {
+      "book": "EZR",
+      "chapter": 6,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The rebuilt temple was completed in the sixth year of Darius and dedicated with joy."
+      },
+      "pt-BR": {
+        "fact": "O templo reconstruído foi concluído no sexto ano de Dario e dedicado com alegria."
+      }
+    }
+  },
+  {
+    "id": "ezr-007-006",
+    "reference": {
+      "book": "EZR",
+      "chapter": 7,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezra was a scribe skilled in the law of Moses."
+      },
+      "pt-BR": {
+        "fact": "Esdras era um escriba versado na lei de Moisés."
+      }
+    }
+  },
+  {
+    "id": "ezr-007-010",
+    "reference": {
+      "book": "EZR",
+      "chapter": 7,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezra dedicated himself to studying, practicing and teaching the law."
+      },
+      "pt-BR": {
+        "fact": "Esdras se dedicou a estudar, praticar e ensinar a lei."
+      }
+    }
+  },
+  {
+    "id": "ezr-008-021",
+    "reference": {
+      "book": "EZR",
+      "chapter": 8,
+      "from": 21,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezra proclaimed a fast by the Ahava River to ask for a safe journey."
+      },
+      "pt-BR": {
+        "fact": "Esdras proclamou um jejum junto ao rio Aava para pedir uma viagem segura."
+      }
+    }
+  },
+  {
+    "id": "ezr-009-005",
+    "reference": {
+      "book": "EZR",
+      "chapter": 9,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ezra knelt and spread his hands in prayer at the evening offering."
+      },
+      "pt-BR": {
+        "fact": "Esdras se ajoelhou e estendeu as mãos em oração na hora da oferta da tarde."
+      }
+    }
+  },
+  {
+    "id": "ezr-010-009",
+    "reference": {
+      "book": "EZR",
+      "chapter": 10,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people gathered in Jerusalem's temple square under heavy rain."
+      },
+      "pt-BR": {
+        "fact": "O povo se reuniu na praça do templo em Jerusalém sob chuva forte."
+      }
+    }
+  }
+]

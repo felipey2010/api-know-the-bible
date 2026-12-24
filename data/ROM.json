@@ -1,0 +1,488 @@
+[
+  {
+    "id": "rom-001-007",
+    "reference": {
+      "book": "ROM",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul addresses believers in Rome as people loved by God and called to be holy."
+      },
+      "pt-BR": {
+        "fact": "Paulo se dirige aos fiéis de Roma como pessoas amadas por Deus e chamadas à santidade."
+      }
+    }
+  },
+  {
+    "id": "rom-001-016",
+    "reference": {
+      "book": "ROM",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul describes the gospel as God's power to save everyone who believes."
+      },
+      "pt-BR": {
+        "fact": "Paulo descreve o evangelho como poder de Deus para salvar todo aquele que crê."
+      }
+    }
+  },
+  {
+    "id": "rom-002-004",
+    "reference": {
+      "book": "ROM",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says God's kindness is meant to lead people to repentance."
+      },
+      "pt-BR": {
+        "fact": "Paulo diz que a bondade de Deus visa conduzir as pessoas ao arrependimento."
+      }
+    }
+  },
+  {
+    "id": "rom-003-023",
+    "reference": {
+      "book": "ROM",
+      "chapter": 3,
+      "from": 23,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says all have sinned and describes justification as a gift of grace."
+      },
+      "pt-BR": {
+        "fact": "Paulo afirma que todos pecaram e descreve a justificação como dádiva da graça."
+      }
+    }
+  },
+  {
+    "id": "rom-004-009",
+    "reference": {
+      "book": "ROM",
+      "chapter": 4,
+      "from": 9,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul points out that Abraham's faith was counted as righteousness before circumcision."
+      },
+      "pt-BR": {
+        "fact": "Paulo destaca que a fé de Abraão foi considerada justiça antes da circuncisão."
+      }
+    }
+  },
+  {
+    "id": "rom-005-003",
+    "reference": {
+      "book": "ROM",
+      "chapter": 5,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul traces a path from suffering through perseverance and character to hope."
+      },
+      "pt-BR": {
+        "fact": "Paulo traça um caminho do sofrimento à esperança, passando pela perseverança e pelo caráter aprovado."
+      }
+    }
+  },
+  {
+    "id": "rom-005-008",
+    "reference": {
+      "book": "ROM",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says Christ died for people while they were still sinners."
+      },
+      "pt-BR": {
+        "fact": "Paulo diz que Cristo morreu pelas pessoas quando elas ainda eram pecadoras."
+      }
+    }
+  },
+  {
+    "id": "rom-005-012",
+    "reference": {
+      "book": "ROM",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul traces the entry of sin into the world to one man and the entry of death to sin."
+      },
+      "pt-BR": {
+        "fact": "Paulo atribui a entrada do pecado no mundo a um só homem e a entrada da morte ao pecado."
+      }
+    }
+  },
+  {
+    "id": "rom-006-003",
+    "reference": {
+      "book": "ROM",
+      "chapter": 6,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul connects baptism with Christ's burial and a new way of life."
+      },
+      "pt-BR": {
+        "fact": "Paulo relaciona o batismo ao sepultamento de Cristo e a uma nova maneira de viver."
+      }
+    }
+  },
+  {
+    "id": "rom-006-023",
+    "reference": {
+      "book": "ROM",
+      "chapter": 6,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul contrasts sin's wages with God's gift of eternal life."
+      },
+      "pt-BR": {
+        "fact": "Paulo contrasta o salário do pecado com a dádiva divina da vida eterna."
+      }
+    }
+  },
+  {
+    "id": "rom-007-015",
+    "reference": {
+      "book": "ROM",
+      "chapter": 7,
+      "from": 15,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker describes doing the very evil he wants to avoid."
+      },
+      "pt-BR": {
+        "fact": "O narrador descreve fazer justamente o mal que deseja evitar."
+      }
+    }
+  },
+  {
+    "id": "rom-008-001",
+    "reference": {
+      "book": "ROM",
+      "chapter": 8,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul declares that those in Christ Jesus are free from condemnation."
+      },
+      "pt-BR": {
+        "fact": "Paulo declara que os que estão em Cristo Jesus estão livres de condenação."
+      }
+    }
+  },
+  {
+    "id": "rom-008-026",
+    "reference": {
+      "book": "ROM",
+      "chapter": 8,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says the Spirit helps people when they do not know how to pray."
+      },
+      "pt-BR": {
+        "fact": "Paulo diz que o Espírito ajuda as pessoas quando elas não sabem como orar."
+      }
+    }
+  },
+  {
+    "id": "rom-008-038",
+    "reference": {
+      "book": "ROM",
+      "chapter": 8,
+      "from": 38,
+      "to": 39
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul names death and life among things unable to separate believers from God's love."
+      },
+      "pt-BR": {
+        "fact": "Paulo inclui a morte e a vida entre as coisas incapazes de separar os fiéis do amor de Deus."
+      }
+    }
+  },
+  {
+    "id": "rom-009-020",
+    "reference": {
+      "book": "ROM",
+      "chapter": 9,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul illustrates the Creator's authority with a potter shaping different vessels from one lump."
+      },
+      "pt-BR": {
+        "fact": "Paulo ilustra a autoridade do Criador com um oleiro fazendo vasos diferentes da mesma massa."
+      }
+    }
+  },
+  {
+    "id": "rom-010-009",
+    "reference": {
+      "book": "ROM",
+      "chapter": 10,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul links confessing Jesus as Lord with believing God raised him from the dead."
+      },
+      "pt-BR": {
+        "fact": "Paulo associa confessar Jesus como Senhor a crer que Deus o ressuscitou."
+      }
+    }
+  },
+  {
+    "id": "rom-011-017",
+    "reference": {
+      "book": "ROM",
+      "chapter": 11,
+      "from": 17,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul compares Gentile believers to wild olive branches grafted into a cultivated tree."
+      },
+      "pt-BR": {
+        "fact": "Paulo compara os fiéis gentios a ramos de oliveira brava enxertados numa oliveira cultivada."
+      }
+    }
+  },
+  {
+    "id": "rom-012-002",
+    "reference": {
+      "book": "ROM",
+      "chapter": 12,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul links transformation to the renewal of the mind."
+      },
+      "pt-BR": {
+        "fact": "Paulo associa a transformação à renovação da mente."
+      }
+    }
+  },
+  {
+    "id": "rom-012-004",
+    "reference": {
+      "book": "ROM",
+      "chapter": 12,
+      "from": 4,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul uses one body with many parts to explain different gifts."
+      },
+      "pt-BR": {
+        "fact": "Paulo usa a imagem de um corpo com muitos membros para explicar os diferentes dons."
+      }
+    }
+  },
+  {
+    "id": "rom-012-015",
+    "reference": {
+      "book": "ROM",
+      "chapter": 12,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul urges believers to share both the joy and the grief of others."
+      },
+      "pt-BR": {
+        "fact": "Paulo incentiva os fiéis a compartilhar tanto a alegria quanto a tristeza dos outros."
+      }
+    }
+  },
+  {
+    "id": "rom-012-020",
+    "reference": {
+      "book": "ROM",
+      "chapter": 12,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul teaches people to feed hungry enemies and overcome evil with good."
+      },
+      "pt-BR": {
+        "fact": "Paulo ensina a alimentar inimigos famintos e vencer o mal com o bem."
+      }
+    }
+  },
+  {
+    "id": "rom-013-007",
+    "reference": {
+      "book": "ROM",
+      "chapter": 13,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul tells readers to pay the taxes they owe and give honor where it is due."
+      },
+      "pt-BR": {
+        "fact": "Paulo orienta os leitores a pagar os impostos devidos e a dar honra a quem a merece."
+      }
+    }
+  },
+  {
+    "id": "rom-013-008",
+    "reference": {
+      "book": "ROM",
+      "chapter": 13,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul describes love for one's neighbor as fulfilling the law."
+      },
+      "pt-BR": {
+        "fact": "Paulo descreve o amor ao próximo como cumprimento da lei."
+      }
+    }
+  },
+  {
+    "id": "rom-014-002",
+    "reference": {
+      "book": "ROM",
+      "chapter": 14,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul tells those who eat everything and those who eat only vegetables to avoid judging each other."
+      },
+      "pt-BR": {
+        "fact": "Paulo orienta quem come de tudo e quem só come vegetais a não julgar um ao outro."
+      }
+    }
+  },
+  {
+    "id": "rom-015-025",
+    "reference": {
+      "book": "ROM",
+      "chapter": 15,
+      "from": 25,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul planned to take a contribution from Macedonia and Achaia to the poor in Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Paulo planejava levar uma contribuição da Macedônia e da Acaia aos pobres de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "rom-016-001",
+    "reference": {
+      "book": "ROM",
+      "chapter": 16,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul commends Phoebe of the church in Cenchreae and asks the Romans to help her."
+      },
+      "pt-BR": {
+        "fact": "Paulo recomenda Febe, da igreja de Cencreia, e pede aos romanos que a ajudem."
+      }
+    }
+  },
+  {
+    "id": "rom-016-022",
+    "reference": {
+      "book": "ROM",
+      "chapter": 16,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Tertius identifies himself as the person who wrote down the letter."
+      },
+      "pt-BR": {
+        "fact": "Tércio se identifica como quem escreveu a carta."
+      }
+    }
+  }
+]

@@ -1,0 +1,524 @@
+[
+  {
+    "id": "jos-001-001",
+    "reference": {
+      "book": "JOS",
+      "chapter": 1,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God instructed Joshua to lead Israel across the Jordan after Moses died."
+      },
+      "pt-BR": {
+        "fact": "Após a morte de Moisés, Deus mandou Josué conduzir Israel pelo Jordão."
+      }
+    }
+  },
+  {
+    "id": "jos-001-008",
+    "reference": {
+      "book": "JOS",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joshua was told to meditate on the Book of the Law day and night."
+      },
+      "pt-BR": {
+        "fact": "Josué recebeu a orientação de meditar no Livro da Lei dia e noite."
+      }
+    }
+  },
+  {
+    "id": "jos-002-004",
+    "reference": {
+      "book": "JOS",
+      "chapter": 2,
+      "from": 4,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rahab hid two spies under flax stalks on her roof."
+      },
+      "pt-BR": {
+        "fact": "Raabe escondeu dois espiões sob talos de linho no terraço."
+      }
+    }
+  },
+  {
+    "id": "jos-002-017",
+    "reference": {
+      "book": "JOS",
+      "chapter": 2,
+      "from": 17,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A scarlet cord marked Rahab's window."
+      },
+      "pt-BR": {
+        "fact": "Um cordão vermelho marcava a janela de Raabe."
+      }
+    }
+  },
+  {
+    "id": "jos-003-015",
+    "reference": {
+      "book": "JOS",
+      "chapter": 3,
+      "from": 15,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The priests carrying the ark stood on dry ground while Israel crossed the Jordan."
+      },
+      "pt-BR": {
+        "fact": "Os sacerdotes que levavam a arca ficaram em terra seca enquanto Israel atravessava o Jordão."
+      }
+    }
+  },
+  {
+    "id": "jos-004-001",
+    "reference": {
+      "book": "JOS",
+      "chapter": 4,
+      "from": 1,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Twelve stones from the riverbed became a memorial for future generations."
+      },
+      "pt-BR": {
+        "fact": "Doze pedras do leito do rio serviram de memorial para as gerações futuras."
+      }
+    }
+  },
+  {
+    "id": "jos-005-010",
+    "reference": {
+      "book": "JOS",
+      "chapter": 5,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The manna stopped after Israel ate produce from Canaan."
+      },
+      "pt-BR": {
+        "fact": "O maná parou de cair depois que Israel comeu dos produtos de Canaã."
+      }
+    }
+  },
+  {
+    "id": "jos-006-014",
+    "reference": {
+      "book": "JOS",
+      "chapter": 6,
+      "from": 14,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel circled Jericho seven times on the seventh day."
+      },
+      "pt-BR": {
+        "fact": "Israel deu sete voltas em Jericó no sétimo dia."
+      }
+    }
+  },
+  {
+    "id": "jos-006-020",
+    "reference": {
+      "book": "JOS",
+      "chapter": 6,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The wall fell when the people shouted at the sound of the trumpet."
+      },
+      "pt-BR": {
+        "fact": "A muralha caiu quando o povo gritou ao som da trombeta."
+      }
+    }
+  },
+  {
+    "id": "jos-006-022",
+    "reference": {
+      "book": "JOS",
+      "chapter": 6,
+      "from": 22,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The two spies brought Rahab and her family out of Jericho."
+      },
+      "pt-BR": {
+        "fact": "Os dois espiões tiraram Raabe e sua família de Jericó."
+      }
+    }
+  },
+  {
+    "id": "jos-007-020",
+    "reference": {
+      "book": "JOS",
+      "chapter": 7,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Achan hid a robe, silver and gold beneath his tent."
+      },
+      "pt-BR": {
+        "fact": "Acã escondeu uma capa, prata e ouro debaixo da tenda."
+      }
+    }
+  },
+  {
+    "id": "jos-008-003",
+    "reference": {
+      "book": "JOS",
+      "chapter": 8,
+      "from": 3,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joshua set an ambush behind the city of Ai."
+      },
+      "pt-BR": {
+        "fact": "Josué preparou uma emboscada atrás da cidade de Ai."
+      }
+    }
+  },
+  {
+    "id": "jos-009-003",
+    "reference": {
+      "book": "JOS",
+      "chapter": 9,
+      "from": 3,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Gibeonites used worn sandals and dry bread to suggest a long journey."
+      },
+      "pt-BR": {
+        "fact": "Os gibeonitas usaram sandálias gastas e pão seco para simular uma longa viagem."
+      }
+    }
+  },
+  {
+    "id": "jos-010-012",
+    "reference": {
+      "book": "JOS",
+      "chapter": 10,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joshua called for the sun to stand still over Gibeon and the moon over Aijalon."
+      },
+      "pt-BR": {
+        "fact": "Josué pediu que o sol parasse sobre Gibeão e a lua sobre o vale de Aijalom."
+      }
+    }
+  },
+  {
+    "id": "jos-011-005",
+    "reference": {
+      "book": "JOS",
+      "chapter": 11,
+      "from": 5,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joshua surprised the allied kings at the waters of Merom."
+      },
+      "pt-BR": {
+        "fact": "Josué surpreendeu os reis aliados junto às águas de Merom."
+      }
+    }
+  },
+  {
+    "id": "jos-012-007",
+    "reference": {
+      "book": "JOS",
+      "chapter": 12,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joshua distributed conquered land west of the Jordan among Israel's tribes."
+      },
+      "pt-BR": {
+        "fact": "Josué repartiu entre as tribos de Israel as terras conquistadas a oeste do Jordão."
+      }
+    }
+  },
+  {
+    "id": "jos-013-014",
+    "reference": {
+      "book": "JOS",
+      "chapter": 13,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The tribe of Levi received no territorial inheritance from Moses."
+      },
+      "pt-BR": {
+        "fact": "A tribo de Levi não recebeu de Moisés uma herança territorial."
+      }
+    }
+  },
+  {
+    "id": "jos-014-010",
+    "reference": {
+      "book": "JOS",
+      "chapter": 14,
+      "from": 10,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Caleb was eighty-five when he asked Joshua for the hill country of Hebron."
+      },
+      "pt-BR": {
+        "fact": "Calebe tinha 85 anos quando pediu a Josué a região montanhosa de Hebrom."
+      }
+    }
+  },
+  {
+    "id": "jos-015-018",
+    "reference": {
+      "book": "JOS",
+      "chapter": 15,
+      "from": 18,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Achsah asked her father Caleb for springs to water her land."
+      },
+      "pt-BR": {
+        "fact": "Acsa pediu a seu pai Calebe fontes de água para suas terras."
+      }
+    }
+  },
+  {
+    "id": "jos-016-010",
+    "reference": {
+      "book": "JOS",
+      "chapter": 16,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Canaanites remained in Gezer among the Ephraimites."
+      },
+      "pt-BR": {
+        "fact": "Os cananeus permaneceram em Gezer entre os efraimitas."
+      }
+    }
+  },
+  {
+    "id": "jos-017-014",
+    "reference": {
+      "book": "JOS",
+      "chapter": 17,
+      "from": 14,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joshua told Joseph's descendants to clear forest for more land."
+      },
+      "pt-BR": {
+        "fact": "Josué orientou os descendentes de José a desmatar a floresta para obter mais terras."
+      }
+    }
+  },
+  {
+    "id": "jos-018-001",
+    "reference": {
+      "book": "JOS",
+      "chapter": 18,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel set up the tent of meeting at Shiloh."
+      },
+      "pt-BR": {
+        "fact": "Israel armou a tenda do encontro em Siló."
+      }
+    }
+  },
+  {
+    "id": "jos-019-049",
+    "reference": {
+      "book": "JOS",
+      "chapter": 19,
+      "from": 49,
+      "to": 50
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joshua received Timnath Serah in the hills of Ephraim."
+      },
+      "pt-BR": {
+        "fact": "Josué recebeu Timnate-Sera nos montes de Efraim."
+      }
+    }
+  },
+  {
+    "id": "jos-020-003",
+    "reference": {
+      "book": "JOS",
+      "chapter": 20,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Cities of refuge sheltered people who had killed someone accidentally."
+      },
+      "pt-BR": {
+        "fact": "As cidades de refúgio acolhiam quem tivesse matado alguém sem intenção."
+      }
+    }
+  },
+  {
+    "id": "jos-021-041",
+    "reference": {
+      "book": "JOS",
+      "chapter": 21,
+      "from": 41,
+      "to": 42
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Levites received forty-eight towns with surrounding pastureland."
+      },
+      "pt-BR": {
+        "fact": "Os levitas receberam quarenta e oito cidades com pastagens ao redor."
+      }
+    }
+  },
+  {
+    "id": "jos-022-026",
+    "reference": {
+      "book": "JOS",
+      "chapter": 22,
+      "from": 26,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The eastern tribes built an altar as a witness rather than a place for sacrifices."
+      },
+      "pt-BR": {
+        "fact": "As tribos do leste ergueram um altar como testemunho, sem a intenção de oferecer sacrifícios ali."
+      }
+    }
+  },
+  {
+    "id": "jos-023-006",
+    "reference": {
+      "book": "JOS",
+      "chapter": 23,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joshua urged Israel to follow the law of Moses and avoid serving other gods."
+      },
+      "pt-BR": {
+        "fact": "Josué exortou Israel a seguir a lei de Moisés e evitar servir a outros deuses."
+      }
+    }
+  },
+  {
+    "id": "jos-024-015",
+    "reference": {
+      "book": "JOS",
+      "chapter": 24,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joshua declared that his household would serve the Lord."
+      },
+      "pt-BR": {
+        "fact": "Josué declarou que sua família serviria ao Senhor."
+      }
+    }
+  },
+  {
+    "id": "jos-024-032",
+    "reference": {
+      "book": "JOS",
+      "chapter": 24,
+      "from": 32,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph's bones were buried at Shechem."
+      },
+      "pt-BR": {
+        "fact": "Os ossos de José foram sepultados em Siquém."
+      }
+    }
+  }
+]

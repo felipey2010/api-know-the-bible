@@ -85,6 +85,10 @@ Send `{"role":"ADMIN"}` to promote or `{"role":"USER"}` to demote. Use the targe
 
 On a fresh deployment, a trusted database operator must provision the first administrator using a verified account. There is no first-user exception or public bootstrap endpoint. All subsequent role changes go through the admin endpoint.
 
+## Code formatting
+
+Run `npm run format` to apply the rules in `.prettierrc.json` or `npm run format:check` to check without writing files. The full `npm run check` starts with the formatting check. See `.prettierignore` for exclusions.
+
 ## Verification
 
 Run `npm run check` to generate Prisma Client, compile, type-check and run the HTTP integration tests. Tests use TEST_DATABASE_URL if provided, otherwise DATABASE_URL. Use a migrated development or test database only. Tests create randomly named accounts and remove them afterward. Delivery tests intercept the provider clients without sending email. Google tests use a local signing key in place of Google's public certificate service and exercise the real verifier without a network request.

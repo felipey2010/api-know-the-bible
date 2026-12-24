@@ -1,0 +1,200 @@
+[
+  {
+    "id": "jas-001-005",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "James encourages anyone lacking wisdom to ask God for it."
+      },
+      "pt-BR": {
+        "fact": "Tiago incentiva quem precisa de sabedoria a pedi-la a Deus."
+      }
+    }
+  },
+  {
+    "id": "jas-001-019",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "James advises being quick to listen and slow to speak or become angry."
+      },
+      "pt-BR": {
+        "fact": "Tiago aconselha prontidão para ouvir e calma para falar e se irar."
+      }
+    }
+  },
+  {
+    "id": "jas-001-022",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 22,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hearing without acting is compared to looking in a mirror and forgetting one's appearance."
+      },
+      "pt-BR": {
+        "fact": "Ouvir sem praticar é comparado a olhar no espelho e esquecer a própria aparência."
+      }
+    }
+  },
+  {
+    "id": "jas-001-027",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "James includes caring for orphans and widows in his description of pure religion."
+      },
+      "pt-BR": {
+        "fact": "Tiago inclui o cuidado com órfãos e viúvas em sua descrição da religião pura."
+      }
+    }
+  },
+  {
+    "id": "jas-002-002",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "James challenges giving a better seat to a richly dressed visitor than to a poor one."
+      },
+      "pt-BR": {
+        "fact": "Tiago questiona dar um lugar melhor ao visitante bem vestido do que ao pobre."
+      }
+    }
+  },
+  {
+    "id": "jas-002-015",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 15,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "James illustrates faith without deeds by describing kind words offered without food or clothing."
+      },
+      "pt-BR": {
+        "fact": "Tiago ilustra a fé sem obras com palavras gentis que não vêm acompanhadas de comida nem roupa."
+      }
+    }
+  },
+  {
+    "id": "jas-003-003",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A horse's bit and a ship's rudder illustrate the power of the small tongue."
+      },
+      "pt-BR": {
+        "fact": "O freio do cavalo e o leme do navio ilustram o poder da pequena língua."
+      }
+    }
+  },
+  {
+    "id": "jas-003-009",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "James objects to using the same mouth to bless God and curse people."
+      },
+      "pt-BR": {
+        "fact": "Tiago condena usar a mesma boca para bendizer a Deus e amaldiçoar pessoas."
+      }
+    }
+  },
+  {
+    "id": "jas-004-013",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 13,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "James compares the brevity of life to mist that quickly disappears."
+      },
+      "pt-BR": {
+        "fact": "Tiago compara a brevidade da vida a uma neblina que logo desaparece."
+      }
+    }
+  },
+  {
+    "id": "jas-005-007",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "James uses a farmer waiting for rain as an example of patience."
+      },
+      "pt-BR": {
+        "fact": "Tiago usa o agricultor que espera a chuva como exemplo de paciência."
+      }
+    }
+  },
+  {
+    "id": "jas-005-017",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 17,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "James recalls Elijah praying first for a drought and later for rain."
+      },
+      "pt-BR": {
+        "fact": "Tiago recorda Elias orando primeiro para que não chovesse e depois para que chovesse."
+      }
+    }
+  }
+]

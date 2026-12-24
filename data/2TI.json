@@ -1,0 +1,182 @@
+[
+  {
+    "id": "2ti-001-005",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Timothy's faith is linked to his grandmother Lois and mother Eunice."
+      },
+      "pt-BR": {
+        "fact": "A fé de Timóteo é ligada à de sua avó Loide e de sua mãe Eunice."
+      }
+    }
+  },
+  {
+    "id": "2ti-001-007",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter contrasts fear with power, love and self-control."
+      },
+      "pt-BR": {
+        "fact": "A carta contrasta o medo com o poder, o amor e o domínio próprio."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-002",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Timothy is to entrust what he learned to reliable people able to teach others."
+      },
+      "pt-BR": {
+        "fact": "Timóteo deve confiar o que aprendeu a pessoas fiéis capazes de ensinar outras."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-003",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 3,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A soldier, an athlete and a farmer illustrate perseverance in service."
+      },
+      "pt-BR": {
+        "fact": "Um soldado, um atleta e um agricultor ilustram a perseverança no serviço."
+      }
+    }
+  },
+  {
+    "id": "2ti-003-014",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 14,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Timothy had known the sacred writings since childhood."
+      },
+      "pt-BR": {
+        "fact": "Timóteo conhecia as Escrituras Sagradas desde a infância."
+      }
+    }
+  },
+  {
+    "id": "2ti-003-016",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Scripture is described as useful for teaching, correction and training in righteousness."
+      },
+      "pt-BR": {
+        "fact": "A Escritura é descrita como útil para ensinar, corrigir e instruir na justiça."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-007",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul compares his completed work to finishing a race."
+      },
+      "pt-BR": {
+        "fact": "Paulo compara seu trabalho concluído ao fim de uma corrida."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-011",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul asked Timothy to bring Mark because he was useful for ministry."
+      },
+      "pt-BR": {
+        "fact": "Paulo pediu a Timóteo que trouxesse Marcos porque ele era útil para o ministério."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-013",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul asks Timothy to bring his cloak, books and especially the parchments."
+      },
+      "pt-BR": {
+        "fact": "Paulo pede que Timóteo traga sua capa, os livros e especialmente os pergaminhos."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-020",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul left Trophimus sick in Miletus."
+      },
+      "pt-BR": {
+        "fact": "Paulo deixou Trófimo doente em Mileto."
+      }
+    }
+  }
+]

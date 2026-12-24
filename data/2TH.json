@@ -1,0 +1,182 @@
+[
+  {
+    "id": "2th-001-003",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writers thank God for the Thessalonians' growing faith and increasing love for one another."
+      },
+      "pt-BR": {
+        "fact": "Os autores agradecem a Deus pelo crescimento da fé dos tessalonicenses e do amor que tinham uns pelos outros."
+      }
+    }
+  },
+  {
+    "id": "2th-001-004",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul praises the Thessalonians' endurance and faith amid persecution."
+      },
+      "pt-BR": {
+        "fact": "Paulo elogia a perseverança e a fé dos tessalonicenses em meio às perseguições."
+      }
+    }
+  },
+  {
+    "id": "2th-001-011",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writers pray that God will bring the readers' good intentions to fulfillment."
+      },
+      "pt-BR": {
+        "fact": "Os autores oram para que Deus leve a bom termo as boas intenções dos leitores."
+      }
+    }
+  },
+  {
+    "id": "2th-002-001",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter warns readers against reports that the day of the Lord had already come."
+      },
+      "pt-BR": {
+        "fact": "A carta alerta os leitores contra notícias de que o dia do Senhor já teria chegado."
+      }
+    }
+  },
+  {
+    "id": "2th-002-015",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter asks readers to hold to teachings received by speech or letter."
+      },
+      "pt-BR": {
+        "fact": "A carta pede aos leitores que conservem os ensinamentos recebidos oralmente ou por carta."
+      }
+    }
+  },
+  {
+    "id": "2th-003-001",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writers request prayer for the Lord's message to spread swiftly."
+      },
+      "pt-BR": {
+        "fact": "Os autores pedem oração para que a mensagem do Senhor se espalhe rapidamente."
+      }
+    }
+  },
+  {
+    "id": "2th-003-008",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writers worked night and day to avoid burdening anyone."
+      },
+      "pt-BR": {
+        "fact": "Os autores trabalharam noite e dia para não pesar sobre ninguém."
+      }
+    }
+  },
+  {
+    "id": "2th-003-010",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The warning about eating concerns people unwilling to work."
+      },
+      "pt-BR": {
+        "fact": "A advertência sobre comer se dirige a quem não quer trabalhar."
+      }
+    }
+  },
+  {
+    "id": "2th-003-015",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul urges readers to warn a disobedient believer as a brother rather than treat him as an enemy."
+      },
+      "pt-BR": {
+        "fact": "Paulo orienta os leitores a advertir o desobediente como irmão, sem tratá-lo como inimigo."
+      }
+    }
+  },
+  {
+    "id": "2th-003-017",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul identifies his handwritten greeting as a mark of his letters."
+      },
+      "pt-BR": {
+        "fact": "Paulo identifica a saudação escrita de próprio punho como marca de suas cartas."
+      }
+    }
+  }
+]

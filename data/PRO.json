@@ -1,0 +1,740 @@
+[
+  {
+    "id": "pro-001-007",
+    "reference": {
+      "book": "PRO",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Proverbs places reverence for the Lord at the beginning of knowledge."
+      },
+      "pt-BR": {
+        "fact": "Provérbios coloca o temor do Senhor no início do conhecimento."
+      }
+    }
+  },
+  {
+    "id": "pro-002-003",
+    "reference": {
+      "book": "PRO",
+      "chapter": 2,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Seeking wisdom is compared to searching for silver and hidden treasure."
+      },
+      "pt-BR": {
+        "fact": "Buscar sabedoria é comparado a procurar prata e tesouros escondidos."
+      }
+    }
+  },
+  {
+    "id": "pro-003-005",
+    "reference": {
+      "book": "PRO",
+      "chapter": 3,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The reader is urged to trust the Lord instead of relying solely on personal understanding."
+      },
+      "pt-BR": {
+        "fact": "O leitor é incentivado a confiar no Senhor em vez de depender só do próprio entendimento."
+      }
+    }
+  },
+  {
+    "id": "pro-003-009",
+    "reference": {
+      "book": "PRO",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Honoring the Lord includes giving the first fruits of one's harvest."
+      },
+      "pt-BR": {
+        "fact": "Honrar o Senhor inclui oferecer os primeiros frutos da colheita."
+      }
+    }
+  },
+  {
+    "id": "pro-003-027",
+    "reference": {
+      "book": "PRO",
+      "chapter": 3,
+      "from": 27,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The reader is urged to give help today when it is already within reach."
+      },
+      "pt-BR": {
+        "fact": "O leitor é incentivado a ajudar hoje quando já tem condições de fazê-lo."
+      }
+    }
+  },
+  {
+    "id": "pro-004-023",
+    "reference": {
+      "book": "PRO",
+      "chapter": 4,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The heart deserves careful protection because it shapes the course of life."
+      },
+      "pt-BR": {
+        "fact": "O coração merece atenção especial porque orienta o rumo da vida."
+      }
+    }
+  },
+  {
+    "id": "pro-005-018",
+    "reference": {
+      "book": "PRO",
+      "chapter": 5,
+      "from": 18,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A husband is encouraged to rejoice in the wife of his youth."
+      },
+      "pt-BR": {
+        "fact": "O marido é incentivado a se alegrar com a esposa de sua juventude."
+      }
+    }
+  },
+  {
+    "id": "pro-006-006",
+    "reference": {
+      "book": "PRO",
+      "chapter": 6,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The ant stores food without needing a supervisor."
+      },
+      "pt-BR": {
+        "fact": "A formiga armazena alimento sem precisar de um supervisor."
+      }
+    }
+  },
+  {
+    "id": "pro-006-016",
+    "reference": {
+      "book": "PRO",
+      "chapter": 6,
+      "from": 16,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The seven things the Lord detests include false testimony and stirring up conflict."
+      },
+      "pt-BR": {
+        "fact": "Entre as sete coisas que o Senhor detesta estão o falso testemunho e semear discórdia."
+      }
+    }
+  },
+  {
+    "id": "pro-007-006",
+    "reference": {
+      "book": "PRO",
+      "chapter": 7,
+      "from": 6,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A young man lacking judgment walks near a woman's house at dusk."
+      },
+      "pt-BR": {
+        "fact": "Um jovem sem juízo passa perto da casa de uma mulher ao anoitecer."
+      }
+    }
+  },
+  {
+    "id": "pro-008-001",
+    "reference": {
+      "book": "PRO",
+      "chapter": 8,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Wisdom is pictured calling out at crossroads and city gates."
+      },
+      "pt-BR": {
+        "fact": "A sabedoria é retratada chamando nas encruzilhadas e nas portas da cidade."
+      }
+    }
+  },
+  {
+    "id": "pro-009-001",
+    "reference": {
+      "book": "PRO",
+      "chapter": 9,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Wisdom builds a house with seven pillars and invites guests to a meal."
+      },
+      "pt-BR": {
+        "fact": "A sabedoria constrói uma casa com sete colunas e convida pessoas para uma refeição."
+      }
+    }
+  },
+  {
+    "id": "pro-010-012",
+    "reference": {
+      "book": "PRO",
+      "chapter": 10,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hatred stirs up quarrels while love covers offenses."
+      },
+      "pt-BR": {
+        "fact": "O ódio provoca brigas, enquanto o amor cobre ofensas."
+      }
+    }
+  },
+  {
+    "id": "pro-011-001",
+    "reference": {
+      "book": "PRO",
+      "chapter": 11,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord rejects dishonest scales and delights in accurate weights."
+      },
+      "pt-BR": {
+        "fact": "O Senhor rejeita balanças desonestas e se agrada de pesos justos."
+      }
+    }
+  },
+  {
+    "id": "pro-011-025",
+    "reference": {
+      "book": "PRO",
+      "chapter": 11,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A generous person who refreshes others is promised refreshment in return."
+      },
+      "pt-BR": {
+        "fact": "Quem é generoso e dá alívio aos outros também receberá alívio."
+      }
+    }
+  },
+  {
+    "id": "pro-012-018",
+    "reference": {
+      "book": "PRO",
+      "chapter": 12,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Reckless speech can wound like a sword, while wise words bring healing."
+      },
+      "pt-BR": {
+        "fact": "A fala impensada pode ferir como espada, enquanto palavras sábias trazem cura."
+      }
+    }
+  },
+  {
+    "id": "pro-013-020",
+    "reference": {
+      "book": "PRO",
+      "chapter": 13,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Walking with wise people helps a person grow wise."
+      },
+      "pt-BR": {
+        "fact": "Conviver com sábios ajuda a pessoa a se tornar sábia."
+      }
+    }
+  },
+  {
+    "id": "pro-014-029",
+    "reference": {
+      "book": "PRO",
+      "chapter": 14,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Patience is linked with understanding and a quick temper with foolishness."
+      },
+      "pt-BR": {
+        "fact": "A paciência é associada ao entendimento e a irritação fácil à insensatez."
+      }
+    }
+  },
+  {
+    "id": "pro-015-001",
+    "reference": {
+      "book": "PRO",
+      "chapter": 15,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A gentle answer calms anger while a harsh word inflames it."
+      },
+      "pt-BR": {
+        "fact": "Uma resposta gentil acalma a ira, enquanto uma palavra dura a aumenta."
+      }
+    }
+  },
+  {
+    "id": "pro-016-018",
+    "reference": {
+      "book": "PRO",
+      "chapter": 16,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Pride is described as coming before a fall."
+      },
+      "pt-BR": {
+        "fact": "O orgulho é apresentado como algo que precede a queda."
+      }
+    }
+  },
+  {
+    "id": "pro-016-024",
+    "reference": {
+      "book": "PRO",
+      "chapter": 16,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Kind words are compared to a honeycomb that brings sweetness and healing."
+      },
+      "pt-BR": {
+        "fact": "Palavras agradáveis são comparadas a um favo de mel que traz doçura e cura."
+      }
+    }
+  },
+  {
+    "id": "pro-017-017",
+    "reference": {
+      "book": "PRO",
+      "chapter": 17,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A friend loves at all times, and a brother is born for adversity."
+      },
+      "pt-BR": {
+        "fact": "O amigo ama em todo tempo, e o irmão nasce para a adversidade."
+      }
+    }
+  },
+  {
+    "id": "pro-018-013",
+    "reference": {
+      "book": "PRO",
+      "chapter": 18,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Answering before listening is described as foolish and shameful."
+      },
+      "pt-BR": {
+        "fact": "Responder antes de ouvir é descrito como insensatez e vergonha."
+      }
+    }
+  },
+  {
+    "id": "pro-018-017",
+    "reference": {
+      "book": "PRO",
+      "chapter": 18,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The first account of a dispute can sound convincing until another person questions it."
+      },
+      "pt-BR": {
+        "fact": "A primeira versão de uma disputa pode parecer convincente até que outra pessoa a questione."
+      }
+    }
+  },
+  {
+    "id": "pro-019-017",
+    "reference": {
+      "book": "PRO",
+      "chapter": 19,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Helping the poor is compared to lending to the Lord."
+      },
+      "pt-BR": {
+        "fact": "Ajudar o pobre é comparado a emprestar ao Senhor."
+      }
+    }
+  },
+  {
+    "id": "pro-020-005",
+    "reference": {
+      "book": "PRO",
+      "chapter": 20,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A person with understanding draws out another's plans as if drawing up deep water."
+      },
+      "pt-BR": {
+        "fact": "Quem tem discernimento traz à tona os planos de outra pessoa como quem tira água das profundezas."
+      }
+    }
+  },
+  {
+    "id": "pro-021-003",
+    "reference": {
+      "book": "PRO",
+      "chapter": 21,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Justice and right conduct please the Lord more than sacrifice."
+      },
+      "pt-BR": {
+        "fact": "A justiça e a conduta correta agradam ao Senhor mais do que o sacrifício."
+      }
+    }
+  },
+  {
+    "id": "pro-022-001",
+    "reference": {
+      "book": "PRO",
+      "chapter": 22,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A good reputation is worth more than great wealth."
+      },
+      "pt-BR": {
+        "fact": "Uma boa reputação vale mais do que grandes riquezas."
+      }
+    }
+  },
+  {
+    "id": "pro-023-004",
+    "reference": {
+      "book": "PRO",
+      "chapter": 23,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Riches are pictured growing wings and flying away like an eagle."
+      },
+      "pt-BR": {
+        "fact": "As riquezas são retratadas criando asas e voando como águia."
+      }
+    }
+  },
+  {
+    "id": "pro-024-030",
+    "reference": {
+      "book": "PRO",
+      "chapter": 24,
+      "from": 30,
+      "to": 34
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An overgrown vineyard teaches the observer about the cost of laziness."
+      },
+      "pt-BR": {
+        "fact": "Uma vinha coberta de espinhos ensina ao observador o preço da preguiça."
+      }
+    }
+  },
+  {
+    "id": "pro-025-011",
+    "reference": {
+      "book": "PRO",
+      "chapter": 25,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A well-timed word is compared to golden apples in silver settings."
+      },
+      "pt-BR": {
+        "fact": "Uma palavra dita na hora certa é comparada a maçãs de ouro em enfeites de prata."
+      }
+    }
+  },
+  {
+    "id": "pro-025-021",
+    "reference": {
+      "book": "PRO",
+      "chapter": 25,
+      "from": 21,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Proverbs advises giving food and water to an enemy in need."
+      },
+      "pt-BR": {
+        "fact": "Provérbios aconselha dar comida e água a um inimigo necessitado."
+      }
+    }
+  },
+  {
+    "id": "pro-026-020",
+    "reference": {
+      "book": "PRO",
+      "chapter": 26,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Without gossip a quarrel dies down like a fire without wood."
+      },
+      "pt-BR": {
+        "fact": "Sem fofoca a discussão se apaga como fogo sem lenha."
+      }
+    }
+  },
+  {
+    "id": "pro-027-017",
+    "reference": {
+      "book": "PRO",
+      "chapter": 27,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "People sharpen one another as iron sharpens iron."
+      },
+      "pt-BR": {
+        "fact": "As pessoas se aperfeiçoam mutuamente como o ferro afia o ferro."
+      }
+    }
+  },
+  {
+    "id": "pro-028-013",
+    "reference": {
+      "book": "PRO",
+      "chapter": 28,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Confessing and abandoning wrongdoing is linked with receiving mercy."
+      },
+      "pt-BR": {
+        "fact": "Confessar e abandonar os erros está ligado a receber misericórdia."
+      }
+    }
+  },
+  {
+    "id": "pro-029-025",
+    "reference": {
+      "book": "PRO",
+      "chapter": 29,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Fear of people is compared to a trap."
+      },
+      "pt-BR": {
+        "fact": "O medo das pessoas é comparado a uma armadilha."
+      }
+    }
+  },
+  {
+    "id": "pro-030-007",
+    "reference": {
+      "book": "PRO",
+      "chapter": 30,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Agur asks for neither poverty nor riches, only enough food."
+      },
+      "pt-BR": {
+        "fact": "Agur pede que não tenha pobreza nem riqueza, apenas o alimento necessário."
+      }
+    }
+  },
+  {
+    "id": "pro-030-024",
+    "reference": {
+      "book": "PRO",
+      "chapter": 30,
+      "from": 24,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ants and locusts appear among four small creatures praised for wisdom."
+      },
+      "pt-BR": {
+        "fact": "Formigas e gafanhotos estão entre quatro pequenas criaturas elogiadas pela sabedoria."
+      }
+    }
+  },
+  {
+    "id": "pro-031-008",
+    "reference": {
+      "book": "PRO",
+      "chapter": 31,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king is urged to speak for those unable to defend themselves."
+      },
+      "pt-BR": {
+        "fact": "O rei é incentivado a falar por quem não consegue se defender."
+      }
+    }
+  },
+  {
+    "id": "pro-031-016",
+    "reference": {
+      "book": "PRO",
+      "chapter": 31,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The woman praised in the poem buys a field and plants a vineyard."
+      },
+      "pt-BR": {
+        "fact": "A mulher elogiada no poema compra um campo e planta uma vinha."
+      }
+    }
+  },
+  {
+    "id": "pro-031-020",
+    "reference": {
+      "book": "PRO",
+      "chapter": 31,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The woman praised in Proverbs reaches out to the poor and needy."
+      },
+      "pt-BR": {
+        "fact": "A mulher elogiada em Provérbios estende as mãos aos pobres e necessitados."
+      }
+    }
+  }
+]

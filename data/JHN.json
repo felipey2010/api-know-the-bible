@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "jhn-001-001",
+    "reference": {
+      "book": "JHN",
+      "chapter": 1,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John says all things came into being through the Word."
+      },
+      "pt-BR": {
+        "fact": "João afirma que todas as coisas vieram a existir por meio da Palavra."
+      }
+    }
+  },
+  {
+    "id": "jhn-001-014",
+    "reference": {
+      "book": "JHN",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Word became flesh and lived among people."
+      },
+      "pt-BR": {
+        "fact": "A Palavra se fez carne e viveu entre as pessoas."
+      }
+    }
+  },
+  {
+    "id": "jhn-001-029",
+    "reference": {
+      "book": "JHN",
+      "chapter": 1,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John described Jesus as God's Lamb who takes away the world's sin."
+      },
+      "pt-BR": {
+        "fact": "João descreveu Jesus como o Cordeiro de Deus que tira o pecado do mundo."
+      }
+    }
+  },
+  {
+    "id": "jhn-001-040",
+    "reference": {
+      "book": "JHN",
+      "chapter": 1,
+      "from": 40,
+      "to": 42
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Andrew brought his brother Simon to Jesus, who called him Cephas."
+      },
+      "pt-BR": {
+        "fact": "André levou seu irmão Simão a Jesus, que o chamou de Cefas."
+      }
+    }
+  },
+  {
+    "id": "jhn-001-045",
+    "reference": {
+      "book": "JHN",
+      "chapter": 1,
+      "from": 45,
+      "to": 46
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nathanael questioned whether anything good could come from Nazareth."
+      },
+      "pt-BR": {
+        "fact": "Natanael perguntou se de Nazaré poderia vir algo bom."
+      }
+    }
+  },
+  {
+    "id": "jhn-002-006",
+    "reference": {
+      "book": "JHN",
+      "chapter": 2,
+      "from": 6,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Cana Jesus used six stone water jars in the sign of turning water into wine."
+      },
+      "pt-BR": {
+        "fact": "Em Caná Jesus usou seis talhas de pedra no sinal em que transformou água em vinho."
+      }
+    }
+  },
+  {
+    "id": "jhn-002-019",
+    "reference": {
+      "book": "JHN",
+      "chapter": 2,
+      "from": 19,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John explains that the temple Jesus spoke of rebuilding in three days was his body."
+      },
+      "pt-BR": {
+        "fact": "João explica que o templo que Jesus disse que reergueria em três dias era seu corpo."
+      }
+    }
+  },
+  {
+    "id": "jhn-003-001",
+    "reference": {
+      "book": "JHN",
+      "chapter": 3,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nicodemus, a Pharisee, came to speak with Jesus at night."
+      },
+      "pt-BR": {
+        "fact": "Nicodemos, um fariseu, foi conversar com Jesus à noite."
+      }
+    }
+  },
+  {
+    "id": "jhn-003-014",
+    "reference": {
+      "book": "JHN",
+      "chapter": 3,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus recalled Moses lifting up the snake in the wilderness."
+      },
+      "pt-BR": {
+        "fact": "Jesus lembrou que Moisés levantou a serpente no deserto."
+      }
+    }
+  },
+  {
+    "id": "jhn-003-016",
+    "reference": {
+      "book": "JHN",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John links God's gift of his Son to his love for the world."
+      },
+      "pt-BR": {
+        "fact": "João relaciona a entrega do Filho ao amor de Deus pelo mundo."
+      }
+    }
+  },
+  {
+    "id": "jhn-003-030",
+    "reference": {
+      "book": "JHN",
+      "chapter": 3,
+      "from": 30,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John said that Jesus must increase while he himself must decrease."
+      },
+      "pt-BR": {
+        "fact": "João disse que Jesus devia crescer e ele próprio diminuir."
+      }
+    }
+  },
+  {
+    "id": "jhn-004-005",
+    "reference": {
+      "book": "JHN",
+      "chapter": 4,
+      "from": 5,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus asked a Samaritan woman for a drink beside Jacob's well."
+      },
+      "pt-BR": {
+        "fact": "Jesus pediu água a uma samaritana junto ao poço de Jacó."
+      }
+    }
+  },
+  {
+    "id": "jhn-004-023",
+    "reference": {
+      "book": "JHN",
+      "chapter": 4,
+      "from": 23,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus said that true worshipers would worship the Father in spirit and truth."
+      },
+      "pt-BR": {
+        "fact": "Jesus disse que os verdadeiros adoradores adorariam o Pai em espírito e em verdade."
+      }
+    }
+  },
+  {
+    "id": "jhn-004-028",
+    "reference": {
+      "book": "JHN",
+      "chapter": 4,
+      "from": 28,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The woman left her water jar and invited the townspeople to meet Jesus."
+      },
+      "pt-BR": {
+        "fact": "A mulher deixou o cântaro e convidou os moradores da cidade a conhecer Jesus."
+      }
+    }
+  },
+  {
+    "id": "jhn-004-046",
+    "reference": {
+      "book": "JHN",
+      "chapter": 4,
+      "from": 46,
+      "to": 53
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A royal official learned his son's fever had gone at the hour Jesus spoke."
+      },
+      "pt-BR": {
+        "fact": "Um oficial do rei soube que a febre do filho havia passado na hora em que Jesus falou."
+      }
+    }
+  },
+  {
+    "id": "jhn-005-002",
+    "reference": {
+      "book": "JHN",
+      "chapter": 5,
+      "from": 2,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus healed a man who had been ill for thirty-eight years beside a pool in Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Junto a um tanque em Jerusalém, Jesus curou um homem doente havia trinta e oito anos."
+      }
+    }
+  },
+  {
+    "id": "jhn-006-008",
+    "reference": {
+      "book": "JHN",
+      "chapter": 6,
+      "from": 8,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Andrew pointed out a boy with five barley loaves and two fish."
+      },
+      "pt-BR": {
+        "fact": "André indicou um menino que tinha cinco pães de cevada e dois peixes."
+      }
+    }
+  },
+  {
+    "id": "jhn-006-019",
+    "reference": {
+      "book": "JHN",
+      "chapter": 6,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The disciples saw Jesus walking on the sea toward their boat."
+      },
+      "pt-BR": {
+        "fact": "Os discípulos viram Jesus andando sobre o mar em direção ao barco deles."
+      }
+    }
+  },
+  {
+    "id": "jhn-006-035",
+    "reference": {
+      "book": "JHN",
+      "chapter": 6,
+      "from": 35,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus described himself as the bread of life."
+      },
+      "pt-BR": {
+        "fact": "Jesus se apresentou como o pão da vida."
+      }
+    }
+  },
+  {
+    "id": "jhn-006-068",
+    "reference": {
+      "book": "JHN",
+      "chapter": 6,
+      "from": 68,
+      "to": 68
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter said Jesus had the words of eternal life."
+      },
+      "pt-BR": {
+        "fact": "Pedro disse que Jesus tinha as palavras da vida eterna."
+      }
+    }
+  },
+  {
+    "id": "jhn-007-037",
+    "reference": {
+      "book": "JHN",
+      "chapter": 7,
+      "from": 37,
+      "to": 39
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John explains that Jesus' words about living water referred to the Spirit."
+      },
+      "pt-BR": {
+        "fact": "João explica que as palavras de Jesus sobre água viva se referiam ao Espírito."
+      }
+    }
+  },
+  {
+    "id": "jhn-008-012",
+    "reference": {
+      "book": "JHN",
+      "chapter": 8,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus called himself the light of the world."
+      },
+      "pt-BR": {
+        "fact": "Jesus se chamou de luz do mundo."
+      }
+    }
+  },
+  {
+    "id": "jhn-008-031",
+    "reference": {
+      "book": "JHN",
+      "chapter": 8,
+      "from": 31,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus linked remaining in his teaching with knowing the truth that brings freedom."
+      },
+      "pt-BR": {
+        "fact": "Jesus associou permanecer em seu ensino a conhecer a verdade que liberta."
+      }
+    }
+  },
+  {
+    "id": "jhn-009-001",
+    "reference": {
+      "book": "JHN",
+      "chapter": 9,
+      "from": 1,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus put mud on a blind man's eyes and sent him to wash in the pool of Siloam."
+      },
+      "pt-BR": {
+        "fact": "Jesus pôs barro nos olhos de um cego e o mandou lavar-se no tanque de Siloé."
+      }
+    }
+  },
+  {
+    "id": "jhn-010-003",
+    "reference": {
+      "book": "JHN",
+      "chapter": 10,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The shepherd calls his sheep by name, and they recognize his voice."
+      },
+      "pt-BR": {
+        "fact": "O pastor chama suas ovelhas pelo nome, e elas reconhecem sua voz."
+      }
+    }
+  },
+  {
+    "id": "jhn-010-009",
+    "reference": {
+      "book": "JHN",
+      "chapter": 10,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus describes himself as the gate through which people enter and find pasture."
+      },
+      "pt-BR": {
+        "fact": "Jesus se apresenta como a porta pela qual as pessoas entram e encontram pastagem."
+      }
+    }
+  },
+  {
+    "id": "jhn-010-011",
+    "reference": {
+      "book": "JHN",
+      "chapter": 10,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus describes the good shepherd as one who gives his life for the sheep."
+      },
+      "pt-BR": {
+        "fact": "Jesus descreve o bom pastor como aquele que dá a vida pelas ovelhas."
+      }
+    }
+  },
+  {
+    "id": "jhn-011-001",
+    "reference": {
+      "book": "JHN",
+      "chapter": 11,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Lazarus lived in Bethany and was the brother of Mary and Martha."
+      },
+      "pt-BR": {
+        "fact": "Lázaro morava em Betânia e era irmão de Maria e Marta."
+      }
+    }
+  },
+  {
+    "id": "jhn-011-017",
+    "reference": {
+      "book": "JHN",
+      "chapter": 11,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Lazarus had been in the tomb four days when Jesus arrived."
+      },
+      "pt-BR": {
+        "fact": "Lázaro estava no túmulo havia quatro dias quando Jesus chegou."
+      }
+    }
+  },
+  {
+    "id": "jhn-011-025",
+    "reference": {
+      "book": "JHN",
+      "chapter": 11,
+      "from": 25,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus told Martha that he is the resurrection and the life."
+      },
+      "pt-BR": {
+        "fact": "Jesus disse a Marta que ele é a ressurreição e a vida."
+      }
+    }
+  },
+  {
+    "id": "jhn-011-033",
+    "reference": {
+      "book": "JHN",
+      "chapter": 11,
+      "from": 33,
+      "to": 36
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus wept near the place where Lazarus had been laid."
+      },
+      "pt-BR": {
+        "fact": "Jesus chorou perto do lugar onde Lázaro havia sido sepultado."
+      }
+    }
+  },
+  {
+    "id": "jhn-011-043",
+    "reference": {
+      "book": "JHN",
+      "chapter": 11,
+      "from": 43,
+      "to": 44
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Lazarus came out still wrapped in burial cloths when Jesus called him."
+      },
+      "pt-BR": {
+        "fact": "Lázaro saiu ainda envolto em faixas funerárias quando Jesus o chamou."
+      }
+    }
+  },
+  {
+    "id": "jhn-012-001",
+    "reference": {
+      "book": "JHN",
+      "chapter": 12,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mary anointed Jesus' feet with costly perfume and wiped them with her hair."
+      },
+      "pt-BR": {
+        "fact": "Maria ungiu os pés de Jesus com perfume caro e os enxugou com os cabelos."
+      }
+    }
+  },
+  {
+    "id": "jhn-012-012",
+    "reference": {
+      "book": "JHN",
+      "chapter": 12,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The crowd greeted Jesus with palm branches as he approached Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "A multidão recebeu Jesus com ramos de palmeira quando ele se aproximava de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "jhn-013-004",
+    "reference": {
+      "book": "JHN",
+      "chapter": 13,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus tied a towel around himself and washed the disciples' feet."
+      },
+      "pt-BR": {
+        "fact": "Jesus amarrou uma toalha à cintura e lavou os pés dos discípulos."
+      }
+    }
+  },
+  {
+    "id": "jhn-013-021",
+    "reference": {
+      "book": "JHN",
+      "chapter": 13,
+      "from": 21,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus identified his betrayer by giving Judas a piece of bread he had dipped."
+      },
+      "pt-BR": {
+        "fact": "Jesus identificou quem o trairia ao entregar a Judas um pedaço de pão que havia molhado."
+      }
+    }
+  },
+  {
+    "id": "jhn-013-034",
+    "reference": {
+      "book": "JHN",
+      "chapter": 13,
+      "from": 34,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus said mutual love would identify his disciples."
+      },
+      "pt-BR": {
+        "fact": "Jesus disse que o amor mútuo identificaria seus discípulos."
+      }
+    }
+  },
+  {
+    "id": "jhn-014-005",
+    "reference": {
+      "book": "JHN",
+      "chapter": 14,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In response to Thomas, Jesus described himself as the way, the truth and the life."
+      },
+      "pt-BR": {
+        "fact": "Em resposta a Tomé, Jesus se apresentou como o caminho, a verdade e a vida."
+      }
+    }
+  },
+  {
+    "id": "jhn-014-026",
+    "reference": {
+      "book": "JHN",
+      "chapter": 14,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus said the Holy Spirit would remind the disciples of his teaching."
+      },
+      "pt-BR": {
+        "fact": "Jesus disse que o Espírito Santo lembraria os discípulos de seus ensinamentos."
+      }
+    }
+  },
+  {
+    "id": "jhn-015-001",
+    "reference": {
+      "book": "JHN",
+      "chapter": 15,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus describes himself as the vine, his Father as the gardener and his followers as branches."
+      },
+      "pt-BR": {
+        "fact": "Jesus se apresenta como a videira, seu Pai como o agricultor e seus seguidores como os ramos."
+      }
+    }
+  },
+  {
+    "id": "jhn-015-013",
+    "reference": {
+      "book": "JHN",
+      "chapter": 15,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus describes giving one's life for friends as the greatest love."
+      },
+      "pt-BR": {
+        "fact": "Jesus descreve dar a vida pelos amigos como o maior amor."
+      }
+    }
+  },
+  {
+    "id": "jhn-016-021",
+    "reference": {
+      "book": "JHN",
+      "chapter": 16,
+      "from": 21,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus compares sorrow turning into joy to the experience of childbirth."
+      },
+      "pt-BR": {
+        "fact": "Jesus compara a tristeza que se transforma em alegria à experiência do parto."
+      }
+    }
+  },
+  {
+    "id": "jhn-017-020",
+    "reference": {
+      "book": "JHN",
+      "chapter": 17,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus prayed for unity among those who would believe through the disciples' message."
+      },
+      "pt-BR": {
+        "fact": "Jesus orou pela união dos que creriam por meio da mensagem dos discípulos."
+      }
+    }
+  },
+  {
+    "id": "jhn-018-010",
+    "reference": {
+      "book": "JHN",
+      "chapter": 18,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John names Peter as the swordsman and Malchus as the wounded servant."
+      },
+      "pt-BR": {
+        "fact": "João identifica Pedro como quem usou a espada e Malco como o servo ferido."
+      }
+    }
+  },
+  {
+    "id": "jhn-018-036",
+    "reference": {
+      "book": "JHN",
+      "chapter": 18,
+      "from": 36,
+      "to": 36
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus told Pilate that his kingdom did not come from this world."
+      },
+      "pt-BR": {
+        "fact": "Jesus disse a Pilatos que seu reino não vinha deste mundo."
+      }
+    }
+  },
+  {
+    "id": "jhn-019-019",
+    "reference": {
+      "book": "JHN",
+      "chapter": 19,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The inscription on Jesus' cross appeared in Hebrew, Latin and Greek."
+      },
+      "pt-BR": {
+        "fact": "A inscrição na cruz de Jesus estava em hebraico, latim e grego."
+      }
+    }
+  },
+  {
+    "id": "jhn-019-023",
+    "reference": {
+      "book": "JHN",
+      "chapter": 19,
+      "from": 23,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The soldiers cast lots for Jesus' seamless tunic."
+      },
+      "pt-BR": {
+        "fact": "Os soldados sortearam a túnica sem costura de Jesus."
+      }
+    }
+  },
+  {
+    "id": "jhn-019-026",
+    "reference": {
+      "book": "JHN",
+      "chapter": 19,
+      "from": 26,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus entrusted his mother to the disciple he loved."
+      },
+      "pt-BR": {
+        "fact": "Jesus confiou sua mãe aos cuidados do discípulo que amava."
+      }
+    }
+  },
+  {
+    "id": "jhn-019-038",
+    "reference": {
+      "book": "JHN",
+      "chapter": 19,
+      "from": 38,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nicodemus brought myrrh and aloes to help prepare Jesus' body for burial."
+      },
+      "pt-BR": {
+        "fact": "Nicodemos levou mirra e aloés para ajudar a preparar o corpo de Jesus para o sepultamento."
+      }
+    }
+  },
+  {
+    "id": "jhn-020-014",
+    "reference": {
+      "book": "JHN",
+      "chapter": 20,
+      "from": 14,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mary Magdalene mistook Jesus for the gardener until he spoke her name."
+      },
+      "pt-BR": {
+        "fact": "Maria Madalena confundiu Jesus com o jardineiro até que ele a chamou pelo nome."
+      }
+    }
+  },
+  {
+    "id": "jhn-020-019",
+    "reference": {
+      "book": "JHN",
+      "chapter": 20,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus showed his hands and side to the disciples behind closed doors."
+      },
+      "pt-BR": {
+        "fact": "Jesus mostrou as mãos e o lado aos discípulos reunidos a portas fechadas."
+      }
+    }
+  },
+  {
+    "id": "jhn-020-024",
+    "reference": {
+      "book": "JHN",
+      "chapter": 20,
+      "from": 24,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Thomas was absent when Jesus first appeared to the gathered disciples."
+      },
+      "pt-BR": {
+        "fact": "Tomé estava ausente quando Jesus apareceu pela primeira vez aos discípulos reunidos."
+      }
+    }
+  },
+  {
+    "id": "jhn-020-030",
+    "reference": {
+      "book": "JHN",
+      "chapter": 20,
+      "from": 30,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John says he selected signs to help readers believe that Jesus is the Christ."
+      },
+      "pt-BR": {
+        "fact": "João diz que selecionou sinais para ajudar os leitores a crer que Jesus é o Cristo."
+      }
+    }
+  },
+  {
+    "id": "jhn-021-005",
+    "reference": {
+      "book": "JHN",
+      "chapter": 21,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus told the disciples to cast the net on the right side of the boat."
+      },
+      "pt-BR": {
+        "fact": "Jesus mandou os discípulos lançarem a rede do lado direito do barco."
+      }
+    }
+  },
+  {
+    "id": "jhn-021-011",
+    "reference": {
+      "book": "JHN",
+      "chapter": 21,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter hauled in a net containing 153 large fish without tearing it."
+      },
+      "pt-BR": {
+        "fact": "Pedro puxou uma rede com 153 peixes grandes sem que ela se rasgasse."
+      }
+    }
+  },
+  {
+    "id": "jhn-021-015",
+    "reference": {
+      "book": "JHN",
+      "chapter": 21,
+      "from": 15,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus asked Peter three times whether he loved him."
+      },
+      "pt-BR": {
+        "fact": "Jesus perguntou três vezes a Pedro se ele o amava."
+      }
+    }
+  }
+]

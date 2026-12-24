@@ -1,0 +1,218 @@
+[
+  {
+    "id": "sng-001-005",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The woman compares her dark complexion to the tents of Kedar."
+      },
+      "pt-BR": {
+        "fact": "A mulher compara sua pele escura às tendas de Quedar."
+      }
+    }
+  },
+  {
+    "id": "sng-001-015",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The beloved's eyes are compared to doves."
+      },
+      "pt-BR": {
+        "fact": "Os olhos da amada são comparados a pombas."
+      }
+    }
+  },
+  {
+    "id": "sng-002-003",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The woman compares her beloved among the young men to an apple tree among forest trees."
+      },
+      "pt-BR": {
+        "fact": "A mulher compara seu amado entre os jovens a uma macieira entre as árvores da floresta."
+      }
+    }
+  },
+  {
+    "id": "sng-002-011",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Flowers and the call of a turtledove signal the passing of winter."
+      },
+      "pt-BR": {
+        "fact": "Flores e o canto da rolinha anunciam o fim do inverno."
+      }
+    }
+  },
+  {
+    "id": "sng-002-015",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The lovers call for the little foxes that damage flowering vineyards to be caught."
+      },
+      "pt-BR": {
+        "fact": "Os apaixonados pedem que capturem as raposinhas que estragam as vinhas em flor."
+      }
+    }
+  },
+  {
+    "id": "sng-003-001",
+    "reference": {
+      "book": "SNG",
+      "chapter": 3,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The woman searches the city streets for the one she loves."
+      },
+      "pt-BR": {
+        "fact": "A mulher procura pelas ruas da cidade aquele a quem ama."
+      }
+    }
+  },
+  {
+    "id": "sng-004-012",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The bride is compared to an enclosed garden and a sealed spring."
+      },
+      "pt-BR": {
+        "fact": "A noiva é comparada a um jardim fechado e a uma fonte selada."
+      }
+    }
+  },
+  {
+    "id": "sng-004-016",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker invites the north and south winds to spread the garden's fragrance."
+      },
+      "pt-BR": {
+        "fact": "A voz do poema convida os ventos norte e sul a espalhar o perfume do jardim."
+      }
+    }
+  },
+  {
+    "id": "sng-005-002",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 2,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The woman opens the door only to find her beloved gone."
+      },
+      "pt-BR": {
+        "fact": "A mulher abre a porta e descobre que seu amado já partiu."
+      }
+    }
+  },
+  {
+    "id": "sng-006-002",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The beloved has gone down to his garden to gather lilies."
+      },
+      "pt-BR": {
+        "fact": "O amado desceu ao jardim para colher lírios."
+      }
+    }
+  },
+  {
+    "id": "sng-007-011",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 11,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The woman invites her beloved to visit the vineyards early in the morning."
+      },
+      "pt-BR": {
+        "fact": "A mulher convida o amado a visitar as vinhas de manhã cedo."
+      }
+    }
+  },
+  {
+    "id": "sng-008-006",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Love is described as stronger than floods that cannot sweep it away."
+      },
+      "pt-BR": {
+        "fact": "O amor é descrito como mais forte que as enchentes que não conseguem arrastá-lo."
+      }
+    }
+  }
+]

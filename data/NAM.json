@@ -1,0 +1,182 @@
+[
+  {
+    "id": "nam-001-001",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nahum's prophecy concerns Nineveh."
+      },
+      "pt-BR": {
+        "fact": "A profecia de Naum trata de Nínive."
+      }
+    }
+  },
+  {
+    "id": "nam-001-003",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nahum describes the Lord as slow to anger and great in power."
+      },
+      "pt-BR": {
+        "fact": "Naum descreve o Senhor como tardio em irar-se e grande em poder."
+      }
+    }
+  },
+  {
+    "id": "nam-001-007",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Lord is described as a stronghold in times of distress."
+      },
+      "pt-BR": {
+        "fact": "O Senhor é descrito como fortaleza em tempos de angústia."
+      }
+    }
+  },
+  {
+    "id": "nam-001-015",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A messenger on the mountains announces peace to Judah."
+      },
+      "pt-BR": {
+        "fact": "Um mensageiro nos montes anuncia paz a Judá."
+      }
+    }
+  },
+  {
+    "id": "nam-002-004",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Chariots racing through the streets are compared to flashes of lightning."
+      },
+      "pt-BR": {
+        "fact": "Carros de guerra correndo pelas ruas são comparados a relâmpagos."
+      }
+    }
+  },
+  {
+    "id": "nam-002-008",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nineveh is compared to a pool whose waters drain away."
+      },
+      "pt-BR": {
+        "fact": "Nínive é comparada a um tanque cujas águas se escoam."
+      }
+    }
+  },
+  {
+    "id": "nam-002-009",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The call to plunder Nineveh names silver and gold."
+      },
+      "pt-BR": {
+        "fact": "A ordem de saquear Nínive menciona prata e ouro."
+      }
+    }
+  },
+  {
+    "id": "nam-003-001",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nahum calls Nineveh a city of bloodshed, lies and plunder."
+      },
+      "pt-BR": {
+        "fact": "Naum descreve Nínive como cidade de sangue, mentiras e saques."
+      }
+    }
+  },
+  {
+    "id": "nam-003-012",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The city's fortresses are compared to fig trees dropping ripe fruit when shaken."
+      },
+      "pt-BR": {
+        "fact": "As fortalezas da cidade são comparadas a figueiras que soltam frutos maduros quando sacudidas."
+      }
+    }
+  },
+  {
+    "id": "nam-003-018",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nahum tells the king of Assyria that his people are scattered across the mountains."
+      },
+      "pt-BR": {
+        "fact": "Naum diz ao rei da Assíria que seu povo está disperso pelos montes."
+      }
+    }
+  }
+]

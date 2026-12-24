@@ -1,0 +1,182 @@
+[
+  {
+    "id": "hag-001-001",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Haggai delivered the Lord's message to Zerubbabel the governor and Joshua the high priest."
+      },
+      "pt-BR": {
+        "fact": "Ageu levou a mensagem do Senhor ao governador Zorobabel e ao sumo sacerdote Josué."
+      }
+    }
+  },
+  {
+    "id": "hag-001-002",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Haggai contrasts the people's paneled homes with the ruined temple."
+      },
+      "pt-BR": {
+        "fact": "Ageu contrasta as casas revestidas de madeira do povo com o templo em ruínas."
+      }
+    }
+  },
+  {
+    "id": "hag-001-006",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Scarce earnings are compared to wages put into a bag with holes."
+      },
+      "pt-BR": {
+        "fact": "Os ganhos escassos são comparados a salários guardados numa bolsa furada."
+      }
+    }
+  },
+  {
+    "id": "hag-001-008",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people are told to bring timber from the hills to rebuild the temple."
+      },
+      "pt-BR": {
+        "fact": "O povo recebe a ordem de trazer madeira dos montes para reconstruir o templo."
+      }
+    }
+  },
+  {
+    "id": "hag-001-014",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Work on the temple began on the twenty-fourth day of the sixth month of Darius's second year."
+      },
+      "pt-BR": {
+        "fact": "As obras do templo começaram no dia vinte e quatro do sexto mês do segundo ano de Dario."
+      }
+    }
+  },
+  {
+    "id": "hag-002-003",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God encourages those who remember the former temple to keep working."
+      },
+      "pt-BR": {
+        "fact": "Deus encoraja os que se lembram do antigo templo a continuar trabalhando."
+      }
+    }
+  },
+  {
+    "id": "hag-002-008",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God declares that the silver and gold belong to him."
+      },
+      "pt-BR": {
+        "fact": "Deus declara que a prata e o ouro lhe pertencem."
+      }
+    }
+  },
+  {
+    "id": "hag-002-009",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promises that the temple's future glory will surpass its former glory."
+      },
+      "pt-BR": {
+        "fact": "Deus promete que a glória futura do templo superará a anterior."
+      }
+    }
+  },
+  {
+    "id": "hag-002-011",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Haggai questioned the priests about how holiness and uncleanness were transmitted by touch."
+      },
+      "pt-BR": {
+        "fact": "Ageu perguntou aos sacerdotes sobre a transmissão da santidade e da impureza pelo contato."
+      }
+    }
+  },
+  {
+    "id": "hag-002-023",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God compares his chosen servant Zerubbabel to a signet ring."
+      },
+      "pt-BR": {
+        "fact": "Deus compara seu servo escolhido Zorobabel a um anel de selar."
+      }
+    }
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "1ki-001-032",
+    "reference": {
+      "book": "1KI",
+      "chapter": 1,
+      "from": 32,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon rode David's mule to Gihon, where Zadok anointed him king."
+      },
+      "pt-BR": {
+        "fact": "Salomão montou a mula de Davi até Giom, onde Zadoque o ungiu rei."
+      }
+    }
+  },
+  {
+    "id": "1ki-002-010",
+    "reference": {
+      "book": "1KI",
+      "chapter": 2,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon succeeded David on the throne of Israel."
+      },
+      "pt-BR": {
+        "fact": "Salomão sucedeu a Davi no trono de Israel."
+      }
+    }
+  },
+  {
+    "id": "1ki-003-005",
+    "reference": {
+      "book": "1KI",
+      "chapter": 3,
+      "from": 5,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon asked God for discernment to judge the people fairly."
+      },
+      "pt-BR": {
+        "fact": "Salomão pediu a Deus discernimento para julgar o povo com justiça."
+      }
+    }
+  },
+  {
+    "id": "1ki-003-023",
+    "reference": {
+      "book": "1KI",
+      "chapter": 3,
+      "from": 23,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon identified a baby's mother by her willingness to give him up to save his life."
+      },
+      "pt-BR": {
+        "fact": "Salomão reconheceu a mãe de um bebê pela disposição dela de entregá-lo para salvar sua vida."
+      }
+    }
+  },
+  {
+    "id": "1ki-004-032",
+    "reference": {
+      "book": "1KI",
+      "chapter": 4,
+      "from": 32,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon composed three thousand proverbs and 1,005 songs."
+      },
+      "pt-BR": {
+        "fact": "Salomão compôs três mil provérbios e 1.005 cânticos."
+      }
+    }
+  },
+  {
+    "id": "1ki-005-008",
+    "reference": {
+      "book": "1KI",
+      "chapter": 5,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hiram agreed to supply Solomon with timber from Lebanon."
+      },
+      "pt-BR": {
+        "fact": "Hirão concordou em fornecer a Salomão madeira do Líbano."
+      }
+    }
+  },
+  {
+    "id": "1ki-006-007",
+    "reference": {
+      "book": "1KI",
+      "chapter": 6,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Stones were prepared at the quarry so no iron tools were heard at the temple site."
+      },
+      "pt-BR": {
+        "fact": "As pedras eram preparadas na pedreira para que não se ouvissem ferramentas de ferro na obra do templo."
+      }
+    }
+  },
+  {
+    "id": "1ki-006-037",
+    "reference": {
+      "book": "1KI",
+      "chapter": 6,
+      "from": 37,
+      "to": 38
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon took seven years to build the temple."
+      },
+      "pt-BR": {
+        "fact": "Salomão levou sete anos para construir o templo."
+      }
+    }
+  },
+  {
+    "id": "1ki-007-023",
+    "reference": {
+      "book": "1KI",
+      "chapter": 7,
+      "from": 23,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Twelve bronze oxen supported a large basin called the Sea."
+      },
+      "pt-BR": {
+        "fact": "Doze bois de bronze sustentavam uma grande bacia chamada Mar."
+      }
+    }
+  },
+  {
+    "id": "1ki-008-009",
+    "reference": {
+      "book": "1KI",
+      "chapter": 8,
+      "from": 9,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A cloud filled the temple after the priests placed the ark inside."
+      },
+      "pt-BR": {
+        "fact": "Uma nuvem encheu o templo depois que os sacerdotes colocaram a arca lá dentro."
+      }
+    }
+  },
+  {
+    "id": "1ki-008-027",
+    "reference": {
+      "book": "1KI",
+      "chapter": 8,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon acknowledged that even the highest heavens could not contain God."
+      },
+      "pt-BR": {
+        "fact": "Salomão reconheceu que nem os mais altos céus poderiam conter Deus."
+      }
+    }
+  },
+  {
+    "id": "1ki-009-026",
+    "reference": {
+      "book": "1KI",
+      "chapter": 9,
+      "from": 26,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Solomon's fleet brought gold from Ophir."
+      },
+      "pt-BR": {
+        "fact": "A frota de Salomão trouxe ouro de Ofir."
+      }
+    }
+  },
+  {
+    "id": "1ki-010-001",
+    "reference": {
+      "book": "1KI",
+      "chapter": 10,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The queen of Sheba tested Solomon with difficult questions."
+      },
+      "pt-BR": {
+        "fact": "A rainha de Sabá pôs Salomão à prova com perguntas difíceis."
+      }
+    }
+  },
+  {
+    "id": "1ki-011-029",
+    "reference": {
+      "book": "1KI",
+      "chapter": 11,
+      "from": 29,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ahijah tore a new cloak into twelve pieces and gave ten to Jeroboam."
+      },
+      "pt-BR": {
+        "fact": "Aías rasgou uma capa nova em doze pedaços e deu dez a Jeroboão."
+      }
+    }
+  },
+  {
+    "id": "1ki-012-013",
+    "reference": {
+      "book": "1KI",
+      "chapter": 12,
+      "from": 13,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rehoboam's harsh answer led the northern tribes to reject David's dynasty."
+      },
+      "pt-BR": {
+        "fact": "A resposta dura de Roboão levou as tribos do norte a rejeitar a dinastia de Davi."
+      }
+    }
+  },
+  {
+    "id": "1ki-012-028",
+    "reference": {
+      "book": "1KI",
+      "chapter": 12,
+      "from": 28,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jeroboam placed golden calves at Bethel and Dan."
+      },
+      "pt-BR": {
+        "fact": "Jeroboão colocou bezerros de ouro em Betel e em Dã."
+      }
+    }
+  },
+  {
+    "id": "1ki-013-004",
+    "reference": {
+      "book": "1KI",
+      "chapter": 13,
+      "from": 4,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jeroboam's hand was restored after the man of God prayed."
+      },
+      "pt-BR": {
+        "fact": "A mão de Jeroboão foi restaurada depois que o homem de Deus orou."
+      }
+    }
+  },
+  {
+    "id": "1ki-014-001",
+    "reference": {
+      "book": "1KI",
+      "chapter": 14,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jeroboam's wife disguised herself to ask Ahijah about her sick son."
+      },
+      "pt-BR": {
+        "fact": "A mulher de Jeroboão se disfarçou para consultar Aías sobre o filho doente."
+      }
+    }
+  },
+  {
+    "id": "1ki-015-011",
+    "reference": {
+      "book": "1KI",
+      "chapter": 15,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Asa removed Maacah from her position as queen mother because she had made an idol."
+      },
+      "pt-BR": {
+        "fact": "Asa destituiu Maaca do cargo de rainha-mãe porque ela havia feito um ídolo."
+      }
+    }
+  },
+  {
+    "id": "1ki-016-024",
+    "reference": {
+      "book": "1KI",
+      "chapter": 16,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Omri bought a hill and built the city of Samaria there."
+      },
+      "pt-BR": {
+        "fact": "Onri comprou um monte e ali construiu a cidade de Samaria."
+      }
+    }
+  },
+  {
+    "id": "1ki-017-004",
+    "reference": {
+      "book": "1KI",
+      "chapter": 17,
+      "from": 4,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ravens brought Elijah bread and meat morning and evening."
+      },
+      "pt-BR": {
+        "fact": "Corvos levavam pão e carne a Elias de manhã e à tarde."
+      }
+    }
+  },
+  {
+    "id": "1ki-017-012",
+    "reference": {
+      "book": "1KI",
+      "chapter": 17,
+      "from": 12,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The widow's flour and oil lasted through the drought as Elijah had promised."
+      },
+      "pt-BR": {
+        "fact": "A farinha e o azeite da viúva duraram durante a seca, como Elias havia prometido."
+      }
+    }
+  },
+  {
+    "id": "1ki-018-019",
+    "reference": {
+      "book": "1KI",
+      "chapter": 18,
+      "from": 19,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elijah called the people at Mount Carmel to choose between the Lord and Baal."
+      },
+      "pt-BR": {
+        "fact": "Elias chamou o povo no monte Carmelo a escolher entre o Senhor e Baal."
+      }
+    }
+  },
+  {
+    "id": "1ki-018-033",
+    "reference": {
+      "book": "1KI",
+      "chapter": 18,
+      "from": 33,
+      "to": 38
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Water soaked Elijah's altar before fire from the Lord consumed the offering."
+      },
+      "pt-BR": {
+        "fact": "O altar de Elias foi encharcado de água antes que o fogo do Senhor consumisse a oferta."
+      }
+    }
+  },
+  {
+    "id": "1ki-019-004",
+    "reference": {
+      "book": "1KI",
+      "chapter": 19,
+      "from": 4,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An angel twice urged Elijah to eat before his long journey to Horeb."
+      },
+      "pt-BR": {
+        "fact": "Um anjo incentivou Elias duas vezes a comer antes da longa viagem até Horebe."
+      }
+    }
+  },
+  {
+    "id": "1ki-019-011",
+    "reference": {
+      "book": "1KI",
+      "chapter": 19,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elijah heard a quiet sound after wind, earthquake and fire."
+      },
+      "pt-BR": {
+        "fact": "Elias ouviu um som suave depois do vento, do terremoto e do fogo."
+      }
+    }
+  },
+  {
+    "id": "1ki-019-019",
+    "reference": {
+      "book": "1KI",
+      "chapter": 19,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Elijah threw his cloak over Elisha as Elisha was plowing."
+      },
+      "pt-BR": {
+        "fact": "Elias lançou sua capa sobre Eliseu enquanto ele arava."
+      }
+    }
+  },
+  {
+    "id": "1ki-020-001",
+    "reference": {
+      "book": "1KI",
+      "chapter": 20,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ben-Hadad besieged Samaria with the support of thirty-two kings."
+      },
+      "pt-BR": {
+        "fact": "Ben-Hadade cercou Samaria com o apoio de trinta e dois reis."
+      }
+    }
+  },
+  {
+    "id": "1ki-021-001",
+    "reference": {
+      "book": "1KI",
+      "chapter": 21,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Naboth refused to sell Ahab the vineyard inherited from his ancestors."
+      },
+      "pt-BR": {
+        "fact": "Nabote recusou vender a Acabe a vinha herdada de seus antepassados."
+      }
+    }
+  },
+  {
+    "id": "1ki-022-030",
+    "reference": {
+      "book": "1KI",
+      "chapter": 22,
+      "from": 30,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ahab disguised himself for battle but was struck by a randomly aimed arrow."
+      },
+      "pt-BR": {
+        "fact": "Acabe se disfarçou para a batalha, mas foi atingido por uma flecha lançada ao acaso."
+      }
+    }
+  }
+]

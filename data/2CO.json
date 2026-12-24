@@ -1,0 +1,236 @@
+[
+  {
+    "id": "2co-001-003",
+    "reference": {
+      "book": "2CO",
+      "chapter": 1,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says comfort received from God equips people to comfort others."
+      },
+      "pt-BR": {
+        "fact": "Paulo diz que o consolo recebido de Deus capacita as pessoas a consolar outras."
+      }
+    }
+  },
+  {
+    "id": "2co-002-006",
+    "reference": {
+      "book": "2CO",
+      "chapter": 2,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul urges the community to forgive and comfort someone who had been punished."
+      },
+      "pt-BR": {
+        "fact": "Paulo incentiva a comunidade a perdoar e consolar alguém que havia sido punido."
+      }
+    }
+  },
+  {
+    "id": "2co-003-002",
+    "reference": {
+      "book": "2CO",
+      "chapter": 3,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul describes the Corinthians as a letter written on human hearts."
+      },
+      "pt-BR": {
+        "fact": "Paulo descreve os coríntios como uma carta escrita em corações humanos."
+      }
+    }
+  },
+  {
+    "id": "2co-004-007",
+    "reference": {
+      "book": "2CO",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul compares human frailty to clay jars holding treasure."
+      },
+      "pt-BR": {
+        "fact": "Paulo compara a fragilidade humana a vasos de barro que guardam um tesouro."
+      }
+    }
+  },
+  {
+    "id": "2co-005-017",
+    "reference": {
+      "book": "2CO",
+      "chapter": 5,
+      "from": 17,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul connects new creation in Christ with a ministry of reconciliation."
+      },
+      "pt-BR": {
+        "fact": "Paulo relaciona a nova criação em Cristo ao ministério da reconciliação."
+      }
+    }
+  },
+  {
+    "id": "2co-006-004",
+    "reference": {
+      "book": "2CO",
+      "chapter": 6,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul lists sleepless nights and hunger among hardships endured in ministry."
+      },
+      "pt-BR": {
+        "fact": "Paulo inclui noites sem dormir e fome entre as dificuldades enfrentadas no ministério."
+      }
+    }
+  },
+  {
+    "id": "2co-007-005",
+    "reference": {
+      "book": "2CO",
+      "chapter": 7,
+      "from": 5,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Titus's arrival comforted Paul in Macedonia."
+      },
+      "pt-BR": {
+        "fact": "A chegada de Tito consolou Paulo na Macedônia."
+      }
+    }
+  },
+  {
+    "id": "2co-008-001",
+    "reference": {
+      "book": "2CO",
+      "chapter": 8,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Macedonian churches gave generously despite deep poverty."
+      },
+      "pt-BR": {
+        "fact": "As igrejas da Macedônia contribuíram com generosidade apesar da extrema pobreza."
+      }
+    }
+  },
+  {
+    "id": "2co-009-006",
+    "reference": {
+      "book": "2CO",
+      "chapter": 9,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul compares giving to sowing and encourages cheerful generosity."
+      },
+      "pt-BR": {
+        "fact": "Paulo compara a contribuição à semeadura e incentiva a generosidade alegre."
+      }
+    }
+  },
+  {
+    "id": "2co-010-017",
+    "reference": {
+      "book": "2CO",
+      "chapter": 10,
+      "from": 17,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says approval comes from the Lord rather than self-praise."
+      },
+      "pt-BR": {
+        "fact": "Paulo diz que a aprovação vem do Senhor em vez do elogio a si mesmo."
+      }
+    }
+  },
+  {
+    "id": "2co-011-032",
+    "reference": {
+      "book": "2CO",
+      "chapter": 11,
+      "from": 32,
+      "to": 33
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul escaped Damascus in a basket lowered through an opening in the wall."
+      },
+      "pt-BR": {
+        "fact": "Paulo escapou de Damasco num cesto descido por uma abertura na muralha."
+      }
+    }
+  },
+  {
+    "id": "2co-012-007",
+    "reference": {
+      "book": "2CO",
+      "chapter": 12,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul prayed three times for the removal of what he called a thorn in his flesh."
+      },
+      "pt-BR": {
+        "fact": "Paulo orou três vezes pela remoção do que chamou de espinho na carne."
+      }
+    }
+  },
+  {
+    "id": "2co-013-005",
+    "reference": {
+      "book": "2CO",
+      "chapter": 13,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul urges his readers to examine whether they are living in faith."
+      },
+      "pt-BR": {
+        "fact": "Paulo incentiva os leitores a examinar se estão vivendo na fé."
+      }
+    }
+  }
+]

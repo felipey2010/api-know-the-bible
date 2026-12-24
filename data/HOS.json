@@ -1,0 +1,326 @@
+[
+  {
+    "id": "hos-001-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 1,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hosea married Gomer, daughter of Diblaim."
+      },
+      "pt-BR": {
+        "fact": "Oseias se casou com Gômer, filha de Diblaim."
+      }
+    }
+  },
+  {
+    "id": "hos-001-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God told Hosea to name his son Jezreel."
+      },
+      "pt-BR": {
+        "fact": "Deus ordenou a Oseias que chamasse seu filho de Jezreel."
+      }
+    }
+  },
+  {
+    "id": "hos-002-019",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God uses the image of betrothal to promise lasting faithfulness."
+      },
+      "pt-BR": {
+        "fact": "Deus usa a imagem do noivado para prometer fidelidade duradoura."
+      }
+    }
+  },
+  {
+    "id": "hos-003-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 3,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hosea paid silver and barley to bring back a woman he was told to love."
+      },
+      "pt-BR": {
+        "fact": "Oseias pagou prata e cevada pela mulher que recebeu a ordem de amar."
+      }
+    }
+  },
+  {
+    "id": "hos-004-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The complaint against the land includes a lack of faithfulness, kindness and knowledge of God."
+      },
+      "pt-BR": {
+        "fact": "A acusação contra a terra inclui a falta de fidelidade, bondade e conhecimento de Deus."
+      }
+    }
+  },
+  {
+    "id": "hos-004-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hosea links the people's destruction to lack of knowledge."
+      },
+      "pt-BR": {
+        "fact": "Oseias relaciona a destruição do povo à falta de conhecimento."
+      }
+    }
+  },
+  {
+    "id": "hos-005-014",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God compares himself to a lion confronting Ephraim and Judah."
+      },
+      "pt-BR": {
+        "fact": "Deus se compara a um leão diante de Efraim e Judá."
+      }
+    }
+  },
+  {
+    "id": "hos-006-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people's fleeting loyalty is compared to a morning cloud and early dew."
+      },
+      "pt-BR": {
+        "fact": "A lealdade passageira do povo é comparada à nuvem da manhã e ao orvalho da madrugada."
+      }
+    }
+  },
+  {
+    "id": "hos-006-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God values faithful love and knowledge of him above sacrifices."
+      },
+      "pt-BR": {
+        "fact": "Deus valoriza o amor fiel e o conhecimento dele acima dos sacrifícios."
+      }
+    }
+  },
+  {
+    "id": "hos-007-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ephraim is compared to a flatbread left unturned."
+      },
+      "pt-BR": {
+        "fact": "Efraim é comparado a um pão que não foi virado ao assar."
+      }
+    }
+  },
+  {
+    "id": "hos-008-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Sowing wind and harvesting a whirlwind illustrate the consequences of Israel's actions."
+      },
+      "pt-BR": {
+        "fact": "Semear vento e colher tempestade ilustram as consequências dos atos de Israel."
+      }
+    }
+  },
+  {
+    "id": "hos-009-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God compares finding Israel to discovering grapes in the wilderness."
+      },
+      "pt-BR": {
+        "fact": "Deus compara o encontro com Israel à descoberta de uvas no deserto."
+      }
+    }
+  },
+  {
+    "id": "hos-010-012",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hosea urges the people to sow righteousness and break up unplowed ground."
+      },
+      "pt-BR": {
+        "fact": "Oseias incentiva o povo a semear justiça e preparar a terra para o cultivo."
+      }
+    }
+  },
+  {
+    "id": "hos-011-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 11,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God recalls teaching Ephraim to walk and carrying him in his arms."
+      },
+      "pt-BR": {
+        "fact": "Deus recorda como ensinou Efraim a andar e o carregou nos braços."
+      }
+    }
+  },
+  {
+    "id": "hos-012-012",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hosea recalls Jacob tending sheep to obtain a wife."
+      },
+      "pt-BR": {
+        "fact": "Oseias recorda que Jacó cuidou de ovelhas para conseguir uma esposa."
+      }
+    }
+  },
+  {
+    "id": "hos-013-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people are compared to morning mist and vanishing dew."
+      },
+      "pt-BR": {
+        "fact": "O povo é comparado à neblina da manhã e ao orvalho que desaparece."
+      }
+    }
+  },
+  {
+    "id": "hos-014-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 14,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hosea urges Israel to return to God with words asking forgiveness."
+      },
+      "pt-BR": {
+        "fact": "Oseias convida Israel a voltar a Deus com palavras de arrependimento e pedido de perdão."
+      }
+    }
+  },
+  {
+    "id": "hos-014-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 14,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel's recovery is pictured as a blooming lily and spreading branches."
+      },
+      "pt-BR": {
+        "fact": "A recuperação de Israel é retratada como um lírio florescendo e ramos se espalhando."
+      }
+    }
+  }
+]

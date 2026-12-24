@@ -1,0 +1,13 @@
+# Generated files and local tooling
+dist/
+.dist/
+coverage/
+.local-pg/
+src/generated/
+prisma/migrations/
+package-lock.json
+
+# Editorial content and documentation
+data/
+doc/
+*.md

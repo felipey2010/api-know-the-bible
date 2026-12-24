@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "gen-001-001",
+    "reference": {
+      "book": "GEN",
+      "chapter": 1,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Genesis opens with God creating the heavens and the earth."
+      },
+      "pt-BR": {
+        "fact": "Gênesis começa com Deus criando os céus e a terra."
+      }
+    }
+  },
+  {
+    "id": "gen-001-003",
+    "reference": {
+      "book": "GEN",
+      "chapter": 1,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God created light, separated it from darkness and named them day and night."
+      },
+      "pt-BR": {
+        "fact": "Deus criou a luz, separou-a das trevas e chamou a luz de dia e as trevas de noite."
+      }
+    }
+  },
+  {
+    "id": "gen-001-009",
+    "reference": {
+      "book": "GEN",
+      "chapter": 1,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God gathered the waters together and named the dry ground land and the gathered waters seas."
+      },
+      "pt-BR": {
+        "fact": "Deus reuniu as águas e chamou a parte seca de terra e as águas reunidas de mares."
+      }
+    }
+  },
+  {
+    "id": "gen-001-011",
+    "reference": {
+      "book": "GEN",
+      "chapter": 1,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Plants bearing seeds and trees bearing fruit appeared on the third day."
+      },
+      "pt-BR": {
+        "fact": "No terceiro dia surgiram plantas com sementes e árvores frutíferas."
+      }
+    }
+  },
+  {
+    "id": "gen-001-014",
+    "reference": {
+      "book": "GEN",
+      "chapter": 1,
+      "from": 14,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The lights in the sky were to mark seasons, days and years."
+      },
+      "pt-BR": {
+        "fact": "Os luminares no céu deviam marcar as estações, os dias e os anos."
+      }
+    }
+  },
+  {
+    "id": "gen-001-020",
+    "reference": {
+      "book": "GEN",
+      "chapter": 1,
+      "from": 20,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The fifth day brought creatures of the water and birds of the sky."
+      },
+      "pt-BR": {
+        "fact": "No quinto dia surgiram os animais das águas e as aves do céu."
+      }
+    }
+  },
+  {
+    "id": "gen-001-026",
+    "reference": {
+      "book": "GEN",
+      "chapter": 1,
+      "from": 26,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God created both man and woman in his image."
+      },
+      "pt-BR": {
+        "fact": "Deus criou o homem e a mulher à sua imagem."
+      }
+    }
+  },
+  {
+    "id": "gen-002-002",
+    "reference": {
+      "book": "GEN",
+      "chapter": 2,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God blessed the seventh day and rested from his work."
+      },
+      "pt-BR": {
+        "fact": "Deus abençoou o sétimo dia e descansou de sua obra."
+      }
+    }
+  },
+  {
+    "id": "gen-002-007",
+    "reference": {
+      "book": "GEN",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God formed the man from dust and breathed life into his nostrils."
+      },
+      "pt-BR": {
+        "fact": "Deus formou o homem do pó e soprou vida em suas narinas."
+      }
+    }
+  },
+  {
+    "id": "gen-002-010",
+    "reference": {
+      "book": "GEN",
+      "chapter": 2,
+      "from": 10,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A river flowing out of Eden divided into four branches."
+      },
+      "pt-BR": {
+        "fact": "Um rio que saía do Éden se dividia em quatro braços."
+      }
+    }
+  },
+  {
+    "id": "gen-002-015",
+    "reference": {
+      "book": "GEN",
+      "chapter": 2,
+      "from": 15,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God put the man in Eden to tend the garden and forbade him to eat from the tree of the knowledge of good and evil."
+      },
+      "pt-BR": {
+        "fact": "Deus pôs o homem no Éden para cuidar do jardim e o proibiu de comer da árvore do conhecimento do bem e do mal."
+      }
+    }
+  },
+  {
+    "id": "gen-002-019",
+    "reference": {
+      "book": "GEN",
+      "chapter": 2,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The man gave names to the animals and birds."
+      },
+      "pt-BR": {
+        "fact": "O homem deu nomes aos animais e às aves."
+      }
+    }
+  },
+  {
+    "id": "gen-003-001",
+    "reference": {
+      "book": "GEN",
+      "chapter": 3,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A serpent questioned the woman about what God had allowed them to eat."
+      },
+      "pt-BR": {
+        "fact": "Uma serpente perguntou à mulher o que Deus havia permitido que comessem."
+      }
+    }
+  },
+  {
+    "id": "gen-003-006",
+    "reference": {
+      "book": "GEN",
+      "chapter": 3,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "After eating the fruit, the couple sewed fig leaves together to cover themselves."
+      },
+      "pt-BR": {
+        "fact": "Depois de comerem o fruto, os dois costuraram folhas de figueira para se cobrir."
+      }
+    }
+  },
+  {
+    "id": "gen-003-020",
+    "reference": {
+      "book": "GEN",
+      "chapter": 3,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Adam named his wife Eve because she would be the mother of all the living."
+      },
+      "pt-BR": {
+        "fact": "Adão chamou sua mulher de Eva porque ela seria a mãe de todos os viventes."
+      }
+    }
+  },
+  {
+    "id": "gen-004-002",
+    "reference": {
+      "book": "GEN",
+      "chapter": 4,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Abel tended sheep while Cain worked the soil."
+      },
+      "pt-BR": {
+        "fact": "Abel cuidava de ovelhas e Caim cultivava a terra."
+      }
+    }
+  },
+  {
+    "id": "gen-004-008",
+    "reference": {
+      "book": "GEN",
+      "chapter": 4,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Cain killed his brother Abel in the field and was then asked where Abel was."
+      },
+      "pt-BR": {
+        "fact": "Caim matou seu irmão Abel no campo e depois foi questionado sobre onde Abel estava."
+      }
+    }
+  },
+  {
+    "id": "gen-004-025",
+    "reference": {
+      "book": "GEN",
+      "chapter": 4,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Eve saw Seth as the son God gave her in place of Abel."
+      },
+      "pt-BR": {
+        "fact": "Eva viu em Sete o filho que Deus lhe deu no lugar de Abel."
+      }
+    }
+  },
+  {
+    "id": "gen-005-021",
+    "reference": {
+      "book": "GEN",
+      "chapter": 5,
+      "from": 21,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Enoch walked with God and then disappeared because God took him."
+      },
+      "pt-BR": {
+        "fact": "Enoque andou com Deus e depois desapareceu porque Deus o levou."
+      }
+    }
+  },
+  {
+    "id": "gen-005-027",
+    "reference": {
+      "book": "GEN",
+      "chapter": 5,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Methuselah lived 969 years."
+      },
+      "pt-BR": {
+        "fact": "Matusalém viveu 969 anos."
+      }
+    }
+  },
+  {
+    "id": "gen-006-009",
+    "reference": {
+      "book": "GEN",
+      "chapter": 6,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Noah's three sons were Shem, Ham and Japheth."
+      },
+      "pt-BR": {
+        "fact": "Os três filhos de Noé eram Sem, Cam e Jafé."
+      }
+    }
+  },
+  {
+    "id": "gen-006-014",
+    "reference": {
+      "book": "GEN",
+      "chapter": 6,
+      "from": 14,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God told Noah to coat the ark with pitch inside and out."
+      },
+      "pt-BR": {
+        "fact": "Deus mandou Noé revestir a arca de betume por dentro e por fora."
+      }
+    }
+  },
+  {
+    "id": "gen-006-015",
+    "reference": {
+      "book": "GEN",
+      "chapter": 6,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The ark measured three hundred cubits long, fifty wide and thirty high."
+      },
+      "pt-BR": {
+        "fact": "A arca media trezentos côvados de comprimento, cinquenta de largura e trinta de altura."
+      }
+    }
+  },
+  {
+    "id": "gen-006-018",
+    "reference": {
+      "book": "GEN",
+      "chapter": 6,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Noah was to enter the ark with his wife, his sons and their wives."
+      },
+      "pt-BR": {
+        "fact": "Noé deveria entrar na arca com a esposa, os filhos e as noras."
+      }
+    }
+  },
+  {
+    "id": "gen-007-002",
+    "reference": {
+      "book": "GEN",
+      "chapter": 7,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Noah was told to take more clean animals than unclean animals into the ark."
+      },
+      "pt-BR": {
+        "fact": "Noé recebeu a ordem de levar para a arca mais animais puros do que impuros."
+      }
+    }
+  },
+  {
+    "id": "gen-007-011",
+    "reference": {
+      "book": "GEN",
+      "chapter": 7,
+      "from": 11,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rain fell for forty days and forty nights."
+      },
+      "pt-BR": {
+        "fact": "Choveu durante quarenta dias e quarenta noites."
+      }
+    }
+  },
+  {
+    "id": "gen-008-004",
+    "reference": {
+      "book": "GEN",
+      "chapter": 8,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The ark came to rest on the mountains of Ararat."
+      },
+      "pt-BR": {
+        "fact": "A arca repousou nas montanhas de Ararate."
+      }
+    }
+  },
+  {
+    "id": "gen-008-006",
+    "reference": {
+      "book": "GEN",
+      "chapter": 8,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Noah sent out a raven before sending a dove to check the waters."
+      },
+      "pt-BR": {
+        "fact": "Noé soltou um corvo antes de enviar uma pomba para verificar o nível das águas."
+      }
+    }
+  },
+  {
+    "id": "gen-008-010",
+    "reference": {
+      "book": "GEN",
+      "chapter": 8,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The dove returned to Noah with a freshly picked olive leaf."
+      },
+      "pt-BR": {
+        "fact": "A pomba voltou a Noé com uma folha de oliveira recém-colhida."
+      }
+    }
+  },
+  {
+    "id": "gen-009-012",
+    "reference": {
+      "book": "GEN",
+      "chapter": 9,
+      "from": 12,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God made the rainbow a sign of his covenant with every living creature."
+      },
+      "pt-BR": {
+        "fact": "Deus fez do arco-íris um sinal de sua aliança com todos os seres vivos."
+      }
+    }
+  },
+  {
+    "id": "gen-010-008",
+    "reference": {
+      "book": "GEN",
+      "chapter": 10,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Babel was among the first cities of Nimrod's kingdom."
+      },
+      "pt-BR": {
+        "fact": "Babel estava entre as primeiras cidades do reino de Ninrode."
+      }
+    }
+  },
+  {
+    "id": "gen-011-003",
+    "reference": {
+      "book": "GEN",
+      "chapter": 11,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The builders of the tower used bricks instead of stone."
+      },
+      "pt-BR": {
+        "fact": "Os construtores da torre usaram tijolos em vez de pedras."
+      }
+    }
+  },
+  {
+    "id": "gen-011-007",
+    "reference": {
+      "book": "GEN",
+      "chapter": 11,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God confused the builders' language and scattered them across the earth."
+      },
+      "pt-BR": {
+        "fact": "Deus confundiu a língua dos construtores e os espalhou pela terra."
+      }
+    }
+  },
+  {
+    "id": "gen-012-001",
+    "reference": {
+      "book": "GEN",
+      "chapter": 12,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God called Abram to leave his homeland and promised that all families of the earth would be blessed through him."
+      },
+      "pt-BR": {
+        "fact": "Deus chamou Abrão para deixar sua terra e prometeu que todas as famílias da terra seriam abençoadas por meio dele."
+      }
+    }
+  },
+  {
+    "id": "gen-012-004",
+    "reference": {
+      "book": "GEN",
+      "chapter": 12,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Abram was 75 when he left Haran for Canaan."
+      },
+      "pt-BR": {
+        "fact": "Abrão tinha 75 anos quando saiu de Harã rumo a Canaã."
+      }
+    }
+  },
+  {
+    "id": "gen-013-008",
+    "reference": {
+      "book": "GEN",
+      "chapter": 13,
+      "from": 8,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Lot chose the well-watered Jordan plain when he and Abram separated."
+      },
+      "pt-BR": {
+        "fact": "Ao se separar de Abrão, Ló escolheu a planície bem irrigada do Jordão."
+      }
+    }
+  },
+  {
+    "id": "gen-014-018",
+    "reference": {
+      "book": "GEN",
+      "chapter": 14,
+      "from": 18,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Melchizedek, king of Salem, brought bread and wine and blessed Abram."
+      },
+      "pt-BR": {
+        "fact": "Melquisedeque, rei de Salém, trouxe pão e vinho e abençoou Abrão."
+      }
+    }
+  },
+  {
+    "id": "gen-015-005",
+    "reference": {
+      "book": "GEN",
+      "chapter": 15,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God used the stars to illustrate how numerous Abram's descendants would be."
+      },
+      "pt-BR": {
+        "fact": "Deus usou as estrelas para mostrar como seria numerosa a descendência de Abrão."
+      }
+    }
+  },
+  {
+    "id": "gen-016-011",
+    "reference": {
+      "book": "GEN",
+      "chapter": 16,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The angel told Hagar to name her son Ishmael because the Lord had heard her distress."
+      },
+      "pt-BR": {
+        "fact": "O anjo disse a Agar que chamasse o filho de Ismael porque o Senhor ouviu sua aflição."
+      }
+    }
+  },
+  {
+    "id": "gen-017-005",
+    "reference": {
+      "book": "GEN",
+      "chapter": 17,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God changed Abram's name to Abraham and called him the father of many nations."
+      },
+      "pt-BR": {
+        "fact": "Deus mudou o nome de Abrão para Abraão e o chamou de pai de muitas nações."
+      }
+    }
+  },
+  {
+    "id": "gen-017-015",
+    "reference": {
+      "book": "GEN",
+      "chapter": 17,
+      "from": 15,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God renamed Sarai Sarah and told Abraham to name their son Isaac."
+      },
+      "pt-BR": {
+        "fact": "Deus mudou o nome de Sarai para Sara e disse a Abraão que chamasse o filho de Isaque."
+      }
+    }
+  },
+  {
+    "id": "gen-018-001",
+    "reference": {
+      "book": "GEN",
+      "chapter": 18,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Abraham offered three visitors water to wash their feet and a place to rest."
+      },
+      "pt-BR": {
+        "fact": "Abraão ofereceu a três visitantes água para lavar os pés e um lugar para descansar."
+      }
+    }
+  },
+  {
+    "id": "gen-018-010",
+    "reference": {
+      "book": "GEN",
+      "chapter": 18,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Sarah laughed to herself when she heard she would have a son in old age."
+      },
+      "pt-BR": {
+        "fact": "Sara riu consigo mesma ao ouvir que teria um filho na velhice."
+      }
+    }
+  },
+  {
+    "id": "gen-018-023",
+    "reference": {
+      "book": "GEN",
+      "chapter": 18,
+      "from": 23,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Abraham asked whether God would spare the city for just ten righteous people."
+      },
+      "pt-BR": {
+        "fact": "Abraão perguntou se Deus pouparia a cidade por apenas dez justos."
+      }
+    }
+  },
+  {
+    "id": "gen-019-026",
+    "reference": {
+      "book": "GEN",
+      "chapter": 19,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Lot's wife looked back and became a pillar of salt."
+      },
+      "pt-BR": {
+        "fact": "A mulher de Ló olhou para trás e se tornou uma estátua de sal."
+      }
+    }
+  },
+  {
+    "id": "gen-020-002",
+    "reference": {
+      "book": "GEN",
+      "chapter": 20,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God warned Abimelech in a dream that Sarah was married."
+      },
+      "pt-BR": {
+        "fact": "Deus avisou Abimeleque em sonho que Sara era casada."
+      }
+    }
+  },
+  {
+    "id": "gen-021-002",
+    "reference": {
+      "book": "GEN",
+      "chapter": 21,
+      "from": 2,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Abraham was a hundred years old when Isaac was born."
+      },
+      "pt-BR": {
+        "fact": "Abraão tinha cem anos quando Isaque nasceu."
+      }
+    }
+  },
+  {
+    "id": "gen-021-017",
+    "reference": {
+      "book": "GEN",
+      "chapter": 21,
+      "from": 17,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God opened Hagar's eyes and she saw a well of water."
+      },
+      "pt-BR": {
+        "fact": "Deus abriu os olhos de Agar e ela viu um poço de água."
+      }
+    }
+  },
+  {
+    "id": "gen-022-006",
+    "reference": {
+      "book": "GEN",
+      "chapter": 22,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaac carried the wood while Abraham carried the fire and the knife."
+      },
+      "pt-BR": {
+        "fact": "Isaque levou a lenha enquanto Abraão carregou o fogo e a faca."
+      }
+    }
+  },
+  {
+    "id": "gen-022-011",
+    "reference": {
+      "book": "GEN",
+      "chapter": 22,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Abraham offered a ram caught by its horns in place of his son."
+      },
+      "pt-BR": {
+        "fact": "Abraão ofereceu no lugar do filho um carneiro preso pelos chifres."
+      }
+    }
+  },
+  {
+    "id": "gen-023-016",
+    "reference": {
+      "book": "GEN",
+      "chapter": 23,
+      "from": 16,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Abraham bought the field and cave of Machpelah as a burial place for Sarah."
+      },
+      "pt-BR": {
+        "fact": "Abraão comprou o campo e a caverna de Macpela para sepultar Sara."
+      }
+    }
+  },
+  {
+    "id": "gen-024-017",
+    "reference": {
+      "book": "GEN",
+      "chapter": 24,
+      "from": 17,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rebekah gave Abraham's servant a drink and drew water for his camels."
+      },
+      "pt-BR": {
+        "fact": "Rebeca deu água ao servo de Abraão e tirou água para os camelos dele."
+      }
+    }
+  },
+  {
+    "id": "gen-024-063",
+    "reference": {
+      "book": "GEN",
+      "chapter": 24,
+      "from": 63,
+      "to": 67
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaac met Rebekah as he was out in the field toward evening."
+      },
+      "pt-BR": {
+        "fact": "Isaque encontrou Rebeca quando estava no campo ao entardecer."
+      }
+    }
+  },
+  {
+    "id": "gen-025-024",
+    "reference": {
+      "book": "GEN",
+      "chapter": 25,
+      "from": 24,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jacob was born holding the heel of his twin brother Esau."
+      },
+      "pt-BR": {
+        "fact": "Jacó nasceu segurando o calcanhar de seu irmão gêmeo Esaú."
+      }
+    }
+  },
+  {
+    "id": "gen-025-029",
+    "reference": {
+      "book": "GEN",
+      "chapter": 25,
+      "from": 29,
+      "to": 34
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Esau traded his birthright for bread and lentil stew."
+      },
+      "pt-BR": {
+        "fact": "Esaú trocou seu direito de primogenitura por pão e ensopado de lentilhas."
+      }
+    }
+  },
+  {
+    "id": "gen-026-018",
+    "reference": {
+      "book": "GEN",
+      "chapter": 26,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Isaac reopened the wells his father's servants had dug and kept their old names."
+      },
+      "pt-BR": {
+        "fact": "Isaque reabriu os poços cavados pelos servos de seu pai e manteve os nomes antigos."
+      }
+    }
+  },
+  {
+    "id": "gen-027-015",
+    "reference": {
+      "book": "GEN",
+      "chapter": 27,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rebekah covered Jacob's hands and neck with goatskins."
+      },
+      "pt-BR": {
+        "fact": "Rebeca cobriu as mãos e o pescoço de Jacó com peles de cabrito."
+      }
+    }
+  },
+  {
+    "id": "gen-028-010",
+    "reference": {
+      "book": "GEN",
+      "chapter": 28,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jacob dreamed of a stairway reaching heaven with angels going up and down."
+      },
+      "pt-BR": {
+        "fact": "Jacó sonhou com uma escada que chegava ao céu, por onde anjos subiam e desciam."
+      }
+    }
+  },
+  {
+    "id": "gen-028-018",
+    "reference": {
+      "book": "GEN",
+      "chapter": 28,
+      "from": 18,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jacob set up his stone pillow as a pillar and named the place Bethel."
+      },
+      "pt-BR": {
+        "fact": "Jacó ergueu como coluna a pedra que usara como travesseiro e chamou o lugar de Betel."
+      }
+    }
+  },
+  {
+    "id": "gen-029-018",
+    "reference": {
+      "book": "GEN",
+      "chapter": 29,
+      "from": 18,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jacob worked seven years for the right to marry Rachel."
+      },
+      "pt-BR": {
+        "fact": "Jacó trabalhou sete anos para poder se casar com Raquel."
+      }
+    }
+  },
+  {
+    "id": "gen-029-023",
+    "reference": {
+      "book": "GEN",
+      "chapter": 29,
+      "from": 23,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Laban gave Jacob his older daughter Leah before Rachel."
+      },
+      "pt-BR": {
+        "fact": "Labão deu a Jacó sua filha mais velha, Lia, antes de Raquel."
+      }
+    }
+  },
+  {
+    "id": "gen-030-001",
+    "reference": {
+      "book": "GEN",
+      "chapter": 30,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rachel proposed that Jacob have children through her servant Bilhah."
+      },
+      "pt-BR": {
+        "fact": "Raquel propôs que Jacó tivesse filhos por meio de sua serva Bila."
+      }
+    }
+  },
+  {
+    "id": "gen-030-022",
+    "reference": {
+      "book": "GEN",
+      "chapter": 30,
+      "from": 22,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rachel named her son Joseph and asked the Lord for another son."
+      },
+      "pt-BR": {
+        "fact": "Raquel chamou o filho de José e pediu ao Senhor mais um filho."
+      }
+    }
+  },
+  {
+    "id": "gen-031-019",
+    "reference": {
+      "book": "GEN",
+      "chapter": 31,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rachel took her father's household idols while Laban was shearing sheep."
+      },
+      "pt-BR": {
+        "fact": "Raquel levou os ídolos domésticos do pai enquanto Labão tosquiava as ovelhas."
+      }
+    }
+  },
+  {
+    "id": "gen-032-024",
+    "reference": {
+      "book": "GEN",
+      "chapter": 32,
+      "from": 24,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "After wrestling until daybreak, Jacob received the name Israel."
+      },
+      "pt-BR": {
+        "fact": "Depois de lutar até o amanhecer, Jacó recebeu o nome de Israel."
+      }
+    }
+  },
+  {
+    "id": "gen-033-004",
+    "reference": {
+      "book": "GEN",
+      "chapter": 33,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Esau ran to embrace Jacob, and both brothers wept."
+      },
+      "pt-BR": {
+        "fact": "Esaú correu para abraçar Jacó, e os dois irmãos choraram."
+      }
+    }
+  },
+  {
+    "id": "gen-034-025",
+    "reference": {
+      "book": "GEN",
+      "chapter": 34,
+      "from": 25,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Simeon and Levi took their sister Dinah out of Shechem's house."
+      },
+      "pt-BR": {
+        "fact": "Simeão e Levi tiraram sua irmã Diná da casa de Siquém."
+      }
+    }
+  },
+  {
+    "id": "gen-035-016",
+    "reference": {
+      "book": "GEN",
+      "chapter": 35,
+      "from": 16,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rachel called her last son Ben-Oni, but his father named him Benjamin."
+      },
+      "pt-BR": {
+        "fact": "Raquel chamou seu último filho de Benoni, mas o pai lhe deu o nome de Benjamim."
+      }
+    }
+  },
+  {
+    "id": "gen-036-006",
+    "reference": {
+      "book": "GEN",
+      "chapter": 36,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Esau settled in the hill country of Seir because the brothers' herds needed more land."
+      },
+      "pt-BR": {
+        "fact": "Esaú se estabeleceu nos montes de Seir porque os rebanhos dos irmãos precisavam de mais terra."
+      }
+    }
+  },
+  {
+    "id": "gen-037-005",
+    "reference": {
+      "book": "GEN",
+      "chapter": 37,
+      "from": 5,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph dreamed that his brothers' bundles of grain bowed to his bundle."
+      },
+      "pt-BR": {
+        "fact": "José sonhou que os feixes de cereais dos irmãos se curvavam diante do seu."
+      }
+    }
+  },
+  {
+    "id": "gen-037-009",
+    "reference": {
+      "book": "GEN",
+      "chapter": 37,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In a second dream Joseph saw the sun, moon and eleven stars bowing to him."
+      },
+      "pt-BR": {
+        "fact": "Num segundo sonho José viu o sol, a lua e onze estrelas se curvando diante dele."
+      }
+    }
+  },
+  {
+    "id": "gen-037-023",
+    "reference": {
+      "book": "GEN",
+      "chapter": 37,
+      "from": 23,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph's brothers stripped off his robe and put him in a dry pit."
+      },
+      "pt-BR": {
+        "fact": "Os irmãos de José tiraram sua túnica e o colocaram numa cisterna seca."
+      }
+    }
+  },
+  {
+    "id": "gen-038-027",
+    "reference": {
+      "book": "GEN",
+      "chapter": 38,
+      "from": 27,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A midwife tied a scarlet thread to the hand of one of Tamar's twins."
+      },
+      "pt-BR": {
+        "fact": "A parteira amarrou um fio vermelho na mão de um dos gêmeos de Tamar."
+      }
+    }
+  },
+  {
+    "id": "gen-039-001",
+    "reference": {
+      "book": "GEN",
+      "chapter": 39,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Potiphar put Joseph in charge of his household and possessions."
+      },
+      "pt-BR": {
+        "fact": "Potifar encarregou José de sua casa e de seus bens."
+      }
+    }
+  },
+  {
+    "id": "gen-039-020",
+    "reference": {
+      "book": "GEN",
+      "chapter": 39,
+      "from": 20,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prison keeper placed the other prisoners under Joseph's care."
+      },
+      "pt-BR": {
+        "fact": "O carcereiro colocou os outros presos sob os cuidados de José."
+      }
+    }
+  },
+  {
+    "id": "gen-040-009",
+    "reference": {
+      "book": "GEN",
+      "chapter": 40,
+      "from": 9,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph interpreted the cupbearer's three vine branches as three days."
+      },
+      "pt-BR": {
+        "fact": "José interpretou os três ramos da videira do copeiro como três dias."
+      }
+    }
+  },
+  {
+    "id": "gen-041-001",
+    "reference": {
+      "book": "GEN",
+      "chapter": 41,
+      "from": 1,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Pharaoh dreamed first of cows and then of ears of grain."
+      },
+      "pt-BR": {
+        "fact": "O faraó sonhou primeiro com vacas e depois com espigas."
+      }
+    }
+  },
+  {
+    "id": "gen-041-025",
+    "reference": {
+      "book": "GEN",
+      "chapter": 41,
+      "from": 25,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph explained that seven years of plenty would be followed by seven years of famine."
+      },
+      "pt-BR": {
+        "fact": "José explicou que sete anos de fartura seriam seguidos por sete anos de fome."
+      }
+    }
+  },
+  {
+    "id": "gen-041-046",
+    "reference": {
+      "book": "GEN",
+      "chapter": 41,
+      "from": 46,
+      "to": 46
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph was thirty when he entered Pharaoh's service."
+      },
+      "pt-BR": {
+        "fact": "José tinha trinta anos quando começou a servir ao faraó."
+      }
+    }
+  },
+  {
+    "id": "gen-042-006",
+    "reference": {
+      "book": "GEN",
+      "chapter": 42,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph recognized his brothers when they came to buy grain, but they did not recognize him."
+      },
+      "pt-BR": {
+        "fact": "José reconheceu os irmãos quando vieram comprar cereais, mas eles não o reconheceram."
+      }
+    }
+  },
+  {
+    "id": "gen-043-033",
+    "reference": {
+      "book": "GEN",
+      "chapter": 43,
+      "from": 33,
+      "to": 34
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Benjamin received five times as much food as any of his brothers."
+      },
+      "pt-BR": {
+        "fact": "Benjamim recebeu cinco vezes mais comida do que cada um de seus irmãos."
+      }
+    }
+  },
+  {
+    "id": "gen-044-001",
+    "reference": {
+      "book": "GEN",
+      "chapter": 44,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph ordered his silver cup hidden in the youngest brother's sack."
+      },
+      "pt-BR": {
+        "fact": "José mandou esconder sua taça de prata no saco do irmão mais novo."
+      }
+    }
+  },
+  {
+    "id": "gen-044-032",
+    "reference": {
+      "book": "GEN",
+      "chapter": 44,
+      "from": 32,
+      "to": 34
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Judah offered to remain as a slave so his youngest brother could go home."
+      },
+      "pt-BR": {
+        "fact": "Judá se ofereceu para ficar como escravo para que o irmão mais novo pudesse voltar para casa."
+      }
+    }
+  },
+  {
+    "id": "gen-045-001",
+    "reference": {
+      "book": "GEN",
+      "chapter": 45,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph sent the attendants away before revealing his identity to his brothers."
+      },
+      "pt-BR": {
+        "fact": "José mandou os ajudantes saírem antes de revelar aos irmãos quem era."
+      }
+    }
+  },
+  {
+    "id": "gen-046-028",
+    "reference": {
+      "book": "GEN",
+      "chapter": 46,
+      "from": 28,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph rode his chariot to Goshen to meet his father."
+      },
+      "pt-BR": {
+        "fact": "José foi de carruagem a Gósen para encontrar o pai."
+      }
+    }
+  },
+  {
+    "id": "gen-047-008",
+    "reference": {
+      "book": "GEN",
+      "chapter": 47,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jacob told Pharaoh he was 130 years old."
+      },
+      "pt-BR": {
+        "fact": "Jacó disse ao faraó que tinha 130 anos."
+      }
+    }
+  },
+  {
+    "id": "gen-048-013",
+    "reference": {
+      "book": "GEN",
+      "chapter": 48,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jacob crossed his hands and placed his right hand on Ephraim, the younger son."
+      },
+      "pt-BR": {
+        "fact": "Jacó cruzou as mãos e pôs a direita sobre Efraim, o filho mais novo."
+      }
+    }
+  },
+  {
+    "id": "gen-049-009",
+    "reference": {
+      "book": "GEN",
+      "chapter": 49,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jacob compared Judah to a young lion."
+      },
+      "pt-BR": {
+        "fact": "Jacó comparou Judá a um leãozinho."
+      }
+    }
+  },
+  {
+    "id": "gen-050-019",
+    "reference": {
+      "book": "GEN",
+      "chapter": 50,
+      "from": 19,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph told his brothers that God had turned their intended harm into a means of saving lives."
+      },
+      "pt-BR": {
+        "fact": "José disse aos irmãos que Deus transformou o mal que pretendiam fazer em um meio de salvar vidas."
+      }
+    }
+  },
+  {
+    "id": "gen-050-024",
+    "reference": {
+      "book": "GEN",
+      "chapter": 50,
+      "from": 24,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph made the Israelites promise to take his bones with them when God led them out of Egypt."
+      },
+      "pt-BR": {
+        "fact": "José fez os israelitas prometerem levar seus ossos quando Deus os tirasse do Egito."
+      }
+    }
+  }
+]

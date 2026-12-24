@@ -1,0 +1,182 @@
+[
+  {
+    "id": "lam-001-001",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Once crowded Jerusalem is pictured as a lonely widow."
+      },
+      "pt-BR": {
+        "fact": "Jerusalém, antes populosa, é retratada como uma viúva solitária."
+      }
+    }
+  },
+  {
+    "id": "lam-002-010",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zion's elders sit silently on the ground with dust on their heads."
+      },
+      "pt-BR": {
+        "fact": "Os anciãos de Sião se sentam em silêncio no chão com pó sobre a cabeça."
+      }
+    }
+  },
+  {
+    "id": "lam-002-019",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The poet urges people to pour out their hearts like water and pray for hungry children."
+      },
+      "pt-BR": {
+        "fact": "O poeta pede que as pessoas derramem o coração como água e orem pelas crianças famintas."
+      }
+    }
+  },
+  {
+    "id": "lam-003-022",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 22,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer finds hope in God's compassion renewed each morning."
+      },
+      "pt-BR": {
+        "fact": "O autor encontra esperança na compaixão de Deus renovada a cada manhã."
+      }
+    }
+  },
+  {
+    "id": "lam-003-025",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 25,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer describes quietly waiting for the Lord's help as something good."
+      },
+      "pt-BR": {
+        "fact": "O autor descreve como algo bom esperar em silêncio pelo socorro do Senhor."
+      }
+    }
+  },
+  {
+    "id": "lam-003-040",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 40,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people are invited to examine their ways and return to the Lord."
+      },
+      "pt-BR": {
+        "fact": "O povo é convidado a examinar seus caminhos e voltar ao Senhor."
+      }
+    }
+  },
+  {
+    "id": "lam-004-004",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Thirsty infants and children asking for bread illustrate the famine."
+      },
+      "pt-BR": {
+        "fact": "Bebês sedentos e crianças pedindo pão retratam a fome."
+      }
+    }
+  },
+  {
+    "id": "lam-005-004",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people lament paying for their own water and firewood."
+      },
+      "pt-BR": {
+        "fact": "O povo lamenta ter de pagar pela própria água e lenha."
+      }
+    }
+  },
+  {
+    "id": "lam-005-015",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people describe joy leaving their hearts and dancing turning into mourning."
+      },
+      "pt-BR": {
+        "fact": "O povo descreve a alegria saindo do coração e a dança se transformando em luto."
+      }
+    }
+  },
+  {
+    "id": "lam-005-021",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The final prayer asks the Lord to restore the people and renew their days."
+      },
+      "pt-BR": {
+        "fact": "A oração final pede ao Senhor que restaure o povo e renove seus dias."
+      }
+    }
+  }
+]

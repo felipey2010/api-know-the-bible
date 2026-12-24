@@ -1,0 +1,182 @@
+[
+  {
+    "id": "3jn-001-001",
+    "reference": {
+      "book": "3JN",
+      "chapter": 1,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The elder greets Gaius and wishes him good health."
+      },
+      "pt-BR": {
+        "fact": "O presbítero saúda Gaio e lhe deseja boa saúde."
+      }
+    }
+  },
+  {
+    "id": "3jn-001-003",
+    "reference": {
+      "book": "3JN",
+      "chapter": 1,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer rejoices at reports that his children are walking in truth."
+      },
+      "pt-BR": {
+        "fact": "O autor se alegra ao saber que seus filhos andam na verdade."
+      }
+    }
+  },
+  {
+    "id": "3jn-001-005",
+    "reference": {
+      "book": "3JN",
+      "chapter": 1,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gaius is praised for helping fellow believers who were strangers to him."
+      },
+      "pt-BR": {
+        "fact": "Gaio é elogiado por ajudar irmãos que não conhecia."
+      }
+    }
+  },
+  {
+    "id": "3jn-001-007",
+    "reference": {
+      "book": "3JN",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The traveling believers accepted nothing from the Gentiles."
+      },
+      "pt-BR": {
+        "fact": "Os fiéis em viagem nada aceitaram dos gentios."
+      }
+    }
+  },
+  {
+    "id": "3jn-001-008",
+    "reference": {
+      "book": "3JN",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Supporting traveling believers is described as sharing in their work for the truth."
+      },
+      "pt-BR": {
+        "fact": "Apoiar os fiéis viajantes é descrito como colaborar com a verdade."
+      }
+    }
+  },
+  {
+    "id": "3jn-001-009",
+    "reference": {
+      "book": "3JN",
+      "chapter": 1,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Diotrephes wanted first place and refused to welcome visiting believers."
+      },
+      "pt-BR": {
+        "fact": "Diótrefes queria o primeiro lugar e se recusava a receber os irmãos visitantes."
+      }
+    }
+  },
+  {
+    "id": "3jn-001-010",
+    "reference": {
+      "book": "3JN",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Diotrephes expelled from the church those who wanted to welcome the brothers."
+      },
+      "pt-BR": {
+        "fact": "Diótrefes expulsava da igreja os que queriam receber os irmãos."
+      }
+    }
+  },
+  {
+    "id": "3jn-001-011",
+    "reference": {
+      "book": "3JN",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gaius is urged to imitate good instead of evil."
+      },
+      "pt-BR": {
+        "fact": "Gaio é incentivado a imitar o bem em vez do mal."
+      }
+    }
+  },
+  {
+    "id": "3jn-001-012",
+    "reference": {
+      "book": "3JN",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Demetrius received a good report from everyone."
+      },
+      "pt-BR": {
+        "fact": "Demétrio recebeu bom testemunho de todos."
+      }
+    }
+  },
+  {
+    "id": "3jn-001-013",
+    "reference": {
+      "book": "3JN",
+      "chapter": 1,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The elder hopes to see Gaius soon and speak face to face."
+      },
+      "pt-BR": {
+        "fact": "O presbítero espera ver Gaio em breve e conversar pessoalmente com ele."
+      }
+    }
+  }
+]

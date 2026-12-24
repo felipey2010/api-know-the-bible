@@ -1,0 +1,794 @@
+[
+  {
+    "id": "num-001-002",
+    "reference": {
+      "book": "NUM",
+      "chapter": 1,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses and Aaron counted Israelite men aged twenty and over fit for military service."
+      },
+      "pt-BR": {
+        "fact": "Moisés e Arão contaram os israelitas de vinte anos ou mais aptos para a guerra."
+      }
+    }
+  },
+  {
+    "id": "num-002-003",
+    "reference": {
+      "book": "NUM",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Judah camped east of the tent, toward sunrise."
+      },
+      "pt-BR": {
+        "fact": "Judá acampava a leste da tenda, na direção do nascer do sol."
+      }
+    }
+  },
+  {
+    "id": "num-003-012",
+    "reference": {
+      "book": "NUM",
+      "chapter": 3,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God took the Levites in place of Israel's firstborn sons."
+      },
+      "pt-BR": {
+        "fact": "Deus tomou os levitas no lugar dos primogênitos de Israel."
+      }
+    }
+  },
+  {
+    "id": "num-004-015",
+    "reference": {
+      "book": "NUM",
+      "chapter": 4,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Kohathites carried sacred objects after the priests covered them."
+      },
+      "pt-BR": {
+        "fact": "Os coatitas transportavam os objetos sagrados depois que os sacerdotes os cobriam."
+      }
+    }
+  },
+  {
+    "id": "num-005-006",
+    "reference": {
+      "book": "NUM",
+      "chapter": 5,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Restitution included the full loss plus an extra fifth."
+      },
+      "pt-BR": {
+        "fact": "A restituição incluía o prejuízo total mais um quinto."
+      }
+    }
+  },
+  {
+    "id": "num-006-003",
+    "reference": {
+      "book": "NUM",
+      "chapter": 6,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nazirites abstained from grape products, including fresh grapes and raisins."
+      },
+      "pt-BR": {
+        "fact": "Os nazireus se abstinham dos produtos da videira, inclusive uvas frescas e passas."
+      }
+    }
+  },
+  {
+    "id": "num-006-005",
+    "reference": {
+      "book": "NUM",
+      "chapter": 6,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A Nazirite let the hair grow throughout the vow."
+      },
+      "pt-BR": {
+        "fact": "O nazireu deixava o cabelo crescer durante o voto."
+      }
+    }
+  },
+  {
+    "id": "num-006-022",
+    "reference": {
+      "book": "NUM",
+      "chapter": 6,
+      "from": 22,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The blessing entrusted to Aaron and his sons ends with a prayer for peace."
+      },
+      "pt-BR": {
+        "fact": "A bênção confiada a Arão e seus filhos termina com um pedido de paz."
+      }
+    }
+  },
+  {
+    "id": "num-007-003",
+    "reference": {
+      "book": "NUM",
+      "chapter": 7,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The leaders brought six covered wagons and twelve oxen."
+      },
+      "pt-BR": {
+        "fact": "Os líderes trouxeram seis carros cobertos e doze bois."
+      }
+    }
+  },
+  {
+    "id": "num-008-002",
+    "reference": {
+      "book": "NUM",
+      "chapter": 8,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Aaron directed the seven lamps toward the front of the lampstand."
+      },
+      "pt-BR": {
+        "fact": "Arão direcionou as sete lâmpadas para a frente do candelabro."
+      }
+    }
+  },
+  {
+    "id": "num-009-010",
+    "reference": {
+      "book": "NUM",
+      "chapter": 9,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Travelers far from home could celebrate Passover in the second month."
+      },
+      "pt-BR": {
+        "fact": "Quem estivesse viajando para longe podia celebrar a Páscoa no segundo mês."
+      }
+    }
+  },
+  {
+    "id": "num-010-001",
+    "reference": {
+      "book": "NUM",
+      "chapter": 10,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Two silver trumpets summoned the community and signaled departures."
+      },
+      "pt-BR": {
+        "fact": "Duas trombetas de prata convocavam a comunidade e sinalizavam as partidas."
+      }
+    }
+  },
+  {
+    "id": "num-011-016",
+    "reference": {
+      "book": "NUM",
+      "chapter": 11,
+      "from": 16,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God appointed seventy elders to share Moses' burden."
+      },
+      "pt-BR": {
+        "fact": "Deus designou setenta anciãos para dividir a responsabilidade de Moisés."
+      }
+    }
+  },
+  {
+    "id": "num-012-001",
+    "reference": {
+      "book": "NUM",
+      "chapter": 12,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Miriam and Aaron questioned whether the Lord spoke only through Moses."
+      },
+      "pt-BR": {
+        "fact": "Miriã e Arão questionaram se o Senhor falava somente por meio de Moisés."
+      }
+    }
+  },
+  {
+    "id": "num-012-014",
+    "reference": {
+      "book": "NUM",
+      "chapter": 12,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The camp waited seven days for Miriam before moving on."
+      },
+      "pt-BR": {
+        "fact": "O acampamento esperou sete dias por Miriã antes de seguir viagem."
+      }
+    }
+  },
+  {
+    "id": "num-013-023",
+    "reference": {
+      "book": "NUM",
+      "chapter": 13,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Two scouts carried one cluster of grapes on a pole."
+      },
+      "pt-BR": {
+        "fact": "Dois exploradores carregaram um único cacho de uvas numa vara."
+      }
+    }
+  },
+  {
+    "id": "num-013-025",
+    "reference": {
+      "book": "NUM",
+      "chapter": 13,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The scouts returned after forty days of exploring Canaan."
+      },
+      "pt-BR": {
+        "fact": "Os exploradores voltaram depois de quarenta dias examinando Canaã."
+      }
+    }
+  },
+  {
+    "id": "num-013-030",
+    "reference": {
+      "book": "NUM",
+      "chapter": 13,
+      "from": 30,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Caleb urged Israel to take possession of the land despite the scouts' concerns."
+      },
+      "pt-BR": {
+        "fact": "Calebe encorajou Israel a tomar posse da terra apesar das preocupações dos exploradores."
+      }
+    }
+  },
+  {
+    "id": "num-014-006",
+    "reference": {
+      "book": "NUM",
+      "chapter": 14,
+      "from": 6,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joshua and Caleb urged the people to trust the Lord and enter the land."
+      },
+      "pt-BR": {
+        "fact": "Josué e Calebe incentivaram o povo a confiar no Senhor e entrar na terra."
+      }
+    }
+  },
+  {
+    "id": "num-014-033",
+    "reference": {
+      "book": "NUM",
+      "chapter": 14,
+      "from": 33,
+      "to": 34
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Each day of exploration corresponded to a year in the wilderness."
+      },
+      "pt-BR": {
+        "fact": "Cada dia de exploração correspondeu a um ano no deserto."
+      }
+    }
+  },
+  {
+    "id": "num-015-038",
+    "reference": {
+      "book": "NUM",
+      "chapter": 15,
+      "from": 38,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Tassels with a blue cord reminded Israel of God's commandments."
+      },
+      "pt-BR": {
+        "fact": "Franjas com um cordão azul lembravam Israel dos mandamentos de Deus."
+      }
+    }
+  },
+  {
+    "id": "num-016-046",
+    "reference": {
+      "book": "NUM",
+      "chapter": 16,
+      "from": 46,
+      "to": 48
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Aaron stood between the living and the dead, and the plague stopped."
+      },
+      "pt-BR": {
+        "fact": "Arão ficou entre os vivos e os mortos, e a praga cessou."
+      }
+    }
+  },
+  {
+    "id": "num-017-008",
+    "reference": {
+      "book": "NUM",
+      "chapter": 17,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Aaron's staff sprouted, blossomed and produced almonds."
+      },
+      "pt-BR": {
+        "fact": "A vara de Arão brotou, floresceu e produziu amêndoas."
+      }
+    }
+  },
+  {
+    "id": "num-018-021",
+    "reference": {
+      "book": "NUM",
+      "chapter": 18,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Israel's tithes supported the Levites for their work at the tent."
+      },
+      "pt-BR": {
+        "fact": "Os dízimos de Israel sustentavam os levitas pelo serviço na tenda."
+      }
+    }
+  },
+  {
+    "id": "num-019-002",
+    "reference": {
+      "book": "NUM",
+      "chapter": 19,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The red heifer for purification had never worn a yoke."
+      },
+      "pt-BR": {
+        "fact": "A novilha vermelha da purificação nunca havia levado jugo."
+      }
+    }
+  },
+  {
+    "id": "num-020-007",
+    "reference": {
+      "book": "NUM",
+      "chapter": 20,
+      "from": 7,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God told Moses to speak to the rock, but Moses struck it twice."
+      },
+      "pt-BR": {
+        "fact": "Deus mandou Moisés falar à rocha, mas Moisés bateu nela duas vezes."
+      }
+    }
+  },
+  {
+    "id": "num-021-008",
+    "reference": {
+      "book": "NUM",
+      "chapter": 21,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses put a bronze snake on a pole for those bitten by snakes to look at and live."
+      },
+      "pt-BR": {
+        "fact": "Moisés pôs uma serpente de bronze numa haste para que os picados olhassem para ela e vivessem."
+      }
+    }
+  },
+  {
+    "id": "num-022-027",
+    "reference": {
+      "book": "NUM",
+      "chapter": 22,
+      "from": 27,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Balaam's donkey spoke after he struck her three times."
+      },
+      "pt-BR": {
+        "fact": "A jumenta de Balaão falou depois que ele bateu nela três vezes."
+      }
+    }
+  },
+  {
+    "id": "num-022-031",
+    "reference": {
+      "book": "NUM",
+      "chapter": 22,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Balaam finally saw the angel standing in the road with a drawn sword."
+      },
+      "pt-BR": {
+        "fact": "Balaão finalmente viu o anjo no caminho com a espada desembainhada."
+      }
+    }
+  },
+  {
+    "id": "num-023-001",
+    "reference": {
+      "book": "NUM",
+      "chapter": 23,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Balak built seven altars at Balaam's request."
+      },
+      "pt-BR": {
+        "fact": "Balaque construiu sete altares a pedido de Balaão."
+      }
+    }
+  },
+  {
+    "id": "num-024-002",
+    "reference": {
+      "book": "NUM",
+      "chapter": 24,
+      "from": 2,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Balaam praised Israel's tents when he saw the tribes encamped."
+      },
+      "pt-BR": {
+        "fact": "Balaão elogiou as tendas de Israel ao ver as tribos acampadas."
+      }
+    }
+  },
+  {
+    "id": "num-025-010",
+    "reference": {
+      "book": "NUM",
+      "chapter": 25,
+      "from": 10,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Phinehas received a covenant of peace."
+      },
+      "pt-BR": {
+        "fact": "Fineias recebeu uma aliança de paz."
+      }
+    }
+  },
+  {
+    "id": "num-026-063",
+    "reference": {
+      "book": "NUM",
+      "chapter": 26,
+      "from": 63,
+      "to": 65
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Of the men counted at Sinai, only Caleb and Joshua remained in the new census."
+      },
+      "pt-BR": {
+        "fact": "Dos homens contados no Sinai, só Calebe e Josué permaneceram no novo censo."
+      }
+    }
+  },
+  {
+    "id": "num-027-001",
+    "reference": {
+      "book": "NUM",
+      "chapter": 27,
+      "from": 1,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zelophehad's five daughters successfully claimed their father's inheritance."
+      },
+      "pt-BR": {
+        "fact": "As cinco filhas de Zelofeade conseguiram o direito à herança do pai."
+      }
+    }
+  },
+  {
+    "id": "num-027-018",
+    "reference": {
+      "book": "NUM",
+      "chapter": 27,
+      "from": 18,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses laid hands on Joshua in front of Eleazar and the community."
+      },
+      "pt-BR": {
+        "fact": "Moisés impôs as mãos sobre Josué diante de Eleazar e da comunidade."
+      }
+    }
+  },
+  {
+    "id": "num-028-009",
+    "reference": {
+      "book": "NUM",
+      "chapter": 28,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Two extra lambs were offered on the Sabbath."
+      },
+      "pt-BR": {
+        "fact": "Dois cordeiros adicionais eram oferecidos no sábado."
+      }
+    }
+  },
+  {
+    "id": "num-029-001",
+    "reference": {
+      "book": "NUM",
+      "chapter": 29,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The first day of the seventh month was marked by trumpet blasts."
+      },
+      "pt-BR": {
+        "fact": "O primeiro dia do sétimo mês era marcado pelo som de trombetas."
+      }
+    }
+  },
+  {
+    "id": "num-030-002",
+    "reference": {
+      "book": "NUM",
+      "chapter": 30,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A man who made a vow to the Lord was bound to keep his word."
+      },
+      "pt-BR": {
+        "fact": "Quem fizesse um voto ao Senhor devia cumprir sua palavra."
+      }
+    }
+  },
+  {
+    "id": "num-031-004",
+    "reference": {
+      "book": "NUM",
+      "chapter": 31,
+      "from": 4,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Each tribe sent a thousand men to fight Midian."
+      },
+      "pt-BR": {
+        "fact": "Cada tribo enviou mil homens para lutar contra Midiã."
+      }
+    }
+  },
+  {
+    "id": "num-032-001",
+    "reference": {
+      "book": "NUM",
+      "chapter": 32,
+      "from": 1,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Reuben and Gad requested land east of the Jordan for their livestock."
+      },
+      "pt-BR": {
+        "fact": "Rúben e Gade pediram terras a leste do Jordão para seus rebanhos."
+      }
+    }
+  },
+  {
+    "id": "num-033-002",
+    "reference": {
+      "book": "NUM",
+      "chapter": 33,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Moses recorded the stages of Israel's journey at the Lord's command."
+      },
+      "pt-BR": {
+        "fact": "Moisés registrou as etapas da viagem de Israel por ordem do Senhor."
+      }
+    }
+  },
+  {
+    "id": "num-034-017",
+    "reference": {
+      "book": "NUM",
+      "chapter": 34,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Eleazar and Joshua were appointed to divide the land."
+      },
+      "pt-BR": {
+        "fact": "Eleazar e Josué foram encarregados de repartir a terra."
+      }
+    }
+  },
+  {
+    "id": "num-035-006",
+    "reference": {
+      "book": "NUM",
+      "chapter": 35,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Six of the forty-eight Levite towns were cities of refuge."
+      },
+      "pt-BR": {
+        "fact": "Seis das quarenta e oito cidades dos levitas eram cidades de refúgio."
+      }
+    }
+  },
+  {
+    "id": "num-036-010",
+    "reference": {
+      "book": "NUM",
+      "chapter": 36,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zelophehad's daughters married within their tribe to preserve its inheritance."
+      },
+      "pt-BR": {
+        "fact": "As filhas de Zelofeade se casaram dentro da própria tribo para preservar a herança."
+      }
+    }
+  }
+]

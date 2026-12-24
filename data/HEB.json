@@ -1,0 +1,344 @@
+[
+  {
+    "id": "heb-001-001",
+    "reference": {
+      "book": "HEB",
+      "chapter": 1,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hebrews contrasts God's earlier messages through prophets with his message through his Son."
+      },
+      "pt-BR": {
+        "fact": "Hebreus contrasta as mensagens anteriores de Deus pelos profetas com sua mensagem pelo Filho."
+      }
+    }
+  },
+  {
+    "id": "heb-002-014",
+    "reference": {
+      "book": "HEB",
+      "chapter": 2,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Son shared human flesh and blood to free those held by fear of death."
+      },
+      "pt-BR": {
+        "fact": "O Filho participou da condição humana de carne e sangue para libertar quem vivia com medo da morte."
+      }
+    }
+  },
+  {
+    "id": "heb-003-005",
+    "reference": {
+      "book": "HEB",
+      "chapter": 3,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hebrews describes Moses as a faithful servant and Christ as the Son over God's house."
+      },
+      "pt-BR": {
+        "fact": "Hebreus descreve Moisés como servo fiel e Cristo como Filho à frente da casa de Deus."
+      }
+    }
+  },
+  {
+    "id": "heb-004-012",
+    "reference": {
+      "book": "HEB",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's living word is compared to a sharp double-edged sword."
+      },
+      "pt-BR": {
+        "fact": "A palavra viva de Deus é comparada a uma espada afiada de dois gumes."
+      }
+    }
+  },
+  {
+    "id": "heb-004-015",
+    "reference": {
+      "book": "HEB",
+      "chapter": 4,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus' sympathy for human weakness encourages believers to approach the throne of grace."
+      },
+      "pt-BR": {
+        "fact": "A compaixão de Jesus pelas fraquezas humanas encoraja os fiéis a se aproximarem do trono da graça."
+      }
+    }
+  },
+  {
+    "id": "heb-005-012",
+    "reference": {
+      "book": "HEB",
+      "chapter": 5,
+      "from": 12,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Milk and solid food illustrate different stages of spiritual maturity."
+      },
+      "pt-BR": {
+        "fact": "Leite e alimento sólido ilustram diferentes etapas da maturidade espiritual."
+      }
+    }
+  },
+  {
+    "id": "heb-006-019",
+    "reference": {
+      "book": "HEB",
+      "chapter": 6,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hope is pictured as a secure anchor for the soul."
+      },
+      "pt-BR": {
+        "fact": "A esperança é retratada como âncora segura para a alma."
+      }
+    }
+  },
+  {
+    "id": "heb-007-001",
+    "reference": {
+      "book": "HEB",
+      "chapter": 7,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Melchizedek is identified as both king of Salem and priest of God Most High."
+      },
+      "pt-BR": {
+        "fact": "Melquisedeque é identificado como rei de Salém e sacerdote do Deus Altíssimo."
+      }
+    }
+  },
+  {
+    "id": "heb-008-010",
+    "reference": {
+      "book": "HEB",
+      "chapter": 8,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The covenant promise includes laws placed in minds and written on hearts."
+      },
+      "pt-BR": {
+        "fact": "A promessa da aliança inclui leis colocadas na mente e escritas no coração."
+      }
+    }
+  },
+  {
+    "id": "heb-009-003",
+    "reference": {
+      "book": "HEB",
+      "chapter": 9,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hebrews lists a gold jar of manna, Aaron's staff and covenant tablets with the ark."
+      },
+      "pt-BR": {
+        "fact": "Hebreus menciona junto à arca um vaso de ouro com maná, a vara de Arão e as tábuas da aliança."
+      }
+    }
+  },
+  {
+    "id": "heb-010-024",
+    "reference": {
+      "book": "HEB",
+      "chapter": 10,
+      "from": 24,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Readers are urged to meet together and encourage love and good works."
+      },
+      "pt-BR": {
+        "fact": "Os leitores são incentivados a se reunir e estimular o amor e as boas obras."
+      }
+    }
+  },
+  {
+    "id": "heb-011-001",
+    "reference": {
+      "book": "HEB",
+      "chapter": 11,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Faith is associated with confidence in what is hoped for and conviction about unseen things."
+      },
+      "pt-BR": {
+        "fact": "A fé é associada à confiança no que se espera e à convicção sobre o que não se vê."
+      }
+    }
+  },
+  {
+    "id": "heb-011-007",
+    "reference": {
+      "book": "HEB",
+      "chapter": 11,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Noah built the ark in response to a warning about events he could not yet see."
+      },
+      "pt-BR": {
+        "fact": "Noé construiu a arca em resposta a um aviso sobre acontecimentos que ainda não podia ver."
+      }
+    }
+  },
+  {
+    "id": "heb-011-008",
+    "reference": {
+      "book": "HEB",
+      "chapter": 11,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Abraham obeyed the call to leave without knowing his destination."
+      },
+      "pt-BR": {
+        "fact": "Abraão obedeceu ao chamado para partir sem conhecer seu destino."
+      }
+    }
+  },
+  {
+    "id": "heb-011-024",
+    "reference": {
+      "book": "HEB",
+      "chapter": 11,
+      "from": 24,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hebrews recalls that Moses refused to be called the son of Pharaoh's daughter."
+      },
+      "pt-BR": {
+        "fact": "Hebreus lembra que Moisés recusou ser chamado filho da filha do faraó."
+      }
+    }
+  },
+  {
+    "id": "heb-011-031",
+    "reference": {
+      "book": "HEB",
+      "chapter": 11,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hebrews highlights Rahab's faith in welcoming the spies."
+      },
+      "pt-BR": {
+        "fact": "Hebreus destaca a fé de Raabe ao acolher os espiões."
+      }
+    }
+  },
+  {
+    "id": "heb-012-001",
+    "reference": {
+      "book": "HEB",
+      "chapter": 12,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The life of faith is pictured as a race run with endurance while looking to Jesus."
+      },
+      "pt-BR": {
+        "fact": "A vida de fé é retratada como uma corrida feita com perseverança e olhos fixos em Jesus."
+      }
+    }
+  },
+  {
+    "id": "heb-013-002",
+    "reference": {
+      "book": "HEB",
+      "chapter": 13,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hospitality led some people to welcome angels without knowing it."
+      },
+      "pt-BR": {
+        "fact": "A hospitalidade levou algumas pessoas a acolher anjos sem saber."
+      }
+    }
+  },
+  {
+    "id": "heb-013-016",
+    "reference": {
+      "book": "HEB",
+      "chapter": 13,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Doing good and sharing are described as sacrifices pleasing to God."
+      },
+      "pt-BR": {
+        "fact": "Fazer o bem e repartir são descritos como sacrifícios agradáveis a Deus."
+      }
+    }
+  }
+]

@@ -1,0 +1,488 @@
+[
+  {
+    "id": "2sa-001-017",
+    "reference": {
+      "book": "2SA",
+      "chapter": 1,
+      "from": 17,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David composed a lament for Saul and Jonathan."
+      },
+      "pt-BR": {
+        "fact": "Davi compôs uma lamentação por Saul e Jônatas."
+      }
+    }
+  },
+  {
+    "id": "2sa-002-001",
+    "reference": {
+      "book": "2SA",
+      "chapter": 2,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The men of Judah anointed David king at Hebron."
+      },
+      "pt-BR": {
+        "fact": "Os homens de Judá ungiram Davi rei em Hebrom."
+      }
+    }
+  },
+  {
+    "id": "2sa-003-027",
+    "reference": {
+      "book": "2SA",
+      "chapter": 3,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joab killed Abner at Hebron to avenge his brother Asahel."
+      },
+      "pt-BR": {
+        "fact": "Joabe matou Abner em Hebrom para vingar seu irmão Asael."
+      }
+    }
+  },
+  {
+    "id": "2sa-004-004",
+    "reference": {
+      "book": "2SA",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jonathan's son Mephibosheth injured both feet when his nurse fled with him."
+      },
+      "pt-BR": {
+        "fact": "Mefibosete, filho de Jônatas, feriu os dois pés quando sua ama fugiu com ele."
+      }
+    }
+  },
+  {
+    "id": "2sa-005-004",
+    "reference": {
+      "book": "2SA",
+      "chapter": 5,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David became king at thirty and reigned forty years."
+      },
+      "pt-BR": {
+        "fact": "Davi se tornou rei aos trinta anos e reinou por quarenta anos."
+      }
+    }
+  },
+  {
+    "id": "2sa-005-006",
+    "reference": {
+      "book": "2SA",
+      "chapter": 5,
+      "from": 6,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David captured the stronghold of Zion and called it the City of David."
+      },
+      "pt-BR": {
+        "fact": "Davi conquistou a fortaleza de Sião e a chamou de Cidade de Davi."
+      }
+    }
+  },
+  {
+    "id": "2sa-006-014",
+    "reference": {
+      "book": "2SA",
+      "chapter": 6,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David danced as the ark entered the city amid shouts and trumpet blasts."
+      },
+      "pt-BR": {
+        "fact": "Davi dançou enquanto a arca chegava à cidade entre gritos e toques de trombeta."
+      }
+    }
+  },
+  {
+    "id": "2sa-007-012",
+    "reference": {
+      "book": "2SA",
+      "chapter": 7,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promised David that his offspring would build a house for God's name."
+      },
+      "pt-BR": {
+        "fact": "Deus prometeu a Davi que seu descendente construiria uma casa para o nome de Deus."
+      }
+    }
+  },
+  {
+    "id": "2sa-008-015",
+    "reference": {
+      "book": "2SA",
+      "chapter": 8,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David administered justice throughout Israel."
+      },
+      "pt-BR": {
+        "fact": "Davi fazia justiça a todo o povo de Israel."
+      }
+    }
+  },
+  {
+    "id": "2sa-009-007",
+    "reference": {
+      "book": "2SA",
+      "chapter": 9,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David restored Saul's land to Mephibosheth and invited him to eat at the royal table."
+      },
+      "pt-BR": {
+        "fact": "Davi devolveu a Mefibosete as terras de Saul e o convidou a comer à mesa real."
+      }
+    }
+  },
+  {
+    "id": "2sa-010-004",
+    "reference": {
+      "book": "2SA",
+      "chapter": 10,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David's envoys stayed in Jericho until their shaved beards grew back."
+      },
+      "pt-BR": {
+        "fact": "Os enviados de Davi ficaram em Jericó até que suas barbas raspadas crescessem."
+      }
+    }
+  },
+  {
+    "id": "2sa-011-014",
+    "reference": {
+      "book": "2SA",
+      "chapter": 11,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Uriah carried David's letter ordering Joab to expose him to deadly danger."
+      },
+      "pt-BR": {
+        "fact": "Urias levou a carta de Davi que mandava Joabe expô-lo a perigo mortal."
+      }
+    }
+  },
+  {
+    "id": "2sa-012-001",
+    "reference": {
+      "book": "2SA",
+      "chapter": 12,
+      "from": 1,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nathan confronted David with a story about a rich man taking a poor man's only lamb."
+      },
+      "pt-BR": {
+        "fact": "Natã confrontou Davi com a história de um rico que tomou a única cordeira de um pobre."
+      }
+    }
+  },
+  {
+    "id": "2sa-012-024",
+    "reference": {
+      "book": "2SA",
+      "chapter": 12,
+      "from": 24,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Bathsheba gave birth to Solomon after David comforted her."
+      },
+      "pt-BR": {
+        "fact": "Bate-Seba deu à luz Salomão depois que Davi a consolou."
+      }
+    }
+  },
+  {
+    "id": "2sa-013-020",
+    "reference": {
+      "book": "2SA",
+      "chapter": 13,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Tamar found shelter in the house of her brother Absalom."
+      },
+      "pt-BR": {
+        "fact": "Tamar encontrou abrigo na casa de seu irmão Absalão."
+      }
+    }
+  },
+  {
+    "id": "2sa-014-001",
+    "reference": {
+      "book": "2SA",
+      "chapter": 14,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joab sent a wise woman from Tekoa to speak to David."
+      },
+      "pt-BR": {
+        "fact": "Joabe enviou uma mulher sábia de Tecoa para falar com Davi."
+      }
+    }
+  },
+  {
+    "id": "2sa-015-002",
+    "reference": {
+      "book": "2SA",
+      "chapter": 15,
+      "from": 2,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Absalom won people's loyalty by listening to their disputes at the gate."
+      },
+      "pt-BR": {
+        "fact": "Absalão conquistou a lealdade do povo ouvindo suas causas à porta da cidade."
+      }
+    }
+  },
+  {
+    "id": "2sa-016-005",
+    "reference": {
+      "book": "2SA",
+      "chapter": 16,
+      "from": 5,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Shimei threw stones at David and cursed him."
+      },
+      "pt-BR": {
+        "fact": "Simei atirou pedras em Davi e o amaldiçoou."
+      }
+    }
+  },
+  {
+    "id": "2sa-017-018",
+    "reference": {
+      "book": "2SA",
+      "chapter": 17,
+      "from": 18,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A woman hid two messengers in a well and spread grain over its covering."
+      },
+      "pt-BR": {
+        "fact": "Uma mulher escondeu dois mensageiros num poço e espalhou grãos sobre a cobertura."
+      }
+    }
+  },
+  {
+    "id": "2sa-018-009",
+    "reference": {
+      "book": "2SA",
+      "chapter": 18,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Absalom's head caught in a tree while his mule kept going."
+      },
+      "pt-BR": {
+        "fact": "A cabeça de Absalão ficou presa numa árvore enquanto sua mula seguiu adiante."
+      }
+    }
+  },
+  {
+    "id": "2sa-018-033",
+    "reference": {
+      "book": "2SA",
+      "chapter": 18,
+      "from": 33,
+      "to": 33
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David wished he had died in his son Absalom's place."
+      },
+      "pt-BR": {
+        "fact": "Davi desejou ter morrido no lugar de seu filho Absalão."
+      }
+    }
+  },
+  {
+    "id": "2sa-019-031",
+    "reference": {
+      "book": "2SA",
+      "chapter": 19,
+      "from": 31,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Eighty-year-old Barzillai declined David's invitation to live in Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Aos oitenta anos, Barzilai recusou o convite de Davi para morar em Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "2sa-020-016",
+    "reference": {
+      "book": "2SA",
+      "chapter": 20,
+      "from": 16,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A wise woman negotiated with Joab to save her city from destruction."
+      },
+      "pt-BR": {
+        "fact": "Uma mulher sábia negociou com Joabe para salvar sua cidade da destruição."
+      }
+    }
+  },
+  {
+    "id": "2sa-021-015",
+    "reference": {
+      "book": "2SA",
+      "chapter": 21,
+      "from": 15,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "After David grew weary in battle, his men urged him to stop fighting alongside them."
+      },
+      "pt-BR": {
+        "fact": "Depois que Davi se cansou na batalha, seus homens pediram que deixasse de lutar ao lado deles."
+      }
+    }
+  },
+  {
+    "id": "2sa-022-001",
+    "reference": {
+      "book": "2SA",
+      "chapter": 22,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David's song describes the Lord as his rock and fortress."
+      },
+      "pt-BR": {
+        "fact": "O cântico de Davi descreve o Senhor como sua rocha e fortaleza."
+      }
+    }
+  },
+  {
+    "id": "2sa-023-014",
+    "reference": {
+      "book": "2SA",
+      "chapter": 23,
+      "from": 14,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Three warriors fetched water from Bethlehem, but David poured it out before the Lord."
+      },
+      "pt-BR": {
+        "fact": "Três guerreiros buscaram água em Belém, mas Davi a derramou diante do Senhor."
+      }
+    }
+  },
+  {
+    "id": "2sa-024-022",
+    "reference": {
+      "book": "2SA",
+      "chapter": 24,
+      "from": 22,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David refused to offer a sacrifice that cost him nothing."
+      },
+      "pt-BR": {
+        "fact": "Davi se recusou a oferecer um sacrifício que não lhe custasse nada."
+      }
+    }
+  }
+]

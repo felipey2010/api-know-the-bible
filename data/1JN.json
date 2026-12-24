@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1jn-001-005",
+    "reference": {
+      "book": "1JN",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God is described as light without any darkness."
+      },
+      "pt-BR": {
+        "fact": "Deus é descrito como luz sem nenhuma escuridão."
+      }
+    }
+  },
+  {
+    "id": "1jn-001-009",
+    "reference": {
+      "book": "1JN",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter links confession of sins to forgiveness and cleansing."
+      },
+      "pt-BR": {
+        "fact": "A carta associa a confissão dos pecados ao perdão e à purificação."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-009",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 9,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Hatred of a fellow believer is compared to walking in darkness."
+      },
+      "pt-BR": {
+        "fact": "O ódio ao irmão é comparado a andar na escuridão."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-017",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 17,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer urges practical help for a person in need as an expression of love."
+      },
+      "pt-BR": {
+        "fact": "O autor recomenda ajuda concreta a quem precisa como expressão de amor."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-001",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter urges believers to test the spirits because many false prophets have appeared."
+      },
+      "pt-BR": {
+        "fact": "A carta orienta os fiéis a examinar os espíritos porque surgiram muitos falsos profetas."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-007",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter grounds love for one another in the declaration that God is love."
+      },
+      "pt-BR": {
+        "fact": "A carta fundamenta o amor mútuo na afirmação de que Deus é amor."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-018",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Complete love is described as driving out fear."
+      },
+      "pt-BR": {
+        "fact": "O amor perfeito é descrito como aquele que expulsa o medo."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-020",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer challenges anyone claiming to love an unseen God while hating a visible brother."
+      },
+      "pt-BR": {
+        "fact": "O autor questiona quem diz amar a Deus, a quem não vê, mas odeia o irmão que vê."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-013",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer wants believers to know that they have eternal life."
+      },
+      "pt-BR": {
+        "fact": "O autor quer que os fiéis saibam que têm a vida eterna."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-021",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter ends with a warning against idols."
+      },
+      "pt-BR": {
+        "fact": "A carta termina com uma advertência contra os ídolos."
+      }
+    }
+  }
+]

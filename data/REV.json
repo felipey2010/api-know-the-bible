@@ -1,0 +1,848 @@
+[
+  {
+    "id": "rev-001-009",
+    "reference": {
+      "book": "REV",
+      "chapter": 1,
+      "from": 9,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John was on Patmos when he was told to send a written account to seven churches."
+      },
+      "pt-BR": {
+        "fact": "João estava em Patmos quando recebeu a ordem de enviar um relato escrito a sete igrejas."
+      }
+    }
+  },
+  {
+    "id": "rev-001-020",
+    "reference": {
+      "book": "REV",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The seven golden lampstands represent seven churches."
+      },
+      "pt-BR": {
+        "fact": "Os sete candelabros de ouro representam sete igrejas."
+      }
+    }
+  },
+  {
+    "id": "rev-002-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 2,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The church in Ephesus is praised for endurance but reproved for leaving its first love."
+      },
+      "pt-BR": {
+        "fact": "A igreja de Éfeso é elogiada pela perseverança, mas repreendida por abandonar o primeiro amor."
+      }
+    }
+  },
+  {
+    "id": "rev-002-008",
+    "reference": {
+      "book": "REV",
+      "chapter": 2,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The message to Smyrna promises a crown of life for faithfulness even to death."
+      },
+      "pt-BR": {
+        "fact": "A mensagem a Esmirna promete a coroa da vida a quem for fiel até a morte."
+      }
+    }
+  },
+  {
+    "id": "rev-003-007",
+    "reference": {
+      "book": "REV",
+      "chapter": 3,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The message to Philadelphia describes an open door no one can shut."
+      },
+      "pt-BR": {
+        "fact": "A mensagem à Filadélfia descreve uma porta aberta que ninguém pode fechar."
+      }
+    }
+  },
+  {
+    "id": "rev-003-014",
+    "reference": {
+      "book": "REV",
+      "chapter": 3,
+      "from": 14,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus describes the church in Laodicea as lukewarm, neither hot nor cold."
+      },
+      "pt-BR": {
+        "fact": "Jesus descreve a igreja de Laodiceia como morna, nem quente nem fria."
+      }
+    }
+  },
+  {
+    "id": "rev-003-020",
+    "reference": {
+      "book": "REV",
+      "chapter": 3,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker stands at the door knocking and offers to share a meal."
+      },
+      "pt-BR": {
+        "fact": "Quem fala está à porta batendo e se oferece para compartilhar uma refeição."
+      }
+    }
+  },
+  {
+    "id": "rev-004-004",
+    "reference": {
+      "book": "REV",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John saw twenty-four elders wearing gold crowns around the throne."
+      },
+      "pt-BR": {
+        "fact": "João viu vinte e quatro anciãos com coroas de ouro ao redor do trono."
+      }
+    }
+  },
+  {
+    "id": "rev-004-006",
+    "reference": {
+      "book": "REV",
+      "chapter": 4,
+      "from": 6,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Four living creatures around the throne each had six wings."
+      },
+      "pt-BR": {
+        "fact": "Quatro seres vivos ao redor do trono tinham seis asas cada um."
+      }
+    }
+  },
+  {
+    "id": "rev-005-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John saw a scroll sealed with seven seals in the right hand of the one on the throne."
+      },
+      "pt-BR": {
+        "fact": "João viu um rolo fechado com sete selos na mão direita daquele que estava no trono."
+      }
+    }
+  },
+  {
+    "id": "rev-005-008",
+    "reference": {
+      "book": "REV",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The golden bowls of incense represent the prayers of God's people."
+      },
+      "pt-BR": {
+        "fact": "As taças de ouro com incenso representam as orações do povo de Deus."
+      }
+    }
+  },
+  {
+    "id": "rev-006-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 6,
+      "from": 1,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The first four seals reveal horses of different colors."
+      },
+      "pt-BR": {
+        "fact": "Os primeiros quatro selos revelam cavalos de cores diferentes."
+      }
+    }
+  },
+  {
+    "id": "rev-006-005",
+    "reference": {
+      "book": "REV",
+      "chapter": 6,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The rider on the black horse held a pair of scales."
+      },
+      "pt-BR": {
+        "fact": "O cavaleiro do cavalo preto segurava uma balança."
+      }
+    }
+  },
+  {
+    "id": "rev-007-004",
+    "reference": {
+      "book": "REV",
+      "chapter": 7,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John heard the number of those sealed from Israel's tribes as 144,000."
+      },
+      "pt-BR": {
+        "fact": "João ouviu que o número dos selados das tribos de Israel era 144 mil."
+      }
+    }
+  },
+  {
+    "id": "rev-007-009",
+    "reference": {
+      "book": "REV",
+      "chapter": 7,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A countless crowd from every nation stood before the throne holding palm branches."
+      },
+      "pt-BR": {
+        "fact": "Uma multidão incontável de todas as nações estava diante do trono com ramos de palmeira."
+      }
+    }
+  },
+  {
+    "id": "rev-008-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 8,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The seventh seal brings about half an hour of silence in heaven."
+      },
+      "pt-BR": {
+        "fact": "O sétimo selo traz cerca de meia hora de silêncio no céu."
+      }
+    }
+  },
+  {
+    "id": "rev-008-010",
+    "reference": {
+      "book": "REV",
+      "chapter": 8,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A star called Wormwood makes waters bitter."
+      },
+      "pt-BR": {
+        "fact": "Uma estrela chamada Absinto torna amargas as águas."
+      }
+    }
+  },
+  {
+    "id": "rev-009-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 9,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Locusts emerge from smoke rising from the abyss."
+      },
+      "pt-BR": {
+        "fact": "Gafanhotos saem da fumaça que sobe do abismo."
+      }
+    }
+  },
+  {
+    "id": "rev-009-011",
+    "reference": {
+      "book": "REV",
+      "chapter": 9,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king of the locusts is called Abaddon in Hebrew and Apollyon in Greek."
+      },
+      "pt-BR": {
+        "fact": "O rei dos gafanhotos se chama Abadom em hebraico e Apoliom em grego."
+      }
+    }
+  },
+  {
+    "id": "rev-010-008",
+    "reference": {
+      "book": "REV",
+      "chapter": 10,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The little scroll tasted sweet in John's mouth but made his stomach bitter."
+      },
+      "pt-BR": {
+        "fact": "O pequeno rolo era doce na boca de João, mas amargou seu estômago."
+      }
+    }
+  },
+  {
+    "id": "rev-011-003",
+    "reference": {
+      "book": "REV",
+      "chapter": 11,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Two witnesses dressed in sackcloth are compared to olive trees and lampstands."
+      },
+      "pt-BR": {
+        "fact": "Duas testemunhas vestidas de pano de saco são comparadas a oliveiras e candelabros."
+      }
+    }
+  },
+  {
+    "id": "rev-011-015",
+    "reference": {
+      "book": "REV",
+      "chapter": 11,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At the seventh trumpet heavenly voices announce the reign of the Lord and his Christ."
+      },
+      "pt-BR": {
+        "fact": "Na sétima trombeta vozes no céu anunciam o reinado do Senhor e de seu Cristo."
+      }
+    }
+  },
+  {
+    "id": "rev-012-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 12,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A woman clothed with the sun wears a crown of twelve stars."
+      },
+      "pt-BR": {
+        "fact": "Uma mulher vestida do sol usa uma coroa de doze estrelas."
+      }
+    }
+  },
+  {
+    "id": "rev-012-007",
+    "reference": {
+      "book": "REV",
+      "chapter": 12,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Michael and his angels fight the dragon, identified as the devil."
+      },
+      "pt-BR": {
+        "fact": "Miguel e seus anjos lutam contra o dragão, identificado como o diabo."
+      }
+    }
+  },
+  {
+    "id": "rev-013-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 13,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John saw a beast with ten horns and seven heads rising from the sea."
+      },
+      "pt-BR": {
+        "fact": "João viu uma besta com dez chifres e sete cabeças subir do mar."
+      }
+    }
+  },
+  {
+    "id": "rev-013-011",
+    "reference": {
+      "book": "REV",
+      "chapter": 13,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The second beast had horns like a lamb but spoke like a dragon."
+      },
+      "pt-BR": {
+        "fact": "A segunda besta tinha chifres como os de um cordeiro, mas falava como um dragão."
+      }
+    }
+  },
+  {
+    "id": "rev-014-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 14,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John saw the Lamb standing on Mount Zion with 144,000 people."
+      },
+      "pt-BR": {
+        "fact": "João viu o Cordeiro em pé no monte Sião com 144 mil pessoas."
+      }
+    }
+  },
+  {
+    "id": "rev-014-006",
+    "reference": {
+      "book": "REV",
+      "chapter": 14,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An angel flying overhead carried good news for every nation and language."
+      },
+      "pt-BR": {
+        "fact": "Um anjo que voava pelo céu levava boas notícias para todas as nações e línguas."
+      }
+    }
+  },
+  {
+    "id": "rev-015-002",
+    "reference": {
+      "book": "REV",
+      "chapter": 15,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The victors beside the glassy sea sing the song of Moses and the Lamb."
+      },
+      "pt-BR": {
+        "fact": "Os vencedores junto ao mar de vidro cantam o cântico de Moisés e do Cordeiro."
+      }
+    }
+  },
+  {
+    "id": "rev-016-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 16,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Seven angels are told to pour out seven bowls on the earth."
+      },
+      "pt-BR": {
+        "fact": "Sete anjos recebem a ordem de derramar sete taças sobre a terra."
+      }
+    }
+  },
+  {
+    "id": "rev-016-016",
+    "reference": {
+      "book": "REV",
+      "chapter": 16,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The kings gather at a place called Armageddon in Hebrew."
+      },
+      "pt-BR": {
+        "fact": "Os reis se reúnem num lugar chamado Armagedom em hebraico."
+      }
+    }
+  },
+  {
+    "id": "rev-017-015",
+    "reference": {
+      "book": "REV",
+      "chapter": 17,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The angel explains that the waters represent peoples, crowds, nations and languages."
+      },
+      "pt-BR": {
+        "fact": "O anjo explica que as águas representam povos, multidões, nações e línguas."
+      }
+    }
+  },
+  {
+    "id": "rev-018-011",
+    "reference": {
+      "book": "REV",
+      "chapter": 18,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Merchants mourn Babylon because no one buys their goods anymore."
+      },
+      "pt-BR": {
+        "fact": "Os comerciantes lamentam a queda da Babilônia porque ninguém mais compra suas mercadorias."
+      }
+    }
+  },
+  {
+    "id": "rev-018-021",
+    "reference": {
+      "book": "REV",
+      "chapter": 18,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An angel throws a millstone into the sea to illustrate Babylon's fall."
+      },
+      "pt-BR": {
+        "fact": "Um anjo lança uma pedra de moinho no mar para ilustrar a queda da Babilônia."
+      }
+    }
+  },
+  {
+    "id": "rev-019-007",
+    "reference": {
+      "book": "REV",
+      "chapter": 19,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John hears a blessing for those invited to the Lamb's wedding supper."
+      },
+      "pt-BR": {
+        "fact": "João ouve uma bênção para os convidados à ceia das bodas do Cordeiro."
+      }
+    }
+  },
+  {
+    "id": "rev-019-011",
+    "reference": {
+      "book": "REV",
+      "chapter": 19,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The rider on a white horse is called Faithful and True."
+      },
+      "pt-BR": {
+        "fact": "O cavaleiro do cavalo branco é chamado Fiel e Verdadeiro."
+      }
+    }
+  },
+  {
+    "id": "rev-020-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 20,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An angel with a key and a chain binds the dragon for a thousand years."
+      },
+      "pt-BR": {
+        "fact": "Um anjo com uma chave e uma corrente prende o dragão por mil anos."
+      }
+    }
+  },
+  {
+    "id": "rev-020-012",
+    "reference": {
+      "book": "REV",
+      "chapter": 20,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John sees books opened before the throne, including the book of life."
+      },
+      "pt-BR": {
+        "fact": "João vê livros abertos diante do trono, incluindo o livro da vida."
+      }
+    }
+  },
+  {
+    "id": "rev-021-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 21,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John sees the new Jerusalem descending from heaven like a bride."
+      },
+      "pt-BR": {
+        "fact": "João vê a nova Jerusalém descer do céu como uma noiva."
+      }
+    }
+  },
+  {
+    "id": "rev-021-004",
+    "reference": {
+      "book": "REV",
+      "chapter": 21,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The vision promises an end to death, mourning, crying and pain."
+      },
+      "pt-BR": {
+        "fact": "A visão promete o fim da morte, do luto, do choro e da dor."
+      }
+    }
+  },
+  {
+    "id": "rev-021-012",
+    "reference": {
+      "book": "REV",
+      "chapter": 21,
+      "from": 12,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The city's twelve gates bear the names of Israel's tribes and its twelve foundations bear the names of the Lamb's apostles."
+      },
+      "pt-BR": {
+        "fact": "As doze portas da cidade trazem os nomes das tribos de Israel e seus doze fundamentos trazem os nomes dos apóstolos do Cordeiro."
+      }
+    }
+  },
+  {
+    "id": "rev-021-021",
+    "reference": {
+      "book": "REV",
+      "chapter": 21,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Each of the city's twelve gates is made from a single pearl."
+      },
+      "pt-BR": {
+        "fact": "Cada uma das doze portas da cidade é feita de uma única pérola."
+      }
+    }
+  },
+  {
+    "id": "rev-021-022",
+    "reference": {
+      "book": "REV",
+      "chapter": 21,
+      "from": 22,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The city needs no sun or moon because God's glory lights it."
+      },
+      "pt-BR": {
+        "fact": "A cidade não precisa de sol nem de lua porque a glória de Deus a ilumina."
+      }
+    }
+  },
+  {
+    "id": "rev-022-001",
+    "reference": {
+      "book": "REV",
+      "chapter": 22,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A river of life flows from the throne, and the tree of life bears fruit each month."
+      },
+      "pt-BR": {
+        "fact": "Um rio de vida sai do trono, e a árvore da vida dá fruto a cada mês."
+      }
+    }
+  },
+  {
+    "id": "rev-022-013",
+    "reference": {
+      "book": "REV",
+      "chapter": 22,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The speaker calls himself the Alpha and the Omega, the beginning and the end."
+      },
+      "pt-BR": {
+        "fact": "Quem fala se apresenta como o Alfa e o Ômega, o princípio e o fim."
+      }
+    }
+  },
+  {
+    "id": "rev-022-016",
+    "reference": {
+      "book": "REV",
+      "chapter": 22,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus identifies himself as the bright morning star."
+      },
+      "pt-BR": {
+        "fact": "Jesus se identifica como a brilhante estrela da manhã."
+      }
+    }
+  },
+  {
+    "id": "rev-022-017",
+    "reference": {
+      "book": "REV",
+      "chapter": 22,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Spirit and the bride invite thirsty people to take the water of life freely."
+      },
+      "pt-BR": {
+        "fact": "O Espírito e a noiva convidam os sedentos a receber de graça a água da vida."
+      }
+    }
+  }
+]

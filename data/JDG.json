@@ -1,0 +1,506 @@
+[
+  {
+    "id": "jdg-001-001",
+    "reference": {
+      "book": "JDG",
+      "chapter": 1,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Judah asked Simeon to join the fight against the Canaanites."
+      },
+      "pt-BR": {
+        "fact": "Judá pediu a Simeão que ajudasse na luta contra os cananeus."
+      }
+    }
+  },
+  {
+    "id": "jdg-002-016",
+    "reference": {
+      "book": "JDG",
+      "chapter": 2,
+      "from": 16,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God raised up judges to rescue Israel from raiders."
+      },
+      "pt-BR": {
+        "fact": "Deus levantou juízes para livrar Israel dos saqueadores."
+      }
+    }
+  },
+  {
+    "id": "jdg-003-015",
+    "reference": {
+      "book": "JDG",
+      "chapter": 3,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ehud was left-handed and carried a sword on his right thigh."
+      },
+      "pt-BR": {
+        "fact": "Eúde era canhoto e levava uma espada na coxa direita."
+      }
+    }
+  },
+  {
+    "id": "jdg-004-004",
+    "reference": {
+      "book": "JDG",
+      "chapter": 4,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Deborah settled disputes under a palm tree between Ramah and Bethel."
+      },
+      "pt-BR": {
+        "fact": "Débora julgava causas debaixo de uma palmeira entre Ramá e Betel."
+      }
+    }
+  },
+  {
+    "id": "jdg-004-006",
+    "reference": {
+      "book": "JDG",
+      "chapter": 4,
+      "from": 6,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Barak agreed to go into battle only if Deborah went with him."
+      },
+      "pt-BR": {
+        "fact": "Baraque concordou em ir à batalha somente se Débora fosse com ele."
+      }
+    }
+  },
+  {
+    "id": "jdg-004-017",
+    "reference": {
+      "book": "JDG",
+      "chapter": 4,
+      "from": 17,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jael killed Sisera with a tent peg while he slept."
+      },
+      "pt-BR": {
+        "fact": "Jael matou Sísera com uma estaca da tenda enquanto ele dormia."
+      }
+    }
+  },
+  {
+    "id": "jdg-005-001",
+    "reference": {
+      "book": "JDG",
+      "chapter": 5,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Deborah and Barak sang together to celebrate the people's willingness to serve."
+      },
+      "pt-BR": {
+        "fact": "Débora e Baraque cantaram juntos para celebrar a disposição do povo em servir."
+      }
+    }
+  },
+  {
+    "id": "jdg-006-011",
+    "reference": {
+      "book": "JDG",
+      "chapter": 6,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gideon threshed wheat in a winepress to hide it from Midian."
+      },
+      "pt-BR": {
+        "fact": "Gideão debulhava trigo num lagar para escondê-lo dos midianitas."
+      }
+    }
+  },
+  {
+    "id": "jdg-006-036",
+    "reference": {
+      "book": "JDG",
+      "chapter": 6,
+      "from": 36,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gideon asked for two opposite signs involving dew and a wool fleece."
+      },
+      "pt-BR": {
+        "fact": "Gideão pediu dois sinais opostos envolvendo orvalho e uma porção de lã."
+      }
+    }
+  },
+  {
+    "id": "jdg-007-002",
+    "reference": {
+      "book": "JDG",
+      "chapter": 7,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Twenty-two thousand men left Gideon's army when those who were afraid were allowed to return home."
+      },
+      "pt-BR": {
+        "fact": "Vinte e dois mil homens deixaram o exército de Gideão quando os que tinham medo puderam voltar para casa."
+      }
+    }
+  },
+  {
+    "id": "jdg-007-007",
+    "reference": {
+      "book": "JDG",
+      "chapter": 7,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God chose three hundred men to fight Midian with Gideon."
+      },
+      "pt-BR": {
+        "fact": "Deus escolheu trezentos homens para combater Midiã com Gideão."
+      }
+    }
+  },
+  {
+    "id": "jdg-007-016",
+    "reference": {
+      "book": "JDG",
+      "chapter": 7,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gideon gave his men trumpets and jars with torches inside."
+      },
+      "pt-BR": {
+        "fact": "Gideão deu a seus homens trombetas e jarros com tochas dentro."
+      }
+    }
+  },
+  {
+    "id": "jdg-008-022",
+    "reference": {
+      "book": "JDG",
+      "chapter": 8,
+      "from": 22,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gideon refused to establish a family dynasty over Israel."
+      },
+      "pt-BR": {
+        "fact": "Gideão recusou estabelecer uma dinastia sobre Israel."
+      }
+    }
+  },
+  {
+    "id": "jdg-009-008",
+    "reference": {
+      "book": "JDG",
+      "chapter": 9,
+      "from": 8,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In Jotham's story the trees finally asked a thornbush to be king."
+      },
+      "pt-BR": {
+        "fact": "Na história de Jotão, as árvores acabaram pedindo ao espinheiro que fosse rei."
+      }
+    }
+  },
+  {
+    "id": "jdg-010-003",
+    "reference": {
+      "book": "JDG",
+      "chapter": 10,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jair had thirty sons who rode thirty donkeys."
+      },
+      "pt-BR": {
+        "fact": "Jair tinha trinta filhos que montavam trinta jumentos."
+      }
+    }
+  },
+  {
+    "id": "jdg-011-001",
+    "reference": {
+      "book": "JDG",
+      "chapter": 11,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jephthah fled to the land of Tob after his brothers drove him away."
+      },
+      "pt-BR": {
+        "fact": "Jefté fugiu para a terra de Tobe depois que seus irmãos o expulsaram."
+      }
+    }
+  },
+  {
+    "id": "jdg-012-005",
+    "reference": {
+      "book": "JDG",
+      "chapter": 12,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Gileadites used the word Shibboleth to identify fleeing Ephraimites."
+      },
+      "pt-BR": {
+        "fact": "Os gileaditas usaram a palavra Chibolete para identificar efraimitas em fuga."
+      }
+    }
+  },
+  {
+    "id": "jdg-013-003",
+    "reference": {
+      "book": "JDG",
+      "chapter": 13,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An angel told Manoah's wife that no razor should touch her son's head."
+      },
+      "pt-BR": {
+        "fact": "Um anjo disse à mulher de Manoá que nenhuma navalha devia passar pela cabeça do filho."
+      }
+    }
+  },
+  {
+    "id": "jdg-014-008",
+    "reference": {
+      "book": "JDG",
+      "chapter": 14,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Samson found honey inside a lion's carcass."
+      },
+      "pt-BR": {
+        "fact": "Sansão encontrou mel dentro da carcaça de um leão."
+      }
+    }
+  },
+  {
+    "id": "jdg-014-012",
+    "reference": {
+      "book": "JDG",
+      "chapter": 14,
+      "from": 12,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Samson gave his wedding guests seven days to solve a riddle."
+      },
+      "pt-BR": {
+        "fact": "Sansão deu aos convidados de seu casamento sete dias para resolver um enigma."
+      }
+    }
+  },
+  {
+    "id": "jdg-015-015",
+    "reference": {
+      "book": "JDG",
+      "chapter": 15,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Samson used a donkey's jawbone to strike down a thousand men."
+      },
+      "pt-BR": {
+        "fact": "Sansão usou a queixada de um jumento para derrubar mil homens."
+      }
+    }
+  },
+  {
+    "id": "jdg-016-016",
+    "reference": {
+      "book": "JDG",
+      "chapter": 16,
+      "from": 16,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Samson told Delilah that shaving his head would cost him his strength."
+      },
+      "pt-BR": {
+        "fact": "Sansão contou a Dalila que perderia a força se raspassem sua cabeça."
+      }
+    }
+  },
+  {
+    "id": "jdg-016-028",
+    "reference": {
+      "book": "JDG",
+      "chapter": 16,
+      "from": 28,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Samson pushed against the two central pillars and brought the building down."
+      },
+      "pt-BR": {
+        "fact": "Sansão empurrou as duas colunas centrais e derrubou o edifício."
+      }
+    }
+  },
+  {
+    "id": "jdg-017-010",
+    "reference": {
+      "book": "JDG",
+      "chapter": 17,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Micah hired a young Levite as his priest."
+      },
+      "pt-BR": {
+        "fact": "Mica contratou um jovem levita como sacerdote."
+      }
+    }
+  },
+  {
+    "id": "jdg-018-029",
+    "reference": {
+      "book": "JDG",
+      "chapter": 18,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Danites renamed the city of Laish after their ancestor Dan."
+      },
+      "pt-BR": {
+        "fact": "Os danitas mudaram o nome de Laís para Dã em homenagem ao seu antepassado."
+      }
+    }
+  },
+  {
+    "id": "jdg-019-016",
+    "reference": {
+      "book": "JDG",
+      "chapter": 19,
+      "from": 16,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An elderly man returning from the fields welcomed travelers into his home at Gibeah."
+      },
+      "pt-BR": {
+        "fact": "Um idoso que voltava do campo hospedou viajantes em sua casa em Gibeá."
+      }
+    }
+  },
+  {
+    "id": "jdg-020-015",
+    "reference": {
+      "book": "JDG",
+      "chapter": 20,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Benjamin's army included seven hundred left-handed slingers."
+      },
+      "pt-BR": {
+        "fact": "O exército de Benjamim incluía setecentos canhotos que usavam fundas."
+      }
+    }
+  },
+  {
+    "id": "jdg-021-025",
+    "reference": {
+      "book": "JDG",
+      "chapter": 21,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Judges ends by describing a time when Israel had no king."
+      },
+      "pt-BR": {
+        "fact": "Juízes termina descrevendo uma época em que Israel não tinha rei."
+      }
+    }
+  }
+]

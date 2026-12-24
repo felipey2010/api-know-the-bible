@@ -1,0 +1,182 @@
+[
+  {
+    "id": "tit-001-005",
+    "reference": {
+      "book": "TIT",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Titus was left in Crete to appoint elders in each town."
+      },
+      "pt-BR": {
+        "fact": "Tito ficou em Creta para nomear presbíteros em cada cidade."
+      }
+    }
+  },
+  {
+    "id": "tit-001-007",
+    "reference": {
+      "book": "TIT",
+      "chapter": 1,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A church overseer should welcome guests and hold firmly to trustworthy teaching."
+      },
+      "pt-BR": {
+        "fact": "Um líder da igreja deve ser hospitaleiro e guardar firmemente o ensino confiável."
+      }
+    }
+  },
+  {
+    "id": "tit-001-012",
+    "reference": {
+      "book": "TIT",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul quotes a Cretan prophet who criticized his own people."
+      },
+      "pt-BR": {
+        "fact": "Paulo cita um profeta cretense que criticou o próprio povo."
+      }
+    }
+  },
+  {
+    "id": "tit-002-003",
+    "reference": {
+      "book": "TIT",
+      "chapter": 2,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Older women are encouraged to teach younger women what is good."
+      },
+      "pt-BR": {
+        "fact": "As mulheres mais velhas são incentivadas a ensinar o bem às mais jovens."
+      }
+    }
+  },
+  {
+    "id": "tit-002-007",
+    "reference": {
+      "book": "TIT",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Titus is urged to set an example through good works."
+      },
+      "pt-BR": {
+        "fact": "Tito é incentivado a dar exemplo por meio de boas obras."
+      }
+    }
+  },
+  {
+    "id": "tit-002-011",
+    "reference": {
+      "book": "TIT",
+      "chapter": 2,
+      "from": 11,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's grace is described as teaching people to reject ungodliness and worldly desires."
+      },
+      "pt-BR": {
+        "fact": "A graça de Deus é descrita como mestra que ensina a rejeitar a impiedade e os desejos mundanos."
+      }
+    }
+  },
+  {
+    "id": "tit-003-001",
+    "reference": {
+      "book": "TIT",
+      "chapter": 3,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter calls for respect toward authorities and gentleness toward everyone."
+      },
+      "pt-BR": {
+        "fact": "A carta pede respeito às autoridades e gentileza para com todos."
+      }
+    }
+  },
+  {
+    "id": "tit-003-009",
+    "reference": {
+      "book": "TIT",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul advises Titus to avoid foolish controversies and disputes about the law."
+      },
+      "pt-BR": {
+        "fact": "Paulo aconselha Tito a evitar discussões insensatas e disputas sobre a lei."
+      }
+    }
+  },
+  {
+    "id": "tit-003-012",
+    "reference": {
+      "book": "TIT",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul asks Titus to meet him in Nicopolis, where he plans to spend the winter."
+      },
+      "pt-BR": {
+        "fact": "Paulo pede que Tito o encontre em Nicópolis, onde pretende passar o inverno."
+      }
+    }
+  },
+  {
+    "id": "tit-003-013",
+    "reference": {
+      "book": "TIT",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Titus is asked to help Zenas the lawyer and Apollos on their journey."
+      },
+      "pt-BR": {
+        "fact": "Tito recebe o pedido de ajudar o advogado Zenas e Apolo na viagem."
+      }
+    }
+  }
+]

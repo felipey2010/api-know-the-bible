@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1th-001-001",
+    "reference": {
+      "book": "1TH",
+      "chapter": 1,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul, Silvanus and Timothy remember the Thessalonians' faith, love and hope."
+      },
+      "pt-BR": {
+        "fact": "Paulo, Silvano e Timóteo recordam a fé, o amor e a esperança dos tessalonicenses."
+      }
+    }
+  },
+  {
+    "id": "1th-002-007",
+    "reference": {
+      "book": "1TH",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul compares his team's care for the Thessalonians to a nursing mother's care for her children."
+      },
+      "pt-BR": {
+        "fact": "Paulo compara o cuidado de sua equipe pelos tessalonicenses ao de uma mãe que amamenta os filhos."
+      }
+    }
+  },
+  {
+    "id": "1th-002-009",
+    "reference": {
+      "book": "1TH",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The missionaries worked night and day to avoid burdening the community."
+      },
+      "pt-BR": {
+        "fact": "Os missionários trabalharam noite e dia para não sobrecarregar a comunidade."
+      }
+    }
+  },
+  {
+    "id": "1th-003-001",
+    "reference": {
+      "book": "1TH",
+      "chapter": 3,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Timothy was sent to strengthen and encourage the Thessalonians in their faith."
+      },
+      "pt-BR": {
+        "fact": "Timóteo foi enviado para fortalecer e animar os tessalonicenses na fé."
+      }
+    }
+  },
+  {
+    "id": "1th-004-011",
+    "reference": {
+      "book": "1TH",
+      "chapter": 4,
+      "from": 11,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Readers are encouraged to live quietly and work with their own hands."
+      },
+      "pt-BR": {
+        "fact": "Os leitores são incentivados a viver tranquilamente e trabalhar com as próprias mãos."
+      }
+    }
+  },
+  {
+    "id": "1th-004-016",
+    "reference": {
+      "book": "1TH",
+      "chapter": 4,
+      "from": 16,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says the dead in Christ will rise first at the Lord's return."
+      },
+      "pt-BR": {
+        "fact": "Paulo diz que os mortos em Cristo ressuscitarão primeiro na volta do Senhor."
+      }
+    }
+  },
+  {
+    "id": "1th-005-002",
+    "reference": {
+      "book": "1TH",
+      "chapter": 5,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The day of the Lord is compared to a thief arriving at night."
+      },
+      "pt-BR": {
+        "fact": "O dia do Senhor é comparado à chegada de um ladrão à noite."
+      }
+    }
+  },
+  {
+    "id": "1th-005-008",
+    "reference": {
+      "book": "1TH",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Faith and love are pictured as a breastplate and the hope of salvation as a helmet."
+      },
+      "pt-BR": {
+        "fact": "A fé e o amor são representados por uma couraça e a esperança da salvação por um capacete."
+      }
+    }
+  },
+  {
+    "id": "1th-005-016",
+    "reference": {
+      "book": "1TH",
+      "chapter": 5,
+      "from": 16,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter brings together joy, continual prayer and gratitude in all circumstances."
+      },
+      "pt-BR": {
+        "fact": "A carta reúne alegria, oração constante e gratidão em todas as circunstâncias."
+      }
+    }
+  },
+  {
+    "id": "1th-005-021",
+    "reference": {
+      "book": "1TH",
+      "chapter": 5,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Readers are told to examine everything and keep what is good."
+      },
+      "pt-BR": {
+        "fact": "Os leitores são orientados a examinar tudo e conservar o que é bom."
+      }
+    }
+  }
+]

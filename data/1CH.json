@@ -1,0 +1,614 @@
+[
+  {
+    "id": "1ch-001-001",
+    "reference": {
+      "book": "1CH",
+      "chapter": 1,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The genealogy begins with Adam and traces the line to Noah and his sons."
+      },
+      "pt-BR": {
+        "fact": "A genealogia começa com Adão e segue até Noé e seus filhos."
+      }
+    }
+  },
+  {
+    "id": "1ch-002-013",
+    "reference": {
+      "book": "1CH",
+      "chapter": 2,
+      "from": 13,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David appears seventh among Jesse's sons in this list."
+      },
+      "pt-BR": {
+        "fact": "Davi aparece em sétimo lugar entre os filhos de Jessé nesta lista."
+      }
+    }
+  },
+  {
+    "id": "1ch-003-001",
+    "reference": {
+      "book": "1CH",
+      "chapter": 3,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Six sons were born to David in Hebron."
+      },
+      "pt-BR": {
+        "fact": "Seis filhos nasceram a Davi em Hebrom."
+      }
+    }
+  },
+  {
+    "id": "1ch-004-009",
+    "reference": {
+      "book": "1CH",
+      "chapter": 4,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jabez prayed for blessing, more territory and protection from harm."
+      },
+      "pt-BR": {
+        "fact": "Jabez pediu bênção, mais terras e proteção contra o mal."
+      }
+    }
+  },
+  {
+    "id": "1ch-005-001",
+    "reference": {
+      "book": "1CH",
+      "chapter": 5,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Reuben's birthright passed to Joseph's sons."
+      },
+      "pt-BR": {
+        "fact": "O direito de primogenitura de Rúben passou aos filhos de José."
+      }
+    }
+  },
+  {
+    "id": "1ch-006-031",
+    "reference": {
+      "book": "1CH",
+      "chapter": 6,
+      "from": 31,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David appointed musicians after the ark found a resting place."
+      },
+      "pt-BR": {
+        "fact": "Davi designou músicos depois que a arca encontrou um lugar de descanso."
+      }
+    }
+  },
+  {
+    "id": "1ch-007-024",
+    "reference": {
+      "book": "1CH",
+      "chapter": 7,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Sheerah built both Upper and Lower Beth Horon."
+      },
+      "pt-BR": {
+        "fact": "Seerá construiu Bete-Horom de Cima e Bete-Horom de Baixo."
+      }
+    }
+  },
+  {
+    "id": "1ch-008-033",
+    "reference": {
+      "book": "1CH",
+      "chapter": 8,
+      "from": 33,
+      "to": 33
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The genealogy lists Jonathan among Saul's sons."
+      },
+      "pt-BR": {
+        "fact": "A genealogia inclui Jônatas entre os filhos de Saul."
+      }
+    }
+  },
+  {
+    "id": "1ch-009-026",
+    "reference": {
+      "book": "1CH",
+      "chapter": 9,
+      "from": 26,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Four chief gatekeepers guarded the temple chambers and treasuries."
+      },
+      "pt-BR": {
+        "fact": "Quatro chefes dos porteiros guardavam as salas e os tesouros do templo."
+      }
+    }
+  },
+  {
+    "id": "1ch-010-011",
+    "reference": {
+      "book": "1CH",
+      "chapter": 10,
+      "from": 11,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Men from Jabesh Gilead recovered the bodies of Saul and his sons."
+      },
+      "pt-BR": {
+        "fact": "Homens de Jabes-Gileade recuperaram os corpos de Saul e de seus filhos."
+      }
+    }
+  },
+  {
+    "id": "1ch-011-006",
+    "reference": {
+      "book": "1CH",
+      "chapter": 11,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joab became commander by leading the attack on the Jebusites."
+      },
+      "pt-BR": {
+        "fact": "Joabe se tornou comandante ao liderar o ataque contra os jebuseus."
+      }
+    }
+  },
+  {
+    "id": "1ch-012-001",
+    "reference": {
+      "book": "1CH",
+      "chapter": 12,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Some warriors who joined David could use either hand with bow or sling."
+      },
+      "pt-BR": {
+        "fact": "Alguns guerreiros que se juntaram a Davi usavam qualquer das mãos com arco ou funda."
+      }
+    }
+  },
+  {
+    "id": "1ch-012-032",
+    "reference": {
+      "book": "1CH",
+      "chapter": 12,
+      "from": 32,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Men from Issachar were known for understanding the times and knowing what Israel should do."
+      },
+      "pt-BR": {
+        "fact": "Os homens de Issacar eram conhecidos por compreender os tempos e saber o que Israel devia fazer."
+      }
+    }
+  },
+  {
+    "id": "1ch-013-013",
+    "reference": {
+      "book": "1CH",
+      "chapter": 13,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The ark stayed in Obed-Edom's house for three months."
+      },
+      "pt-BR": {
+        "fact": "A arca ficou três meses na casa de Obede-Edom."
+      }
+    }
+  },
+  {
+    "id": "1ch-014-014",
+    "reference": {
+      "book": "1CH",
+      "chapter": 14,
+      "from": 14,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David waited for the sound of marching in the treetops before attacking."
+      },
+      "pt-BR": {
+        "fact": "Davi aguardou o som de passos na copa das árvores antes de atacar."
+      }
+    }
+  },
+  {
+    "id": "1ch-015-015",
+    "reference": {
+      "book": "1CH",
+      "chapter": 15,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Levites carried the ark on their shoulders using poles."
+      },
+      "pt-BR": {
+        "fact": "Os levitas levaram a arca nos ombros usando varas."
+      }
+    }
+  },
+  {
+    "id": "1ch-016-004",
+    "reference": {
+      "book": "1CH",
+      "chapter": 16,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David appointed Asaph to lead the musicians before the ark."
+      },
+      "pt-BR": {
+        "fact": "Davi designou Asafe para dirigir os músicos diante da arca."
+      }
+    }
+  },
+  {
+    "id": "1ch-016-008",
+    "reference": {
+      "book": "1CH",
+      "chapter": 16,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The song calls the people to thank God and tell other nations about his deeds."
+      },
+      "pt-BR": {
+        "fact": "O cântico convida o povo a agradecer a Deus e contar às outras nações os feitos dele."
+      }
+    }
+  },
+  {
+    "id": "1ch-017-001",
+    "reference": {
+      "book": "1CH",
+      "chapter": 17,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David contrasted his cedar house with the tent sheltering the ark."
+      },
+      "pt-BR": {
+        "fact": "Davi comparou sua casa de cedro com a tenda que abrigava a arca."
+      }
+    }
+  },
+  {
+    "id": "1ch-017-007",
+    "reference": {
+      "book": "1CH",
+      "chapter": 17,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God reminded David that he had taken him from tending sheep to lead Israel."
+      },
+      "pt-BR": {
+        "fact": "Deus lembrou a Davi que o havia tirado do pastoreio de ovelhas para liderar Israel."
+      }
+    }
+  },
+  {
+    "id": "1ch-018-011",
+    "reference": {
+      "book": "1CH",
+      "chapter": 18,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David dedicated silver and gold from conquered nations to the Lord."
+      },
+      "pt-BR": {
+        "fact": "Davi dedicou ao Senhor prata e ouro das nações conquistadas."
+      }
+    }
+  },
+  {
+    "id": "1ch-019-001",
+    "reference": {
+      "book": "1CH",
+      "chapter": 19,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David sent messengers to comfort Hanun after his father died."
+      },
+      "pt-BR": {
+        "fact": "Davi enviou mensageiros para consolar Hanum pela morte do pai."
+      }
+    }
+  },
+  {
+    "id": "1ch-020-006",
+    "reference": {
+      "book": "1CH",
+      "chapter": 20,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jonathan, David's nephew, defeated a man with twenty-four fingers and toes."
+      },
+      "pt-BR": {
+        "fact": "Jônatas, sobrinho de Davi, derrotou um homem com vinte e quatro dedos ao todo."
+      }
+    }
+  },
+  {
+    "id": "1ch-021-001",
+    "reference": {
+      "book": "1CH",
+      "chapter": 21,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joab questioned David's order to count Israel."
+      },
+      "pt-BR": {
+        "fact": "Joabe questionou a ordem de Davi de contar Israel."
+      }
+    }
+  },
+  {
+    "id": "1ch-021-018",
+    "reference": {
+      "book": "1CH",
+      "chapter": 21,
+      "from": 18,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David was instructed to build an altar on Ornan's threshing floor."
+      },
+      "pt-BR": {
+        "fact": "Davi recebeu a ordem de construir um altar na eira de Ornã."
+      }
+    }
+  },
+  {
+    "id": "1ch-022-008",
+    "reference": {
+      "book": "1CH",
+      "chapter": 22,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David explained that Solomon, a man of peace, would build the temple."
+      },
+      "pt-BR": {
+        "fact": "Davi explicou que Salomão, homem de paz, construiria o templo."
+      }
+    }
+  },
+  {
+    "id": "1ch-023-004",
+    "reference": {
+      "book": "1CH",
+      "chapter": 23,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Four thousand Levites were assigned to praise the Lord with instruments."
+      },
+      "pt-BR": {
+        "fact": "Quatro mil levitas foram encarregados de louvar o Senhor com instrumentos."
+      }
+    }
+  },
+  {
+    "id": "1ch-024-003",
+    "reference": {
+      "book": "1CH",
+      "chapter": 24,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Lots determined the duties of the descendants of Eleazar and Ithamar."
+      },
+      "pt-BR": {
+        "fact": "Sorteios definiram as funções dos descendentes de Eleazar e Itamar."
+      }
+    }
+  },
+  {
+    "id": "1ch-025-007",
+    "reference": {
+      "book": "1CH",
+      "chapter": 25,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The trained singers numbered 288 and drew lots for their duties."
+      },
+      "pt-BR": {
+        "fact": "Os 288 cantores treinados sortearam suas funções."
+      }
+    }
+  },
+  {
+    "id": "1ch-026-013",
+    "reference": {
+      "book": "1CH",
+      "chapter": 26,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gatekeepers from different families drew lots to determine which gate each would guard."
+      },
+      "pt-BR": {
+        "fact": "Porteiros de diferentes famílias sortearam qual porta cada um guardaria."
+      }
+    }
+  },
+  {
+    "id": "1ch-027-001",
+    "reference": {
+      "book": "1CH",
+      "chapter": 27,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Each monthly division of the army had twenty-four thousand men."
+      },
+      "pt-BR": {
+        "fact": "Cada divisão mensal do exército tinha vinte e quatro mil homens."
+      }
+    }
+  },
+  {
+    "id": "1ch-028-011",
+    "reference": {
+      "book": "1CH",
+      "chapter": 28,
+      "from": 11,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David gave Solomon plans for the temple and its rooms."
+      },
+      "pt-BR": {
+        "fact": "Davi entregou a Salomão os planos do templo e de suas salas."
+      }
+    }
+  },
+  {
+    "id": "1ch-029-009",
+    "reference": {
+      "book": "1CH",
+      "chapter": 29,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people rejoiced because their leaders gave willingly."
+      },
+      "pt-BR": {
+        "fact": "O povo se alegrou porque seus líderes contribuíram de boa vontade."
+      }
+    }
+  },
+  {
+    "id": "1ch-029-014",
+    "reference": {
+      "book": "1CH",
+      "chapter": 29,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "David acknowledged that the people's offerings came from what God had given them."
+      },
+      "pt-BR": {
+        "fact": "Davi reconheceu que as ofertas do povo vinham do que Deus lhes havia dado."
+      }
+    }
+  }
+]

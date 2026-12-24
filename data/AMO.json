@@ -1,0 +1,254 @@
+[
+  {
+    "id": "amo-001-001",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos was among the shepherds of Tekoa."
+      },
+      "pt-BR": {
+        "fact": "Amós estava entre os pastores de Tecoa."
+      }
+    }
+  },
+  {
+    "id": "amo-002-006",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos condemns selling the needy for a pair of sandals."
+      },
+      "pt-BR": {
+        "fact": "Amós condena a venda de necessitados por um par de sandálias."
+      }
+    }
+  },
+  {
+    "id": "amo-003-003",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos asks whether two people can walk together without arranging to meet."
+      },
+      "pt-BR": {
+        "fact": "Amós pergunta se duas pessoas podem andar juntas sem combinar um encontro."
+      }
+    }
+  },
+  {
+    "id": "amo-003-008",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos compares the urgency of prophecy to a lion's roar."
+      },
+      "pt-BR": {
+        "fact": "Amós compara a urgência de profetizar ao rugido de um leão."
+      }
+    }
+  },
+  {
+    "id": "amo-004-007",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos describes rain falling on one town while another remained dry."
+      },
+      "pt-BR": {
+        "fact": "Amós descreve chuva caindo numa cidade enquanto outra permanecia seca."
+      }
+    }
+  },
+  {
+    "id": "amo-005-021",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 21,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God rejects festivals, offerings and music from people whose worship displeases him."
+      },
+      "pt-BR": {
+        "fact": "Deus rejeita festas, ofertas e música de um povo cujo culto lhe desagrada."
+      }
+    }
+  },
+  {
+    "id": "amo-005-024",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos pictures justice flowing like water and righteousness like a steady stream."
+      },
+      "pt-BR": {
+        "fact": "Amós retrata a justiça correndo como água e a retidão como um riacho perene."
+      }
+    }
+  },
+  {
+    "id": "amo-006-004",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 4,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos criticizes people lounging on ivory beds while ignoring Joseph's ruin."
+      },
+      "pt-BR": {
+        "fact": "Amós critica quem descansa em camas de marfim sem se importar com a ruína de José."
+      }
+    }
+  },
+  {
+    "id": "amo-007-007",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos saw the Lord holding a plumb line beside a wall."
+      },
+      "pt-BR": {
+        "fact": "Amós viu o Senhor segurando um prumo junto a um muro."
+      }
+    }
+  },
+  {
+    "id": "amo-007-014",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos described tending livestock and caring for sycamore figs before his call."
+      },
+      "pt-BR": {
+        "fact": "Amós contou que cuidava de gado e de figueiras bravas antes de ser chamado."
+      }
+    }
+  },
+  {
+    "id": "amo-008-001",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A basket of summer fruit signaled that Israel's end was near."
+      },
+      "pt-BR": {
+        "fact": "Um cesto de frutas de verão indicava que o fim de Israel estava próximo."
+      }
+    }
+  },
+  {
+    "id": "amo-008-011",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos warned of a famine of hearing the Lord's words."
+      },
+      "pt-BR": {
+        "fact": "Amós anunciou uma fome de ouvir as palavras do Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-009-011",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Amos promises that David's fallen shelter will be rebuilt."
+      },
+      "pt-BR": {
+        "fact": "Amós anuncia que a cabana caída de Davi será reconstruída."
+      }
+    }
+  },
+  {
+    "id": "amo-009-014",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The restoration promise includes rebuilding cities and planting vineyards."
+      },
+      "pt-BR": {
+        "fact": "A promessa de restauração inclui reconstruir cidades e plantar vinhas."
+      }
+    }
+  }
+]

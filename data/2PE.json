@@ -1,0 +1,182 @@
+[
+  {
+    "id": "2pe-001-005",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 5,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter lists qualities to add to faith, beginning with virtue and ending with love."
+      },
+      "pt-BR": {
+        "fact": "A carta lista qualidades a acrescentar à fé, começando com virtude e terminando com amor."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-016",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 16,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The writer recalls hearing a voice from heaven on the holy mountain."
+      },
+      "pt-BR": {
+        "fact": "O autor recorda ter ouvido uma voz do céu no monte santo."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-019",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prophetic word is compared to a lamp shining in a dark place."
+      },
+      "pt-BR": {
+        "fact": "A palavra profética é comparada a uma lâmpada que brilha em lugar escuro."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-005",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Noah is described as a preacher of righteousness."
+      },
+      "pt-BR": {
+        "fact": "Noé é descrito como pregador da justiça."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-007",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Lot is described as distressed by the lawless deeds he saw and heard."
+      },
+      "pt-BR": {
+        "fact": "Ló é descrito como alguém atormentado pelas ações perversas que via e ouvia."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-015",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Balaam's donkey is remembered for rebuking a prophet in a human voice."
+      },
+      "pt-BR": {
+        "fact": "A jumenta de Balaão é lembrada por repreender um profeta com voz humana."
+      }
+    }
+  },
+  {
+    "id": "2pe-003-008",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter contrasts one day with a thousand years to illustrate God's patience."
+      },
+      "pt-BR": {
+        "fact": "A carta contrasta um dia com mil anos para ilustrar a paciência de Deus."
+      }
+    }
+  },
+  {
+    "id": "2pe-003-013",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The promised new heavens and new earth are described as a home for righteousness."
+      },
+      "pt-BR": {
+        "fact": "Os novos céus e a nova terra prometidos são descritos como morada da justiça."
+      }
+    }
+  },
+  {
+    "id": "2pe-003-015",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter acknowledges that some parts of Paul's letters are difficult to understand."
+      },
+      "pt-BR": {
+        "fact": "Pedro reconhece que há trechos difíceis de entender nas cartas de Paulo."
+      }
+    }
+  },
+  {
+    "id": "2pe-003-018",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The closing instruction is to grow in grace and knowledge of Jesus Christ."
+      },
+      "pt-BR": {
+        "fact": "A orientação final é crescer na graça e no conhecimento de Jesus Cristo."
+      }
+    }
+  }
+]

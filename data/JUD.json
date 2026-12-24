@@ -1,0 +1,182 @@
+[
+  {
+    "id": "jud-001-001",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jude introduces himself as a servant of Jesus Christ and brother of James."
+      },
+      "pt-BR": {
+        "fact": "Judas se apresenta como servo de Jesus Cristo e irmão de Tiago."
+      }
+    }
+  },
+  {
+    "id": "jud-001-003",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jude urges readers to defend the faith entrusted to the believers."
+      },
+      "pt-BR": {
+        "fact": "Judas incentiva os leitores a defender a fé confiada aos fiéis."
+      }
+    }
+  },
+  {
+    "id": "jud-001-006",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jude describes angels who left their dwelling and are kept in chains for judgment."
+      },
+      "pt-BR": {
+        "fact": "Judas descreve anjos que abandonaram sua morada e são mantidos em correntes para o juízo."
+      }
+    }
+  },
+  {
+    "id": "jud-001-009",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Michael the archangel is described disputing with the devil over Moses' body."
+      },
+      "pt-BR": {
+        "fact": "O arcanjo Miguel é descrito discutindo com o diabo a respeito do corpo de Moisés."
+      }
+    }
+  },
+  {
+    "id": "jud-001-011",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jude names Cain, Balaam and Korah as warning examples."
+      },
+      "pt-BR": {
+        "fact": "Judas cita Caim, Balaão e Corá como exemplos de advertência."
+      }
+    }
+  },
+  {
+    "id": "jud-001-012",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jude compares misleading people to waterless clouds and fruitless trees."
+      },
+      "pt-BR": {
+        "fact": "Judas compara os enganadores a nuvens sem água e árvores sem frutos."
+      }
+    }
+  },
+  {
+    "id": "jud-001-014",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Enoch is identified as the seventh generation from Adam."
+      },
+      "pt-BR": {
+        "fact": "Enoque é identificado como o sétimo a partir de Adão."
+      }
+    }
+  },
+  {
+    "id": "jud-001-017",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 17,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jude recalls the apostles' prediction that mockers would come in the last days."
+      },
+      "pt-BR": {
+        "fact": "Judas lembra a previsão dos apóstolos de que surgiriam zombadores nos últimos dias."
+      }
+    }
+  },
+  {
+    "id": "jud-001-020",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jude urges believers to pray in the Holy Spirit and remain in God's love."
+      },
+      "pt-BR": {
+        "fact": "Judas incentiva os fiéis a orar no Espírito Santo e permanecer no amor de Deus."
+      }
+    }
+  },
+  {
+    "id": "jud-001-024",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The closing words praise God's ability to keep believers from stumbling."
+      },
+      "pt-BR": {
+        "fact": "As palavras finais louvam o poder de Deus de guardar os fiéis de tropeçar."
+      }
+    }
+  }
+]

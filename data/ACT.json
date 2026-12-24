@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "act-001-003",
+    "reference": {
+      "book": "ACT",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus appeared to the apostles over forty days after his suffering."
+      },
+      "pt-BR": {
+        "fact": "Jesus apareceu aos apóstolos durante quarenta dias depois de seu sofrimento."
+      }
+    }
+  },
+  {
+    "id": "act-001-008",
+    "reference": {
+      "book": "ACT",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus named Jerusalem, Judea and Samaria before calling his followers to witness to the ends of the earth."
+      },
+      "pt-BR": {
+        "fact": "Jesus mencionou Jerusalém, Judeia e Samaria antes de chamar seus seguidores a testemunhar até os confins da terra."
+      }
+    }
+  },
+  {
+    "id": "act-001-009",
+    "reference": {
+      "book": "ACT",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A cloud hid Jesus from the disciples' sight as he was taken up."
+      },
+      "pt-BR": {
+        "fact": "Uma nuvem encobriu Jesus da vista dos discípulos enquanto ele era elevado."
+      }
+    }
+  },
+  {
+    "id": "act-001-023",
+    "reference": {
+      "book": "ACT",
+      "chapter": 1,
+      "from": 23,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Matthias was chosen by lot to join the eleven apostles."
+      },
+      "pt-BR": {
+        "fact": "Matias foi escolhido por sorteio para se juntar aos onze apóstolos."
+      }
+    }
+  },
+  {
+    "id": "act-002-001",
+    "reference": {
+      "book": "ACT",
+      "chapter": 2,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Pentecost the disciples saw what looked like tongues of fire and spoke in other languages."
+      },
+      "pt-BR": {
+        "fact": "No Pentecostes os discípulos viram algo parecido com línguas de fogo e falaram em outros idiomas."
+      }
+    }
+  },
+  {
+    "id": "act-002-006",
+    "reference": {
+      "book": "ACT",
+      "chapter": 2,
+      "from": 6,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Visitors from many regions heard God's works described in their own languages."
+      },
+      "pt-BR": {
+        "fact": "Visitantes de muitas regiões ouviram as obras de Deus em suas próprias línguas."
+      }
+    }
+  },
+  {
+    "id": "act-002-014",
+    "reference": {
+      "book": "ACT",
+      "chapter": 2,
+      "from": 14,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter cited the prophet Joel to explain what was happening at Pentecost."
+      },
+      "pt-BR": {
+        "fact": "Pedro citou o profeta Joel para explicar o que acontecia no Pentecostes."
+      }
+    }
+  },
+  {
+    "id": "act-002-041",
+    "reference": {
+      "book": "ACT",
+      "chapter": 2,
+      "from": 41,
+      "to": 42
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "About three thousand people were baptized and joined the community that day."
+      },
+      "pt-BR": {
+        "fact": "Cerca de três mil pessoas foram batizadas e se juntaram à comunidade naquele dia."
+      }
+    }
+  },
+  {
+    "id": "act-003-001",
+    "reference": {
+      "book": "ACT",
+      "chapter": 3,
+      "from": 1,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At the Beautiful Gate a man unable to walk from birth stood up and entered the temple praising God."
+      },
+      "pt-BR": {
+        "fact": "Na Porta Formosa um homem que não andava desde o nascimento se levantou e entrou no templo louvando a Deus."
+      }
+    }
+  },
+  {
+    "id": "act-004-032",
+    "reference": {
+      "book": "ACT",
+      "chapter": 4,
+      "from": 32,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Believers shared their possessions so that anyone in need could receive help."
+      },
+      "pt-BR": {
+        "fact": "Os fiéis compartilhavam seus bens para que os necessitados recebessem ajuda."
+      }
+    }
+  },
+  {
+    "id": "act-004-036",
+    "reference": {
+      "book": "ACT",
+      "chapter": 4,
+      "from": 36,
+      "to": 37
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Barnabas sold a field and brought the money to the apostles."
+      },
+      "pt-BR": {
+        "fact": "Barnabé vendeu um campo e entregou o dinheiro aos apóstolos."
+      }
+    }
+  },
+  {
+    "id": "act-005-001",
+    "reference": {
+      "book": "ACT",
+      "chapter": 5,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ananias kept part of the money from a property sale with his wife's knowledge."
+      },
+      "pt-BR": {
+        "fact": "Ananias guardou parte do dinheiro da venda de uma propriedade com o conhecimento da esposa."
+      }
+    }
+  },
+  {
+    "id": "act-005-029",
+    "reference": {
+      "book": "ACT",
+      "chapter": 5,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter and the other apostles declared that obedience to God took priority over obedience to people."
+      },
+      "pt-BR": {
+        "fact": "Pedro e os demais apóstolos declararam que obedecer a Deus tinha prioridade sobre obedecer aos homens."
+      }
+    }
+  },
+  {
+    "id": "act-005-034",
+    "reference": {
+      "book": "ACT",
+      "chapter": 5,
+      "from": 34,
+      "to": 39
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gamaliel advised the council to leave the apostles alone."
+      },
+      "pt-BR": {
+        "fact": "Gamaliel aconselhou o conselho a deixar os apóstolos em paz."
+      }
+    }
+  },
+  {
+    "id": "act-006-001",
+    "reference": {
+      "book": "ACT",
+      "chapter": 6,
+      "from": 1,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Seven men were chosen after complaints that some widows were overlooked in daily food distribution."
+      },
+      "pt-BR": {
+        "fact": "Sete homens foram escolhidos após queixas de que algumas viúvas eram esquecidas na distribuição diária de alimentos."
+      }
+    }
+  },
+  {
+    "id": "act-007-055",
+    "reference": {
+      "book": "ACT",
+      "chapter": 7,
+      "from": 55,
+      "to": 56
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Stephen described seeing Jesus standing at God's right hand."
+      },
+      "pt-BR": {
+        "fact": "Estêvão descreveu ter visto Jesus em pé à direita de Deus."
+      }
+    }
+  },
+  {
+    "id": "act-007-058",
+    "reference": {
+      "book": "ACT",
+      "chapter": 7,
+      "from": 58,
+      "to": 60
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Witnesses left their coats with Saul while Stephen was stoned."
+      },
+      "pt-BR": {
+        "fact": "As testemunhas deixaram as capas com Saulo enquanto Estêvão era apedrejado."
+      }
+    }
+  },
+  {
+    "id": "act-008-018",
+    "reference": {
+      "book": "ACT",
+      "chapter": 8,
+      "from": 18,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Simon offered money for the power to impart the Holy Spirit through the laying on of hands."
+      },
+      "pt-BR": {
+        "fact": "Simão ofereceu dinheiro pelo poder de transmitir o Espírito Santo pela imposição das mãos."
+      }
+    }
+  },
+  {
+    "id": "act-008-026",
+    "reference": {
+      "book": "ACT",
+      "chapter": 8,
+      "from": 26,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Philip met an Ethiopian official reading Isaiah in a chariot."
+      },
+      "pt-BR": {
+        "fact": "Filipe encontrou um oficial etíope lendo Isaías numa carruagem."
+      }
+    }
+  },
+  {
+    "id": "act-008-035",
+    "reference": {
+      "book": "ACT",
+      "chapter": 8,
+      "from": 35,
+      "to": 38
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Philip explained the good news about Jesus and baptized the official."
+      },
+      "pt-BR": {
+        "fact": "Filipe explicou as boas notícias sobre Jesus e batizou o oficial."
+      }
+    }
+  },
+  {
+    "id": "act-009-003",
+    "reference": {
+      "book": "ACT",
+      "chapter": 9,
+      "from": 3,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Saul lost his sight for three days after encountering Jesus on the road to Damascus."
+      },
+      "pt-BR": {
+        "fact": "Saulo perdeu a visão por três dias após encontrar Jesus no caminho de Damasco."
+      }
+    }
+  },
+  {
+    "id": "act-009-010",
+    "reference": {
+      "book": "ACT",
+      "chapter": 9,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Ananias was sent to find Saul on a street called Straight."
+      },
+      "pt-BR": {
+        "fact": "Ananias foi enviado para encontrar Saulo numa rua chamada Direita."
+      }
+    }
+  },
+  {
+    "id": "act-009-036",
+    "reference": {
+      "book": "ACT",
+      "chapter": 9,
+      "from": 36,
+      "to": 41
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter prayed and told Tabitha, also called Dorcas, to get up."
+      },
+      "pt-BR": {
+        "fact": "Pedro orou e mandou Tabita, também chamada Dorcas, levantar-se."
+      }
+    }
+  },
+  {
+    "id": "act-010-001",
+    "reference": {
+      "book": "ACT",
+      "chapter": 10,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Cornelius was a centurion in Caesarea known for prayer and generosity."
+      },
+      "pt-BR": {
+        "fact": "Cornélio era um centurião de Cesareia conhecido pelas orações e pela generosidade."
+      }
+    }
+  },
+  {
+    "id": "act-010-009",
+    "reference": {
+      "book": "ACT",
+      "chapter": 10,
+      "from": 9,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter saw a sheet containing many kinds of animals lowered from heaven."
+      },
+      "pt-BR": {
+        "fact": "Pedro viu descer do céu um lençol com vários tipos de animais."
+      }
+    }
+  },
+  {
+    "id": "act-010-044",
+    "reference": {
+      "book": "ACT",
+      "chapter": 10,
+      "from": 44,
+      "to": 48
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gentiles received the Holy Spirit while Peter was still speaking."
+      },
+      "pt-BR": {
+        "fact": "Gentios receberam o Espírito Santo enquanto Pedro ainda falava."
+      }
+    }
+  },
+  {
+    "id": "act-011-025",
+    "reference": {
+      "book": "ACT",
+      "chapter": 11,
+      "from": 25,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The disciples were first called Christians in Antioch."
+      },
+      "pt-BR": {
+        "fact": "Os discípulos foram chamados cristãos pela primeira vez em Antioquia."
+      }
+    }
+  },
+  {
+    "id": "act-012-006",
+    "reference": {
+      "book": "ACT",
+      "chapter": 12,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An angel woke Peter in prison and the chains fell from his hands."
+      },
+      "pt-BR": {
+        "fact": "Um anjo acordou Pedro na prisão e as correntes caíram de suas mãos."
+      }
+    }
+  },
+  {
+    "id": "act-012-012",
+    "reference": {
+      "book": "ACT",
+      "chapter": 12,
+      "from": 12,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Rhoda recognized Peter's voice and ran to tell the others before opening the gate."
+      },
+      "pt-BR": {
+        "fact": "Rode reconheceu a voz de Pedro e correu para avisar os outros antes de abrir o portão."
+      }
+    }
+  },
+  {
+    "id": "act-013-001",
+    "reference": {
+      "book": "ACT",
+      "chapter": 13,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The church at Antioch fasted and prayed before sending Barnabas and Saul."
+      },
+      "pt-BR": {
+        "fact": "A igreja de Antioquia jejuou e orou antes de enviar Barnabé e Saulo."
+      }
+    }
+  },
+  {
+    "id": "act-013-009",
+    "reference": {
+      "book": "ACT",
+      "chapter": 13,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Acts identifies Saul by the name Paul as well."
+      },
+      "pt-BR": {
+        "fact": "Atos identifica Saulo também pelo nome de Paulo."
+      }
+    }
+  },
+  {
+    "id": "act-014-008",
+    "reference": {
+      "book": "ACT",
+      "chapter": 14,
+      "from": 8,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "People in Lystra mistook Barnabas and Paul for gods after a man who had never walked was healed."
+      },
+      "pt-BR": {
+        "fact": "Em Listra o povo confundiu Barnabé e Paulo com deuses após a cura de um homem que nunca havia andado."
+      }
+    }
+  },
+  {
+    "id": "act-015-001",
+    "reference": {
+      "book": "ACT",
+      "chapter": 15,
+      "from": 1,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A dispute about circumcision brought Paul and Barnabas to Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Uma discussão sobre circuncisão levou Paulo e Barnabé a Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "act-015-036",
+    "reference": {
+      "book": "ACT",
+      "chapter": 15,
+      "from": 36,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A disagreement about John Mark led Barnabas and Paul to travel separately."
+      },
+      "pt-BR": {
+        "fact": "Uma divergência sobre João Marcos levou Barnabé e Paulo a viajar separadamente."
+      }
+    }
+  },
+  {
+    "id": "act-016-009",
+    "reference": {
+      "book": "ACT",
+      "chapter": 16,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A vision of a Macedonian asking for help prompted Paul's group to cross into Macedonia."
+      },
+      "pt-BR": {
+        "fact": "Uma visão de um macedônio pedindo ajuda levou o grupo de Paulo à Macedônia."
+      }
+    }
+  },
+  {
+    "id": "act-016-014",
+    "reference": {
+      "book": "ACT",
+      "chapter": 16,
+      "from": 14,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Lydia sold purple cloth and welcomed the missionaries into her home."
+      },
+      "pt-BR": {
+        "fact": "Lídia vendia tecidos de púrpura e recebeu os missionários em casa."
+      }
+    }
+  },
+  {
+    "id": "act-016-025",
+    "reference": {
+      "book": "ACT",
+      "chapter": 16,
+      "from": 25,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul and Silas were praying and singing at midnight when an earthquake opened the prison doors."
+      },
+      "pt-BR": {
+        "fact": "Paulo e Silas oravam e cantavam à meia-noite quando um terremoto abriu as portas da prisão."
+      }
+    }
+  },
+  {
+    "id": "act-016-030",
+    "reference": {
+      "book": "ACT",
+      "chapter": 16,
+      "from": 30,
+      "to": 33
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul and Silas urged the jailer to believe in the Lord Jesus, and his household was baptized that night."
+      },
+      "pt-BR": {
+        "fact": "Paulo e Silas orientaram o carcereiro a crer no Senhor Jesus, e sua família foi batizada naquela noite."
+      }
+    }
+  },
+  {
+    "id": "act-017-011",
+    "reference": {
+      "book": "ACT",
+      "chapter": 17,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Bereans examined the Scriptures daily to check what they heard."
+      },
+      "pt-BR": {
+        "fact": "Os bereanos examinavam as Escrituras diariamente para conferir o que ouviam."
+      }
+    }
+  },
+  {
+    "id": "act-017-022",
+    "reference": {
+      "book": "ACT",
+      "chapter": 17,
+      "from": 22,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul referred to an altar dedicated to an unknown god in Athens."
+      },
+      "pt-BR": {
+        "fact": "Paulo mencionou em Atenas um altar dedicado a um deus desconhecido."
+      }
+    }
+  },
+  {
+    "id": "act-018-001",
+    "reference": {
+      "book": "ACT",
+      "chapter": 18,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In Corinth Paul worked with Aquila and Priscilla making tents."
+      },
+      "pt-BR": {
+        "fact": "Em Corinto Paulo trabalhou com Áquila e Priscila fabricando tendas."
+      }
+    }
+  },
+  {
+    "id": "act-018-024",
+    "reference": {
+      "book": "ACT",
+      "chapter": 18,
+      "from": 24,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Priscilla and Aquila explained God's way more fully to Apollos."
+      },
+      "pt-BR": {
+        "fact": "Priscila e Áquila explicaram a Apolo o caminho de Deus com mais precisão."
+      }
+    }
+  },
+  {
+    "id": "act-019-019",
+    "reference": {
+      "book": "ACT",
+      "chapter": 19,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "People who had practiced magic publicly burned their books."
+      },
+      "pt-BR": {
+        "fact": "Pessoas que haviam praticado magia queimaram seus livros em público."
+      }
+    }
+  },
+  {
+    "id": "act-019-023",
+    "reference": {
+      "book": "ACT",
+      "chapter": 19,
+      "from": 23,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A silversmith named Demetrius feared Paul's teaching would hurt the trade in shrines of Artemis."
+      },
+      "pt-BR": {
+        "fact": "Um ourives chamado Demétrio temia que o ensino de Paulo prejudicasse a venda de miniaturas do templo de Ártemis."
+      }
+    }
+  },
+  {
+    "id": "act-020-007",
+    "reference": {
+      "book": "ACT",
+      "chapter": 20,
+      "from": 7,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Eutychus fell asleep during Paul's long talk and fell from a third-story window."
+      },
+      "pt-BR": {
+        "fact": "Êutico adormeceu durante a longa fala de Paulo e caiu de uma janela do terceiro andar."
+      }
+    }
+  },
+  {
+    "id": "act-020-017",
+    "reference": {
+      "book": "ACT",
+      "chapter": 20,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul summoned the elders of Ephesus to meet him at Miletus."
+      },
+      "pt-BR": {
+        "fact": "Paulo chamou os anciãos de Éfeso para encontrá-lo em Mileto."
+      }
+    }
+  },
+  {
+    "id": "act-021-010",
+    "reference": {
+      "book": "ACT",
+      "chapter": 21,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Agabus used Paul's belt to bind his own hands and feet as a prophetic sign."
+      },
+      "pt-BR": {
+        "fact": "Ágabo amarrou as próprias mãos e pés com o cinto de Paulo como sinal profético."
+      }
+    }
+  },
+  {
+    "id": "act-022-025",
+    "reference": {
+      "book": "ACT",
+      "chapter": 22,
+      "from": 25,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul told the commander he had been a Roman citizen from birth."
+      },
+      "pt-BR": {
+        "fact": "Paulo disse ao comandante que era cidadão romano de nascimento."
+      }
+    }
+  },
+  {
+    "id": "act-023-016",
+    "reference": {
+      "book": "ACT",
+      "chapter": 23,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul's nephew learned of a plot against him and warned him."
+      },
+      "pt-BR": {
+        "fact": "O sobrinho de Paulo descobriu uma conspiração contra ele e o avisou."
+      }
+    }
+  },
+  {
+    "id": "act-024-024",
+    "reference": {
+      "book": "ACT",
+      "chapter": 24,
+      "from": 24,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Felix and Drusilla listened to Paul speak about faith in Christ."
+      },
+      "pt-BR": {
+        "fact": "Félix e Drusila ouviram Paulo falar sobre a fé em Cristo."
+      }
+    }
+  },
+  {
+    "id": "act-025-010",
+    "reference": {
+      "book": "ACT",
+      "chapter": 25,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul appealed to Caesar during his hearing before Festus."
+      },
+      "pt-BR": {
+        "fact": "Paulo apelou para César durante a audiência diante de Festo."
+      }
+    }
+  },
+  {
+    "id": "act-026-012",
+    "reference": {
+      "book": "ACT",
+      "chapter": 26,
+      "from": 12,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul told Agrippa that a light brighter than the sun shone around him at midday."
+      },
+      "pt-BR": {
+        "fact": "Paulo contou a Agripa que ao meio-dia uma luz mais forte que o sol brilhou ao seu redor."
+      }
+    }
+  },
+  {
+    "id": "act-027-033",
+    "reference": {
+      "book": "ACT",
+      "chapter": 27,
+      "from": 33,
+      "to": 37
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul gave thanks and broke bread aboard a ship carrying 276 people."
+      },
+      "pt-BR": {
+        "fact": "Paulo deu graças e partiu o pão num navio com 276 pessoas."
+      }
+    }
+  },
+  {
+    "id": "act-027-042",
+    "reference": {
+      "book": "ACT",
+      "chapter": 27,
+      "from": 42,
+      "to": 44
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The centurion stopped the soldiers from killing the prisoners because he wanted to save Paul."
+      },
+      "pt-BR": {
+        "fact": "O centurião impediu os soldados de matar os presos porque queria salvar Paulo."
+      }
+    }
+  },
+  {
+    "id": "act-028-001",
+    "reference": {
+      "book": "ACT",
+      "chapter": 28,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people of Malta welcomed the shipwrecked travelers with a fire because of the rain and cold."
+      },
+      "pt-BR": {
+        "fact": "Os habitantes de Malta acolheram os náufragos com uma fogueira por causa da chuva e do frio."
+      }
+    }
+  },
+  {
+    "id": "act-028-003",
+    "reference": {
+      "book": "ACT",
+      "chapter": 28,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul shook a viper off his hand into the fire and suffered no harm."
+      },
+      "pt-BR": {
+        "fact": "Paulo sacudiu a mão e lançou uma víbora no fogo sem sofrer dano."
+      }
+    }
+  },
+  {
+    "id": "act-028-030",
+    "reference": {
+      "book": "ACT",
+      "chapter": 28,
+      "from": 30,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul spent two years welcoming visitors and teaching in rented quarters."
+      },
+      "pt-BR": {
+        "fact": "Paulo passou dois anos recebendo visitantes e ensinando numa casa alugada."
+      }
+    }
+  }
+]

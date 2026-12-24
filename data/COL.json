@@ -1,0 +1,182 @@
+[
+  {
+    "id": "col-001-007",
+    "reference": {
+      "book": "COL",
+      "chapter": 1,
+      "from": 7,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Colossians learned the gospel from Epaphras."
+      },
+      "pt-BR": {
+        "fact": "Os colossenses aprenderam o evangelho com Epafras."
+      }
+    }
+  },
+  {
+    "id": "col-001-013",
+    "reference": {
+      "book": "COL",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God is described as rescuing believers from darkness and bringing them into the kingdom of his Son."
+      },
+      "pt-BR": {
+        "fact": "Deus é apresentado como aquele que resgatou os fiéis das trevas e os levou para o reino de seu Filho."
+      }
+    }
+  },
+  {
+    "id": "col-001-018",
+    "reference": {
+      "book": "COL",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Christ is described as the head of the body, the church."
+      },
+      "pt-BR": {
+        "fact": "Cristo é descrito como a cabeça do corpo, a igreja."
+      }
+    }
+  },
+  {
+    "id": "col-002-006",
+    "reference": {
+      "book": "COL",
+      "chapter": 2,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter pictures believers as rooted and built up in Christ."
+      },
+      "pt-BR": {
+        "fact": "A carta retrata os fiéis como enraizados e edificados em Cristo."
+      }
+    }
+  },
+  {
+    "id": "col-003-012",
+    "reference": {
+      "book": "COL",
+      "chapter": 3,
+      "from": 12,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Compassion, kindness and humility are pictured as clothes to put on."
+      },
+      "pt-BR": {
+        "fact": "Compaixão, bondade e humildade são retratadas como roupas para vestir."
+      }
+    }
+  },
+  {
+    "id": "col-003-014",
+    "reference": {
+      "book": "COL",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul describes love as the bond that brings everything together in perfect unity."
+      },
+      "pt-BR": {
+        "fact": "Paulo descreve o amor como o vínculo que une tudo em perfeita harmonia."
+      }
+    }
+  },
+  {
+    "id": "col-003-016",
+    "reference": {
+      "book": "COL",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Believers are encouraged to teach one another through psalms, hymns and spiritual songs."
+      },
+      "pt-BR": {
+        "fact": "Os fiéis são incentivados a ensinar uns aos outros por meio de salmos, hinos e cânticos espirituais."
+      }
+    }
+  },
+  {
+    "id": "col-004-006",
+    "reference": {
+      "book": "COL",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gracious conversation is compared to food seasoned with salt."
+      },
+      "pt-BR": {
+        "fact": "A conversa amável é comparada a alimento temperado com sal."
+      }
+    }
+  },
+  {
+    "id": "col-004-014",
+    "reference": {
+      "book": "COL",
+      "chapter": 4,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul identifies Luke as a beloved physician."
+      },
+      "pt-BR": {
+        "fact": "Paulo identifica Lucas como médico amado."
+      }
+    }
+  },
+  {
+    "id": "col-004-016",
+    "reference": {
+      "book": "COL",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The Colossians were to exchange letters with the church in Laodicea."
+      },
+      "pt-BR": {
+        "fact": "Os colossenses deviam trocar cartas com a igreja de Laodiceia."
+      }
+    }
+  }
+]

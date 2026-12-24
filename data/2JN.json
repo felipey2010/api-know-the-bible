@@ -1,0 +1,182 @@
+[
+  {
+    "id": "2jn-001-001",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The elder addresses a chosen lady and her children."
+      },
+      "pt-BR": {
+        "fact": "O presbítero se dirige a uma senhora eleita e a seus filhos."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-002",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The elder says that the truth lives in believers and will remain with them forever."
+      },
+      "pt-BR": {
+        "fact": "O presbítero diz que a verdade vive nos fiéis e permanecerá com eles para sempre."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-004",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The elder rejoices that some of the children are walking in truth."
+      },
+      "pt-BR": {
+        "fact": "O presbítero se alegra porque alguns dos filhos andam na verdade."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-005",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The command to love one another is described as known from the beginning."
+      },
+      "pt-BR": {
+        "fact": "O mandamento de amar uns aos outros é apresentado como conhecido desde o princípio."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-006",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter defines love as living according to God's commandments."
+      },
+      "pt-BR": {
+        "fact": "A carta define o amor como viver segundo os mandamentos de Deus."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-007",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter warns about deceivers who deny that Jesus Christ came in the flesh."
+      },
+      "pt-BR": {
+        "fact": "A carta adverte contra enganadores que negam que Jesus Cristo veio em carne."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-008",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Readers are urged to watch themselves so they may receive a full reward."
+      },
+      "pt-BR": {
+        "fact": "Os leitores são exortados a vigiar a si mesmos para receberem a recompensa completa."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-010",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter warns that greeting someone who rejects Christ's teaching makes one a participant in that person's evil deeds."
+      },
+      "pt-BR": {
+        "fact": "A carta alerta que saudar quem rejeita o ensino de Cristo é participar das más obras dessa pessoa."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-012",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The elder prefers a personal visit to communicating everything with paper and ink."
+      },
+      "pt-BR": {
+        "fact": "O presbítero prefere uma visita pessoal a comunicar tudo com papel e tinta."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-013",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The closing greeting comes from the children of the recipient's sister."
+      },
+      "pt-BR": {
+        "fact": "A saudação final vem dos filhos da irmã da destinatária."
+      }
+    }
+  }
+]

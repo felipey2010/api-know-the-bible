@@ -1,0 +1,218 @@
+[
+  {
+    "id": "jon-001-001",
+    "reference": {
+      "book": "JON",
+      "chapter": 1,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Sent to Nineveh, Jonah boarded a ship at Joppa bound for Tarshish."
+      },
+      "pt-BR": {
+        "fact": "Enviado a Nínive, Jonas embarcou em Jope num navio rumo a Társis."
+      }
+    }
+  },
+  {
+    "id": "jon-001-005",
+    "reference": {
+      "book": "JON",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jonah slept below deck while the sailors threw cargo overboard."
+      },
+      "pt-BR": {
+        "fact": "Jonas dormia no porão enquanto os marinheiros lançavam a carga ao mar."
+      }
+    }
+  },
+  {
+    "id": "jon-001-007",
+    "reference": {
+      "book": "JON",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The sailors cast lots and the lot fell on Jonah."
+      },
+      "pt-BR": {
+        "fact": "Os marinheiros lançaram sortes, e a sorte caiu sobre Jonas."
+      }
+    }
+  },
+  {
+    "id": "jon-001-015",
+    "reference": {
+      "book": "JON",
+      "chapter": 1,
+      "from": 15,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The sea grew calm after the sailors threw Jonah overboard."
+      },
+      "pt-BR": {
+        "fact": "O mar se acalmou depois que os marinheiros lançaram Jonas ao mar."
+      }
+    }
+  },
+  {
+    "id": "jon-001-017",
+    "reference": {
+      "book": "JON",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jonah spent three days and three nights inside a great fish."
+      },
+      "pt-BR": {
+        "fact": "Jonas passou três dias e três noites dentro de um grande peixe."
+      }
+    }
+  },
+  {
+    "id": "jon-002-001",
+    "reference": {
+      "book": "JON",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jonah prayed from inside the fish."
+      },
+      "pt-BR": {
+        "fact": "Jonas orou de dentro do peixe."
+      }
+    }
+  },
+  {
+    "id": "jon-002-010",
+    "reference": {
+      "book": "JON",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At the Lord's command the fish expelled Jonah onto dry land."
+      },
+      "pt-BR": {
+        "fact": "Por ordem do Senhor o peixe lançou Jonas em terra seca."
+      }
+    }
+  },
+  {
+    "id": "jon-003-001",
+    "reference": {
+      "book": "JON",
+      "chapter": 3,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "On his second commission Jonah went to Nineveh and announced a forty-day deadline."
+      },
+      "pt-BR": {
+        "fact": "Ao receber a missão pela segunda vez, Jonas foi a Nínive e anunciou um prazo de quarenta dias."
+      }
+    }
+  },
+  {
+    "id": "jon-003-005",
+    "reference": {
+      "book": "JON",
+      "chapter": 3,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king of Nineveh left his throne and sat in ashes."
+      },
+      "pt-BR": {
+        "fact": "O rei de Nínive deixou o trono e se sentou nas cinzas."
+      }
+    }
+  },
+  {
+    "id": "jon-003-010",
+    "reference": {
+      "book": "JON",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God saw the people abandon their evil ways and spared the city."
+      },
+      "pt-BR": {
+        "fact": "Deus viu que o povo abandonou seus maus caminhos e poupou a cidade."
+      }
+    }
+  },
+  {
+    "id": "jon-004-006",
+    "reference": {
+      "book": "JON",
+      "chapter": 4,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A plant shaded Jonah until a worm damaged it."
+      },
+      "pt-BR": {
+        "fact": "Uma planta fez sombra para Jonas até que um verme a atacou."
+      }
+    }
+  },
+  {
+    "id": "jon-004-011",
+    "reference": {
+      "book": "JON",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God's final question mentions the people of Nineveh and their many animals."
+      },
+      "pt-BR": {
+        "fact": "A pergunta final de Deus menciona os habitantes de Nínive e seus muitos animais."
+      }
+    }
+  }
+]

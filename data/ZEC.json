@@ -1,0 +1,254 @@
+[
+  {
+    "id": "zec-001-008",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zechariah saw a rider on a red horse among myrtle trees."
+      },
+      "pt-BR": {
+        "fact": "Zacarias viu um cavaleiro num cavalo vermelho entre murtas."
+      }
+    }
+  },
+  {
+    "id": "zec-002-001",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 2,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A man with a measuring line went to measure Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Um homem com uma corda de medir foi medir Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "zec-003-003",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 3,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The high priest Joshua exchanged dirty clothes for clean garments."
+      },
+      "pt-BR": {
+        "fact": "O sumo sacerdote Josué trocou as roupas sujas por vestes limpas."
+      }
+    }
+  },
+  {
+    "id": "zec-004-002",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 4,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zechariah saw a gold lampstand flanked by two olive trees."
+      },
+      "pt-BR": {
+        "fact": "Zacarias viu um candelabro de ouro entre duas oliveiras."
+      }
+    }
+  },
+  {
+    "id": "zec-005-001",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 5,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A flying scroll measured twenty cubits long and ten wide."
+      },
+      "pt-BR": {
+        "fact": "Um rolo voador media vinte côvados de comprimento e dez de largura."
+      }
+    }
+  },
+  {
+    "id": "zec-006-001",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 6,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Four chariots emerged between two mountains of bronze."
+      },
+      "pt-BR": {
+        "fact": "Quatro carros surgiram entre dois montes de bronze."
+      }
+    }
+  },
+  {
+    "id": "zec-007-009",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 7,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people are told to judge fairly and protect widows and orphans."
+      },
+      "pt-BR": {
+        "fact": "O povo é orientado a julgar com justiça e proteger viúvas e órfãos."
+      }
+    }
+  },
+  {
+    "id": "zec-008-004",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 8,
+      "from": 4,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jerusalem's restored streets are pictured full of elderly people and playing children."
+      },
+      "pt-BR": {
+        "fact": "As ruas restauradas de Jerusalém são retratadas cheias de idosos e crianças brincando."
+      }
+    }
+  },
+  {
+    "id": "zec-009-009",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 9,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Zion's king is described arriving humbly on a donkey."
+      },
+      "pt-BR": {
+        "fact": "O rei de Sião é descrito chegando humildemente num jumento."
+      }
+    }
+  },
+  {
+    "id": "zec-010-001",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 10,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The people are urged to ask the Lord for spring rain."
+      },
+      "pt-BR": {
+        "fact": "O povo é incentivado a pedir ao Senhor chuva na primavera."
+      }
+    }
+  },
+  {
+    "id": "zec-011-012",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 11,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The shepherd's wages amounted to thirty pieces of silver."
+      },
+      "pt-BR": {
+        "fact": "O salário do pastor foi de trinta moedas de prata."
+      }
+    }
+  },
+  {
+    "id": "zec-012-010",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 12,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jerusalem's mourning is compared to grief for an only child."
+      },
+      "pt-BR": {
+        "fact": "O luto de Jerusalém é comparado à dor pela perda de um filho único."
+      }
+    }
+  },
+  {
+    "id": "zec-013-007",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 13,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The sheep scatter when the shepherd is struck."
+      },
+      "pt-BR": {
+        "fact": "As ovelhas se espalham quando o pastor é ferido."
+      }
+    }
+  },
+  {
+    "id": "zec-014-008",
+    "reference": {
+      "book": "ZEC",
+      "chapter": 14,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Living waters flow from Jerusalem toward two seas in summer and winter."
+      },
+      "pt-BR": {
+        "fact": "Águas vivas correm de Jerusalém para dois mares no verão e no inverno."
+      }
+    }
+  }
+]

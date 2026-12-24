@@ -1,0 +1,182 @@
+[
+  {
+    "id": "eph-001-013",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter describes the promised Holy Spirit as a seal and a guarantee of inheritance."
+      },
+      "pt-BR": {
+        "fact": "A carta descreve o Espírito Santo prometido como selo e garantia da herança."
+      }
+    }
+  },
+  {
+    "id": "eph-002-008",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 8,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Salvation is described as a gift of grace, and good works as a purpose for those created in Christ."
+      },
+      "pt-BR": {
+        "fact": "A salvação é descrita como dádiva da graça, e as boas obras como propósito de quem foi criado em Cristo."
+      }
+    }
+  },
+  {
+    "id": "eph-002-019",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 19,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Christ is called the cornerstone of a building whose foundation includes apostles and prophets."
+      },
+      "pt-BR": {
+        "fact": "Cristo é chamado de pedra angular de um edifício cujo fundamento inclui apóstolos e profetas."
+      }
+    }
+  },
+  {
+    "id": "eph-003-006",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter describes Gentiles as fellow heirs and members of the same body."
+      },
+      "pt-BR": {
+        "fact": "A carta descreve os gentios como coerdeiros e membros do mesmo corpo."
+      }
+    }
+  },
+  {
+    "id": "eph-003-017",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 17,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prayer asks that believers grasp the breadth, length, height and depth of Christ's love."
+      },
+      "pt-BR": {
+        "fact": "A oração pede que os fiéis compreendam a largura, o comprimento, a altura e a profundidade do amor de Cristo."
+      }
+    }
+  },
+  {
+    "id": "eph-004-026",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 26,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Readers are warned against letting the sun set on their anger."
+      },
+      "pt-BR": {
+        "fact": "Os leitores são advertidos a não deixar o sol se pôr sobre sua ira."
+      }
+    }
+  },
+  {
+    "id": "eph-004-029",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Speech should build others up according to their needs."
+      },
+      "pt-BR": {
+        "fact": "As palavras devem edificar os outros conforme suas necessidades."
+      }
+    }
+  },
+  {
+    "id": "eph-005-019",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 19,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The letter encourages singing psalms, hymns and spiritual songs with gratitude."
+      },
+      "pt-BR": {
+        "fact": "A carta incentiva a cantar salmos, hinos e cânticos espirituais com gratidão."
+      }
+    }
+  },
+  {
+    "id": "eph-006-014",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 14,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In the armor of God, faith is a shield and salvation a helmet."
+      },
+      "pt-BR": {
+        "fact": "Na armadura de Deus, a fé é um escudo e a salvação um capacete."
+      }
+    }
+  },
+  {
+    "id": "eph-006-017",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The sword of the Spirit is identified as God's word."
+      },
+      "pt-BR": {
+        "fact": "A espada do Espírito é identificada como a palavra de Deus."
+      }
+    }
+  }
+]

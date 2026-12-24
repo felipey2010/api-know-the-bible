@@ -1,0 +1,182 @@
+[
+  {
+    "id": "php-001-003",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul thanks God for the Philippians' partnership in the gospel."
+      },
+      "pt-BR": {
+        "fact": "Paulo agradece a Deus pela cooperação dos filipenses no evangelho."
+      }
+    }
+  },
+  {
+    "id": "php-001-012",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 12,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul says his imprisonment encouraged others to speak with greater courage."
+      },
+      "pt-BR": {
+        "fact": "Paulo diz que sua prisão encorajou outros a falar com mais ousadia."
+      }
+    }
+  },
+  {
+    "id": "php-002-003",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul urges readers to look beyond their own interests to those of others."
+      },
+      "pt-BR": {
+        "fact": "Paulo incentiva os leitores a considerar também os interesses dos outros."
+      }
+    }
+  },
+  {
+    "id": "php-002-005",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 5,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Christ's willingness to take a servant's position illustrates humility."
+      },
+      "pt-BR": {
+        "fact": "A disposição de Cristo de assumir a condição de servo ilustra a humildade."
+      }
+    }
+  },
+  {
+    "id": "php-002-025",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 25,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Epaphroditus nearly died while serving in Christ's work."
+      },
+      "pt-BR": {
+        "fact": "Epafrodito quase morreu enquanto servia na obra de Cristo."
+      }
+    }
+  },
+  {
+    "id": "php-003-005",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul identifies himself as a member of the tribe of Benjamin."
+      },
+      "pt-BR": {
+        "fact": "Paulo se identifica como membro da tribo de Benjamim."
+      }
+    }
+  },
+  {
+    "id": "php-003-013",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul pictures himself reaching forward toward a prize."
+      },
+      "pt-BR": {
+        "fact": "Paulo se retrata avançando em direção a um prêmio."
+      }
+    }
+  },
+  {
+    "id": "php-004-002",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul urges Euodia and Syntyche to reach agreement."
+      },
+      "pt-BR": {
+        "fact": "Paulo incentiva Evódia e Síntique a entrar em acordo."
+      }
+    }
+  },
+  {
+    "id": "php-004-006",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul encourages prayer with thanksgiving in response to anxiety."
+      },
+      "pt-BR": {
+        "fact": "Paulo recomenda oração com gratidão diante da ansiedade."
+      }
+    }
+  },
+  {
+    "id": "php-004-011",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 11,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul learned contentment both in abundance and in hunger."
+      },
+      "pt-BR": {
+        "fact": "Paulo aprendeu a viver contente tanto na fartura quanto na fome."
+      }
+    }
+  }
+]

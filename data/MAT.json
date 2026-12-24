@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "mat-001-001",
+    "reference": {
+      "book": "MAT",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Matthew introduces Jesus as a descendant of David and Abraham."
+      },
+      "pt-BR": {
+        "fact": "Mateus apresenta Jesus como descendente de Davi e de Abraão."
+      }
+    }
+  },
+  {
+    "id": "mat-001-020",
+    "reference": {
+      "book": "MAT",
+      "chapter": 1,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An angel told Joseph in a dream to name the child Jesus."
+      },
+      "pt-BR": {
+        "fact": "Em sonho um anjo mandou José dar ao menino o nome de Jesus."
+      }
+    }
+  },
+  {
+    "id": "mat-002-001",
+    "reference": {
+      "book": "MAT",
+      "chapter": 2,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Visitors from the east came to Jerusalem asking about the newborn king of the Jews."
+      },
+      "pt-BR": {
+        "fact": "Visitantes do Oriente chegaram a Jerusalém perguntando pelo recém-nascido rei dos judeus."
+      }
+    }
+  },
+  {
+    "id": "mat-002-011",
+    "reference": {
+      "book": "MAT",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The visitors offered Jesus gold, frankincense and myrrh."
+      },
+      "pt-BR": {
+        "fact": "Os visitantes ofereceram a Jesus ouro, incenso e mirra."
+      }
+    }
+  },
+  {
+    "id": "mat-002-013",
+    "reference": {
+      "book": "MAT",
+      "chapter": 2,
+      "from": 13,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph took the child and his mother to Egypt by night to escape Herod."
+      },
+      "pt-BR": {
+        "fact": "José levou o menino e sua mãe ao Egito de noite para fugir de Herodes."
+      }
+    }
+  },
+  {
+    "id": "mat-003-004",
+    "reference": {
+      "book": "MAT",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John the Baptist wore camel hair and ate locusts and wild honey."
+      },
+      "pt-BR": {
+        "fact": "João Batista usava roupa de pelos de camelo e comia gafanhotos e mel silvestre."
+      }
+    }
+  },
+  {
+    "id": "mat-003-013",
+    "reference": {
+      "book": "MAT",
+      "chapter": 3,
+      "from": 13,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "John tried to prevent Jesus from being baptized by him, saying he needed Jesus to baptize him."
+      },
+      "pt-BR": {
+        "fact": "João tentou impedir que Jesus fosse batizado por ele, dizendo que ele é que precisava ser batizado por Jesus."
+      }
+    }
+  },
+  {
+    "id": "mat-003-016",
+    "reference": {
+      "book": "MAT",
+      "chapter": 3,
+      "from": 16,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Jesus' baptism the Spirit of God descended like a dove and a voice from heaven called Jesus his beloved Son."
+      },
+      "pt-BR": {
+        "fact": "No batismo de Jesus, o Espírito de Deus desceu como pomba e uma voz do céu chamou Jesus de seu Filho amado."
+      }
+    }
+  },
+  {
+    "id": "mat-004-001",
+    "reference": {
+      "book": "MAT",
+      "chapter": 4,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "After forty days of fasting, Jesus was tempted to turn stones into bread."
+      },
+      "pt-BR": {
+        "fact": "Depois de quarenta dias de jejum, Jesus foi tentado a transformar pedras em pão."
+      }
+    }
+  },
+  {
+    "id": "mat-004-003",
+    "reference": {
+      "book": "MAT",
+      "chapter": 4,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus answered the temptation to make bread by saying that people also live by every word from God."
+      },
+      "pt-BR": {
+        "fact": "Jesus respondeu à tentação de fazer pão dizendo que o ser humano vive também de toda palavra que vem de Deus."
+      }
+    }
+  },
+  {
+    "id": "mat-004-018",
+    "reference": {
+      "book": "MAT",
+      "chapter": 4,
+      "from": 18,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter and Andrew were casting a net when Jesus called them, while James and John were repairing nets."
+      },
+      "pt-BR": {
+        "fact": "Pedro e André lançavam uma rede quando Jesus os chamou, enquanto Tiago e João consertavam redes."
+      }
+    }
+  },
+  {
+    "id": "mat-005-005",
+    "reference": {
+      "book": "MAT",
+      "chapter": 5,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus promises the earth as an inheritance to the meek."
+      },
+      "pt-BR": {
+        "fact": "Jesus promete a terra como herança aos mansos."
+      }
+    }
+  },
+  {
+    "id": "mat-005-009",
+    "reference": {
+      "book": "MAT",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus says peacemakers will be called children of God."
+      },
+      "pt-BR": {
+        "fact": "Jesus diz que os pacificadores serão chamados filhos de Deus."
+      }
+    }
+  },
+  {
+    "id": "mat-005-013",
+    "reference": {
+      "book": "MAT",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus compares his listeners to the salt of the earth."
+      },
+      "pt-BR": {
+        "fact": "Jesus compara seus ouvintes ao sal da terra."
+      }
+    }
+  },
+  {
+    "id": "mat-005-014",
+    "reference": {
+      "book": "MAT",
+      "chapter": 5,
+      "from": 14,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus compares his listeners to light and describes a lamp placed on a stand."
+      },
+      "pt-BR": {
+        "fact": "Jesus compara seus ouvintes à luz e descreve uma lamparina colocada num suporte."
+      }
+    }
+  },
+  {
+    "id": "mat-005-044",
+    "reference": {
+      "book": "MAT",
+      "chapter": 5,
+      "from": 44,
+      "to": 44
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus teaches his listeners to love enemies and pray for persecutors."
+      },
+      "pt-BR": {
+        "fact": "Jesus ensina seus ouvintes a amar os inimigos e orar pelos perseguidores."
+      }
+    }
+  },
+  {
+    "id": "mat-006-009",
+    "reference": {
+      "book": "MAT",
+      "chapter": 6,
+      "from": 9,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prayer Jesus teaches includes requests for daily bread and forgiveness."
+      },
+      "pt-BR": {
+        "fact": "A oração ensinada por Jesus inclui pedidos de pão diário e perdão."
+      }
+    }
+  },
+  {
+    "id": "mat-006-019",
+    "reference": {
+      "book": "MAT",
+      "chapter": 6,
+      "from": 19,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus contrasts earthly treasures vulnerable to moths and thieves with treasures in heaven."
+      },
+      "pt-BR": {
+        "fact": "Jesus contrasta tesouros terrenos sujeitos a traças e ladrões com tesouros no céu."
+      }
+    }
+  },
+  {
+    "id": "mat-006-024",
+    "reference": {
+      "book": "MAT",
+      "chapter": 6,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus says that no one can serve both God and wealth."
+      },
+      "pt-BR": {
+        "fact": "Jesus diz que ninguém pode servir a Deus e às riquezas ao mesmo tempo."
+      }
+    }
+  },
+  {
+    "id": "mat-006-026",
+    "reference": {
+      "book": "MAT",
+      "chapter": 6,
+      "from": 26,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus uses birds and lilies to teach about trusting God's care."
+      },
+      "pt-BR": {
+        "fact": "Jesus usa aves e lírios para ensinar sobre a confiança no cuidado de Deus."
+      }
+    }
+  },
+  {
+    "id": "mat-007-003",
+    "reference": {
+      "book": "MAT",
+      "chapter": 7,
+      "from": 3,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus contrasts a speck in another person's eye with a beam in one's own."
+      },
+      "pt-BR": {
+        "fact": "Jesus contrasta o cisco no olho do outro com a trave no próprio olho."
+      }
+    }
+  },
+  {
+    "id": "mat-007-012",
+    "reference": {
+      "book": "MAT",
+      "chapter": 7,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus teaches people to treat others as they want to be treated."
+      },
+      "pt-BR": {
+        "fact": "Jesus ensina as pessoas a tratar os outros como desejam ser tratadas."
+      }
+    }
+  },
+  {
+    "id": "mat-007-024",
+    "reference": {
+      "book": "MAT",
+      "chapter": 7,
+      "from": 24,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus compares practicing his words to building a house on rock."
+      },
+      "pt-BR": {
+        "fact": "Jesus compara a prática de suas palavras a construir uma casa sobre a rocha."
+      }
+    }
+  },
+  {
+    "id": "mat-008-005",
+    "reference": {
+      "book": "MAT",
+      "chapter": 8,
+      "from": 5,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A centurion believed Jesus could heal his servant by speaking from a distance."
+      },
+      "pt-BR": {
+        "fact": "Um centurião acreditava que Jesus poderia curar seu servo com uma palavra à distância."
+      }
+    }
+  },
+  {
+    "id": "mat-008-023",
+    "reference": {
+      "book": "MAT",
+      "chapter": 8,
+      "from": 23,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus was asleep in a boat when a storm swept over the lake."
+      },
+      "pt-BR": {
+        "fact": "Jesus dormia num barco quando uma tempestade atingiu o lago."
+      }
+    }
+  },
+  {
+    "id": "mat-009-009",
+    "reference": {
+      "book": "MAT",
+      "chapter": 9,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Matthew was sitting at a tax booth when Jesus called him."
+      },
+      "pt-BR": {
+        "fact": "Mateus estava sentado na coletoria quando Jesus o chamou."
+      }
+    }
+  },
+  {
+    "id": "mat-009-020",
+    "reference": {
+      "book": "MAT",
+      "chapter": 9,
+      "from": 20,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A woman who had bled for twelve years touched the edge of Jesus' garment."
+      },
+      "pt-BR": {
+        "fact": "Uma mulher que sofria de hemorragia havia doze anos tocou a borda da roupa de Jesus."
+      }
+    }
+  },
+  {
+    "id": "mat-010-001",
+    "reference": {
+      "book": "MAT",
+      "chapter": 10,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Matthew lists twelve apostles, beginning with Simon Peter."
+      },
+      "pt-BR": {
+        "fact": "Mateus lista doze apóstolos, começando por Simão Pedro."
+      }
+    }
+  },
+  {
+    "id": "mat-010-016",
+    "reference": {
+      "book": "MAT",
+      "chapter": 10,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus sends his disciples like sheep among wolves."
+      },
+      "pt-BR": {
+        "fact": "Jesus envia seus discípulos como ovelhas entre lobos."
+      }
+    }
+  },
+  {
+    "id": "mat-011-002",
+    "reference": {
+      "book": "MAT",
+      "chapter": 11,
+      "from": 2,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "From prison John sent disciples to ask Jesus whether he was the expected one."
+      },
+      "pt-BR": {
+        "fact": "Da prisão João enviou discípulos para perguntar a Jesus se ele era aquele que esperavam."
+      }
+    }
+  },
+  {
+    "id": "mat-011-028",
+    "reference": {
+      "book": "MAT",
+      "chapter": 11,
+      "from": 28,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus invites weary people to learn from him and find rest."
+      },
+      "pt-BR": {
+        "fact": "Jesus convida os cansados a aprender com ele e encontrar descanso."
+      }
+    }
+  },
+  {
+    "id": "mat-012-001",
+    "reference": {
+      "book": "MAT",
+      "chapter": 12,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The disciples picked grain on the Sabbath because they were hungry."
+      },
+      "pt-BR": {
+        "fact": "Os discípulos colheram espigas no sábado porque estavam com fome."
+      }
+    }
+  },
+  {
+    "id": "mat-012-040",
+    "reference": {
+      "book": "MAT",
+      "chapter": 12,
+      "from": 40,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus compares Jonah's time inside the great fish to his own time in the heart of the earth."
+      },
+      "pt-BR": {
+        "fact": "Jesus compara o tempo de Jonas no grande peixe ao seu próprio tempo no coração da terra."
+      }
+    }
+  },
+  {
+    "id": "mat-013-003",
+    "reference": {
+      "book": "MAT",
+      "chapter": 13,
+      "from": 3,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The sower's seed fell on a path, rocky ground, thorns and good soil."
+      },
+      "pt-BR": {
+        "fact": "As sementes do semeador caíram no caminho, em solo pedregoso, entre espinhos e em boa terra."
+      }
+    }
+  },
+  {
+    "id": "mat-013-031",
+    "reference": {
+      "book": "MAT",
+      "chapter": 13,
+      "from": 31,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus compares the kingdom of heaven to a mustard seed that grows large enough to shelter birds."
+      },
+      "pt-BR": {
+        "fact": "Jesus compara o Reino dos Céus a uma semente de mostarda que cresce até abrigar aves."
+      }
+    }
+  },
+  {
+    "id": "mat-013-044",
+    "reference": {
+      "book": "MAT",
+      "chapter": 13,
+      "from": 44,
+      "to": 44
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus compared the kingdom of heaven to treasure that a man found hidden in a field."
+      },
+      "pt-BR": {
+        "fact": "Jesus comparou o reino dos céus a um tesouro que um homem encontrou escondido num campo."
+      }
+    }
+  },
+  {
+    "id": "mat-013-045",
+    "reference": {
+      "book": "MAT",
+      "chapter": 13,
+      "from": 45,
+      "to": 46
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In Jesus' parable a merchant sold everything he owned to buy one valuable pearl."
+      },
+      "pt-BR": {
+        "fact": "Na parábola de Jesus, um comerciante vendeu tudo o que possuía para comprar uma pérola de grande valor."
+      }
+    }
+  },
+  {
+    "id": "mat-014-017",
+    "reference": {
+      "book": "MAT",
+      "chapter": 14,
+      "from": 17,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Five loaves and two fish fed a crowd, leaving twelve baskets of pieces."
+      },
+      "pt-BR": {
+        "fact": "Cinco pães e dois peixes alimentaram uma multidão, e sobraram doze cestos de pedaços."
+      }
+    }
+  },
+  {
+    "id": "mat-014-028",
+    "reference": {
+      "book": "MAT",
+      "chapter": 14,
+      "from": 28,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter walked toward Jesus on water but began sinking when he became afraid."
+      },
+      "pt-BR": {
+        "fact": "Pedro caminhou sobre a água em direção a Jesus, mas começou a afundar quando sentiu medo."
+      }
+    }
+  },
+  {
+    "id": "mat-015-021",
+    "reference": {
+      "book": "MAT",
+      "chapter": 15,
+      "from": 21,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A Canaanite woman asked Jesus to help her daughter and was praised for her faith."
+      },
+      "pt-BR": {
+        "fact": "Uma cananeia pediu a Jesus que ajudasse sua filha e foi elogiada pela fé."
+      }
+    }
+  },
+  {
+    "id": "mat-015-034",
+    "reference": {
+      "book": "MAT",
+      "chapter": 15,
+      "from": 34,
+      "to": 38
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Seven loaves and a few fish fed four thousand men besides women and children."
+      },
+      "pt-BR": {
+        "fact": "Sete pães e alguns peixes alimentaram quatro mil homens, além de mulheres e crianças."
+      }
+    }
+  },
+  {
+    "id": "mat-016-013",
+    "reference": {
+      "book": "MAT",
+      "chapter": 16,
+      "from": 13,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Near Caesarea Philippi, Peter identified Jesus as the Christ, the Son of the living God."
+      },
+      "pt-BR": {
+        "fact": "Perto de Cesareia de Filipe, Pedro reconheceu Jesus como o Cristo, Filho do Deus vivo."
+      }
+    }
+  },
+  {
+    "id": "mat-017-001",
+    "reference": {
+      "book": "MAT",
+      "chapter": 17,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter, James and John saw Moses and Elijah talking with Jesus on a mountain."
+      },
+      "pt-BR": {
+        "fact": "Pedro, Tiago e João viram Moisés e Elias conversando com Jesus num monte."
+      }
+    }
+  },
+  {
+    "id": "mat-017-024",
+    "reference": {
+      "book": "MAT",
+      "chapter": 17,
+      "from": 24,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus told Peter to find the temple tax money in a fish's mouth."
+      },
+      "pt-BR": {
+        "fact": "Jesus disse a Pedro que encontraria o dinheiro do imposto do templo na boca de um peixe."
+      }
+    }
+  },
+  {
+    "id": "mat-018-001",
+    "reference": {
+      "book": "MAT",
+      "chapter": 18,
+      "from": 1,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus placed a child among the disciples to teach humility."
+      },
+      "pt-BR": {
+        "fact": "Jesus colocou uma criança entre os discípulos para ensinar humildade."
+      }
+    }
+  },
+  {
+    "id": "mat-018-021",
+    "reference": {
+      "book": "MAT",
+      "chapter": 18,
+      "from": 21,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter asked Jesus whether forgiving a brother seven times was enough."
+      },
+      "pt-BR": {
+        "fact": "Pedro perguntou a Jesus se bastava perdoar um irmão sete vezes."
+      }
+    }
+  },
+  {
+    "id": "mat-018-023",
+    "reference": {
+      "book": "MAT",
+      "chapter": 18,
+      "from": 23,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A servant forgiven a huge debt refused to forgive a much smaller one."
+      },
+      "pt-BR": {
+        "fact": "Um servo perdoado de uma dívida enorme se recusou a perdoar outra bem menor."
+      }
+    }
+  },
+  {
+    "id": "mat-019-013",
+    "reference": {
+      "book": "MAT",
+      "chapter": 19,
+      "from": 13,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus welcomed children and laid his hands on them."
+      },
+      "pt-BR": {
+        "fact": "Jesus acolheu as crianças e impôs as mãos sobre elas."
+      }
+    }
+  },
+  {
+    "id": "mat-019-021",
+    "reference": {
+      "book": "MAT",
+      "chapter": 19,
+      "from": 21,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A wealthy young man went away sad when Jesus told him to sell his possessions and give to the poor."
+      },
+      "pt-BR": {
+        "fact": "Um jovem rico saiu triste quando Jesus lhe disse que vendesse seus bens e desse aos pobres."
+      }
+    }
+  },
+  {
+    "id": "mat-020-001",
+    "reference": {
+      "book": "MAT",
+      "chapter": 20,
+      "from": 1,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In the vineyard parable, workers hired last received the same daily pay as those hired first."
+      },
+      "pt-BR": {
+        "fact": "Na parábola da vinha, os últimos contratados receberam a mesma diária que os primeiros."
+      }
+    }
+  },
+  {
+    "id": "mat-020-020",
+    "reference": {
+      "book": "MAT",
+      "chapter": 20,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The mother of Zebedee's sons requested seats beside Jesus for her sons."
+      },
+      "pt-BR": {
+        "fact": "A mãe dos filhos de Zebedeu pediu lugares ao lado de Jesus para seus filhos."
+      }
+    }
+  },
+  {
+    "id": "mat-021-008",
+    "reference": {
+      "book": "MAT",
+      "chapter": 21,
+      "from": 8,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The crowd spread cloaks and branches on the road before Jesus."
+      },
+      "pt-BR": {
+        "fact": "A multidão estendeu capas e ramos pelo caminho diante de Jesus."
+      }
+    }
+  },
+  {
+    "id": "mat-021-012",
+    "reference": {
+      "book": "MAT",
+      "chapter": 21,
+      "from": 12,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus overturned the money changers' tables in the temple."
+      },
+      "pt-BR": {
+        "fact": "Jesus virou as mesas dos cambistas no templo."
+      }
+    }
+  },
+  {
+    "id": "mat-022-019",
+    "reference": {
+      "book": "MAT",
+      "chapter": 22,
+      "from": 19,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus asked whose image and inscription appeared on the tax coin."
+      },
+      "pt-BR": {
+        "fact": "Jesus perguntou de quem eram a imagem e a inscrição na moeda do imposto."
+      }
+    }
+  },
+  {
+    "id": "mat-022-036",
+    "reference": {
+      "book": "MAT",
+      "chapter": 22,
+      "from": 36,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus linked love for God and love for one's neighbor as the two greatest commandments."
+      },
+      "pt-BR": {
+        "fact": "Jesus apresentou o amor a Deus e o amor ao próximo como os dois maiores mandamentos."
+      }
+    }
+  },
+  {
+    "id": "mat-023-023",
+    "reference": {
+      "book": "MAT",
+      "chapter": 23,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus criticized meticulous tithing that neglected justice, mercy and faithfulness."
+      },
+      "pt-BR": {
+        "fact": "Jesus criticou o cuidado com os dízimos que deixava de lado a justiça, a misericórdia e a fidelidade."
+      }
+    }
+  },
+  {
+    "id": "mat-024-036",
+    "reference": {
+      "book": "MAT",
+      "chapter": 24,
+      "from": 36,
+      "to": 36
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jesus said that even the angels did not know the day or hour."
+      },
+      "pt-BR": {
+        "fact": "Jesus afirmou que nem os anjos sabiam o dia ou a hora."
+      }
+    }
+  },
+  {
+    "id": "mat-025-001",
+    "reference": {
+      "book": "MAT",
+      "chapter": 25,
+      "from": 1,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Five of the ten bridesmaids brought extra oil for their lamps."
+      },
+      "pt-BR": {
+        "fact": "Cinco das dez jovens levaram óleo extra para suas lamparinas."
+      }
+    }
+  },
+  {
+    "id": "mat-025-014",
+    "reference": {
+      "book": "MAT",
+      "chapter": 25,
+      "from": 14,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A master entrusted his servants with five, two and one talents respectively."
+      },
+      "pt-BR": {
+        "fact": "Um senhor confiou a seus servos cinco, dois e um talentos, respectivamente."
+      }
+    }
+  },
+  {
+    "id": "mat-025-035",
+    "reference": {
+      "book": "MAT",
+      "chapter": 25,
+      "from": 35,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king counts feeding the hungry and visiting prisoners as service to him."
+      },
+      "pt-BR": {
+        "fact": "O rei considera alimentar os famintos e visitar os presos como serviço prestado a ele."
+      }
+    }
+  },
+  {
+    "id": "mat-026-014",
+    "reference": {
+      "book": "MAT",
+      "chapter": 26,
+      "from": 14,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Judas agreed to betray Jesus for thirty pieces of silver."
+      },
+      "pt-BR": {
+        "fact": "Judas concordou em trair Jesus por trinta moedas de prata."
+      }
+    }
+  },
+  {
+    "id": "mat-026-026",
+    "reference": {
+      "book": "MAT",
+      "chapter": 26,
+      "from": 26,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At supper Jesus used bread and a cup to speak of his body and blood."
+      },
+      "pt-BR": {
+        "fact": "Na ceia Jesus usou pão e um cálice para falar de seu corpo e sangue."
+      }
+    }
+  },
+  {
+    "id": "mat-026-036",
+    "reference": {
+      "book": "MAT",
+      "chapter": 26,
+      "from": 36,
+      "to": 40
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "At Gethsemane Jesus found his disciples sleeping after asking them to keep watch."
+      },
+      "pt-BR": {
+        "fact": "No Getsêmani Jesus encontrou os discípulos dormindo depois de pedir que vigiassem."
+      }
+    }
+  },
+  {
+    "id": "mat-026-069",
+    "reference": {
+      "book": "MAT",
+      "chapter": 26,
+      "from": 69,
+      "to": 75
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peter denied knowing Jesus three times before the rooster crowed."
+      },
+      "pt-BR": {
+        "fact": "Pedro negou conhecer Jesus três vezes antes de o galo cantar."
+      }
+    }
+  },
+  {
+    "id": "mat-027-024",
+    "reference": {
+      "book": "MAT",
+      "chapter": 27,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Pilate washed his hands in front of the crowd."
+      },
+      "pt-BR": {
+        "fact": "Pilatos lavou as mãos diante da multidão."
+      }
+    }
+  },
+  {
+    "id": "mat-027-032",
+    "reference": {
+      "book": "MAT",
+      "chapter": 27,
+      "from": 32,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The soldiers compelled Simon of Cyrene to carry Jesus' cross."
+      },
+      "pt-BR": {
+        "fact": "Os soldados obrigaram Simão de Cirene a carregar a cruz de Jesus."
+      }
+    }
+  },
+  {
+    "id": "mat-027-050",
+    "reference": {
+      "book": "MAT",
+      "chapter": 27,
+      "from": 50,
+      "to": 51
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "When Jesus died, the temple curtain tore in two from top to bottom."
+      },
+      "pt-BR": {
+        "fact": "Quando Jesus morreu, a cortina do templo se rasgou em duas partes, de cima para baixo."
+      }
+    }
+  },
+  {
+    "id": "mat-027-057",
+    "reference": {
+      "book": "MAT",
+      "chapter": 27,
+      "from": 57,
+      "to": 60
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Joseph of Arimathea placed Jesus' body in his own new tomb."
+      },
+      "pt-BR": {
+        "fact": "José de Arimateia colocou o corpo de Jesus em seu próprio túmulo novo."
+      }
+    }
+  },
+  {
+    "id": "mat-028-001",
+    "reference": {
+      "book": "MAT",
+      "chapter": 28,
+      "from": 1,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "An angel told Mary Magdalene and the other Mary that Jesus had risen."
+      },
+      "pt-BR": {
+        "fact": "Um anjo disse a Maria Madalena e à outra Maria que Jesus havia ressuscitado."
+      }
+    }
+  },
+  {
+    "id": "mat-028-016",
+    "reference": {
+      "book": "MAT",
+      "chapter": 28,
+      "from": 16,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "In Galilee Jesus instructed the eleven to make disciples of all nations."
+      },
+      "pt-BR": {
+        "fact": "Na Galileia Jesus orientou os onze a fazer discípulos de todas as nações."
+      }
+    }
+  }
+]

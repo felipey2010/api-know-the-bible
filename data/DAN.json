@@ -1,0 +1,398 @@
+[
+  {
+    "id": "dan-001-006",
+    "reference": {
+      "book": "DAN",
+      "chapter": 1,
+      "from": 6,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Daniel's three companions received the names Shadrach, Meshach and Abednego."
+      },
+      "pt-BR": {
+        "fact": "Os três companheiros de Daniel receberam os nomes de Sadraque, Mesaque e Abede-Nego."
+      }
+    }
+  },
+  {
+    "id": "dan-001-011",
+    "reference": {
+      "book": "DAN",
+      "chapter": 1,
+      "from": 11,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Daniel proposed a ten-day test with vegetables and water."
+      },
+      "pt-BR": {
+        "fact": "Daniel propôs uma experiência de dez dias com legumes e água."
+      }
+    }
+  },
+  {
+    "id": "dan-002-019",
+    "reference": {
+      "book": "DAN",
+      "chapter": 2,
+      "from": 19,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God revealed the king's mystery to Daniel in a night vision."
+      },
+      "pt-BR": {
+        "fact": "Deus revelou a Daniel o mistério do rei numa visão noturna."
+      }
+    }
+  },
+  {
+    "id": "dan-002-031",
+    "reference": {
+      "book": "DAN",
+      "chapter": 2,
+      "from": 31,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A stone struck the statue's feet of iron and clay in the king's dream."
+      },
+      "pt-BR": {
+        "fact": "No sonho do rei, uma pedra atingiu os pés de ferro e barro da estátua."
+      }
+    }
+  },
+  {
+    "id": "dan-002-037",
+    "reference": {
+      "book": "DAN",
+      "chapter": 2,
+      "from": 37,
+      "to": 38
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Daniel identified Nebuchadnezzar as the gold head of the statue in the dream."
+      },
+      "pt-BR": {
+        "fact": "Daniel identificou Nabucodonosor como a cabeça de ouro da estátua do sonho."
+      }
+    }
+  },
+  {
+    "id": "dan-003-016",
+    "reference": {
+      "book": "DAN",
+      "chapter": 3,
+      "from": 16,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The three friends refused to worship the gold image even if God did not rescue them."
+      },
+      "pt-BR": {
+        "fact": "Os três amigos recusaram adorar a imagem de ouro mesmo que Deus não os livrasse."
+      }
+    }
+  },
+  {
+    "id": "dan-003-019",
+    "reference": {
+      "book": "DAN",
+      "chapter": 3,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king ordered the furnace heated to seven times its usual intensity."
+      },
+      "pt-BR": {
+        "fact": "O rei mandou aquecer a fornalha sete vezes mais que de costume."
+      }
+    }
+  },
+  {
+    "id": "dan-003-024",
+    "reference": {
+      "book": "DAN",
+      "chapter": 3,
+      "from": 24,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king saw four men walking unharmed in the furnace although only three had been thrown in."
+      },
+      "pt-BR": {
+        "fact": "O rei viu quatro homens andando ilesos na fornalha, embora só três tivessem sido lançados nela."
+      }
+    }
+  },
+  {
+    "id": "dan-004-010",
+    "reference": {
+      "book": "DAN",
+      "chapter": 4,
+      "from": 10,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Nebuchadnezzar dreamed of a great tree cut down with its stump left in the ground."
+      },
+      "pt-BR": {
+        "fact": "Nabucodonosor sonhou com uma grande árvore derrubada cujo tronco ficou no solo."
+      }
+    }
+  },
+  {
+    "id": "dan-005-005",
+    "reference": {
+      "book": "DAN",
+      "chapter": 5,
+      "from": 5,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Fingers appeared and wrote on the palace wall during Belshazzar's feast."
+      },
+      "pt-BR": {
+        "fact": "Dedos apareceram e escreveram na parede do palácio durante a festa de Belsazar."
+      }
+    }
+  },
+  {
+    "id": "dan-005-011",
+    "reference": {
+      "book": "DAN",
+      "chapter": 5,
+      "from": 11,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The queen recommended Daniel because of his ability to interpret dreams and solve riddles."
+      },
+      "pt-BR": {
+        "fact": "A rainha recomendou Daniel por sua capacidade de interpretar sonhos e resolver enigmas."
+      }
+    }
+  },
+  {
+    "id": "dan-005-025",
+    "reference": {
+      "book": "DAN",
+      "chapter": 5,
+      "from": 25,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Daniel interpreted the writing as a warning that the kingdom would be divided."
+      },
+      "pt-BR": {
+        "fact": "Daniel interpretou a escrita como aviso de que o reino seria dividido."
+      }
+    }
+  },
+  {
+    "id": "dan-006-010",
+    "reference": {
+      "book": "DAN",
+      "chapter": 6,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Daniel prayed three times a day with windows open toward Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Daniel orava três vezes por dia com as janelas abertas na direção de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "dan-006-016",
+    "reference": {
+      "book": "DAN",
+      "chapter": 6,
+      "from": 16,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "A stone sealed with the king's ring covered the opening of the lions' den."
+      },
+      "pt-BR": {
+        "fact": "Uma pedra selada com o anel do rei cobriu a entrada da cova dos leões."
+      }
+    }
+  },
+  {
+    "id": "dan-006-021",
+    "reference": {
+      "book": "DAN",
+      "chapter": 6,
+      "from": 21,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Daniel told the king that God's angel had shut the lions' mouths."
+      },
+      "pt-BR": {
+        "fact": "Daniel contou ao rei que o anjo de Deus fechara a boca dos leões."
+      }
+    }
+  },
+  {
+    "id": "dan-007-002",
+    "reference": {
+      "book": "DAN",
+      "chapter": 7,
+      "from": 2,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Daniel saw four different beasts rising from the sea."
+      },
+      "pt-BR": {
+        "fact": "Daniel viu quatro animais diferentes saírem do mar."
+      }
+    }
+  },
+  {
+    "id": "dan-008-020",
+    "reference": {
+      "book": "DAN",
+      "chapter": 8,
+      "from": 20,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The ram's two horns represent Media and Persia, and the goat represents Greece."
+      },
+      "pt-BR": {
+        "fact": "Os dois chifres do carneiro representam a Média e a Pérsia, e o bode representa a Grécia."
+      }
+    }
+  },
+  {
+    "id": "dan-009-002",
+    "reference": {
+      "book": "DAN",
+      "chapter": 9,
+      "from": 2,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Jeremiah's prophecy about seventy years led Daniel to pray and fast."
+      },
+      "pt-BR": {
+        "fact": "A profecia de Jeremias sobre setenta anos levou Daniel a orar e jejuar."
+      }
+    }
+  },
+  {
+    "id": "dan-009-020",
+    "reference": {
+      "book": "DAN",
+      "chapter": 9,
+      "from": 20,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Gabriel reached Daniel while he was still praying, around the time of the evening offering."
+      },
+      "pt-BR": {
+        "fact": "Gabriel chegou até Daniel enquanto ele ainda orava, por volta da hora da oferta da tarde."
+      }
+    }
+  },
+  {
+    "id": "dan-010-002",
+    "reference": {
+      "book": "DAN",
+      "chapter": 10,
+      "from": 2,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Daniel mourned for three weeks and ate no meat or rich food."
+      },
+      "pt-BR": {
+        "fact": "Daniel ficou de luto por três semanas e não comeu carne nem iguarias."
+      }
+    }
+  },
+  {
+    "id": "dan-011-003",
+    "reference": {
+      "book": "DAN",
+      "chapter": 11,
+      "from": 3,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The prophecy describes a powerful king whose realm is divided toward the four winds."
+      },
+      "pt-BR": {
+        "fact": "A profecia descreve um rei poderoso cujo domínio é dividido na direção dos quatro ventos."
+      }
+    }
+  },
+  {
+    "id": "dan-012-003",
+    "reference": {
+      "book": "DAN",
+      "chapter": 12,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Those who guide many toward righteousness are compared to shining stars."
+      },
+      "pt-BR": {
+        "fact": "Os que conduzem muitos à justiça são comparados a estrelas brilhantes."
+      }
+    }
+  }
+]

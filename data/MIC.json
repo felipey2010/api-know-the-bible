@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mic-001-001",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Micah's visions concerned Samaria and Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "As visões de Miqueias tratavam de Samaria e Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "mic-002-001",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Micah condemns those who plot at night to seize other people's fields."
+      },
+      "pt-BR": {
+        "fact": "Miqueias condena quem planeja à noite tomar os campos dos outros."
+      }
+    }
+  },
+  {
+    "id": "mic-002-012",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God promises to gather the remnant of Israel like sheep in a fold."
+      },
+      "pt-BR": {
+        "fact": "Deus promete reunir os sobreviventes de Israel como ovelhas num aprisco."
+      }
+    }
+  },
+  {
+    "id": "mic-003-011",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Micah criticizes judges who accept bribes and priests who teach for money."
+      },
+      "pt-BR": {
+        "fact": "Miqueias critica juízes que aceitam suborno e sacerdotes que ensinam por dinheiro."
+      }
+    }
+  },
+  {
+    "id": "mic-004-003",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Micah describes nations turning swords into plowshares and spears into pruning hooks."
+      },
+      "pt-BR": {
+        "fact": "Miqueias descreve nações transformando espadas em relhas de arado e lanças em podadeiras."
+      }
+    }
+  },
+  {
+    "id": "mic-004-004",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Peace is pictured as sitting under one's own vine and fig tree without fear."
+      },
+      "pt-BR": {
+        "fact": "A paz é retratada como sentar debaixo da própria videira e figueira sem medo."
+      }
+    }
+  },
+  {
+    "id": "mic-005-002",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Micah names Bethlehem Ephrathah as the place from which a ruler of Israel would come."
+      },
+      "pt-BR": {
+        "fact": "Miqueias aponta Belém Efrata como o lugar de onde viria um governante de Israel."
+      }
+    }
+  },
+  {
+    "id": "mic-006-004",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "God reminds Israel that he sent Moses, Aaron and Miriam to lead the people."
+      },
+      "pt-BR": {
+        "fact": "Deus lembra a Israel que enviou Moisés, Arão e Miriã para conduzir o povo."
+      }
+    }
+  },
+  {
+    "id": "mic-006-008",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Micah links doing justice and loving mercy with walking humbly with God."
+      },
+      "pt-BR": {
+        "fact": "Miqueias liga a prática da justiça e o amor à misericórdia a andar humildemente com Deus."
+      }
+    }
+  },
+  {
+    "id": "mic-007-019",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Forgiven sins are pictured being thrown into the depths of the sea."
+      },
+      "pt-BR": {
+        "fact": "Os pecados perdoados são retratados sendo lançados nas profundezas do mar."
+      }
+    }
+  }
+]

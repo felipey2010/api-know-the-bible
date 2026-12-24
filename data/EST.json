@@ -1,0 +1,272 @@
+[
+  {
+    "id": "est-001-010",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 10,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Queen Vashti refused to appear at the king's banquet."
+      },
+      "pt-BR": {
+        "fact": "A rainha Vasti se recusou a comparecer ao banquete do rei."
+      }
+    }
+  },
+  {
+    "id": "est-002-007",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mordecai raised his orphaned cousin Esther as his own daughter."
+      },
+      "pt-BR": {
+        "fact": "Mardoqueu criou sua prima órfã Ester como filha."
+      }
+    }
+  },
+  {
+    "id": "est-002-010",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Esther initially kept her ancestry secret at Mordecai's instruction."
+      },
+      "pt-BR": {
+        "fact": "Por orientação de Mardoqueu, Ester inicialmente manteve sua origem em segredo."
+      }
+    }
+  },
+  {
+    "id": "est-002-021",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 21,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mordecai uncovered a plot against the king and told Esther."
+      },
+      "pt-BR": {
+        "fact": "Mardoqueu descobriu uma conspiração contra o rei e avisou Ester."
+      }
+    }
+  },
+  {
+    "id": "est-003-002",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 2,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mordecai refused to bow to Haman."
+      },
+      "pt-BR": {
+        "fact": "Mardoqueu se recusou a se curvar diante de Hamã."
+      }
+    }
+  },
+  {
+    "id": "est-004-013",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mordecai asked whether Esther had become queen for precisely that moment."
+      },
+      "pt-BR": {
+        "fact": "Mardoqueu perguntou se Ester teria se tornado rainha justamente para aquele momento."
+      }
+    }
+  },
+  {
+    "id": "est-004-015",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 15,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Esther asked the Jews in Susa to fast for three days before she approached the king."
+      },
+      "pt-BR": {
+        "fact": "Ester pediu aos judeus de Susã que jejuassem por três dias antes de ela ir ao rei."
+      }
+    }
+  },
+  {
+    "id": "est-005-001",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 1,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king extended his golden scepter to Esther."
+      },
+      "pt-BR": {
+        "fact": "O rei estendeu seu cetro de ouro a Ester."
+      }
+    }
+  },
+  {
+    "id": "est-006-001",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 1,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Unable to sleep, the king had the royal records read aloud."
+      },
+      "pt-BR": {
+        "fact": "Sem conseguir dormir, o rei mandou ler em voz alta os registros reais."
+      }
+    }
+  },
+  {
+    "id": "est-006-010",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 10,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Haman had to lead Mordecai through the city on the king's horse."
+      },
+      "pt-BR": {
+        "fact": "Hamã teve de conduzir Mardoqueu pela cidade no cavalo do rei."
+      }
+    }
+  },
+  {
+    "id": "est-007-009",
+    "reference": {
+      "book": "EST",
+      "chapter": 7,
+      "from": 9,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Haman died on the structure he had prepared for Mordecai."
+      },
+      "pt-BR": {
+        "fact": "Hamã morreu na estrutura que havia preparado para Mardoqueu."
+      }
+    }
+  },
+  {
+    "id": "est-008-002",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The king gave Mordecai the signet ring taken from Haman."
+      },
+      "pt-BR": {
+        "fact": "O rei deu a Mardoqueu o anel de selar que havia tirado de Hamã."
+      }
+    }
+  },
+  {
+    "id": "est-009-020",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 20,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mordecai called for celebration with gifts of food and aid to the poor."
+      },
+      "pt-BR": {
+        "fact": "Mardoqueu propôs uma celebração com troca de alimentos e ajuda aos pobres."
+      }
+    }
+  },
+  {
+    "id": "est-009-026",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "The name Purim came from the word Pur, meaning lot."
+      },
+      "pt-BR": {
+        "fact": "O nome Purim veio da palavra Pur, que significa sorteio."
+      }
+    }
+  },
+  {
+    "id": "est-010-003",
+    "reference": {
+      "book": "EST",
+      "chapter": 10,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Mordecai ranked second to the king and worked for his people's welfare."
+      },
+      "pt-BR": {
+        "fact": "Mardoqueu ocupava o segundo posto depois do rei e trabalhava pelo bem de seu povo."
+      }
+    }
+  }
+]

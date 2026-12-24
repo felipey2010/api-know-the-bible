@@ -1,0 +1,182 @@
+[
+  {
+    "id": "gal-001-013",
+    "reference": {
+      "book": "GAL",
+      "chapter": 1,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul recalls how fiercely he once persecuted God's church."
+      },
+      "pt-BR": {
+        "fact": "Paulo recorda a intensidade com que antes perseguia a igreja de Deus."
+      }
+    }
+  },
+  {
+    "id": "gal-001-018",
+    "reference": {
+      "book": "GAL",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul spent fifteen days with Peter in Jerusalem."
+      },
+      "pt-BR": {
+        "fact": "Paulo passou quinze dias com Pedro em Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "gal-002-011",
+    "reference": {
+      "book": "GAL",
+      "chapter": 2,
+      "from": 11,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul confronted Cephas in Antioch for withdrawing from meals with Gentiles."
+      },
+      "pt-BR": {
+        "fact": "Paulo confrontou Cefas em Antioquia por deixar de comer com os gentios."
+      }
+    }
+  },
+  {
+    "id": "gal-003-006",
+    "reference": {
+      "book": "GAL",
+      "chapter": 3,
+      "from": 6,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul points to Abraham as an example of faith."
+      },
+      "pt-BR": {
+        "fact": "Paulo aponta Abraão como exemplo de fé."
+      }
+    }
+  },
+  {
+    "id": "gal-004-004",
+    "reference": {
+      "book": "GAL",
+      "chapter": 4,
+      "from": 4,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul describes believers as adopted children and heirs."
+      },
+      "pt-BR": {
+        "fact": "Paulo descreve os fiéis como filhos adotivos e herdeiros."
+      }
+    }
+  },
+  {
+    "id": "gal-004-022",
+    "reference": {
+      "book": "GAL",
+      "chapter": 4,
+      "from": 22,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul uses Abraham's sons by a slave woman and a free woman to illustrate two covenants."
+      },
+      "pt-BR": {
+        "fact": "Paulo usa os filhos de Abraão com uma escrava e uma mulher livre para ilustrar duas alianças."
+      }
+    }
+  },
+  {
+    "id": "gal-005-013",
+    "reference": {
+      "book": "GAL",
+      "chapter": 5,
+      "from": 13,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul calls believers to use their freedom to serve one another in love."
+      },
+      "pt-BR": {
+        "fact": "Paulo convida os fiéis a usar a liberdade para servir uns aos outros com amor."
+      }
+    }
+  },
+  {
+    "id": "gal-005-022",
+    "reference": {
+      "book": "GAL",
+      "chapter": 5,
+      "from": 22,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Love, joy and peace begin Paul's list of the fruit of the Spirit."
+      },
+      "pt-BR": {
+        "fact": "Amor, alegria e paz iniciam a lista do fruto do Espírito apresentada por Paulo."
+      }
+    }
+  },
+  {
+    "id": "gal-006-002",
+    "reference": {
+      "book": "GAL",
+      "chapter": 6,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul connects carrying each other's burdens with fulfilling Christ's law."
+      },
+      "pt-BR": {
+        "fact": "Paulo associa carregar os fardos uns dos outros a cumprir a lei de Cristo."
+      }
+    }
+  },
+  {
+    "id": "gal-006-007",
+    "reference": {
+      "book": "GAL",
+      "chapter": 6,
+      "from": 7,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "fact": "Paul uses sowing and reaping to encourage persistence in doing good."
+      },
+      "pt-BR": {
+        "fact": "Paulo usa semeadura e colheita para incentivar a persistência em fazer o bem."
+      }
+    }
+  }
+]

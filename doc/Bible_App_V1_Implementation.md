@@ -15,15 +15,15 @@ Use a finite daily deck with familiar vertical swipes. Give each session a clear
 
 ## 2. What the learner experiences
 
-| Surface | Required behavior |
-| --- | --- |
-| First launch | Suggest the device language, show both language names, allow a change and offer one primary Start button. Create a local guest with an editable nickname. No registration. |
-| Today | Open directly on the first unfinished item. Show compact streak, XP, mission progress and item position. Restore the same item after a restart. |
-| Fact | Show a short hook, one specific discovery and a visible Scripture reference. Tapping the reference opens a sheet with the full localized citation and brief passage context. Preserve position on close. |
-| Quiz | Show one question and three choices. Select, then confirm. Lock the answer and show the correct choice, a short explanation, reference and Continue. Provide encouraging feedback for either result. |
-| Completion | Show first-attempt score out of two, XP earned today, current streak, completed missions and newly earned badges. Make Done primary. Allow review of all five items, highlighting mistakes. |
-| Friends | Show connected friends, pending requests, invite controls and the weekly friends leaderboard. Label the entire social area as a demo. |
-| Profile | Show lifetime XP, streak, badges with unlock conditions, nickname, language, local pilot summary and a confirmed reset of local data. |
+| Surface      | Required behavior                                                                                                                                                                                        |
+| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| First launch | Suggest the device language, show both language names, allow a change and offer one primary Start button. Create a local guest with an editable nickname. No registration.                               |
+| Today        | Open directly on the first unfinished item. Show compact streak, XP, mission progress and item position. Restore the same item after a restart.                                                          |
+| Fact         | Show a short hook, one specific discovery and a visible Scripture reference. Tapping the reference opens a sheet with the full localized citation and brief passage context. Preserve position on close. |
+| Quiz         | Show one question and three choices. Select, then confirm. Lock the answer and show the correct choice, a short explanation, reference and Continue. Provide encouraging feedback for either result.     |
+| Completion   | Show first-attempt score out of two, XP earned today, current streak, completed missions and newly earned badges. Make Done primary. Allow review of all five items, highlighting mistakes.              |
+| Friends      | Show connected friends, pending requests, invite controls and the weekly friends leaderboard. Label the entire social area as a demo.                                                                    |
+| Profile      | Show lifetime XP, streak, badges with unlock conditions, nickname, language, local pilot summary and a confirmed reset of local data.                                                                    |
 
 Use three tabs **Today / Friends / Profile** and **Hoje / Amigos / Perfil**. Place missions in a sheet accessible from Today. Opening a sheet or switching tabs must preserve learning state. After Done, Today shows a compact completed state with Review and the next availability. Never auto-start another deck.
 
@@ -40,7 +40,7 @@ Use three tabs **Today / Friends / Profile** and **Hoje / Amigos / Perfil**. Pla
 
 ## 3. Learning content and bilingual delivery
 
-Bundle 21 distinct facts and 14 distinct single-answer questions in both languages for the seven-day test. Suggested themes in order are creation, Joseph, the Exodus, Ruth, David, Jesus’ parables and the early church. Give every question a parent fact ID. Each answer must be learnable from that day’s cards.
+Bundle 21 distinct facts and 14 distinct single-answer questions in both languages for the seven-day test. Suggested themes in order are creation, Joseph, the Exodus, Ruth, David, Jesus' parables and the early church. Give every question a parent fact ID. Each answer must be learnable from that day's cards.
 
 - Keep the hook to one short line where possible, the fact to about 40 words and feedback to one or two sentences. Use plain language for people new to the Bible.
 - Paraphrase Scripture. Include a precise book, chapter and verse range on every card and answer. Store book codes and verse numbers separately from display labels. Avoid unsupported trivia, ambiguous questions and contested interpretations presented as facts.
@@ -70,28 +70,28 @@ Bundle 21 distinct facts and 14 distinct single-answer questions in both languag
 }
 ```
 
-| Question field | English | Português do Brasil |
-| --- | --- | --- |
-| Prompt | Whose field did Ruth enter? | A quem pertencia o campo onde Rute entrou? |
-| Options in stable ID order | Boaz · Jesse · Saul | Boaz · Jessé · Saul |
-| Feedback | The field belonged to Boaz, a relative of Elimelech. | O campo pertencia a Boaz, parente de Elimeleque. |
-| Citation | Ruth 2:2–3 | Rute 2:2–3 |
+| Question field             | English                                              | Português do Brasil                              |
+| -------------------------- | ---------------------------------------------------- | ------------------------------------------------ |
+| Prompt                     | Whose field did Ruth enter?                          | A quem pertencia o campo onde Rute entrou?       |
+| Options in stable ID order | Boaz · Jesse · Saul                                  | Boaz · Jessé · Saul                              |
+| Feedback                   | The field belonged to Boaz, a relative of Elimelech. | O campo pertencia a Boaz, parente de Elimeleque. |
+| Citation                   | Ruth 2:2–3                                           | Rute 2:2–3                                       |
 
 Use question ID `ruth-q01`, parent `ruth-01`, option IDs `boaz`, `jesse`, `saul` and correct ID `boaz`. Vary the correct position across the deck. Validate unique IDs, valid links, one correct choice, three distinct options, ordered verse ranges and locale parity in an automated test.
 
 ## 4. Progress rules
 
-| Event | XP | Award condition |
-| --- | ---: | --- |
-| Acknowledge a fact | 5 | First forward advance per fact in today’s deck |
-| Confirm an answer | 5 | First submission per question, regardless of accuracy |
-| Correct answer bonus | 5 | Correct on first submission |
-| Finish today’s deck | 10 | All three facts acknowledged and both questions answered |
+| Event                |  XP | Award condition                                          |
+| -------------------- | --: | -------------------------------------------------------- |
+| Acknowledge a fact   |   5 | First forward advance per fact in today's deck           |
+| Confirm an answer    |   5 | First submission per question, regardless of accuracy    |
+| Correct answer bonus |   5 | Correct on first submission                              |
+| Finish today's deck  |  10 | All three facts acknowledged and both questions answered |
 
 **Expected totals** are 35, 40 or 45 XP for zero, one or two correct answers. No XP for invitations, retries, missions or badges. Display daily XP separately from the lifetime total. Acknowledge progress without equating a score with faithfulness.
 
-- **Daily missions.** Read three facts, answer two questions and finish today’s deck. Derive counts from committed activity. Mark them complete automatically. No claim buttons.
-- **Streak.** Count consecutive local calendar dates with a completed deck. One completion starts at one. Yesterday’s streak remains visible until today ends. After a missed date, show zero until the next completion starts a new streak. Avoid guilt-based messaging.
+- **Daily missions.** Read three facts, answer two questions and finish today's deck. Derive counts from committed activity. Mark them complete automatically. No claim buttons.
+- **Streak.** Count consecutive local calendar dates with a completed deck. One completion starts at one. Yesterday's streak remains visible until today ends. After a missed date, show zero until the next completion starts a new streak. Avoid guilt-based messaging.
 - **Badges.** First Steps for one completed deck, Sharp Eye for two first-try correct answers in one deck, Steady Learner for a three-day streak and One Week for seven consecutive days. Unlock each once and persist its earned date. Show locked criteria.
 - **Calendar.** Use a clock abstraction. On launch, foreground and before any write, check the device-local date. At midnight close unfinished sessions, retain earned XP and start the next deck. Explain rollover if someone was mid-session. Reject stale submissions. Use calendar dates rather than elapsed 24-hour windows. Reopening an existing date restores its saved state.
 - **Deck assignment.** Assign the next unused deck on the first visit of a new date. Missed days consume no content. After seven assigned days, cycle in order with a visible revision label. A newly assigned revision day earns normal daily rewards. Same-day review earns none.
@@ -109,15 +109,15 @@ Seed three accepted friends, one incoming request and one discoverable demo user
 
 Use Expo Router for navigation, TypeScript strict mode, a small translation layer such as i18next with react-i18next, Expo Localization and Expo SQLite for durable local state. Select compatible packages for the installed Expo SDK and commit the lockfile. Keep presentation state local. Avoid a second persistent store for the same data.
 
-| Directory | Responsibility |
-| --- | --- |
-| `src/app/` | Thin routes, layouts and modal entry points |
-| `src/features/` | Learning, progress, friends and profile screens and hooks |
-| `src/domain/` | Pure scoring, date rules, missions, badges and invitation transitions |
-| `src/data/` | Repository interfaces, local adapters, SQLite migrations and fixtures |
-| `src/i18n/` | Locale registry, UI catalogs and Bible book labels |
-| `src/ui/` | Shared controls, color tokens, spacing and feedback |
-| `tests/` | Domain, fixture, repository and user-flow tests |
+| Directory       | Responsibility                                                        |
+| --------------- | --------------------------------------------------------------------- |
+| `src/app/`      | Thin routes, layouts and modal entry points                           |
+| `src/features/` | Learning, progress, friends and profile screens and hooks             |
+| `src/domain/`   | Pure scoring, date rules, missions, badges and invitation transitions |
+| `src/data/`     | Repository interfaces, local adapters, SQLite migrations and fixtures |
+| `src/i18n/`     | Locale registry, UI catalogs and Bible book labels                    |
+| `src/ui/`       | Shared controls, color tokens, spacing and feedback                   |
+| `tests/`        | Domain, fixture, repository and user-flow tests                       |
 
 Define asynchronous boundaries before connecting screens. The following signatures describe intent. Implement concrete typed inputs and outputs.
 
@@ -156,7 +156,7 @@ Persist guest ID, preferences, session date and deck version, item position, sel
 - [ ] Test scores of 35, 40 and 45 XP, duplicate taps, a failed save followed by retry, review, date change and a seven-day badge. Seven perfect completed days yield 315 lifetime XP.
 - [ ] Verify a fresh guest can complete the full flow without network access in a standalone build. No login, live API, remote images or analytics service required.
 - [ ] Switch languages mid-quiz and after feedback. Verify the same choice, citation and score. Check large type, reduced motion, screen-reader labels and gesture alternatives.
-- [ ] Exercise small-screen Android and iOS layouts. Document any device checks that could not be run. Verify reset requires confirmation and clears only this app’s local data.
+- [ ] Exercise small-screen Android and iOS layouts. Document any device checks that could not be run. Verify reset requires confirmation and clears only this app's local data.
 - [ ] Deliver source, lockfile, bilingual seed data, tests and a README with exact install, run, test and reset commands, demo codes, clock controls, content review status and API replacement points. State clearly which behaviors are simulated.
 
 ## 8. Seven-day community pilot
@@ -165,12 +165,12 @@ Recruit 12–20 volunteers from church or Bible study groups, including speakers
 
 Store a small on-device summary of first session date, daily starts, completions, elapsed active time and first-attempt accuracy. Exclude background time. Show the summary in Profile so volunteers can choose to share totals manually. No automatic uploads, contact collection or third-party tracking.
 
-| Pilot question | Proposed decision threshold |
-| --- | --- |
-| Can people finish unaided? | At least 80% of first-day starters finish their first deck. |
-| Is it short enough for a break? | Median active time for completed first decks is at most three minutes. |
-| Do people return? | At least 40% of first-day starters complete a deck on day seven. |
-| Does it replace scrolling? | At least half of all starters report choosing the app over social media on three or more days. |
+| Pilot question                  | Proposed decision threshold                                                                    |
+| ------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Can people finish unaided?      | At least 80% of first-day starters finish their first deck.                                    |
+| Is it short enough for a break? | Median active time for completed first decks is at most three minutes.                         |
+| Do people return?               | At least 40% of first-day starters complete a deck on day seven.                               |
+| Does it replace scrolling?      | At least half of all starters report choosing the app over social media on three or more days. |
 
 At the end ask “When did you open the app instead of social media?”, “What fact can you still explain without reopening it?” and “What would make you come back next week?” Record raw counts, missing responses and language-specific friction. Treat these targets as early hypotheses. Self-reports cannot prove reduced screen time, and simulated friends cannot validate real invitation conversion or social retention.
 

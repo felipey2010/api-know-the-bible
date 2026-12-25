@@ -158,6 +158,3 @@ vite.config.ts.timestamp-*
 
 /src/generated/prisma/
 /.local-pg/
-
-reports/
-/reports

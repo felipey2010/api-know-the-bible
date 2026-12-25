@@ -10,9 +10,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A elder",
         "fact": "The elder greets Gaius and wishes him good health."
       },
       "pt-BR": {
+        "introduction": "Um presbítero",
         "fact": "O presbítero saúda Gaio e lhe deseja boa saúde."
       }
     }
@@ -28,9 +30,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "The writer rejoices at reports that his children are walking in truth."
       },
       "pt-BR": {
+        "introduction": "Um autor",
         "fact": "O autor se alegra ao saber que seus filhos andam na verdade."
       }
     }
@@ -46,9 +50,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Gaius' identity",
         "fact": "Gaius is praised for helping fellow believers who were strangers to him."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Gaio é elogiado por ajudar irmãos que não conhecia."
       }
     }
@@ -64,9 +70,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A traveling",
         "fact": "The traveling believers accepted nothing from the Gentiles."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Os fiéis em viagem nada aceitaram dos gentios."
       }
     }
@@ -82,9 +90,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Supporting traveling believers' identity",
         "fact": "Supporting traveling believers is described as sharing in their work for the truth."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Apoiar os fiéis viajantes é descrito como colaborar com a verdade."
       }
     }
@@ -100,9 +110,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A refusal",
         "fact": "Diotrephes wanted first place and refused to welcome visiting believers."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Diótrefes queria o primeiro lugar e se recusava a receber os irmãos visitantes."
       }
     }
@@ -118,9 +130,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Diotrephes expelled from the church those who wanted to welcome the brothers."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Diótrefes expulsava da igreja os que queriam receber os irmãos."
       }
     }
@@ -136,9 +150,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Gaius' identity",
         "fact": "Gaius is urged to imitate good instead of evil."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Gaio é incentivado a imitar o bem em vez do mal."
       }
     }
@@ -154,9 +170,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Demetrius' reception",
         "fact": "Demetrius received a good report from everyone."
       },
       "pt-BR": {
+        "introduction": "A recebimento de Demétrio",
         "fact": "Demétrio recebeu bom testemunho de todos."
       }
     }
@@ -172,9 +190,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A elder",
         "fact": "The elder hopes to see Gaius soon and speak face to face."
       },
       "pt-BR": {
+        "introduction": "Um presbítero",
         "fact": "O presbítero espera ver Gaio em breve e conversar pessoalmente com ele."
       }
     }

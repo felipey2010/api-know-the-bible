@@ -10,10 +10,232 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "A famine drove a family from Bethlehem to Moab."
       },
       "pt-BR": {
+        "introduction": "A condução de Uma fome",
         "fact": "Uma fome levou uma família de Belém para Moabe."
+      }
+    }
+  },
+  {
+    "id": "rut-001-003",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Elimelech's death",
+        "fact": "Elimelech, Naomi 's husband, died ; and she was left with her two sons ."
+      },
+      "pt-BR": {
+        "introduction": "A morte",
+        "fact": "E morreu Elimeleque, marido de Noêmi; e ficou ela com os seus dois filhos,"
+      }
+    }
+  },
+  {
+    "id": "rut-001-004",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A taking",
+        "fact": "They took for themselves wives of the women of Moab . The name of the one was Orpah , and the name of the other was Ruth . They lived there about ten years ."
+      },
+      "pt-BR": {
+        "introduction": "O habitação",
+        "fact": "os quais se casaram com mulheres moabitas; uma destas se chamava Orfa, e a outra Rute; e moraram ali quase dez anos."
+      }
+    }
+  },
+  {
+    "id": "rut-001-005",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Mahlon's death",
+        "fact": "Mahlon and Chilion both died , and the woman was bereaved of her two children and of her husband."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E morreram também os dois, Malom e Quiliom, ficando assim a mulher desamparada de seus dois filhos e de seu marido."
+      }
+    }
+  },
+  {
+    "id": "rut-001-006",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Then she arose with her daughters-in-law , that she might return from the country of Moab ; for she had heard in the country of Moab how Yahweh had visited his people in giving them bread ."
+      },
+      "pt-BR": {
+        "introduction": "O levante de se",
+        "fact": "Então se levantou ela com as suas noras, para voltar do país de Moabe, porquanto nessa terra tinha ouvido que e Senhor havia visitado o seu povo, dando-lhe pão."
+      }
+    }
+  },
+  {
+    "id": "rut-001-007",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A journey",
+        "fact": "She went out of the place where she was , and her two daughters-in-law with her . They went on the way to return to the land of Judah ."
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Pelo que saiu de lugar onde estava, e com ela as duas noras. Indo elas caminhando para voltarem para a terra de Judá,"
+      }
+    }
+  },
+  {
+    "id": "rut-001-008",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Naomi's message",
+        "fact": "Naomi said to her two daughters-in-law , \" Go , return each of you to her mother's house . May Yahweh deal kindly with you , as you have dealt with the dead and with me ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "disse Noêmi às suas noras: Ide, voltai, cada uma para a casa de sua mãe; e o Senhor use convosco de benevolência, como vós o fizestes com os falecidos e comigo."
+      }
+    }
+  },
+  {
+    "id": "rut-001-009",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "May Yahweh grant you that you may find rest , each of you in the house of her husband.\" Then she kissed them , and they lifted up their voices , and wept ."
+      },
+      "pt-BR": {
+        "introduction": "Um Senhor",
+        "fact": "O Senhor vos dê que acheis descanso cada uma em casa de seu marido. Quando as beijou, porém, levantaram a voz e choraram."
+      }
+    }
+  },
+  {
+    "id": "rut-001-010",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "They said to her , \"No, but we will return with you to your people .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E disseram-lhe: Certamente voltaremos contigo para o teu povo."
+      }
+    }
+  },
+  {
+    "id": "rut-001-011",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Naomi's message",
+        "fact": "Naomi said, \" Go back , my daughters . Why do you want to go with me ? Do I still have sons in my womb , that they may be your husbands ?"
+      },
+      "pt-BR": {
+        "introduction": "A resposta de Noêmi",
+        "fact": "Noêmi, porém, respondeu: Voltai, minhas filhas; porque ireis comigo? Tenho eu ainda filhos no meu ventre, para que vos viessem a ser maridos?"
+      }
+    }
+  },
+  {
+    "id": "rut-001-012",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Go back's instruction",
+        "fact": "Go back , my daughters , go your way ; for I am too old to have a husband. If I should say , ‘ I have hope ,' if I should even have a husband tonight , and should also bear sons ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Voltai, filhas minhas; ide-vos, porque já sou velha demais para me casar. Ainda quando eu dissesse: Tenho esperança; ainda que esta noite tivesse marido e ainda viesse a ter filhos."
+      }
+    }
+  },
+  {
+    "id": "rut-001-013",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "would you then wait until they were grown ? Would you then refrain from having husbands? No , my daughters , for it grieves me seriously for your sakes, for Yahweh 's hand has gone out against me .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "esperá-los-íeis até que viessem a ser grandes? deter-vos-íeis por eles, sem tomardes marido? Não, filhas minhas, porque mais amargo me é a mim do que a vós mesmas; porquanto a mão do Senhor se descarregou contra mim."
       }
     }
   },
@@ -28,10 +250,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Orpah's message",
         "fact": "Orpah said goodbye, but Ruth chose to stay with Naomi."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Orfa se despediu, mas Rute decidiu ficar com Noemi."
+      }
+    }
+  },
+  {
+    "id": "rut-001-018",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Naomi's vision",
+        "fact": "When Naomi saw that she was determined to go with her , she stopped urging her ."
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Vendo Noêmi que de todo estava resolvida a ir com ela, deixou de lhe falar nisso."
+      }
+    }
+  },
+  {
+    "id": "rut-001-019",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "they both's journey",
+        "fact": "So they both went until they came to Bethlehem . When they had come to Bethlehem , all the city was excited about them , and they asked, \" Is this Naomi ?\""
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Assim, pois, foram-se ambas, até que chegaram a Belém. E sucedeu que, ao entrarem em Belém, toda a cidade se comoveu por causa delas, e as mulheres perguntavam: É esta, porventura, Noêmi?"
+      }
+    }
+  },
+  {
+    "id": "rut-001-020",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "She said to them , \"Don't call me Naomi . Call me Mara , for the Almighty has dealt very bitterly with me ."
+      },
+      "pt-BR": {
+        "introduction": "A resposta",
+        "fact": "Ela, porém, lhes respondeu: Não me chameis Noêmi; chamai-me Mara, porque o Todo-Poderoso me encheu de amargura."
+      }
+    }
+  },
+  {
+    "id": "rut-001-021",
+    "reference": {
+      "book": "RUT",
+      "chapter": 1,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A journey",
+        "fact": "I went out full , and Yahweh has brought me home again empty . Why do you call me Naomi , since Yahweh has testified against me , and the Almighty has afflicted me ?\""
+      },
+      "pt-BR": {
+        "introduction": "O feito de Cheia parti",
+        "fact": "Cheia parti, porém vazia o Senhor me fez tornar. Por que, pois, me chamais Noêmi, visto que o Senhor testemunhou contra mim, e o Todo-Poderoso me afligiu?"
       }
     }
   },
@@ -46,10 +350,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Naomi's beginning",
         "fact": "Naomi and Ruth reached Bethlehem as the barley harvest began."
       },
       "pt-BR": {
+        "introduction": "A chegada de Noemi",
         "fact": "Noemi e Rute chegaram a Belém no início da colheita da cevada."
+      }
+    }
+  },
+  {
+    "id": "rut-002-001",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Naomi's possession",
+        "fact": "Naomi had a relative of her husband's, a mighty man of wealth , of the family of Elimelech, and his name was Boaz ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Ora, tinha Noêmi um parente de seu marido, homem poderoso e rico, da família de Elimeleque; e ele se chamava Boaz."
       }
     }
   },
@@ -64,10 +390,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Ruth's gathering",
         "fact": "Ruth gathered leftover grain in a field belonging to Boaz."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Rute recolheu as espigas que sobraram num campo de Boaz."
+      }
+    }
+  },
+  {
+    "id": "rut-002-004",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's arrival",
+        "fact": "Behold , Boaz came from Bethlehem , and said to the reapers , \" May Yahweh be with you .\" They answered him , \" May Yahweh bless you .\""
+      },
+      "pt-BR": {
+        "introduction": "A chegada de que Boaz",
+        "fact": "E eis que Boaz veio de Belém, e disse aos segadores: O Senhor seja convosco. Responderam-lhe eles: O Senhor te abençoe."
+      }
+    }
+  },
+  {
+    "id": "rut-002-005",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Boaz's message",
+        "fact": "Then Boaz said to his servant who was set over the reapers , \" Whose young lady is this ?\""
+      },
+      "pt-BR": {
+        "introduction": "A pergunta",
+        "fact": "Depois perguntou Boaz ao moço que estava posto sobre os segadores: De quem é esta moça?"
+      }
+    }
+  },
+  {
+    "id": "rut-002-006",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The servant who's identity",
+        "fact": "The servant who was set over the reapers answered , \" It is the Moabite lady who came back with Naomi out of the country of Moab ."
+      },
+      "pt-BR": {
+        "introduction": "A resposta",
+        "fact": "Respondeu-lhe o moço: Esta é a moça moabita que voltou com Noêmi do país de Moabe."
+      }
+    }
+  },
+  {
+    "id": "rut-002-007",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "She said, ‘ Please let me glean and gather after the reapers among the sheaves .' So she came, and has continued even from the morning until now , except that she rested a little in the house .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Disse-me ela: Deixa-me colher e ajuntar espigas por entre os molhos após os segadores: Assim ela veio, e está aqui desde pela manhã até agora, sem descansar nem sequer um pouco."
       }
     }
   },
@@ -82,10 +490,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Boaz invited Ruth to drink water drawn by his workers."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Boaz convidou Rute a beber da água tirada por seus trabalhadores."
+      }
+    }
+  },
+  {
+    "id": "rut-002-010",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A fall",
+        "fact": "Then she fell on her face and bowed herself to the ground , and said to him , \" Why have I found favor in your sight , that you should take knowledge of me , since I am a foreigner ?\""
+      },
+      "pt-BR": {
+        "introduction": "A pergunta",
+        "fact": "Então ela, inclinando-se e prostrando-se com o rosto em terra, perguntou-lhe: Por que achei eu graça aos teus olhos, para que faças caso de mim, sendo eu estrangeira?"
+      }
+    }
+  },
+  {
+    "id": "rut-002-011",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Boaz's answer",
+        "fact": "Boaz answered her , \" I have been told all about what you have done for your mother-in-law since the death of your husband, and how you have left your father, your mother, and the land of your birth , and have come to a people that you didn't know before ."
+      },
+      "pt-BR": {
+        "introduction": "A resposta de Ao que lhe",
+        "fact": "Ao que lhe respondeu Boaz: Bem se me contou tudo quanto tens feito para com tua sogra depois da morte de teu marido; como deixaste a teu pai e a tua mãe, e a terra onde nasceste, e vieste para um povo que dantes não conhecias."
+      }
+    }
+  },
+  {
+    "id": "rut-002-012",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "May Yahweh repay your work , and a full reward be given to you from Yahweh , the God of Israel , under whose wings you have come to take refuge .\""
+      },
+      "pt-BR": {
+        "introduction": "Um Senhor",
+        "fact": "O Senhor recompense o que fizeste, e te seja concedido pleno galardão da parte do Senhor Deus de Israel, sob cujas asas te vieste abrigar."
+      }
+    }
+  },
+  {
+    "id": "rut-002-013",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "Then she said , \" Let me find favor in your sight , my lord, because you have comforted me , and because you have spoken kindly to your servant , though I am not as one of your servants .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "E disse ela: Ache eu graça aos teus olhos, senhor meu, pois me consolaste, e falaste bondosamente a tua serva, não sendo eu nem mesmo como uma das tuas criadas."
+      }
+    }
+  },
+  {
+    "id": "rut-002-014",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "meal time Boaz's message",
+        "fact": "At meal time Boaz said to her , \" Come here , and eat some bread , and dip your morsel in the vinegar .\" She sat beside the reapers , and they passed her parched grain . She ate, was satisfied , and left some of it ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Também à hora de comer, disse-lhe Boaz: Achega-te, come do pão e molha o teu bocado no vinagre. E, sentando-se ela ao lado dos segadores, ele lhe ofereceu grão tostado, e ela comeu e ficou satisfeita, e ainda lhe sobejou."
       }
     }
   },
@@ -100,10 +610,292 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Boaz's order",
         "fact": "Boaz ordered his workers to leave extra stalks for Ruth."
       },
       "pt-BR": {
+        "introduction": "A ordem de Boaz",
         "fact": "Boaz mandou seus trabalhadores deixarem espigas extras para Rute."
+      }
+    }
+  },
+  {
+    "id": "rut-002-017",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "So she gleaned in the field until evening ; and she beat out that which she had gleaned , and it was about an ephah of barley ."
+      },
+      "pt-BR": {
+        "introduction": "A existência",
+        "fact": "Assim ela respigou naquele campo até a tarde; e debulhou o que havia apanhado e foi quase uma efa de cevada."
+      }
+    }
+  },
+  {
+    "id": "rut-002-018",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A taking",
+        "fact": "She took it up , and went into the city . Then her mother-in-law saw what she had gleaned ; and she brought out and gave to her that which she had left after she had enough ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "Então, carregando com a cevada, veio à cidade; e viu sua sogra o que ela havia apanhado. Também Rute tirou e deu-lhe o que lhe sobejara depois de fartar-se."
+      }
+    }
+  },
+  {
+    "id": "rut-002-019",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Her mother-in-law's message",
+        "fact": "Her mother-in-law said to her , \"Where have you gleaned today ? Where have you worked ? Blessed be he who noticed you .\" She told her mother-in-law with whom she had worked , \" The man's name with whom I worked today is Boaz .\""
+      },
+      "pt-BR": {
+        "introduction": "A pergunta de Ao que lhe",
+        "fact": "Ao que lhe perguntou sua sogra: Onde respigaste hoje, e onde trabalhaste? Bendito seja aquele que fez caso de ti. E ela relatou à sua sogra com quem tinha trabalhado, e disse: O nome do homem com quem hoje trabalhei é Boaz."
+      }
+    }
+  },
+  {
+    "id": "rut-002-020",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Naomi's message",
+        "fact": "Naomi said to her daughter-in-law , \" May he be blessed by Yahweh , who has not abandoned his kindness to the living and to the dead .\" Naomi said to her , \" The man is a close relative to us , one of our near kinsmen .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Disse Noêmi a sua nora: Bendito seja ele do Senhor, que não tem deixado de misturar a sua beneficência nem para com os vivos nem para com os mortos. Disse-lhe mais Noêmi: Esse homem é parente nosso, um dos nossos remidores."
+      }
+    }
+  },
+  {
+    "id": "rut-002-021",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ruth the Moabitess' message",
+        "fact": "Ruth the Moabitess said, \" Yes , he said to me , ‘ You shall stay close to my young men until they have finished all my harvest .'\""
+      },
+      "pt-BR": {
+        "introduction": "A resposta",
+        "fact": "Respondeu Rute, a moabita: Ele me disse ainda: Seguirás de perto os meus moços até que tenham acabado toda a minha sega."
+      }
+    }
+  },
+  {
+    "id": "rut-002-022",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Naomi's message",
+        "fact": "Naomi said to Ruth her daughter-in-law , \" It is good , my daughter , that you go out with his maidens , and that they not harm you in any other field .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então disse Noêmi a sua nora, Rute: Bom é, filha minha, que saias com as suas moças, e que não te encontrem noutro campo."
+      }
+    }
+  },
+  {
+    "id": "rut-002-023",
+    "reference": {
+      "book": "RUT",
+      "chapter": 2,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A life",
+        "fact": "So she stayed close to the maidens of Boaz , to glean to the end of barley harvest and of wheat harvest ; and she lived with her mother-in-law ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim se ajuntou com as moças de Boaz, para respigar até e fim da sega da cevada e do trigo; e morava com a sua sogra."
+      }
+    }
+  },
+  {
+    "id": "rut-003-001",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Naomi her mother-in-law's message",
+        "fact": "Naomi her mother-in-law said to her , \" My daughter , shall I not seek rest for you , that it may be well with you ?"
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de lhe",
+        "fact": "Depois lhe disse Noêmi, sua sogra: Minha filha, não te hei de buscar descanso, para que fiques bem?"
+      }
+    }
+  },
+  {
+    "id": "rut-003-002",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "isn't Boaz our kinsman's identity",
+        "fact": "Now isn't Boaz our kinsman , with whose maidens you were ? Behold , he will be winnowing barley tonight on the threshing floor ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora pois, não é Boaz, com cujas moças estiveste, de nossa parentela. Eis que esta noite ele vai joeirar a cevada na eira."
+      }
+    }
+  },
+  {
+    "id": "rut-003-003",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore wash yourself's possession",
+        "fact": "Therefore wash yourself , anoint yourself , get dressed, and go down to the threshing floor ; but don't make yourself known to the man until he has finished eating and drinking ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Lava-te pois, unge-te, veste os teus melhores vestidos, e desce à eira; porém não te dês a conhecer ao homem, até que tenha acabado de comer e beber."
+      }
+    }
+  },
+  {
+    "id": "rut-003-004",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "It shall be , when he lies down , that you shall note the place where he is lying . Then you shall go in , uncover his feet , and lie down . Then he will tell you what to do .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E quando ele se deitar, notarás o lugar em que se deita; então entrarás, descobrir-lhe-ás os pés e te deitarás, e ele te dirá o que deves fazer."
+      }
+    }
+  },
+  {
+    "id": "rut-003-005",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "She said to her , \" All that you say, I will do .\""
+      },
+      "pt-BR": {
+        "introduction": "A resposta",
+        "fact": "Respondeu-lhe Rute: Tudo quanto me disseres, farei."
+      }
+    }
+  },
+  {
+    "id": "rut-003-006",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A descent",
+        "fact": "She went down to the threshing floor , and did everything that her mother-in-law told her ."
+      },
+      "pt-BR": {
+        "introduction": "O descida",
+        "fact": "Então desceu à eira, e fez conforme tudo o que sua sogra lhe tinha ordenado."
+      }
+    }
+  },
+  {
+    "id": "rut-003-007",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Boaz's possession",
+        "fact": "When Boaz had eaten and drunk , and his heart was merry , he went to lie down at the end of the heap of grain . She came softly , uncovered his feet , and lay down ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada de Havendo",
+        "fact": "Havendo, pois, Boaz comido e bebido, e estando já o seu coração alegre, veio deitar-se ao pé de uma meda; e vindo ela de mansinho, descobriu-lhe os pés, e se deitou."
       }
     }
   },
@@ -118,10 +910,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "midnight Boaz's discovery",
         "fact": "At midnight Boaz found Ruth lying at his feet."
       },
       "pt-BR": {
+        "introduction": "O encontro de À meia-noite Boaz",
         "fact": "À meia-noite Boaz encontrou Rute deitada a seus pés."
+      }
+    }
+  },
+  {
+    "id": "rut-003-010",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "He said, \" You are blessed by Yahweh , my daughter . You have shown more kindness in the latter end than at the beginning , because you didn't follow young men , whether poor or rich ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então disse ele: Bendita sejas tu do Senhor, minha filha; mostraste agora mais bondade do que dantes, visto que após nenhum mancebo foste, quer pobre quer rico."
+      }
+    }
+  },
+  {
+    "id": "rut-003-011",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Now , my daughter , don't be afraid . I will do to you all that you say; for all the city of my people knows that you are a worthy woman ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Agora, pois, minha filha, não temas; tudo quanto disseres te farei, pois toda a cidade do meu povo sabe que és mulher virtuosa."
       }
     }
   },
@@ -136,10 +970,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Boaz's message",
         "fact": "Boaz told Ruth another relative had a prior right to redeem her."
       },
       "pt-BR": {
+        "introduction": "A mensagem de Boaz",
         "fact": "Boaz disse a Rute que outro parente tinha prioridade no direito de resgate."
+      }
+    }
+  },
+  {
+    "id": "rut-003-014",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A rise",
+        "fact": "She lay at his feet until the morning , then she rose up before one could discern another . For he said, \"Let it not be known that the woman came to the threshing floor .\""
+      },
+      "pt-BR": {
+        "introduction": "A permanência",
+        "fact": "Ficou, pois, deitada a seus pés até pela manhã, e levantou-se antes que fosse possível a uma pessoa reconhecer outra; porquanto ele disse: Não se saiba que uma mulher veio à eira."
       }
     }
   },
@@ -154,10 +1010,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Boaz measured out six portions of barley for Ruth to carry."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Boaz mediu seis porções de cevada para Rute levar."
+      }
+    }
+  },
+  {
+    "id": "rut-003-016",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A arrival",
+        "fact": "When she came to her mother-in-law , she said, \" How did it go, my daughter ?\" She told her all that the man had done for her ."
+      },
+      "pt-BR": {
+        "introduction": "A pergunta de chegou à sua sogra",
+        "fact": "Quando chegou à sua sogra, esta lhe perguntou: Como te houveste, minha filha? E ela lhe contou tudo quanto aquele homem lhe fizera."
+      }
+    }
+  },
+  {
+    "id": "rut-003-017",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "She said, \" He gave me these six measures of barley ; for he said, ‘Don't go empty to your mother-in-law .'\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Disse mais: Estas seis medidas de cevada ele mas deu, dizendo: Não voltarás vazia para tua sogra."
+      }
+    }
+  },
+  {
+    "id": "rut-003-018",
+    "reference": {
+      "book": "RUT",
+      "chapter": 3,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "Then she said , \" Wait , my daughter , until you know what will happen ; for the man will not rest until he has settled this today .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então disse Noêmi: Espera, minha filha, até que saibas como irá terminar o caso; porque aquele homem não descansará enquanto não tiver concluído hoje este negócio."
       }
     }
   },
@@ -172,10 +1090,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Boaz's gathering",
         "fact": "Boaz gathered ten elders at the town gate."
       },
       "pt-BR": {
+        "introduction": "A reunião de Boaz",
         "fact": "Boaz reuniu dez anciãos à porta da cidade."
+      }
+    }
+  },
+  {
+    "id": "rut-004-003",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "He said to the near kinsman , \" Naomi , who has come back out of the country of Moab , is selling the parcel of land , which was our brother Elimelech's."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Disse Boaz ao remidor: Noêmi, que voltou da terra dos moabitas, vendeu a parte da terra que pertencia a Elimeleque; nosso irmão."
+      }
+    }
+  },
+  {
+    "id": "rut-004-004",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I thought I's instruction",
+        "fact": "I thought I should tell you , saying, ‘ Buy it before those who sit here , and before the elders of my people .' If you will redeem it , redeem it ; but if you will not redeem it , then tell me , that I may know . For there is no one to redeem it besides you ; and I am after you .\" He said, \" I will redeem it .\""
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Resolvi informar-te disto",
+        "fact": "Resolvi informar-te disto, e dizer-te: Compra-a na presença dos que estão sentados aqui, na presença dos anciãos do meu povo; se hás de redimi-la, redime-a, e se não, declara-mo, para que o saiba, pois outro não há, senão tu, que a redima, e eu depois de ti. Então disse ele: Eu a redimirei."
+      }
+    }
+  },
+  {
+    "id": "rut-004-005",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Boaz's message",
+        "fact": "Then Boaz said, \" On the day you buy the field from the hand of Naomi , you must buy it also from Ruth the Moabitess , the wife of the dead , to raise up the name of the dead on his inheritance .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Disse, porém, Boaz: No dia em que comprares o campo da mão de Noêmi, também tomarás a Rute, a moabita, que foi mulher do falecido, para suscitar o nome dele na sua herança."
+      }
+    }
+  },
+  {
+    "id": "rut-004-006",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The near kinsman's message",
+        "fact": "The near kinsman said, \" I can 't redeem it for myself, lest I endanger my own inheritance . Take my right of redemption for yourself; for I can 't redeem it .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então disse o remidor: Não poderei redimi-lo para mim, para que não prejudique a minha própria herança; toma para ti o meu direito de remissão, porque eu não o posso fazer."
       }
     }
   },
@@ -190,10 +1190,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Removing a sandal confirmed the transfer of the right of redemption."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Tirar uma sandália confirmava a transferência do direito de resgate."
+      }
+    }
+  },
+  {
+    "id": "rut-004-009",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Boaz's message",
+        "fact": "Boaz said to the elders and to all the people , \" You are witnesses today , that I have bought all that was Elimelech's, and all that was Chilion 's and Mahlon 's, from the hand of Naomi ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de Boaz",
+        "fact": "Então Boaz disse aos anciãos e a todo o povo: Sois hoje testemunhas de que comprei tudo quanto foi de Elimeleque, e de Quiliom, e de Malom, da mão de Noêmi,"
+      }
+    }
+  },
+  {
+    "id": "rut-004-010",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Moreover's possibility",
+        "fact": "Moreover , Ruth the Moabitess , the wife of Mahlon , I have purchased to be my wife, to raise up the name of the dead on his inheritance , that the name of the dead may not be cut off from among his brothers and from the gate of his place . You are witnesses today .\""
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "e de que também tomei por mulher a Rute, a moabita, que foi mulher de Malom, para suscitar o nome do falecido na sua herança, para que a nome dele não seja desarraigado dentre seus irmãos e da porta do seu lugar; disto sois hoje testemunhas."
+      }
+    }
+  },
+  {
+    "id": "rut-004-011",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "All the people who's identity",
+        "fact": "All the people who were in the gate , and the elders , said , \" We are witnesses . May Yahweh make the woman who has come into your house like Rachel and like Leah , which both built the house of Israel ; and treat you worthily in Ephrathah, and be famous in Bethlehem ."
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Ao que todo o povo que estava na porta e os anciãos responderam: Somos testemunhas. O Senhor faça a esta mulher, que entra na tua casa, como a Raquel e a Léia, que juntas edificaram a casa de Israel. Porta-te valorosamente em Efrata, e faze-te nome afamado em Belém."
+      }
+    }
+  },
+  {
+    "id": "rut-004-012",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Let your house be like the house of Perez , whom Tamar bore to Judah , of the offspring which Yahweh will give you by this young woman .\""
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "Também seja a tua casa como a casa de Pérez, que Tamar deu a Judá, pela posteridade que o Senhor te der desta moça."
       }
     }
   },
@@ -208,10 +1290,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Ruth's change",
         "fact": "Ruth and Boaz became the parents of Obed, grandfather of David."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Rute e Boaz se tornaram pais de Obede, avô de Davi."
+      }
+    }
+  },
+  {
+    "id": "rut-004-018",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "Now this is the history of the generations of Perez : Perez became the father of Hezron ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "São estas as gerações de Pérez: Pérez gerou a Hezrom,"
+      }
+    }
+  },
+  {
+    "id": "rut-004-019",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Hezron's change",
+        "fact": "and Hezron became the father of Ram , and Ram became the father of Amminadab ,"
+      },
+      "pt-BR": {
+        "introduction": "O geração de Hezrom",
+        "fact": "Hezrom gerou a Rão, Rão gerou a Aminadabe,"
+      }
+    }
+  },
+  {
+    "id": "rut-004-020",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Amminadab's change",
+        "fact": "and Amminadab became the father of Nahshon , and Nahshon became the father of Salmon ,"
+      },
+      "pt-BR": {
+        "introduction": "O geração de Aminadabe gereu a Nasom",
+        "fact": "Aminadabe gereu a Nasom, Nasom gerou a Salmom,"
+      }
+    }
+  },
+  {
+    "id": "rut-004-021",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Salmon's change",
+        "fact": "and Salmon became the father of Boaz , and Boaz became the father of Obed ,"
+      },
+      "pt-BR": {
+        "introduction": "O geração de Salmom",
+        "fact": "Salmom gerou a Boaz, Boaz gerou a Obede,"
+      }
+    }
+  },
+  {
+    "id": "rut-004-022",
+    "reference": {
+      "book": "RUT",
+      "chapter": 4,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Obed's change",
+        "fact": "and Obed became the father of Jesse , and Jesse became the father of David ."
+      },
+      "pt-BR": {
+        "introduction": "O geração de Obede",
+        "fact": "Obede gerou a Jessé, e Jessé gerou a Davi."
       }
     }
   }

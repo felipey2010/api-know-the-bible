@@ -10,10 +10,392 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Amos' identity",
         "fact": "Amos was among the shepherds of Tekoa."
       },
       "pt-BR": {
+        "introduction": "A situação de Amós",
         "fact": "Amós estava entre os pastores de Tecoa."
+      }
+    }
+  },
+  {
+    "id": "amo-001-002",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "He said: \" Yahweh will roar from Zion , and utter his voice from Jerusalem ; and the pastures of the shepherds will mourn, and the top of Carmel will wither .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Disse ele: O Senhor brama de Sião, e de Jerusalém faz ouvir a sua voz; os prados dos pastores lamentam, seca-se o cume do Carmelo."
+      }
+    }
+  },
+  {
+    "id": "amo-001-003",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh says' future",
+        "fact": "Yahweh says : \" For three transgressions of Damascus , yes, for four , I will not turn away its punishment, because they have threshed Gilead with threshing instruments of iron ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim diz o senhor: Por três transgressões de Damasco, sim, por quatro, não retirarei o castigo; porque trilharam a Gileade com trilhos de ferro."
+      }
+    }
+  },
+  {
+    "id": "amo-001-004",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "but I will send a fire into the house of Hazael , and it will devour the palaces of Ben Hadad."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso porei fogo à casa de Hazael, e ele consumirá os palácios de Ben-Hadade."
+      }
+    }
+  },
+  {
+    "id": "amo-001-005",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will break the bar of Damascus , and cut off the inhabitant from the valley of Aven, and him who holds the scepter from the house of Eden ; and the people of Syria shall go into captivity to Kir ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Quebrarei o ferrolho de Damasco, e exterminarei o morador do vale de Ávem e de Bete-Éden aquele que tem o cetro; e o povo da Síria será levado em cativeiro a Quir, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-001-006",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh says' future",
+        "fact": "Yahweh says : \" For three transgressions of Gaza , yes, for four , I will not turn away its punishment, because they carried away captive the whole community, to deliver them up to Edom;"
+      },
+      "pt-BR": {
+        "introduction": "A tomada de diz o Senhor",
+        "fact": "Assim diz o Senhor: Por três transgressões de Gaza, sim, por quatro, não retirarei o castigo; porque levaram cativo todo o povo para o entregarem a Edom."
+      }
+    }
+  },
+  {
+    "id": "amo-001-007",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "but I will send a fire on the wall of Gaza , and it will devour its palaces."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso porei fogo ao muro de Gaza, e ele consumirá os seus palácios."
+      }
+    }
+  },
+  {
+    "id": "amo-001-008",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will cut off the inhabitant from Ashdod, and him who holds the scepter from Ashkelon; and I will turn my hand against Ekron ; and the remnant of the Philistines will perish ,\" says the Lord Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Asdode exterminarei o morador",
+        "fact": "De Asdode exterminarei o morador, e de Asquelom aquele que tem o cetro; tornarei a minha mão contra Ecrom; e o resto dos filisteus perecerá, diz o Senhor Deus."
+      }
+    }
+  },
+  {
+    "id": "amo-001-009",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh says' future",
+        "fact": "Yahweh says : \" For three transgressions of Tyre , yes, for four , I will not turn away its punishment; because they delivered up the whole community to Edom, and didn't remember the brotherly covenant ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim diz o Senhor: Por três transgressões de Tiro, sim, por quatro, não retirarei o castigo; porque entregaram todos os cativos a Edom, e não se lembraram da aliança dos irmãos."
+      }
+    }
+  },
+  {
+    "id": "amo-001-010",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "but I will send a fire on the wall of Tyre , and it will devour its palaces.\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "por isso porei fogo ao muro de Tiro, e ele consumirá os seus palácios."
+      }
+    }
+  },
+  {
+    "id": "amo-001-011",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh says' future",
+        "fact": "Yahweh says : \" For three transgressions of Edom, yes, for four , I will not turn away its punishment, because he pursued his brother with the sword and cast off all pity , and his anger raged continually , and he kept his wrath forever ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim diz o Senhor: Por três transgressões de Edom, sim, por quatro, não retirarei o castigo; porque perseguiu a seu irmão à espada, e baniu toda a compaixão; e a sua ira despedaçou eternamente, e conservou a sua indignação para sempre."
+      }
+    }
+  },
+  {
+    "id": "amo-001-012",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "but I will send a fire on Teman , and it will devour the palaces of Bozrah .\""
+      },
+      "pt-BR": {
+        "introduction": "A possessão de isso porei fogo a",
+        "fact": "Por isso porei fogo a Temã, o qual consumirá os palácios de Bozra."
+      }
+    }
+  },
+  {
+    "id": "amo-001-013",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh says' future",
+        "fact": "Yahweh says : \" For three transgressions of the children of Ammon , yes, for four , I will not turn away its punishment, because they have ripped open the pregnant women of Gilead , that they may enlarge their border ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim diz o Senhor: Por três transgressões dos filhos de Amom, sim por quatro, não retirarei o castigo; porque fenderam o ventre às grávidas de Gileade, para dilatarem os seus termos."
+      }
+    }
+  },
+  {
+    "id": "amo-001-014",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "But I will kindle a fire in the wall of Rabbah , and it will devour its palaces, with shouting in the day of battle , with a storm in the day of the whirlwind ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso porei fogo ao muro de Rabá, fogo que lhe consumirá os palácios, com alarido no dia da batalha, com tempestade no dia do turbilhão."
+      }
+    }
+  },
+  {
+    "id": "amo-001-015",
+    "reference": {
+      "book": "AMO",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "their king's future",
+        "fact": "and their king will go into captivity , he and his princes together ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E o seu rei irá para o cativeiro, ele e os seus príncipes juntamente, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-002-001",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh says' future",
+        "fact": "Yahweh says : \" For three transgressions of Moab , yes, for four , I will not turn away its punishment, because he burned the bones of the king of Edom into lime ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim diz o Senhor: Por três transgressões de Moabe, sim, por quatro, não retirarei o castigo; porque queimou os ossos do rei de Edom, até os reduzir a cal."
+      }
+    }
+  },
+  {
+    "id": "amo-002-002",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "but I will send a fire on Moab , and it will devour the palaces of Kerioth ; and Moab will die with tumult , with shouting , and with the sound of the trumpet ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso porei fogo a Moabe, e ele consumirá os palácios de Queriote; e Moabe morrerá com grande estrondo, com alarido, e som de trombeta."
+      }
+    }
+  },
+  {
+    "id": "amo-002-003",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "and I will cut off the judge from among them , and will kill all its princes with him ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E exterminarei o juiz do meio dele, e matarei com ele todos os seus príncipes, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-002-004",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh says' future",
+        "fact": "Yahweh says : \" For three transgressions of Judah , yes, for four , I will not turn away its punishment, because they have rejected Yahweh 's law , and have not kept his statutes , and their lies have led them astray , after which their fathers walked ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim diz o Senhor: Por três transgressões de Judá, sim, por quatro, não retirarei o castigo; porque rejeitaram a lei do Senhor, e não guardaram os seus estatutos, antes se deixaram enganar por suas próprias mentiras, após as quais andaram seus pais."
+      }
+    }
+  },
+  {
+    "id": "amo-002-005",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "but I will send a fire on Judah , and it will devour the palaces of Jerusalem .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso porei fogo a Judá, e ele consumirá os palácios de Jerusalém."
       }
     }
   },
@@ -28,10 +410,232 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Amos condemns selling the needy for a pair of sandals."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Amós condena a venda de necessitados por um par de sandálias."
+      }
+    }
+  },
+  {
+    "id": "amo-002-008",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "They lay themselves down beside every altar on clothes taken in pledge . In the house of their God \" (Elohim). they drink the wine of those who have been fined ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Também se deitam junto a qualquer altar sobre roupas empenhadas, e na casa de seu Deus bebem o vinho dos que têm sido multados."
+      }
+    }
+  },
+  {
+    "id": "amo-002-009",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yet I's destruction",
+        "fact": "Yet I destroyed the Amorite before them , whose height was like the height of the cedars, and he was strong as the oaks; yet I destroyed his fruit from above , and his roots from beneath ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Contudo eu destruí o amorreu diante deles, a altura do qual era como a dos cedros, e cuja força era como a dos carvalhos; mas destruí o seu fruto por cima, e as suas raízes por baixo."
+      }
+    }
+  },
+  {
+    "id": "amo-002-010",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Also I's bringing",
+        "fact": "Also I brought you up out of the land of Egypt and led you forty years in the wilderness , to possess the land of the Amorite."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Outrossim vos fiz subir da terra do Egito, e quarenta anos vos guiei no deserto, para que possuísseis a terra do amorreu."
+      }
+    }
+  },
+  {
+    "id": "amo-002-011",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I raised up some of your sons for prophets , and some of your young men for Nazirites . Isn't this true , you children of Israel ?\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E dentre vossos filhos suscitei profetas, e dentre os vossos mancebos, nazireus. Acaso não é isso assim, filhos de Israel? diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-002-012",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"'s gift",
+        "fact": "\" But you gave the Nazirites wine to drink , and commanded the prophets , saying, ‘Don't prophesy !'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas vós aos nazireus destes vinho a beber, e aos profetas ordenastes, dizendo: Não profetizeis."
+      }
+    }
+  },
+  {
+    "id": "amo-002-013",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's identity",
+        "fact": "Behold , \", means look at, take notice, observe, see, or gaze at. It is often used as an interjection. I will crush you in your place , as a cart crushes that is full of grain."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eis que eu vos apertarei no vosso lugar como se aperta um carro cheio de feixes."
+      }
+    }
+  },
+  {
+    "id": "amo-002-014",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Flight's future",
+        "fact": "Flight will perish from the swift . The strong won't strengthen his force . The mighty won't deliver himself ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim de nada valerá a fuga ao ágil, nem o forte corroborará a sua força, nem o valente salvará a sua vida."
+      }
+    }
+  },
+  {
+    "id": "amo-002-015",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "He who handles the bow won't stand . He who is swift of foot won't escape . He who rides the horse won't deliver himself ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E não ficará em pé o que maneja o arco, nem o ligeiro de pés se livrará, nem tampouco se livrara o que vai montado a cavalo;"
+      }
+    }
+  },
+  {
+    "id": "amo-002-016",
+    "reference": {
+      "book": "AMO",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "He who's identity",
+        "fact": "He who is courageous among the mighty will flee away naked on that day ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e aquele que é corajoso entre os valentes fugirá nu naquele dia, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-003-001",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Hear this word that Yahweh has spoken against you , children of Israel , against the whole family which I brought up out of the land of Egypt , saying :"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouvi esta palavra que o Senhor fala contra vós, filhos de Israel, contra toda a família que fiz subir da terra do Egito, dizendo:"
+      }
+    }
+  },
+  {
+    "id": "amo-003-002",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "\" I have only chosen you of all the families of the earth. Therefore I will punish you for all of your sins .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "De todas as famílias da terra só a vós vos tenho conhecido; portanto eu vos punirei por todas as vossas iniqüidades."
       }
     }
   },
@@ -46,10 +650,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A possibility",
         "fact": "Amos asks whether two people can walk together without arranging to meet."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Amós pergunta se duas pessoas podem andar juntas sem combinar um encontro."
+      }
+    }
+  },
+  {
+    "id": "amo-003-004",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Will a lion roar in the thicket, when he has no prey ? Does a young lion cry out of his den , if he has caught nothing ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Bramirá o leão no bosque, sem que tenha presa? Fará ouvir a sua voz o leão novo no seu covil, se nada tiver apanhado?"
+      }
+    }
+  },
+  {
+    "id": "amo-003-005",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Can a bird fall in a trap on the earth , where no snare is set for him ? Does a snare spring up from the ground, when there is nothing to catch ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Cairá a ave no laço em terra, se não houver armadilha para ela? levantar-se-á da terra o laço, sem que tenha apanhado alguma coisa?"
+      }
+    }
+  },
+  {
+    "id": "amo-003-006",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Does the trumpet alarm sound in a city , without the people being afraid ? Does evil happen to a city , and Yahweh hasn't done it ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tocar-se-á a trombeta na cidade, e o povo não estremecerá? Sucederá qualquer mal à cidade, sem que o Senhor o tenha feito?"
+      }
+    }
+  },
+  {
+    "id": "amo-003-007",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Surely the Lord Yahweh's future",
+        "fact": "Surely the Lord Yahweh will do nothing , unless he reveals his secret to his servants the prophets ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Certamente o Senhor Deus não fará coisa alguma, sem ter revelado o seu segredo aos seus servos, os profetas."
       }
     }
   },
@@ -64,10 +750,272 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Amos compares the urgency of prophecy to a lion's roar."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Amós compara a urgência de profetizar ao rugido de um leão."
+      }
+    }
+  },
+  {
+    "id": "amo-003-009",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Proclaim in the palaces at Ashdod, and in the palaces in the land of Egypt , and say, \"Assemble yourselves on the mountains of Samaria , and see what unrest is in her , and what oppression is among them .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Proclamai nos palácios de Asdode, e nos palácios da terra do Egito, e dizei: Ajuntai-vos sobre os montes de Samária, e vede que grandes alvoroços nela há, e que opressões no meio dela."
+      }
+    }
+  },
+  {
+    "id": "amo-003-010",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\" Indeed they don't know to do right ,\" says Yahweh , \" Who hoard plunder and loot in their palaces.\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois não sabem fazer o que é reto, diz o Senhor, aqueles que entesouram nos seus palácios a violência e a destruição."
+      }
+    }
+  },
+  {
+    "id": "amo-003-011",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Therefore the Lord Yahweh says : \" An adversary will overrun the land; and he will pull down your strongholds, and your fortresses will be plundered.\""
+      },
+      "pt-BR": {
+        "introduction": "O futuro de Portanto",
+        "fact": "Portanto, o Senhor Deus diz assim: um inimigo cercará a tua terra; derrubará a tua fortaleza, e os teus palácios serão saqueados."
+      }
+    }
+  },
+  {
+    "id": "amo-003-012",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh says' future",
+        "fact": "Yahweh says : \" As the shepherd rescues out of the mouth of the lion two legs , or a piece of an ear, so shall the children of Israel be rescued who sit in Samaria on the corner of a couch , and on the silken cushions of a bed .\""
+      },
+      "pt-BR": {
+        "introduction": "O futuro de diz o Senhor",
+        "fact": "Assim diz o Senhor: Como o pastor livra da boca do leão as duas pernas, ou um pedacinho da orelha, assim serão livrados os filhos de Israel que habitam em Samária, junto com um canto do leito e um pedaço da cama."
+      }
+    }
+  },
+  {
+    "id": "amo-003-013",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\" Listen , and testify against the house of Jacob ,\" says the Lord Yahweh , the God of Armies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouvi, e protestai contra a casa de Jacó, diz o Senhor Deus, o Deus dos exércitos:"
+      }
+    }
+  },
+  {
+    "id": "amo-003-014",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "\" For in the day that I visit the transgressions of Israel on him , I will also visit the altars of Bethel ; and the horns of the altar will be cut off , and fall to the ground."
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "Pois no dia em que eu punir as transgressões de Israel, também castigarei os altares de Betel; e as pontas do altar serão cortadas, e cairão por terra."
+      }
+    }
+  },
+  {
+    "id": "amo-003-015",
+    "reference": {
+      "book": "AMO",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will strike the winter house with the summer house ; and the houses of ivory will perish , and the great houses will have an end ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Derribarei a casa de inverno juntamente com a casa de verão; as casas de marfim perecerão, e as grandes casas terão fim, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-004-001",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Listen to this word's identity",
+        "fact": "Listen to this word , you cows of Bashan , who are on the mountain of Samaria , who oppress the poor , who crush the needy , who tell their husbands, \"Bring us drinks !\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouvi esta palavra, vós, vacas de Basã, que estais no monte de Samária, que oprimis os pobres, que esmagais os necessitados, que dizeis a vossos maridos: Dai cá, e bebamos."
+      }
+    }
+  },
+  {
+    "id": "amo-004-002",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The Lord Yahweh's possession",
+        "fact": "The Lord Yahweh has sworn by his holiness , \" Behold , the days shall come on you that they will take you away with hooks , and the last of you with fish hooks ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Jurou o Senhor Deus",
+        "fact": "Jurou o Senhor Deus, pela sua santidade, que dias estão para vir sobre vós, em que vos levarão com anzóis, e aos que sairdes por último com anzóis de pesca."
+      }
+    }
+  },
+  {
+    "id": "amo-004-003",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You will go out at the breaks in the wall, everyone straight before her ; and you will cast yourselves into Harmon ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E saireis pelas brechas, cada qual em frente de si, e sereis lançadas para Harmom, diz o senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-004-004",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\"Go to Bethel , and sin; to Gilgal , and sin more . Bring your sacrifices every morning , your tithes every three days ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vinde a Betel, e transgredi; a Gilgal, e multiplicai as transgressões; e cada manhã trazei os vossos sacrifícios, e de três em três dias os vossos dízimos."
+      }
+    }
+  },
+  {
+    "id": "amo-004-005",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "offer a sacrifice of thanksgiving of that which is leavened , and proclaim free will offerings and brag about them ; for this pleases you , you children of Israel ,\" says the Lord Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E oferecei sacrifício de louvores do que é levedado, e apregoai ofertas voluntárias, publicai-as; pois disso gostais, ó filhos de Israel, diz o Senhor Deus."
+      }
+    }
+  },
+  {
+    "id": "amo-004-006",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A return",
+        "fact": "\" I also have given you cleanness of teeth in all your cities , and lack of bread in every town ; yet you haven't returned to me ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso também vos dei limpeza de dentes em todas as vossas cidades, e falta de pão em todos os vossos lugares; contudo não vos convertestes a mim, diz o Senhor."
       }
     }
   },
@@ -82,10 +1030,512 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Amos' description",
         "fact": "Amos describes rain falling on one town while another remained dry."
       },
       "pt-BR": {
+        "introduction": "A descrição de Amós",
         "fact": "Amós descreve chuva caindo numa cidade enquanto outra permanecia seca."
+      }
+    }
+  },
+  {
+    "id": "amo-004-009",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A return",
+        "fact": "\" I struck you with blight and mildew many times in your gardens and your vineyards , and the swarming locusts have devoured your fig trees and your olive trees ; yet you haven't returned to me ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Feri-vos com crestamento",
+        "fact": "Feri-vos com crestamento e ferrugem; a multidão das vossas hortas, e das vossas vinhas, e das vossas figueiras, e das vossas oliveiras, foi devorada pela locusta; contudo não vos convertestes a mim, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-004-010",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" I's sending",
+        "fact": "\" I sent plagues among you like I did Egypt . I have slain your young men with the sword , and have carried away your horses . I filled your nostrils with the stench of your camp , yet you haven't returned to me ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Enviei a peste contra vós, à maneira de Egito; os vossos mancebos matei à espada, e os vossos cavalos deixei levar presos, e o fedor do vosso arraial fiz subir aos vossos narizes; contudo não vos convertestes a mim, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-004-011",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "\" I have overthrown some of you , as when God overthrew Sodom and Gomorrah , and you were like a burning stick plucked out of the fire ; yet you haven't returned to me ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Subverti alguns dentre vós, como Deus subverteu a Sodoma e Gomorra, e ficastes sendo como um tição arrebatado do incêndio; contudo não vos convertestes a mim, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-004-012",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Therefore I's future",
+        "fact": "\" Therefore I will do this to you , Israel ; because I will do this to you , prepare to meet your God, Israel ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto assim te farei, ó Israel, e porque isso te farei, prepara-te, ó Israel, para te encontrares com o teu Deus."
+      }
+    }
+  },
+  {
+    "id": "amo-004-013",
+    "reference": {
+      "book": "AMO",
+      "chapter": 4,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For , behold , he who forms the mountains , creates the wind , declares to man what is his thought , who makes the morning darkness , and treads on the high places of the earth: Yahweh , the God of Armies , is his name .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque é ele o que forma os montes, e cria o vento, e declara ao homem qual seja o seu pensamento, o que faz da manhã trevas, e anda sobre os lugares altos da terra; o Senhor, o Deus dos exércitos é o seu nome."
+      }
+    }
+  },
+  {
+    "id": "amo-005-001",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Listen to this word which I take up for a lamentation over you , O house of Israel :"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouvi esta palavra que levanto como lamentação sobre vós, ó casa de Israel."
+      }
+    }
+  },
+  {
+    "id": "amo-005-002",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" The virgin of's identity",
+        "fact": "\" The virgin of Israel has fallen ; She shall rise no more . She is cast down on her land; there is no one to raise her up .\""
+      },
+      "pt-BR": {
+        "introduction": "O queda da virgem de Israel",
+        "fact": "A virgem de Israel caiu; nunca mais tornará a levantar-se; desamparada jaz na sua terra; não há quem a levante."
+      }
+    }
+  },
+  {
+    "id": "amo-005-003",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Lord Yahweh says' journey",
+        "fact": "For the Lord Yahweh says : \" The city that went out a thousand shall have a hundred left , and that which went out one hundred shall have ten left to the house of Israel .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque assim diz o Senhor Deus: A cidade da qual saem mil terá de resto cem, e aquela da qual saem cem terá dez para a casa de Israel."
+      }
+    }
+  },
+  {
+    "id": "amo-005-004",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For Yahweh says to the house of Israel : \" Seek me , and you will live ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois assim diz o Senhor à casa de Israel: Buscai-me, e vivei."
+      }
+    }
+  },
+  {
+    "id": "amo-005-005",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "don't seek Bethel's future",
+        "fact": "but don't seek Bethel , nor enter into Gilgal , and don't pass to Beersheba; for Gilgal shall surely go into captivity , and Bethel shall come to nothing ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas não busqueis a Betel, nem entreis em Gilgal, nem passeis a Berseba; porque Gilgal certamente irá ao cativeiro, e Betel será desfeita em nada."
+      }
+    }
+  },
+  {
+    "id": "amo-005-006",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Seek Yahweh's future",
+        "fact": "Seek Yahweh , and you will live , lest he break out like fire in the house of Joseph , and it devour, and there be no one to quench it in Bethel ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Buscai ao Senhor, e vivei; para que ele não irrompa na casa de José como fogo e a consuma, e não haja em Betel quem o apague."
+      }
+    }
+  },
+  {
+    "id": "amo-005-007",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You who turn justice to wormwood , and cast down righteousness to the earth!"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vós que converteis o juízo em alosna, e deitais por terra a justiça,"
+      }
+    }
+  },
+  {
+    "id": "amo-005-008",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Seek him who's making",
+        "fact": "Seek him who made the Pleiades and Orion , and turns the shadow of death into the morning , and makes the day dark with night ; who calls for the waters of the sea , and pours them out on the surface of the earth, Yahweh is his name ,"
+      },
+      "pt-BR": {
+        "introduction": "O feito de procurai aquele que",
+        "fact": "procurai aquele que fez as Plêiades e o Oriom, e torna a sombra da noite em manhã, e transforma o dia em noite; o que chama as águas do mar, e as derrama sobre a terra; o Senhor é o seu nome."
+      }
+    }
+  },
+  {
+    "id": "amo-005-009",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "who brings sudden destruction on the strong , so that destruction comes on the fortress ."
+      },
+      "pt-BR": {
+        "introduction": "Um que",
+        "fact": "O que faz vir súbita destruição sobre o forte, de sorte que vem a ruína sobre a fortaleza."
+      }
+    }
+  },
+  {
+    "id": "amo-005-010",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "They hate him who reproves in the gate , and they abhor him who speaks blamelessly ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eles odeiam ao que na porta os repreende, e abominam ao que fala a verdade."
+      }
+    }
+  },
+  {
+    "id": "amo-005-011",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore's building",
+        "fact": "Therefore , because you trample on the poor and take taxes from him of wheat , you have built houses of cut stone , but you will not dwell in them . You have planted pleasant vineyards , but you shall not drink their wine ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, visto que pisais o pobre, e dele exigis tributo de trigo, embora tenhais edificado casas de pedras lavradas, não habitareis nelas; e embora tenhais plantado vinhas desejáveis, não bebereis do seu vinho."
+      }
+    }
+  },
+  {
+    "id": "amo-005-012",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I know how many's identity",
+        "fact": "For I know how many are your offenses, and how great are your sins — you who afflict the just , who take a bribe , and who turn away the needy in the courts ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de sei que",
+        "fact": "Pois sei que são muitas as vossas transgressões, e graves os vossos pecados; afligis o justo, aceitais peitas, e na porta negais o direito aos necessitados."
+      }
+    }
+  },
+  {
+    "id": "amo-005-013",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Therefore a prudent person keeps silent in such a time , for it is an evil time ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, o que for prudente guardará silêncio naquele tempo, porque o tempo será mau."
+      }
+    }
+  },
+  {
+    "id": "amo-005-014",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Seek good's possibility",
+        "fact": "Seek good , and not evil , that you may live ; and so Yahweh , the God of Armies , will be with you , as you say."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Buscai o bem, e não o mal, para que vivais; e assim o Senhor, o Deus dos exércitos, estará convosco, como dizeis."
+      }
+    }
+  },
+  {
+    "id": "amo-005-015",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Hate evil's possibility",
+        "fact": "Hate evil , love good , and establish justice in the courts . It may be that Yahweh , the God of Armies , will be gracious to the remnant of Joseph .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Aborrecei o mal, e amai o bem, e estabelecei o juízo na porta. Talvez o Senhor, o Deus dos exércitos, tenha piedade do resto de José."
+      }
+    }
+  },
+  {
+    "id": "amo-005-016",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore Yahweh's future",
+        "fact": "Therefore Yahweh , the God of Armies , the Lord , says : \" Wailing will be in all the wide ways . They will say in all the streets , ‘ Alas ! Alas !' They will call the farmer to mourning , and those who are skillful in lamentation to wailing ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, assim diz o Senhor Deus dos exércitos, o Senhor: Em todas as praças haverá pranto, e em todas as ruas dirão: Ai! ai! E ao lavrador chamarão para choro, e para pranto os que souberem prantear."
+      }
+    }
+  },
+  {
+    "id": "amo-005-017",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "all vineyards there's future",
+        "fact": "In all vineyards there will be wailing , for I will pass through the middle of you ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E em todas as vinhas haverá pranto; porque passarei pelo meio de ti, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-005-018",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "\" Woe to you who desire the day of Yahweh ! Why do you long for the day of Yahweh ? It is darkness , and not light."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ai de vós que desejais o dia do Senhor! Para que quereis vós este dia do Senhor? Ele é trevas e não luz."
+      }
+    }
+  },
+  {
+    "id": "amo-005-019",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "if a man's flight",
+        "fact": "As if a man fled from a lion, and a bear met him ; or he went into the house and leaned his hand on the wall , and a snake bit him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E como se um homem fugisse de diante do leão, e se encontrasse com ele o urso; ou como se, entrando em casa, encostasse a mão à parede, e o mordesse uma cobra."
+      }
+    }
+  },
+  {
+    "id": "amo-005-020",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Won't the day of Yahweh be darkness , and not light ? Even very dark , and no brightness in it ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não será, pois, o dia do Senhor trevas e não luz? não será completa escuridade, sem nenhum resplendor?"
       }
     }
   },
@@ -100,9 +1550,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "God rejects festivals, offerings and music from people whose worship displeases him."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus rejeita festas, ofertas e música de um povo cujo culto lhe desagrada."
       }
     }
@@ -118,10 +1570,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Amos pictures justice flowing like water and righteousness like a steady stream."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Amós retrata a justiça correndo como água e a retidão como um riacho perene."
+      }
+    }
+  },
+  {
+    "id": "amo-005-025",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"'s action",
+        "fact": "\" Did you bring to me sacrifices and offerings in the wilderness forty years , house of Israel ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Oferecestes-me vós sacrifícios e oblações no deserto por quarenta anos, ó casa de Israel?"
+      }
+    }
+  },
+  {
+    "id": "amo-005-026",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You also's burden",
+        "fact": "You also carried the tent of your king and the shrine of your images , the star of your god, which you made for yourselves ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sim, levastes Sicute, vosso rei, e Quium, vosso deus-estrela, imagens que fizestes para vos mesmos."
+      }
+    }
+  },
+  {
+    "id": "amo-005-027",
+    "reference": {
+      "book": "AMO",
+      "chapter": 5,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore I's future",
+        "fact": "Therefore I will cause you to go into captivity beyond Damascus ,\" says Yahweh , whose name is the God of Armies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto vos levarei cativos para além de Damasco, diz o Senhor, cujo nome é o Deus dos Exércitos."
+      }
+    }
+  },
+  {
+    "id": "amo-006-001",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Woe to those who's identity",
+        "fact": "Woe to those who are at ease in Zion , and to those who are secure on the mountain of Samaria , the notable men of the chief of the nations , to whom the house of Israel come !"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Ai dos que vivem sossegados em Sião, e dos que estão seguros no monte de Samária, dos homens notáveis da principal das nações, e aos quais vem a casa de Israel!"
+      }
+    }
+  },
+  {
+    "id": "amo-006-002",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Go to Calneh's identity",
+        "fact": "Go to Calneh , and see . From there go to Hamath the great . Then go down to Gath of the Philistines . Are they better than these kingdoms ? Is their border greater than your border ?"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Passai a Calné",
+        "fact": "Passai a Calné, e vede; e dali ide à grande Hamate; depois descei a Gate dos filisteus; porventura são melhores que estes reinos? ou são maiores os seus termos do que os vossos termos?"
+      }
+    }
+  },
+  {
+    "id": "amo-006-003",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Alas for you who put far away the evil day , and cause the seat of violence to come near ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "ó vós que afastais o dia mau e fazeis que se aproxime o assento da violência."
       }
     }
   },
@@ -136,10 +1710,292 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Amos criticizes people lounging on ivory beds while ignoring Joseph's ruin."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Amós critica quem descansa em camas de marfim sem se importar com a ruína de José."
+      }
+    }
+  },
+  {
+    "id": "amo-006-007",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore they's future",
+        "fact": "Therefore they will now go captive with the first who go captive . The feasting and lounging will end."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto agora irão em cativeiro entre os primeiros que forem cativos; e cessarão os festins dos banqueteadores."
+      }
+    }
+  },
+  {
+    "id": "amo-006-008",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" The Lord Yahweh's possession",
+        "fact": "\" The Lord Yahweh has sworn by himself ,\" says Yahweh , the God of Armies : \" I abhor the pride of Jacob , and detest his fortresses. Therefore I will deliver up the city with all that is in it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Jurou o Senhor Deus por si mesmo, diz o Senhor Deus dos exércitos: Abomino a soberba de Jacó, e odeio os seus palácios; por isso entregarei a cidade e tudo o que nela há."
+      }
+    }
+  },
+  {
+    "id": "amo-006-009",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "It will happen that if ten men remain in one house , they will die ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E se ficarem de resto dez homens numa casa, morrerão."
+      }
+    }
+  },
+  {
+    "id": "amo-006-010",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "\" When a man 's relative carries him , even he who burns him , to bring bodies out of the house , and asks him who is in the innermost parts of the house , ‘ Is there yet any with you ?' And he says, ‘ No ;' then he will say, ‘Hush! Indeed we must not mention Yahweh 's name .'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quando o parente de alguém, aquele que o queima, o tomar para levar-lhe os ossos para fora da casa, e disser ao que estiver no mais interior da casa: Está ainda alguém contigo? e este responder: Ninguém; então lhe dirá ele: Cala-te, porque não devemos fazer menção do nome do Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-006-011",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" For's future",
+        "fact": "\" For , behold , Yahweh commands , and the great house will be smashed to pieces , and the little house into bits."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois eis que o Senhor ordena, e a casa grande será despedaçada, e a casa pequena reduzida a fragmentos."
+      }
+    }
+  },
+  {
+    "id": "amo-006-012",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Do horses run on the rocky crags ? Does one plow there with oxen ? But you have turned justice into poison , and the fruit of righteousness into bitterness ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Acaso correrão cavalos pelos rochedos? Lavrar-se-á ali com bois? Mas vós haveis tornado o juízo em fel, e o fruto da justiça em alosna;"
+      }
+    }
+  },
+  {
+    "id": "amo-006-013",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "you who rejoice in a thing of nothing , who say , ‘Haven't we taken for ourselves horns by our own strength ?'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "vós que vos alegrais de nada, vós que dizeis: Não nos temos nós tornado poderosos por nossa própria força?"
+      }
+    }
+  },
+  {
+    "id": "amo-006-014",
+    "reference": {
+      "book": "AMO",
+      "chapter": 6,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For , behold , I will raise up against you a nation , house of Israel ,\" says Yahweh , the God of Armies ; \" and they will afflict you from the entrance of Hamath to the brook of the Arabah .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois eis que eu levantarei contra vós, ó casa de Israel, uma nação, diz o Senhor Deus dos exércitos, e ela vos oprimirá, desde a entrada de Hamate até o ribeiro da Arabá."
+      }
+    }
+  },
+  {
+    "id": "amo-007-001",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A formation",
+        "fact": "Thus the Lord Yahweh showed me : behold , he formed locusts in the beginning of the shooting up of the latter growth ; and behold , it was the latter growth after the king 's harvest ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "O Senhor Deus assim me fez ver: e eis que ele formava gafanhotos no princípio do rebentar da erva serôdia, e eis que era a erva serôdia depois da segada do rei."
+      }
+    }
+  },
+  {
+    "id": "amo-007-002",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A completion",
+        "fact": "When they finished eating the grass of the land, then I said, \" Lord Yahweh , forgive , I beg you ! How could Jacob stand ? For he is small .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "E quando eles tinham comido completamente a erva da terra, eu disse: Senhor Deus, perdoa, peço-te; como subsistirá Jacó? pois ele é pequeno."
+      }
+    }
+  },
+  {
+    "id": "amo-007-003",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh relented concerning this' future",
+        "fact": "Yahweh relented concerning this . \" It shall not be ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então o Senhor se arrependeu disso. Não acontecerá, disse o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-007-004",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A calling",
+        "fact": "Thus the Lord Yahweh showed me : behold , the Lord Yahweh called for judgment by fire; and it dried up the great deep , and would have devoured the land ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim me mostrou o Senhor Deus: eis que o Senhor Deus ordenava que por meio do fogo se decidisse o pleito; o fogo, pois, consumiu o grande abismo, e também queria consumir a terra."
+      }
+    }
+  },
+  {
+    "id": "amo-007-005",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "Then I said, \" Lord Yahweh , stop , I beg you ! How could Jacob stand ? For he is small .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então eu disse: Senhor Deus, cessa agora; como subsistirá Jacó? pois ele é pequeno."
+      }
+    }
+  },
+  {
+    "id": "amo-007-006",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh relented concerning this' future",
+        "fact": "Yahweh relented concerning this . \" This also shall not be ,\" says the Lord Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Também disso se arrependeu o Senhor. Nem isso acontecerá, disse o Senhor Deus."
       }
     }
   },
@@ -154,10 +2010,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Amos' vision",
         "fact": "Amos saw the Lord holding a plumb line beside a wall."
       },
       "pt-BR": {
+        "introduction": "A visão de Amós",
         "fact": "Amós viu o Senhor segurando um prumo junto a um muro."
+      }
+    }
+  },
+  {
+    "id": "amo-007-009",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "The high places of Isaac will be desolate , the sanctuaries of Israel will be laid waste ; and I will rise against the house of Jeroboam with the sword .\""
+      },
+      "pt-BR": {
+        "introduction": "O futuro dos altos de Isaque",
+        "fact": "Mas os altos de Isaque serão assolados, e destruídos os santuários de Israel; e levantar-me-ei com a espada contra a casa de Jeroboão."
+      }
+    }
+  },
+  {
+    "id": "amo-007-010",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A sending",
+        "fact": "Then Amaziah the priest of Bethel sent to Jeroboam king of Israel , saying , \" Amos has conspired against you in the middle of the house of Israel . The land is not able to bear all his words ."
+      },
+      "pt-BR": {
+        "introduction": "A ordem de Amazias",
+        "fact": "Então Amazias, o sacerdote de Betel, mandou dizer a Jeroboão, rei de Israel: Amós tem conspirado contra ti no meio da casa de Israel; a terra não poderá suportar todas as suas palavras."
+      }
+    }
+  },
+  {
+    "id": "amo-007-011",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Amos says' future",
+        "fact": "For Amos says , ‘ Jeroboam will die by the sword , and Israel shall surely be led away captive out of his land.'\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois assim diz Amós: Jeroboão morrerá à espada, e Israel certamente será levado cativo para fora da sua terra."
+      }
+    }
+  },
+  {
+    "id": "amo-007-012",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Amaziah also's message",
+        "fact": "Amaziah also said to Amos , \" You seer , go , flee away into the land of Judah , and there eat bread , and prophesy there ,"
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de Amazias",
+        "fact": "Depois Amazias disse a Amós: Vai-te, ó vidente, foge para a terra de Judá, e ali come o pão, e ali profetiza;"
+      }
+    }
+  },
+  {
+    "id": "amo-007-013",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "but don't prophesy again any more at Bethel ; for it is the king 's sanctuary , and it is a royal house !\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "mas em Betel daqui por diante não profetizarás mais, porque é o santuário do rei, e é templo do reino."
       }
     }
   },
@@ -172,10 +2130,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Amos described tending livestock and caring for sycamore figs before his call."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Amós contou que cuidava de gado e de figueiras bravas antes de ser chamado."
+      }
+    }
+  },
+  {
+    "id": "amo-007-016",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Now therefore listen to Yahweh 's word : ‘ You say , Don't prophesy against Israel , and don't preach against the house of Isaac .'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Agora, pois, ouve a palavra do Senhor: Tu dizes: Não profetizes contra Israel, nem fales contra a casa de Isaque."
+      }
+    }
+  },
+  {
+    "id": "amo-007-017",
+    "reference": {
+      "book": "AMO",
+      "chapter": 7,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore Yahweh says' future",
+        "fact": "Therefore Yahweh says : ‘ Your wife shall be a prostitute in the city , and your sons and your daughters shall fall by the sword , and your land shall be divided by line ; and you yourself shall die in a land that is unclean , and Israel shall surely be led away captive out of his land.'\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto assim diz o Senhor: Tua mulher se prostituirá na cidade, e teus filhos e tuas filhas cairão à espada, e a tua terra será repartida a cordel; e tu morrerás numa terra imunda, e Israel certamente será levado cativo para fora da sua terra."
       }
     }
   },
@@ -190,10 +2190,172 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "A basket of summer fruit signaled that Israel's end was near."
       },
       "pt-BR": {
+        "introduction": "A situação",
         "fact": "Um cesto de frutas de verão indicava que o fim de Israel estava próximo."
+      }
+    }
+  },
+  {
+    "id": "amo-008-003",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "The songs of the temple will be wailing in that day ,\" says the Lord Yahweh . \" The dead bodies will be many . In every place they will throw them out with silence ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro dos cânticos do templo",
+        "fact": "Mas os cânticos do templo serão gritos de dor naquele dia, diz o Senhor Deus; muitos serão os cadáveres; em todos os lugares serão lançados fora em silêncio."
+      }
+    }
+  },
+  {
+    "id": "amo-008-004",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Hear this , you who desire to swallow up the needy, and cause the poor of the land to fail ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouvi isto, vós que pisais os necessitados, e destruís os miseráveis da terra,"
+      }
+    }
+  },
+  {
+    "id": "amo-008-005",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "saying's future",
+        "fact": "saying, ‘ When will the new moon be gone , that we may sell grain ? And the Sabbath , that we may market wheat , making the ephah small , and the shekel large, and dealing falsely with balances of deceit ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "dizendo: Quando passará a lua nova, para vendermos o grão? e o sábado, para expormos o trigo, diminuindo a medida, e aumentando o preço, e procedendo dolosamente com balanças enganadoras,"
+      }
+    }
+  },
+  {
+    "id": "amo-008-006",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that we's possibility",
+        "fact": "that we may buy the poor for silver , and the needy for a pair of sandals , and sell the sweepings with the wheat ?'\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para comprarmos os pobres por dinheiro, e os necessitados por um par de sapatos, e para vendermos o refugo do trigo?"
+      }
+    }
+  },
+  {
+    "id": "amo-008-007",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh's possession",
+        "fact": "Yahweh has sworn by the pride of Jacob , \"Surely I will never forget any of their works ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Jurou o Senhor pela glória de Jacó: Certamente nunca me esquecerei de nenhuma das suas obras."
+      }
+    }
+  },
+  {
+    "id": "amo-008-008",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Won't the land tremble for this , and everyone mourn who dwells in it ? Yes, it will rise up wholly like the River ; and it will be stirred up and sink again, like the River of Egypt ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por causa disso não estremecerá a terra? e não chorará todo aquele que nela habita? Certamente se levantará ela toda como o Nilo, e será agitada, e diminuirá como o Nilo do Egito."
+      }
+    }
+  },
+  {
+    "id": "amo-008-009",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "It will happen in that day ,\" says the Lord Yahweh , \" that I will cause the sun to go down at noon , and I will darken the earth in the clear day ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E sucederá, naquele dia, diz o Senhor Deus, que farei que o sol se ponha ao meio dia, e em pleno dia cobrirei a terra de trevas."
+      }
+    }
+  },
+  {
+    "id": "amo-008-010",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will turn your feasts into mourning, and all your songs into lamentation ; and I will make you wear sackcloth on all your bodies, and baldness on every head . I will make it like the mourning for an only son , and its end like a bitter day ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E tornarei as vossas festas em luto, e todos os vossos cânticos em lamentações; porei saco sobre todos os lombos, e calva sobre toda cabeça; e farei que isso seja como o luto por um filho único, e o seu fim como dia de amarguras."
       }
     }
   },
@@ -208,10 +2370,272 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Amos' warning",
         "fact": "Amos warned of a famine of hearing the Lord's words."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Amós anunciou uma fome de ouvir as palavras do Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-008-012",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They will wander from sea to sea , and from the north even to the east ; they will run back and forth to seek Yahweh 's word , and will not find it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Andarão errantes de mar a mar, e do norte até o oriente; correrão por toda parte, buscando a palavra do Senhor, e não a acharão."
+      }
+    }
+  },
+  {
+    "id": "amo-008-013",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "In that day the beautiful virgins and the young men will faint for thirst ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Naquele dia as virgens formosas e os mancebos desmaiarão de sede."
+      }
+    }
+  },
+  {
+    "id": "amo-008-014",
+    "reference": {
+      "book": "AMO",
+      "chapter": 8,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Those who swear by the sin of Samaria , and say, ‘ As your god , Dan , lives ,' and , ‘ As the way of Beersheba lives ,' they will fall , and never rise up again .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os que juram pelo pecado de Samária, dizendo: Pela vida do teu deus, ó Dã; e: Pelo caminho de Berseba; esses mesmos cairão, e não se levantarão mais."
+      }
+    }
+  },
+  {
+    "id": "amo-009-001",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A vision",
+        "fact": "I saw the Lord standing beside the altar , and he said, \" Strike the tops of the pillars , that the thresholds may shake . Break them in pieces on the head of all of them . I will kill the last of them with the sword . Not one of them will flee away . Not one of them will escape ."
+      },
+      "pt-BR": {
+        "introduction": "A situação de Vi o Senhor",
+        "fact": "Vi o Senhor, que estava junto ao altar; e me disse: Fere os capitéis, para que estremeçam os umbrais; e faze tudo em pedaços sobre a cabeça de todos eles; e eu matarei à espada até o último deles; nenhum deles conseguirá fugir, nenhum deles escapará."
+      }
+    }
+  },
+  {
+    "id": "amo-009-002",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Though they dig into Sheol , there my hand will take them ; and though they climb up to heaven , there I will bring them down ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ainda que cavem até o Seol, dali os tirará a minha mão; ainda que subam ao céu, dali os farei descer."
+      }
+    }
+  },
+  {
+    "id": "amo-009-003",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Though they hide themselves in the top of Carmel , I will search and take them out from there ; and though they be hidden from my sight in the bottom of the sea , there I will command the serpent , and it will bite them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ainda que se escondam no cume do Carmelo, buscá-los-ei, e dali os tirarei; e, ainda que se ocultem aos meus olhos no fundo do mar, ali darei ordem à serpente, e ela os morderá."
+      }
+    }
+  },
+  {
+    "id": "amo-009-004",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Though they go into captivity before their enemies, there I will command the sword , and it will kill them . I will set my eyes on them for evil , and not for good ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também ainda que vão para o cativeiro diante de seus inimigos, ali darei ordem à espada, e ela os matará; enfim eu porei os meus olhos sobre eles para o mal, e não para o bem."
+      }
+    }
+  },
+  {
+    "id": "amo-009-005",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Lord's identity",
+        "fact": "For the Lord , Yahweh of Armies , is he who touches the land and it melts , and all who dwell in it will mourn; and it will rise up wholly like the River , and will sink again, like the River of Egypt ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois o Senhor, o Deus dos exércitos, é o que toca a terra, e ela se derrete, e pranteiam todos os que nela habitam; e ela toda se levanta como o Nilo, e diminui como o Nilo do Egito."
+      }
+    }
+  },
+  {
+    "id": "amo-009-006",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "It is he who builds his rooms in the heavens , and has founded his vault on the earth ; he who calls for the waters of the sea , and pours them out on the surface of the earth — Yahweh is his name ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ele é o que edifica as suas câmaras no céu, e funda sobre a terra a sua abóbada; que chama as águas do mar, e as derrama sobre a terra; o Senhor é o seu nome."
+      }
+    }
+  },
+  {
+    "id": "amo-009-007",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Are you not like the children of the Ethiopians to me , children of Israel ?\" says Yahweh . \"Haven't I brought up Israel out of the land of Egypt , and the Philistines from Caphtor , and the Syrians from Kir ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não sois vós para comigo, ó filhos de Israel, como os filhos dos etíopes? diz o Senhor; não fiz eu subir a Israel da terra do Egito, e aos filisteus de Caftor, e aos sírios de Quir?"
+      }
+    }
+  },
+  {
+    "id": "amo-009-008",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's identity",
+        "fact": "Behold , the eyes of the Lord Yahweh are on the sinful kingdom , and I will destroy it from off the surface of the earth, except that I will not utterly destroy the house of Jacob ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Eis que os olhos do Senhor Deus estão contra este reino pecador, e eu o destruirei de sobre a face da terra; contudo não destruirei de todo a casa de Jacó, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "amo-009-009",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" For behold's future",
+        "fact": "\" For behold , I will command , and I will sift the house of Israel among all the nations as grain is sifted in a sieve , yet not the least kernel will fall on the earth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois eis que darei ordens, e sacudirei a casa de Israel em todas as nações, assim como se sacode grão no crivo; todavia não cairá sobre a terra um só grão."
+      }
+    }
+  },
+  {
+    "id": "amo-009-010",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "All the sinners of my people will die by the sword , who say, ‘ Evil won't overtake nor meet us .'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Morrerão à espada todos os pecadores do meu povo, os quais dizem: O mal não nos alcançará, nem nos encontrará."
       }
     }
   },
@@ -226,10 +2650,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A future",
         "fact": "Amos promises that David's fallen shelter will be rebuilt."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Amós anuncia que a cabana caída de Davi será reconstruída."
+      }
+    }
+  },
+  {
+    "id": "amo-009-012",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that they's possibility",
+        "fact": "that they may possess the remnant of Edom and all the nations who are called by my name ,\" says Yahweh who does this ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "para que eles possuam o resto de Edom, e todas as nações que são chamadas pelo meu nome, diz o Senhor, que faz estas coisas."
+      }
+    }
+  },
+  {
+    "id": "amo-009-013",
+    "reference": {
+      "book": "AMO",
+      "chapter": 9,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Behold's future",
+        "fact": "\" Behold , the days come ,\" says Yahweh , \" that the plowman shall overtake the reaper , and the one treading grapes him who sows seed ; and sweet wine will drip from the mountains , and flow from the hills ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eis que vêm os dias, diz o Senhor, em que o que lavra alcançará ao que sega, e o que pisa as uvas ao que lança a semente; :e os montes destilarão mosto, e todos os outeiros se derreterão."
       }
     }
   },
@@ -244,9 +2710,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The restoration promise's list",
         "fact": "The restoration promise includes rebuilding cities and planting vineyards."
       },
       "pt-BR": {
+        "introduction": "A lista da promessa de restauração",
         "fact": "A promessa de restauração inclui reconstruir cidades e plantar vinhas."
       }
     }

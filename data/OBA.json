@@ -10,10 +10,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Obadiah's vision concerns Edom."
       },
       "pt-BR": {
+        "introduction": "Uma visão",
         "fact": "A visão de Obadias trata de Edom."
+      }
+    }
+  },
+  {
+    "id": "oba-001-002",
+    "reference": {
+      "book": "OBA",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's identity",
+        "fact": "Behold , \", means look at, take notice, observe, see, or gaze at. It is often used as an interjection. I have made you small among the nations . You are greatly despised."
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "Eis que te farei pequeno entre as nações; serás muito desprezado."
       }
     }
   },
@@ -28,9 +50,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Edom's rocky heights' gift",
         "fact": "Edom's rocky heights gave its people a false sense of security."
       },
       "pt-BR": {
+        "introduction": "A doação",
         "fact": "Os altos rochedos de Edom deram ao povo uma falsa sensação de segurança."
       }
     }
@@ -46,10 +70,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A possibility",
         "fact": "Obadiah asks whether grape pickers would leave some grapes behind."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Obadias pergunta se os vindimadores não deixariam algumas uvas para trás."
+      }
+    }
+  },
+  {
+    "id": "oba-001-006",
+    "reference": {
+      "book": "OBA",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "How Esau's future",
+        "fact": "How Esau will be ransacked ! How his hidden treasures are sought out !"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Como",
+        "fact": "Como foram rebuscados os bens de Esaú! como foram esquadrinhados os seus tesouros ocultos!"
       }
     }
   },
@@ -64,10 +110,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Edom's allies' possibility",
         "fact": "Edom's allies would deceive it and drive it to the border."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Os aliados de Edom o enganariam e o expulsariam até a fronteira."
+      }
+    }
+  },
+  {
+    "id": "oba-001-008",
+    "reference": {
+      "book": "OBA",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\"Won't I in that day \", says Yahweh , \"destroy the wise men out of Edom, and understanding out of the mountain of Esau ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Acaso não acontecerá naquele dia, diz o Senhor, que farei perecer os sábios de Edom, e o entendimento do monte de Esaú?"
+      }
+    }
+  },
+  {
+    "id": "oba-001-009",
+    "reference": {
+      "book": "OBA",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your mighty men's future",
+        "fact": "Your mighty men , Teman , will be dismayed , to the end that everyone may be cut off from the mountain of Esau by slaughter ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão dos teus valentes",
+        "fact": "E os teus valentes, ó Temã, estarão atemorizados, para que do monte de Esaú seja cada um exterminado pela matança."
       }
     }
   },
@@ -82,9 +170,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Edom's identity",
         "fact": "Edom is condemned for violence against its brother Jacob."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Edom é condenado pela violência contra seu irmão Jacó."
       }
     }
@@ -100,10 +190,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Edom's stand",
         "fact": "Edom stood aside when foreigners entered Jerusalem and divided its spoils."
       },
       "pt-BR": {
+        "introduction": "A permanência de Edom",
         "fact": "Edom ficou de lado quando estrangeiros entraram em Jerusalém e repartiram seus despojos."
+      }
+    }
+  },
+  {
+    "id": "oba-001-013",
+    "reference": {
+      "book": "OBA",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Don't enter into the gate of my people in the day of their calamity . Don't look down on their affliction in the day of their calamity , neither seize their wealth on the day of their calamity ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "nem entrar pela porta do meu povo no dia da sua calamidade; sim, tu não devias olhar, satisfeito, para o seu mal, no dia da sua calamidade; nem lançar mão dos seus bens no dia da sua calamidade;"
       }
     }
   },
@@ -118,9 +230,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Edom's identity",
         "fact": "Edom is warned against blocking the escape of fugitives."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Edom é advertido a não bloquear a passagem dos fugitivos."
       }
     }
@@ -136,10 +250,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A future",
         "fact": "Obadiah says the nations' deeds will return upon them."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Obadias diz que os atos das nações voltarão sobre elas."
+      }
+    }
+  },
+  {
+    "id": "oba-001-016",
+    "reference": {
+      "book": "OBA",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For as you have drunk on my holy mountain , so all the nations will drink continually . Yes , they will drink , swallow down , and will be as though they had not been ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "Pois como vós bebestes no meu santo monte, assim beberão de contínuo todas as nações; sim, beberão e sorverão, e serão como se nunca tivessem sido."
       }
     }
   },
@@ -154,9 +290,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Mount Zion's identity",
         "fact": "Mount Zion is named as a place of escape."
       },
       "pt-BR": {
+        "introduction": "Um monte",
         "fact": "O monte Sião é indicado como lugar de refúgio."
       }
     }
@@ -172,10 +310,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Obadiah compares the house of Jacob to fire and the house of Esau to stubble."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Obadias compara a casa de Jacó ao fogo e a casa de Esaú à palha."
+      }
+    }
+  },
+  {
+    "id": "oba-001-019",
+    "reference": {
+      "book": "OBA",
+      "chapter": 1,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Those of the South's future",
+        "fact": "Those of the South will possess the mountain of Esau , and those of the lowland , the Philistines . They will possess the field of Ephraim, and the field of Samaria . Benjamin will possess Gilead ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, os do Negebe possuirão o monte de Esaú, e os da planície, os filisteus; possuirão também os campos de Efraim, e os campos de Samária; e Benjamim possuirá a Gileade."
+      }
+    }
+  },
+  {
+    "id": "oba-001-020",
+    "reference": {
+      "book": "OBA",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The captives of this army of the children of Israel , who are among the Canaanites , will possess even to Zarephath ; and the captives of Jerusalem , who are in Sepharad , will possess the cities of the Negev ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Os cativos deste exército dos filhos de Israel possuirão os cananeus até Zarefate; e os cativos de Jerusalém, que estão em Sefarade, possuirão as cidades do Negebe."
+      }
+    }
+  },
+  {
+    "id": "oba-001-021",
+    "reference": {
+      "book": "OBA",
+      "chapter": 1,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Saviors' future",
+        "fact": "Saviors will go up on Mount Zion to judge the mountains of Esau , and the kingdom will be Yahweh 's."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Subirão salvadores ao monte de Sião para julgarem o monte de Esaú; e o reino será do Senhor."
       }
     }
   }

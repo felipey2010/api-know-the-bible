@@ -1,5 +1,125 @@
 [
   {
+    "id": "ecc-001-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Preacher's words",
+        "fact": "The words of the Preacher , the son of David , king in Jerusalem :"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Palavras do pregador, filho de Davi, rei em Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Vanity of vanities' identity",
+        "fact": "\" Vanity of vanities ,\" says the Preacher ; \" Vanity of vanities , all is vanity .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vaidade de vaidades, diz o pregador; vaidade de vaidades, tudo é vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "What does man gain from all his labor in which he labors under the sun ?"
+      },
+      "pt-BR": {
+        "introduction": "A possessão de proveito",
+        "fact": "Que proveito tem o homem, de todo o seu trabalho, com que se afadiga debaixo do sol?"
+      }
+    }
+  },
+  {
+    "id": "ecc-001-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "One generation goes , and another generation comes ; but the earth remains forever ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Uma geração vai-se, e outra geração vem, mas a terra permanece para sempre."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-005",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A sun",
+        "fact": "The sun also rises , and the sun goes down, and hurries to its place where it rises ."
+      },
+      "pt-BR": {
+        "introduction": "Um sol",
+        "fact": "O sol nasce, e o sol se põe, e corre de volta ao seu lugar donde nasce."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A wind",
+        "fact": "The wind goes toward the south , and turns around to the north . It turns around continually as it goes , and the wind returns again to its courses ."
+      },
+      "pt-BR": {
+        "introduction": "Um vento",
+        "fact": "O vento vai para o sul, e faz o seu giro vai para o norte; volve-se e revolve-se na sua carreira, e retoma os seus circuitos."
+      }
+    }
+  },
+  {
     "id": "ecc-001-007",
     "reference": {
       "book": "ECC",
@@ -10,10 +130,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writer",
         "fact": "The writer observes that rivers flow into the sea without filling it."
       },
       "pt-BR": {
+        "introduction": "Um autor",
         "fact": "O autor observa que os rios correm para o mar sem enchê-lo."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "All things' identity",
+        "fact": "All things are full of weariness beyond uttering. The eye is not satisfied with seeing , nor the ear filled with hearing ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Todas as coisas",
+        "fact": "Todas as coisas estão cheias de cansaço; ninguém o pode exprimir: os olhos não se fartam de ver, nem os ouvidos se enchem de ouvir."
       }
     }
   },
@@ -28,10 +170,252 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The Teacher's description",
         "fact": "The Teacher describes familiar events recurring under the sun."
       },
       "pt-BR": {
+        "introduction": "A descrição do Mestre",
         "fact": "O Mestre descreve acontecimentos conhecidos que se repetem debaixo do sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Is there a thing of which it may be said , \" Behold , \", means look at, take notice, observe, see, or gaze at. It is often used as an interjection. this is new \"? It has been long ago , in the ages which were before us ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Há alguma coisa de que se possa dizer: Voê, isto é novo? ela já existiu nos séculos que foram antes de nós."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is no memory of the former ; neither shall there be any memory of the latter that are to come , among those that shall come after ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Já não há lembrança das gerações passadas; nem das gerações futuras haverá lembrança entre os que virão depois delas."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I , the Preacher , was king over Israel in Jerusalem ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu, o pregador, fui rei sobre Israel em Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-013",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I applied my heart to seek and to search out by wisdom concerning all that is done under the sky . It is a heavy burden that God \" (Elohim). has given to the sons of men to be afflicted with ."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "E apliquei o meu coração a inquirir e a investigar com sabedoria a respeito de tudo quanto se faz debaixo do céu; essa enfadonha ocupação deu Deus aos filhos dos homens para nela se exercitarem."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-014",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I have seen all the works that are done under the sun ; and behold , all is vanity and a chasing after wind ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Atentei para todas as obras que se e fazem debaixo do sol; e eis que tudo era vaidade e desejo vão."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-015",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "That which's identity",
+        "fact": "That which is crooked can 't be made straight ; and that which is lacking can 't be counted ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade",
+        "fact": "O que é torto não se pode endireitar; o que falta não se pode enumerar."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-016",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "I said to myself , \" Behold , I have obtained for myself great wisdom above all who were before me in Jerusalem . Yes , my heart has had great experience of wisdom and knowledge .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Falei comigo mesmo, dizendo: Eis que eu me engrandeci, e sobrepujei em sabedoria a todos os que houve antes de mim em Jerusalém; na verdade, tenho tido larga experiência da sabedoria e do conhecimento."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-017",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I applied my heart to know wisdom , and to know madness and folly . I perceived that this also was a chasing after wind ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "E apliquei o coração a conhecer a sabedoria e a conhecer os desvarios e as loucuras; e vim a saber que também isso era desejo vão."
+      }
+    }
+  },
+  {
+    "id": "ecc-001-018",
+    "reference": {
+      "book": "ECC",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "in much w's identity",
+        "fact": "For in much wisdom is much grief ; and he who increases knowledge increases sorrow ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque na muita sabedoria há muito enfado; e o que aumenta o conhecimento aumenta a tristeza."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "I said in my heart , \" Come now , I will test you with mirth ; therefore enjoy pleasure ;\" and behold , this also was vanity ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Disse eu a mim mesmo: Ora vem, eu te provarei com a alegria; portanto goza o prazer; mas eis que também isso era vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "I said of laughter , \" It is foolishness;\" and of mirth , \" What does it accomplish ?\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de riso",
+        "fact": "Do riso disse: Está doido; e da alegria: De que serve estar."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A search",
+        "fact": "I searched in my heart how to cheer my flesh with wine , my heart yet guiding me with wisdom , and how to lay hold of folly , until I might see what it was good for the sons of men that they should do under heaven all the days of their lives ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Busquei no meu coração como estimular com vinho a minha carne, sem deixar de me guiar pela sabedoria, e como me apoderar da estultícia, até ver o que era bom que os filhos dos homens fizessem debaixo do céu, durante o número dos dias de sua vida."
       }
     }
   },
@@ -46,10 +430,412 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The Teacher's description",
         "fact": "The Teacher describes planting vineyards and building pools to irrigate trees."
       },
       "pt-BR": {
+        "introduction": "A descrição do Mestre",
         "fact": "O Mestre descreve como plantou vinhas e construiu reservatórios para irrigar árvores."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I bought male servants' possession",
+        "fact": "I bought male servants and female servants , and had servants born in my house . I also had great possessions of herds and flocks , above all who were before me in Jerusalem ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Comprei servos e servas, e tive servos nascidos em casa; também tive grandes possessões de gados e de rebanhos, mais do que todos os que houve antes de mim em Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I also's gathering",
+        "fact": "I also gathered silver and gold for myself , and the treasure of kings and of the provinces . I got myself male and female singers , and the delights of the sons of men : musical instruments of all sorts."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ajuntei também para mim prata e ouro, e tesouros dos reis e das províncias; provi-me de cantores e cantoras, e das delícias dos filhos dos homens, concubinas em grande número."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "So I was great , and increased more than all who were before me in Jerusalem . My wisdom also remained with me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim me engrandeci, e me tornei mais rico do que todos os que houve antes de mim em Jerusalém; perseverou também comigo a minha sabedoria."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Whatever my eyes desired's identity",
+        "fact": "Whatever my eyes desired , I didn't keep from them . I didn't withhold my heart from any joy , for my heart rejoiced because of all my labor , and this was my portion from all my labor ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "E tudo quanto desejaram os meus olhos não lho neguei, nem privei o meu coração de alegria alguma; pois o meu coração se alegrou por todo o meu trabalho, e isso foi o meu proveito de todo o meu trabalho."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A sight",
+        "fact": "Then I looked at all the works that my hands had worked , and at the labor that I had labored to do ; and behold , all was vanity and a chasing after wind , and there was no profit under the sun ."
+      },
+      "pt-BR": {
+        "introduction": "A existência",
+        "fact": "Então olhei eu para todas as obras que as minhas mãos haviam feito, como também para o trabalho que eu aplicara em fazê-las; e eis que tudo era vaidade e desejo vão, e proveito nenhum havia debaixo do sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "I turned myself to consider wisdom , madness , and folly ; for what can the king 's successor do ? Just that which has been done long ago."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Virei-me para contemplar a sabedoria, e a loucura, e a estultícia; pois que fará o homem que seguir ao rei? O mesmo que já se fez!"
+      }
+    }
+  },
+  {
+    "id": "ecc-002-013",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A vision",
+        "fact": "Then I saw that wisdom excels folly , as far as light excels darkness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Então vi eu que a sabedoria é mais excelente do que a estultícia, quanto a luz é mais excelente do que as trevas."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-014",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The wise man 's eyes are in his head , and the fool walks in darkness — and yet I perceived that one event happens to them all ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos olhos do sábio",
+        "fact": "Os olhos do sábio estão na sua cabeça, mas o louco anda em trevas; contudo percebi que a mesma coisa lhes sucede a ambos."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-015",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "Then I said in my heart , \" As it happens to the fool , so will it happen even to me ; and why was I then more wise ?\" Then I said in my heart that this also is vanity ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de que eu",
+        "fact": "Pelo que eu disse no meu coração: Como acontece ao estulto, assim me sucederá a mim; por que então busquei eu mais a sabedoria; Então respondi a mim mesmo que também isso era vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-016",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "of the w's identity",
+        "fact": "For of the wise man , even as of the fool , there is no memory forever , since in the days to come all will have been long forgotten . Indeed , the wise man must die just like the fool !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois do sábio, bem como do estulto, a memória não durará para sempre; porquanto de tudo, nos dias futuros, total esquecimento haverá. E como morre o sábio, assim morre o estulto!"
+      }
+    }
+  },
+  {
+    "id": "ecc-002-017",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I hated life's identity",
+        "fact": "So I hated life , because the work that is worked under the sun was grievous to me ; for all is vanity and a chasing after wind ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de que aborreci a vida",
+        "fact": "Pelo que aborreci a vida, porque a obra que se faz debaixo do sol me era penosa; sim, tudo é vaidade e desejo vão."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-018",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A obligation",
+        "fact": "I hated all my labor in which I labored under the sun , because I must leave it to the man who comes after me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também eu aborreci todo o meu trabalho em que me afadigara debaixo do sol, visto que tenho de deixá-lo ao homem que virá depois de mim."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-019",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who knows whether he's future",
+        "fact": "Who knows whether he will be a wise man or a fool ? Yet he will have rule over all of my labor in which I have labored , and in which I have shown myself wise under the sun . This also is vanity ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E quem sabe se será sábio ou estulto? Contudo, ele se assenhoreará de todo o meu trabalho em que me afadiguei, e em que me houve sabiamente debaixo do sol; também isso é vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-020",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore I's beginning",
+        "fact": "Therefore I began to cause my heart to despair concerning all the labor in which I had labored under the sun ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo que eu me volvi e entreguei o meu coração ao desespero no tocante a todo o trabalho em que me afadigara debaixo do sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-021",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "there's identity",
+        "fact": "For there is a man whose labor is with wisdom , with knowledge , and with skillfulness; yet he shall leave it for his portion to a man who has not labored for it . This also is vanity and a great evil ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque há homem cujo trabalho é feito com sabedoria, e ciência, e destreza; contudo, deixará o fruto do seu labor para ser porção de quem não trabalhou nele; também isso é vaidade e um grande mal."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-022",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For what does a man have of all his labor and of the striving of his heart , in which he labors under the sun ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois, que alcança o homem com todo o seu trabalho e com a fadiga em que ele anda trabalhando debaixo do sol?"
+      }
+    }
+  },
+  {
+    "id": "ecc-002-023",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "all h's identity",
+        "fact": "For all his days are sorrows , and his travail is grief ; yes , even in the night his heart takes no rest . This also is vanity ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de todos os seus dias",
+        "fact": "Porque todos os seus dias são dores, e o seu trabalho é vexação; nem de noite o seu coração descansa. Também isso é vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-024",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is nothing better for a man than that he should eat and drink , and make his soul enjoy good in his labor . This also I saw , that it is from the hand of God ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não há nada melhor para o homem do que comer e beber, e fazer que a sua alma goze do bem do seu trabalho. Vi que também isso vem da mão de Deus."
+      }
+    }
+  },
+  {
+    "id": "ecc-002-025",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "who's possibility",
+        "fact": "For who can eat, or who can have enjoyment , more than I ?"
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de quem",
+        "fact": "Pois quem pode comer, ou quem pode gozar. melhor do que eu?"
+      }
+    }
+  },
+  {
+    "id": "ecc-002-026",
+    "reference": {
+      "book": "ECC",
+      "chapter": 2,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For to the man who pleases him , God gives wisdom , knowledge , and joy ; but to the sinner he gives travail , to gather and to heap up , that he may give to him who pleases God . This also is vanity and a chasing after wind ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque ao homem que lhe agrada, Deus dá sabedoria, e conhecimento, e alegria; mas ao pecador dá trabalho, para que ele ajunte e amontoe, a fim de dá-lo àquele que agrada a Deus: Também isso é vaidade e desejo vão."
       }
     }
   },
@@ -64,10 +850,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A poem",
         "fact": "The poem gives both weeping and laughter a time of their own."
       },
       "pt-BR": {
+        "introduction": "Um poema",
         "fact": "O poema reserva um tempo para chorar e outro para rir."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-005",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "a time to cast away stones, and a time to gather stones together ; a time to embrace , and a time to refrain from embracing ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "tempo de espalhar pedras, e tempo de ajuntar pedras; tempo de abraçar, e tempo de abster-se de abraçar;"
+      }
+    }
+  },
+  {
+    "id": "ecc-003-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "a time to seek , and a time to lose; a time to keep , and a time to cast away ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "tempo de buscar, e tempo de perder; tempo de guardar, e tempo de deitar fora;"
       }
     }
   },
@@ -82,10 +910,472 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A poem",
         "fact": "The poem gives silence and speech their own appropriate times."
       },
       "pt-BR": {
+        "introduction": "Um poema",
         "fact": "O poema apresenta um tempo adequado para o silêncio e outro para a fala."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "a time to love, and a time to hate ; a time for war , and a time for peace ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "tempo de amar, e tempo de odiar; tempo de guerra, e tempo de paz."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "What profit's possession",
+        "fact": "What profit has he who works in that in which he labors ?"
+      },
+      "pt-BR": {
+        "introduction": "A possessão de proveito",
+        "fact": "Que proveito tem o trabalhador naquilo em que trabalha?"
+      }
+    }
+  },
+  {
+    "id": "ecc-003-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "I have seen the burden which God has given to the sons of men to be afflicted with ."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "Tenho visto o trabalho penoso que Deus deu aos filhos dos homens para nele se exercitarem."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has made everything beautiful in its time . He has also set eternity in their hearts , yet so that man can 't find out the work that God has done from the beginning even to the end ."
+      },
+      "pt-BR": {
+        "introduction": "O feito de Tudo",
+        "fact": "Tudo fez formoso em seu tempo; também pôs na mente do homem a idéia da eternidade, se bem que este não possa descobrir a obra que Deus fez desde o princípio até o fim."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I know that there's identity",
+        "fact": "I know that there is nothing better for them than to rejoice , and to do good as long as they live ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sei que não há coisa melhor para eles do que se regozijarem e fazerem o bem enquanto viverem;"
+      }
+    }
+  },
+  {
+    "id": "ecc-003-013",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Also that every man's instruction",
+        "fact": "Also that every man should eat and drink , and enjoy good in all his labor , is the gift of God."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e também que todo homem coma e beba, e goze do bem de todo o seu trabalho é dom de Deus."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-014",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I know that whatever God does , it shall be forever . Nothing can be added to it , nor anything taken from it ; and God has done it , that men should fear before him ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade",
+        "fact": "Eu sei que tudo quanto Deus faz durará eternamente; nada se lhe pode acrescentar, e nada se lhe pode tirar; e isso Deus faz para que os homens temam diante dele:"
+      }
+    }
+  },
+  {
+    "id": "ecc-003-015",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "That which's identity",
+        "fact": "That which is has been long ago, and that which is to be has been long ago. God seeks again that which is passed away."
+      },
+      "pt-BR": {
+        "introduction": "Um que",
+        "fact": "O que é, já existiu; e o que há de ser, também já existiu; e Deus procura de novo o que já se passou."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-016",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Moreover I's vision",
+        "fact": "Moreover I saw under the sun , in the place of justice , that wickedness was there ; and in the place of righteousness , that wickedness was there ."
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Vi ainda debaixo do sol que no lugar da retidão estava a impiedade; e que no lugar da justiça estava a impiedade ainda."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-017",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "I said in my heart , \"God will judge the righteous and the wicked ; for there is a time there for every purpose and for every work .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Eu disse no meu coração: Deus julgará o justo e o ímpio; porque há um tempo para todo propósito e para toda obra."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-018",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "I said in my heart , \" As for the sons of men , God tests them , so that they may see that they themselves are like animals."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Disse eu no meu coração: Isso é por causa dos filhos dos homens, para que Deus possa prová-los, e eles possam ver que são em si mesmos como os brutos."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-019",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "For that which happens to the sons of men happens to animals. Even one thing happens to them . As the one dies , so the other dies . Yes , they have all one breath ; and man has no advantage over the animals, for all is vanity ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Pois o que sucede aos filhos dos homens, isso mesmo também sucede aos brutos; uma e a mesma coisa lhes sucede; como morre um, assim morre o outro; todos têm o mesmo fôlego; e o homem não tem vantagem sobre os brutos; porque tudo é vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-020",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "All go to one place . All are from the dust , and all turn to dust again ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Todos vão para um lugar; todos são pó, e todos ao pó tornarão."
+      }
+    }
+  },
+  {
+    "id": "ecc-003-021",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Who knows the spirit of man , whether it goes upward , and the spirit of the animal, whether it goes downward to the earth ?\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quem sabe se o espírito dos filhos dos homens vai para cima, e se o espírito dos brutos desce para a terra?"
+      }
+    }
+  },
+  {
+    "id": "ecc-003-022",
+    "reference": {
+      "book": "ECC",
+      "chapter": 3,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore I's vision",
+        "fact": "Therefore I saw that there is nothing better than that a man should rejoice in his works , for that is his portion ; for who can bring him to see what will be after him ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo que tenho visto que não há coisa melhor do que alegrar-se o homem nas suas obras; porque esse é o seu quinhão; pois quem o fará voltar para ver o que será depois dele?"
+      }
+    }
+  },
+  {
+    "id": "ecc-004-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A return",
+        "fact": "Then I returned and saw all the oppressions that are done under the sun : and behold , the tears of those who were oppressed , and they had no comforter ; and on the side of their oppressors there was power ; but they had no comforter ."
+      },
+      "pt-BR": {
+        "introduction": "A existência de volvi-me",
+        "fact": "Depois volvi-me, e atentei para todas as opressões que se fazem debaixo do sol; e eis as lágrimas dos oprimidos, e eles não tinham consolador; do lado dos seus opressores havia poder; mas eles não tinham consolador."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Therefore I praised the dead who have been long dead more than the living who are yet alive ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo que julguei mais felizes os que já morreram, do que os que vivem ainda."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yes' identity",
+        "fact": "Yes , better than them both is him who has not yet been , who has not seen the evil work that is done under the sun ."
+      },
+      "pt-BR": {
+        "introduction": "A visão de melhor do que uns",
+        "fact": "E melhor do que uns e outros é aquele que ainda não é, e que não viu as más obras que se fazem debaixo do sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A vision",
+        "fact": "Then I saw all the labor and achievement that is the envy of a man 's neighbor . This also is vanity and a striving after wind ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Também vi eu que todo trabalho e toda destreza em obras provêm da inveja que o homem tem do seu próximo. Também isso é e vaidade e desejo vão."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-005",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A fool",
+        "fact": "The fool folds his hands together and ruins himself ."
+      },
+      "pt-BR": {
+        "introduction": "Um tolo",
+        "fact": "O tolo cruza as mãos, e come a sua; própria carne."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Better's identity",
+        "fact": "Better is a handful , with quietness , than two handfuls with labor and chasing after wind ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Melhor é um punhado com tranqüilidade do que ambas as mãos cheias com trabalho e vão desejo."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A return",
+        "fact": "Then I returned and saw vanity under the sun ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Outra vez me volvi, e vi vaidade debaixo do sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is one who is alone , and he has neither son nor brother. There is no end to all of his labor , neither are his eyes satisfied with wealth . \" For whom then do I labor and deprive my soul of enjoyment ?\" This also is vanity . Yes , it is a miserable business ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Há um que é só, não tendo parente; não tem filho nem irmão e, contudo, de todo o seu trabalho não há fim, nem os seus olhos se fartam de riquezas. E ele não pergunta: Para quem estou trabalhando e privando do bem a minha alma? Também isso é vaidade a e enfadonha ocupação."
       }
     }
   },
@@ -100,10 +1390,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A possibility",
         "fact": "Two companions have an advantage because one can lift the other after a fall."
       },
       "pt-BR": {
+        "introduction": "A possibilidade",
         "fact": "Dois companheiros levam vantagem porque um pode levantar o outro depois de uma queda."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Again's possibility",
+        "fact": "Again , if two lie together , then they have warmth; but how can one keep warm alone?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também, se dois dormirem juntos, eles se aquentarão; mas um só como se aquentará?"
       }
     }
   },
@@ -118,10 +1430,152 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "A cord of three strands illustrates strength through companionship."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Um cordão de três fios ilustra a força do companheirismo."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-013",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Better's identity",
+        "fact": "Better is a poor and wise youth than an old and foolish king who doesn't know how to receive admonition any more ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Melhor é o mancebo pobre e sábio do que o rei velho e insensato, que não se deixa mais admoestar,"
+      }
+    }
+  },
+  {
+    "id": "ecc-004-014",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "out of prison he's arrival",
+        "fact": "For out of prison he came out to be king ; yes , even in his kingdom he was born poor ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "embora tenha saído do cárcere para reinar, ou tenha nascido pobre no seu próprio reino."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-015",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A vision",
+        "fact": "I saw all the living who walk under the sun , that they were with the youth , the other , who succeeded him ."
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Vi a todos os viventes que andavam debaixo do sol, e eles estavam com o mancebo, o sucessor, que havia de ficar no lugar do rei."
+      }
+    }
+  },
+  {
+    "id": "ecc-004-016",
+    "reference": {
+      "book": "ECC",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There was no end of all the people , even of all them over whom he was — yet those who come after shall not rejoice in him . Surely this also is vanity and a chasing after wind ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Todo o povo",
+        "fact": "Todo o povo, à testa do qual se achava, era inumerável; contudo os que lhe sucederam não se regozijarão a respeito dele. Na verdade também isso é vaidade e desejo vão."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Guard your steps when you go to God 's house; for to draw near to listen is better than to give the sacrifice of fools, for they don't know that they do evil."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Guarda o teu pé, quando fores à casa de Deus; porque chegar-se para ouvir é melhor do que oferecer sacrifícios de tolos; pois não sabem que fazem mal."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Don't be rash with your mouth, and don't let your heart be hasty to utter anything before God; for God is in heaven, and you on earth. Therefore let your words be few."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Não te precipites com a tua boca, nem o teu coração se apresse a pronunciar palavra alguma na presença de Deus; porque Deus está no céu, e tu estás sobre a terra; portanto sejam poucas as tuas palavras."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For as a dream comes with a multitude of cares, so a fool 's speech with a multitude of words."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque, da multidão de trabalhos vêm os sonhos, e da multidão de palavras, a voz do tolo."
       }
     }
   },
@@ -136,10 +1590,432 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writer",
         "fact": "The writer prefers making no vow to making one and breaking it."
       },
       "pt-BR": {
+        "introduction": "Um autor",
         "fact": "O autor considera melhor não fazer voto do que fazê-lo e descumpri-lo."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Don't allow your mouth to lead you into sin. Don't protest before the messenger that this was a mistake. Why should God be angry at your voice, and destroy the work of your hands?"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Não consintas que a tua boca faça pecar a tua carne, nem digas na presença do anjo que foi erro; por que razão se iraria Deus contra a tua voz, e destruiria a obra das tuas mãos?"
+      }
+    }
+  },
+  {
+    "id": "ecc-005-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For in the multitude of dreams there are vanities, as well as in many words; but you must fear God."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque na multidão dos sonhos há vaidades e muitas palavras; mas tu teme a Deus."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "If you see the oppression of the poor, and the violent taking away of justice and righteousness in a district, don't marvel at the matter, for one official is eyed by a higher one , and there are officials over them ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Se vires em alguma província opressão de pobres, e a perversão violenta do direito e da justiça, não te maravilhes de semelhante caso. Pois quem está altamente colocado tem superior que o vigia; e há mais altos ainda sobre eles."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Moreover the profit of the earth is for all . The king profits from the field."
+      },
+      "pt-BR": {
+        "introduction": "Um proveito",
+        "fact": "O proveito da terra é para todos; até o rei se serve do campo."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "He who loves silver's future",
+        "fact": "He who loves silver shall not be satisfied with silver, nor he who loves abundance , with increase . This also is vanity."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quem ama o dinheiro não se fartará de dinheiro; nem o que ama a riqueza se fartará do ganho; também isso é vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "goods increase's identity",
+        "fact": "When goods increase , those who eat them are increased ; and what advantage is there to its owner, except to feast on them with his eyes?"
+      },
+      "pt-BR": {
+        "introduction": "A possessão de se multiplicam os bens",
+        "fact": "Quando se multiplicam os bens, multiplicam-se também os que comem; e que proveito tem o seu dono senão o de vê-los com os seus olhos?"
+      }
+    }
+  },
+  {
+    "id": "ecc-005-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The sleep of a laboring man is sweet, whether he eats little or much; but the abundance of the rich will not allow him to sleep ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Doce é o sono do trabalhador, quer coma pouco quer muito; mas a saciedade do rico não o deixa dormir."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-013",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is a grievous evil which I have seen under the sun: wealth kept by its owner to his harm ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Há um grave mal que vi debaixo do sol: riquezas foram guardadas por seu dono para o seu próprio dano;"
+      }
+    }
+  },
+  {
+    "id": "ecc-005-014",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Those riches per's identity",
+        "fact": "Those riches perish by misfortune, and if he has fathered a son, there is nothing in his hand ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e as mesmas riquezas se perderam por qualquer má aventura; e havendo algum filho nada fica na sua mão."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-015",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A arrival",
+        "fact": "As he came out of his mother's womb, naked shall he go again as he came , and shall take nothing for his labor , which he may carry away in his hand."
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "Como saiu do ventre de sua mãe, assim também se irá, nu como veio; e nada tomará do seu trabalho, que possa levar na mão."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-016",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This also is a grievous evil, that in all points as he came, so shall he go. And what profit does he have who labors for the wind?"
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "Ora isso é um grave mal; porque justamente como veio, assim há de ir; e que proveito lhe vem de ter trabalhado para o vento,"
+      }
+    }
+  },
+  {
+    "id": "ecc-005-017",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "All h's identity",
+        "fact": "All his days he also eats in darkness, he is frustrated, and has sickness and wrath."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e de haver passado todos os seus dias nas trevas, e de haver padecido muito enfado, enfermidades e aborrecimento?"
+      }
+    }
+  },
+  {
+    "id": "ecc-005-018",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's identity",
+        "fact": "Behold, that which I have seen to be good and proper is for one to eat and to drink, and to enjoy good in all his labor , in which he labors under the sun, all the days of his life which God has given him ; for this is his portion ."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "Eis aqui o que eu vi, uma boa e bela coisa: alguém comer e beber, e gozar cada um do bem de todo o seu trabalho, com que se afadiga debaixo do sol, todos os dias da vida que Deus lhe deu; pois esse é o seu quinhão."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-019",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Every man also to whom God has given riches and wealth , and has given him power to eat of it , and to take his portion, and to rejoice in his labor— this is the gift of God ."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "E quanto ao homem a quem Deus deu riquezas e bens, e poder para desfrutá-los, receber o seu quinhão, e se regozijar no seu trabalho, isso é dom de Deus."
+      }
+    }
+  },
+  {
+    "id": "ecc-005-020",
+    "reference": {
+      "book": "ECC",
+      "chapter": 5,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For he shall not often reflect on the days of his life, because God occupies him with the joy of his heart."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois não se lembrará muito dos dias da sua vida; porque Deus lhe enche de alegria o coração."
+      }
+    }
+  },
+  {
+    "id": "ecc-006-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is an evil which I have seen under the sun , and it is heavy on men :"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Há um mal que tenho visto debaixo do sol, e que pesa muito sobre o homem:"
+      }
+    }
+  },
+  {
+    "id": "ecc-006-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "a man to whom God gives riches , wealth , and honor , so that he lacks nothing for his soul of all that he desires, yet God gives him no power to eat of it , but an alien eats it . This is vanity , and it is an evil disease ."
+      },
+      "pt-BR": {
+        "introduction": "O dom de um homem a quem",
+        "fact": "um homem a quem Deus deu riquezas, bens e honra, de maneira que nada lhe falta de tudo quanto ele deseja, contudo Deus não lhe dá poder para daí comer, antes o estranho lho come; também isso é vaidade e grande mal."
+      }
+    }
+  },
+  {
+    "id": "ecc-006-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "If a man fathers a hundred children , and lives many years , so that the days of his years are many , but his soul is not filled with good , and moreover he has no burial , I say that a stillborn child is better than he ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se o homem gerar cem filhos, e viver muitos anos, de modo que os dias da sua vida sejam muitos, porém se a sua alma não se fartar do bem, e além disso não tiver sepultura, digo que um aborto é melhor do que ele;"
+      }
+    }
+  },
+  {
+    "id": "ecc-006-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "it comes in vanity's identity",
+        "fact": "for it comes in vanity , and departs in darkness , and its name is covered with darkness ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada de porquanto debalde",
+        "fact": "porquanto debalde veio, e em trevas se vai, e de trevas se cobre o seu nome;"
+      }
+    }
+  },
+  {
+    "id": "ecc-006-005",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Moreover it's possession",
+        "fact": "Moreover it has not seen the sun nor known it . This has rest rather than the other ."
+      },
+      "pt-BR": {
+        "introduction": "A visão de ainda que nunca",
+        "fact": "e ainda que nunca viu o sol, nem o conheceu, mais descanso tem do que o tal;"
+      }
+    }
+  },
+  {
+    "id": "ecc-006-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yes' message",
+        "fact": "Yes , though he live a thousand years twice told, and yet fails to enjoy good , don't all go to one place ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e embora vivesse duas vezes mil anos, mas não gozasse o bem. Não vão todos para um mesmo lugar?"
       }
     }
   },
@@ -154,10 +2030,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writer",
         "fact": "The writer observes that work feeds the mouth without satisfying every desire."
       },
       "pt-BR": {
+        "introduction": "Um autor",
         "fact": "O autor observa que o trabalho alimenta a boca sem satisfazer todos os desejos."
+      }
+    }
+  },
+  {
+    "id": "ecc-006-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "what advantage's possession",
+        "fact": "For what advantage has the wise more than the fool ? What has the poor man , that knows how to walk before the living ?"
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Pois, que vantagem tem o sábio sobre o tolo? e que tem o pobre que sabe andar perante os vivos?"
+      }
+    }
+  },
+  {
+    "id": "ecc-006-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Better's identity",
+        "fact": "Better is the sight of the eyes than the wandering of the desire . This also is vanity and a chasing after wind ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Melhor é a vista dos olhos do que o vaguear da cobiça; também isso é vaidade, e desejo vão."
+      }
+    }
+  },
+  {
+    "id": "ecc-006-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Whatever's possession",
+        "fact": "Whatever has been , its name was given long ago; and it is known what man is ; neither can he contend with him who is mightier than he ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Seja qualquer o que for, já há muito foi chamado pelo seu nome; e sabe-se que é homem; e ele não pode contender com o que é mais forte do que ele."
+      }
+    }
+  },
+  {
+    "id": "ecc-006-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "there's identity",
+        "fact": "For there are many words that create vanity . What does that profit man?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Visto que as muitas palavras aumentam a vaidade, que vantagem tira delas o homem?"
+      }
+    }
+  },
+  {
+    "id": "ecc-006-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 6,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "who knows what's identity",
+        "fact": "For who knows what is good for man in life , all the days of his vain life which he spends like a shadow ? For who can tell a man what will be after him under the sun ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque, quem sabe o que é bom nesta vida para o homem, durante os poucos dias da sua vida vã, os quais gasta como sombra? pois quem declarará ao homem o que será depois dele debaixo do sol?"
       }
     }
   },
@@ -172,10 +2150,772 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A good name's identity",
         "fact": "A good name is compared favorably with fine perfume."
       },
       "pt-BR": {
+        "introduction": "Um bom",
         "fact": "O bom nome é considerado melhor que um perfume precioso."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "It is better to go to the house of mourning than to go to the house of feasting ; for that is the end of all men , and the living should take this to heart ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Melhor é ir à casa onde há luto do que ir a casa onde há banquete; porque naquela se vê o fim de todos os homens, e os vivos o aplicam ao seu coração."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Sorrow's identity",
+        "fact": "Sorrow is better than laughter ; for by the sadness of the face the heart is made good ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Melhor é a mágoa do que o riso, porque a tristeza do rosto torna melhor o coração."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The heart of the wise is in the house of mourning; but the heart of fools is in the house of mirth ."
+      },
+      "pt-BR": {
+        "introduction": "Um coração",
+        "fact": "O coração dos sábios está na casa do luto, mas o coração dos tolos na casa da alegria."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-005",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "It is better to hear the rebuke of the wise than for a man to hear the song of fools ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Melhor é ouvir a repreensão do sábio do que ouvir alguém a canção dos tolos."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For as the crackling of thorns under a pot , so is the laughter of the fool . This also is vanity ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois qual o crepitar dos espinhos debaixo da panela, tal é o riso do tolo; também isso é vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Surely extortion makes the wise man foolish ; and a bribe destroys the understanding ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Verdadeiramente a opressão faz endoidecer até o sábio, e a peita corrompe o coração."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Better's identity",
+        "fact": "Better is the end of a thing than its beginning . The patient in spirit is better than the proud in spirit ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Melhor é o fim duma coisa do que o princípio; melhor é o paciente do que o arrogante."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Don't be hasty in your spirit to be angry , for anger rests in the bosom of fools ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não te apresses no teu espírito a irar-te, porque a ira abriga-se no seio dos tolos."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Don't say's identity",
+        "fact": "Don't say, \" Why were the former days better than these ?\" For you do not ask wisely about this ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Não digas",
+        "fact": "Não digas: Por que razão foram os dias passados melhores do que estes; porque não provém da sabedoria esta pergunta."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "W's identity",
+        "fact": "Wisdom is as good as an inheritance . Yes , it is more excellent for those who see the sun ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tão boa é a sabedoria como a herança, e mesmo de mais proveito para os que vêem o sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "w's identity",
+        "fact": "For wisdom is a defense, even as money is a defense; but the excellency of knowledge is that wisdom preserves the life of him who has it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque a sabedoria serve de defesa, como de defesa serve o dinheiro; mas a excelência da sabedoria é que ela preserva a vida de quem a possui."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-013",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Consider the work of God , for who can make that straight which he has made crooked ?"
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Considera as obras de Deus; porque quem poderá endireitar o que ele fez torto?"
+      }
+    }
+  },
+  {
+    "id": "ecc-007-014",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "In the day of prosperity be joyful , and in the day of adversity consider ; yes , God has made the one side by side with the other , to the end that man should not find out anything after him ."
+      },
+      "pt-BR": {
+        "introduction": "O feito de dia da prosperidade regozija-te",
+        "fact": "No dia da prosperidade regozija-te, mas no dia da adversidade considera; porque Deus fez tanto este como aquele, para que o homem nada descubra do que há de vir depois dele."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-015",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "All th's identity",
+        "fact": "All this I have seen in my days of vanity : there is a righteous man who perishes in his righteousness , and there is a wicked man who lives long in his evildoing."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tudo isto vi nos dias da minha vaidade: há justo que perece na sua justiça, e há ímpio que prolonga os seus dias na sua maldade."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-016",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Don't be overly righteous' instruction",
+        "fact": "Don't be overly righteous , neither make yourself overly wise . Why should you destroy yourself?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não sejas demasiadamente justo, nem demasiadamente sábio; por que te destruirias a ti mesmo?"
+      }
+    }
+  },
+  {
+    "id": "ecc-007-017",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Don't be too wicked's instruction",
+        "fact": "Don't be too wicked , neither be foolish . Why should you die before your time ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não sejas demasiadamente ímpio, nem sejas tolo; por que morrerias antes do teu tempo?"
+      }
+    }
+  },
+  {
+    "id": "ecc-007-018",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "It is good that you should take hold of this . Yes , also don't withdraw your hand from that ; for he who fears God will come out of them all ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Bom é que retenhas isso, e que também daquilo não retires a tua mão; porque quem teme a Deus escapa de tudo isso."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-019",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "W's identity",
+        "fact": "Wisdom is a strength to the wise man more than ten rulers who are in a city ."
+      },
+      "pt-BR": {
+        "introduction": "Uma sabedoria",
+        "fact": "A sabedoria fortalece ao sábio mais do que dez governadores que haja na cidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-020",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Surely there's identity",
+        "fact": "Surely there is not a righteous man on earth who does good and doesn't sin ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois não há homem justo sobre a terra, que faça o bem, e nunca peque."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-021",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Also don't take heed to all words that are spoken , lest you hear your servant curse you ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não escutes a todas as palavras que se disserem, para que não venhas a ouvir o teu servo amaldiçoar-te;"
+      }
+    }
+  },
+  {
+    "id": "ecc-007-022",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A curse",
+        "fact": "for often your own heart knows that you yourself have likewise cursed others ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "pois tu sabes também que muitas vezes tu amaldiçoaste a outros."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-023",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "All this I have proved in wisdom . I said, \" I will be wise ;\" but it was far from me ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Tudo isto provei-o pela sabedoria; e disse: Far-me-ei sábio; porém a sabedoria ainda ficou longe de mim."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-024",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "That which's identity",
+        "fact": "That which is , is far off and exceedingly deep . Who can find it out ?"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Longe está o que já se foi, e profundíssimo; quem o poderá achar?"
+      }
+    }
+  },
+  {
+    "id": "ecc-007-025",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I turned around's identity",
+        "fact": "I turned around , and my heart sought to know and to search out , and to seek wisdom and the scheme of things, and to know that wickedness is stupidity, and that foolishness is madness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu me volvi, e apliquei o meu coração para saber, e inquirir, e buscar a sabedoria e a razão de tudo, e para conhecer que a impiedade é insensatez e que a estultícia é loucura."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-026",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I find more bitter than death the woman whose heart is snares and traps, whose hands are chains. Whoever pleases God shall escape from her ; but the sinner will be ensnared by her ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "E eu achei uma coisa mais amarga do que a morte, a mulher cujo coração são laços e redes, e cujas mãos são grilhões; quem agradar a Deus escapará dela; mas o pecador virá a ser preso por ela."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-027",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Behold's discovery",
+        "fact": "\" Behold , I have found this ,\" says the Preacher , \" to one another , to find an explanation"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vedes aqui, isto achei, diz o pregador, conferindo uma coisa com a outra para achar a causa;"
+      }
+    }
+  },
+  {
+    "id": "ecc-007-028",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 28,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A discovery",
+        "fact": "which my soul still seeks , but I have not found . I have found one man among a thousand, but I have not found a woman among all those ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "causa que ainda busco, mas não a achei; um homem entre mil achei eu, mas uma mulher entre todas, essa não achei."
+      }
+    }
+  },
+  {
+    "id": "ecc-007-029",
+    "reference": {
+      "book": "ECC",
+      "chapter": 7,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's discovery",
+        "fact": "Behold , I have only found this : that God made mankind upright ; but they search for many inventions .\""
+      },
+      "pt-BR": {
+        "introduction": "O feito de que isto tão-somente achei",
+        "fact": "Eis que isto tão-somente achei: que Deus fez o homem reto, mas os homens buscaram muitos artifícios."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's identity",
+        "fact": "Who is like the wise man ? And who knows the interpretation of a thing ? A man 's wisdom makes his face shine, and the hardness of his face is changed ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quem é como o sábio? e quem sabe a interpretação das coisas? A sabedoria do homem faz brilhar o seu rosto, e com ela a dureza do seu rosto se transforma."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I say , \" Keep the king 's command !\" because of the oath to God."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu digo: Observa o mandamento do rei, e isso por causa do juramento a Deus."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Don't be hasty to go out of his presence . Don't persist in an evil thing , for he does whatever pleases him ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não te apresses a sair da presença dele; nem persistas em alguma coisa má; porque ele faz tudo o que lhe agrada."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the king 's word's identity",
+        "fact": "for the king 's word is supreme. Who can say to him , \" What are you doing ?\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque a palavra do rei é suprema; e quem lhe dirá: que fazes?"
+      }
+    }
+  },
+  {
+    "id": "ecc-008-005",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Whoever keeps the commandment's future",
+        "fact": "Whoever keeps the commandment shall not come to harm , and his wise heart will know the time and procedure ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quem guardar o mandamento não experimentará nenhum mal; e o coração do sábio discernirá o tempo e o juízo."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "there's identity",
+        "fact": "For there is a time and procedure for every purpose , although the misery of man is heavy on him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque para todo propósito há tempo e juízo; porquanto a miséria do homem pesa sobre ele."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For he doesn't know that which will be ; for who can tell him how it will be ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque não sabe o que há de suceder; pois quem lho dará a entender como há de ser?"
+      }
+    }
+  },
+  {
+    "id": "ecc-008-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is no man who has power over the spirit to contain the spirit ; neither does he have power over the day of death . There is no discharge in war ; neither shall wickedness deliver those who practice it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nenhum homem há que tenha domínio sobre o espírito, para o reter; nem que tenha poder sobre o dia da morte; nem há licença em tempo de guerra; nem tampouco a impiedade livrará aquele que a ela está entregue."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "All th's identity",
+        "fact": "All this I have seen , and applied my mind to every work that is done under the sun . There is a time in which one man has power over another to his hurt ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Tudo isto tenho observado enquanto aplicava o meu coração a toda obra que se faz debaixo do sol; tempo há em que um homem tem domínio sobre outro homem para o seu próprio dano."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A vision",
+        "fact": "So I saw the wicked buried . Indeed they came also from holiness. They went and were forgotten in the city where they did this . This also is vanity ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Vi também os ímpios sepultados, os que antes entravam e saíam do lugar santo; e foram esquecidos na cidade onde haviam assim procedido; também isso é vaidade."
       }
     }
   },
@@ -190,10 +2930,332 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Delayed punishment's possibility",
         "fact": "Delayed punishment can encourage further wrongdoing."
       },
       "pt-BR": {
+        "introduction": "A possibilidade da demora em punir",
         "fact": "A demora em punir pode incentivar a prática de novos males."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Though a sinner commits crimes a hundred times , and lives long , yet surely I know that it will be better with those who fear God, who are reverent before him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ainda que o pecador faça o mal cem vezes, e os dias se lhe prolonguem, contudo eu sei com certeza que bem sucede aos que temem a Deus, porque temem diante dele;"
+      }
+    }
+  },
+  {
+    "id": "ecc-008-013",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "But it shall not be well with the wicked , neither shall he lengthen days like a shadow , because he doesn't fear God ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de ao ímpio",
+        "fact": "ao ímpio, porém, não irá bem, e ele não prolongará os seus dias, que são como a sombra; porque ele não teme diante de Deus."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-014",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is a vanity which is done on the earth, that there are righteous men to whom it happens according to the work of the wicked . Again , there are wicked men to whom it happens according to the work of the righteous . I said that this also is vanity ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Ainda há outra vaidade que se faz sobre a terra: há justos a quem sucede segundo as obras dos ímpios, e há ímpios a quem sucede segundo as obras dos justos. Eu disse que também isso é vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-015",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I commended mirth's possession",
+        "fact": "Then I commended mirth , because a man has no better thing under the sun than to eat, to drink , and to be joyful : for that will accompany him in his labor all the days of his life which God has given him under the sun ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Exalto",
+        "fact": "Exalto, pois, a alegria, porquanto o homem nenhuma coisa melhor tem debaixo do sol do que comer, beber e alegrar-se; porque isso o acompanhará no seu trabalho nos dias da sua vida que Deus lhe dá debaixo do sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-008-016",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "When I applied my heart to know wisdom , and to see the business that is done on the earth ( even though eyes see no sleep day or night ),"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quando apliquei o meu coração a conhecer a sabedoria, e a ver o trabalho que se faz sobre a terra {pois homens há que nem de dia nem de noite conseguem dar sono aos seus olhos},"
+      }
+    }
+  },
+  {
+    "id": "ecc-008-017",
+    "reference": {
+      "book": "ECC",
+      "chapter": 8,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A vision",
+        "fact": "then I saw all the work of God , that man can 't find out the work that is done under the sun , because however much a man labors to seek it out , yet he won't find it . Yes even though a wise man thinks he can comprehend it , he won't be able to find it ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade",
+        "fact": "então contemplei toda obra de Deus, e vi que o homem não pode compreender a obra que se faz debaixo do sol; pois por mais que o homem trabalhe para a descobrir, não a achará; embora o sábio queira conhecê-la, nem por isso a poderá compreender."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "all th's identity",
+        "fact": "For all this I laid to my heart , even to explore all this : that the righteous , and the wise , and their works , are in the hand of God ; whether it is love or hatred , man doesn't know it ; all is before them ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Deveras a tudo isto apliquei o meu coração, para claramente entender tudo isto: que os justos, e os sábios, e as suas obras, estão nas mãos de Deus; se é amor ou se é ódio, não o sabe o homem; tudo passa perante a sua face."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "All things come alike to all . There is one event to the righteous and to the wicked ; to the good , to the clean , to the unclean , to him who sacrifices , and to him who doesn't sacrifice . As is the good , so is the sinner ; he who takes an oath , as he who fears an oath ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tudo sucede igualmente a todos: o mesmo sucede ao justo e ao ímpio, ao bom e ao mau, ao puro e ao impuro; assim ao que sacrifica como ao que não sacrifica; assim ao bom como ao pecador; ao que jura como ao que teme o juramento."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This is an evil in all that is done under the sun , that there is one event to all . Yes also , the heart of the sons of men is full of evil , and madness is in their heart while they live , and after that they go to the dead ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Este é o mal que há em tudo quanto se faz debaixo do sol: que a todos sucede o mesmo. Também o coração dos filhos dos homens está cheio de maldade; há desvarios no seu coração durante a sua vida, e depois se vão aos mortos."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "to him who's identity",
+        "fact": "For to him who is joined with all the living there is hope; for a living dog is better than a dead lion."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, para aquele que está na companhia dos vivos há esperança; porque melhor é o cão vivo do que o leão morto."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-005",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For the living know that they will die , but the dead don't know anything , neither do they have any more a reward ; for their memory is forgotten ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Pois os vivos sabem que morrerão, mas os mortos não sabem coisa nenhuma, nem tampouco têm eles daí em diante recompensa; porque a sua memória ficou entregue ao esquecimento."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Also their love's possession",
+        "fact": "Also their love, their hatred , and their envy has perished long ago ; neither do they any longer have a portion forever in anything that is done under the sun ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Tanto o seu amor como o seu ódio e a sua inveja já pereceram; nem têm eles daí em diante parte para sempre em coisa alguma do que se faz debaixo do sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Go your way — eat your bread with joy , and drink your wine with a merry heart ; for God has already accepted your works ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vai, pois, come com alegria o teu pão .e bebe o teu vinho com coração contente; pois há muito que Deus se agrada das tuas obras."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let your garments be always white , and don't let your head lack oil ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sejam sempre alvas as tuas vestes, e nunca falte o óleo sobre a tua cabeça."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Live joyfully with the wife whom you love all the days of your life of vanity , which he has given you under the sun , all your days of vanity , for that is your portion in life , and in your labor in which you labor under the sun ."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "Goza a vida com a mulher que amas, todos os dias da tua vida vã, os quais Deus te deu debaixo do sol, todos os dias da tua vida vã; porque este é o teu quinhão nesta vida, e do teu trabalho, que tu fazes debaixo do sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Whatever your hand finds to do , do it with your might ; for there is no work , nor plan, nor knowledge , nor wisdom , in Sheol , where you are going ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tudo quanto te vier à mão para fazer, faze-o conforme as tuas forças; porque no Seol, para onde tu vais, não há obra, nem projeto, nem conhecimento, nem sabedoria alguma."
       }
     }
   },
@@ -208,10 +3270,152 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A fastest",
         "fact": "The fastest runner does not always win the race."
       },
       "pt-BR": {
+        "introduction": "Um corredor",
         "fact": "O corredor mais rápido nem sempre vence a corrida."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For man also doesn't know his time . As the fish that are taken in an evil net , and as the birds that are caught in the snare , even so are the sons of men snared in an evil time , when it falls suddenly on them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois o homem não conhece a sua hora. Como os peixes que se apanham com a rede maligna, e como os passarinhos que se prendem com o laço, assim se enlaçam também os filhos dos homens no mau tempo, quando este lhes sobrevém de repente."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-013",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I have also seen wisdom under the sun in this way, and it seemed great to me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também vi este exemplo de sabedoria debaixo do sol, que me pareceu grande:"
+      }
+    }
+  },
+  {
+    "id": "ecc-009-014",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There was a little city , and few men within it ; and a great king came against it , besieged it , and built great bulwarks against it ."
+      },
+      "pt-BR": {
+        "introduction": "A existência",
+        "fact": "Houve uma pequena cidade em que havia poucos homens; e veio contra ela um grande rei, e a cercou e levantou contra ela grandes tranqueiras."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-015",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "a poor wise man's identity",
+        "fact": "Now a poor wise man was found in it , and he by his wisdom delivered the city ; yet no man remembered that same poor man ."
+      },
+      "pt-BR": {
+        "introduction": "A descoberta",
+        "fact": "Ora, achou-se nela um sábio pobre, que livrou a cidade pela sua sabedoria; contudo ninguém se lembrou mais daquele homem pobre."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-016",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "Then I said , \" Wisdom is better than strength .\" Nevertheless the poor man 's wisdom is despised, and his words are not heard ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então disse eu: Melhor é a sabedoria do que a força; todavia a sabedoria do pobre é desprezada, e as suas palavras não são ouvidas."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-017",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "The words of the wise heard in quiet are better than the cry of him who rules among fools ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "As palavras dos sábios ouvidas em silêncio valem mais do que o clamor de quem governa entre os tolos."
+      }
+    }
+  },
+  {
+    "id": "ecc-009-018",
+    "reference": {
+      "book": "ECC",
+      "chapter": 9,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "W's identity",
+        "fact": "Wisdom is better than weapons of war ; but one sinner destroys much good ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Melhor é a sabedoria do que as armas de guerra; mas um só pecador faz grande dano ao bem."
       }
     }
   },
@@ -226,10 +3430,452 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A possibility",
         "fact": "Dead flies spoiling perfume illustrate the damage a little foolishness can do."
       },
       "pt-BR": {
+        "introduction": "A possibilidade",
         "fact": "Moscas mortas estragando perfume ilustram o dano que um pouco de insensatez pode causar."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A w's identity",
+        "fact": "A wise man 's heart is at his right hand , but a fool 's heart at his left ."
+      },
+      "pt-BR": {
+        "introduction": "Um coração",
+        "fact": "O coração do sábio o inclina para a direita, mas o coração do tolo o inclina para a esquerda."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Yes also when the fool walks by the way , his understanding fails him , and he says to everyone that he is a fool ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E, até quando o tolo vai pelo caminho, falta-lhe o entendimento, e ele diz a todos que é tolo."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "If the spirit of the ruler rises up against you , don't leave your place ; for gentleness lays great offenses to rest."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se levantar contra ti o espírito do governador, não deixes o teu lugar; porque a deferência desfaz grandes ofensas."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-005",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is an evil which I have seen under the sun , the sort of error which proceeds from the ruler ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Há um mal que vi debaixo do sol, semelhante a um erro que procede do governador:"
+      }
+    }
+  },
+  {
+    "id": "ecc-010-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Folly's identity",
+        "fact": "Folly is set in great dignity , and the rich sit in a low place ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "a estultícia está posta em grande dignidade, e os ricos estão assentados em lugar humilde."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I have seen servants on horses , and princes walking like servants on the earth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tenho visto servos montados a cavalo, e príncipes andando a pé como servos."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "He who digs a pit may fall into it ; and whoever breaks through a wall may be bitten by a snake ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Aquele que abrir uma cova, nela cairá; e quem romper um muro, uma cobra o morderá."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Whoever carves out stones' possibility",
+        "fact": "Whoever carves out stones may be injured by them. Whoever splits wood may be endangered by it."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Aquele que tira pedras é maltratado por elas, e o que racha lenha corre perigo nisso."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the ax's identity",
+        "fact": "If the ax is blunt , and one doesn't sharpen the edge , then he must use more strength ; but skill brings success ."
+      },
+      "pt-BR": {
+        "introduction": "A obrigação de estiver embotado o ferro",
+        "fact": "Se estiver embotado o ferro, e não se afiar o corte, então se deve pôr mais força; mas a sabedoria é proveitosa para dar prosperidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "If the snake bites before it is charmed , then is there no profit for the charmer 's tongue ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se a cobra morder antes de estar encantada, não há vantagem no encantador."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The words of a wise man 's mouth are gracious ; but a fool is swallowed by his own lips ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "As palavras da boca do sábio são cheias de graça, mas os lábios do tolo o devoram."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-013",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The beginning of the words of his mouth is foolishness ; and the end of his talk is mischievous madness ."
+      },
+      "pt-BR": {
+        "introduction": "Um princípio",
+        "fact": "O princípio das palavras da sua boca é estultícia, e o fim do seu discurso é loucura perversa."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-014",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "A fool also multiplies words . Man doesn't know what will be ; and that which will be after him , who can tell him ?"
+      },
+      "pt-BR": {
+        "introduction": "Um tolo",
+        "fact": "O tolo multiplica as palavras, todavia nenhum homem sabe o que há de ser; e quem lhe poderá declarar o que será depois dele?"
+      }
+    }
+  },
+  {
+    "id": "ecc-010-015",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "fools wearies's labor",
+        "fact": "The labor of fools wearies every one of them ; for he doesn't know how to go to the city ."
+      },
+      "pt-BR": {
+        "introduction": "Um trabalho",
+        "fact": "O trabalho do tolo o fatiga, de sorte que não sabe ir à cidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-016",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Woe to you's identity",
+        "fact": "Woe to you , land, when your king is a child , and your princes eat in the morning !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ai de ti, ó terra, quando o teu rei é criança, e quando os teus príncipes banqueteiam de manhã!"
+      }
+    }
+  },
+  {
+    "id": "ecc-010-017",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Happy's identity",
+        "fact": "Happy are you , land, when your king is the son of nobles , and your princes eat in due season , for strength , and not for drunkenness !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Bem-aventurada tu, ó terra, quando o teu rei é filho de nobres, e quando os teus príncipes comem a tempo, para refazerem as forças, e não para bebedice!"
+      }
+    }
+  },
+  {
+    "id": "ecc-010-018",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "By slothfulness the roof sinks in ; and through idleness of the hands the house leaks ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Pela preguiça se enfraquece o teto, e pela frouxidão das mãos a casa tem goteiras."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-019",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A feast's identity",
+        "fact": "A feast is made for laughter , and wine makes the life glad ; and money is the answer for all things ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Para rir é que se dá banquete, e o vinho alegra a vida; e por tudo o dinheiro responde."
+      }
+    }
+  },
+  {
+    "id": "ecc-010-020",
+    "reference": {
+      "book": "ECC",
+      "chapter": 10,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Don't curse the king's possibility",
+        "fact": "Don't curse the king , no, not in your thoughts ; and don't curse the rich in your bedroom , for a bird of the sky may carry your voice , and that which has wings may tell the matter ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nem ainda no teu pensamento amaldições o rei; nem tampouco na tua recâmara amaldiçoes o rico; porque as aves dos céus levarão a voz, e uma criatura alada dará notícia da palavra."
+      }
+    }
+  },
+  {
+    "id": "ecc-011-001",
+    "reference": {
+      "book": "ECC",
+      "chapter": 11,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Cast your bread on the waters ; for you shall find it after many days ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Lança o teu pão sobre as águas, porque depois de muitos dias o acharás."
+      }
+    }
+  },
+  {
+    "id": "ecc-011-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 11,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Give a portion to seven , yes , even to eight ; for you don't know what evil will be on the earth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Reparte com sete, e ainda até com oito; porque não sabes que mal haverá sobre a terra."
+      }
+    }
+  },
+  {
+    "id": "ecc-011-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 11,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the clouds' identity",
+        "fact": "If the clouds are full of rain , they empty themselves on the earth; and if a tree falls toward the south , or toward the north , in the place where the tree falls , there shall it be ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Estando as nuvens cheias de chuva, derramam-na sobre a terra. Caindo a árvore para o sul, ou para o norte, no lugar em que a árvore cair, ali ficará."
       }
     }
   },
@@ -244,10 +3890,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Someone always watching the wind never sows."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Quem fica sempre observando o vento nunca semeia."
+      }
+    }
+  },
+  {
+    "id": "ecc-011-005",
+    "reference": {
+      "book": "ECC",
+      "chapter": 11,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "you don't know what's identity",
+        "fact": "As you don't know what is the way of the wind , nor how the bones grow in the womb of her who is with child ; even so you don't know the work of God who does all ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim como tu não sabes qual o caminho do vento, nem como se formam os ossos no ventre da que está grávida, assim também não sabes as obras de Deus, que faz todas as coisas."
       }
     }
   },
@@ -262,10 +3930,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "The writer encourages sowing in the morning and continuing to work in the evening because the outcome is uncertain."
       },
       "pt-BR": {
+        "introduction": "Um autor",
         "fact": "O autor incentiva a semear pela manhã e continuar trabalhando à tarde porque o resultado é incerto."
+      }
+    }
+  },
+  {
+    "id": "ecc-011-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 11,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Truly the light's identity",
+        "fact": "Truly the light is sweet , and it is a pleasant thing for the eyes to see the sun ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Doce é a luz, e agradável é aos olhos ver o sol."
+      }
+    }
+  },
+  {
+    "id": "ecc-011-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 11,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yes' future",
+        "fact": "Yes , if a man lives many years , let him rejoice in them all ; but let him remember the days of darkness , for they shall be many . All that comes is vanity ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se, pois, o homem viver muitos anos, regozije-se em todos eles; contudo lembre-se dos dias das trevas, porque hão de ser muitos. Tudo quanto sucede é vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-011-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 11,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Rejoice's future",
+        "fact": "Rejoice , young man , in your youth , and let your heart cheer you in the days of your youth , and walk in the ways of your heart , and in the sight of your eyes ; but know that for all these things God will bring you into judgment ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Alegra-te, mancebo, na tua mocidade, e anime-te o teu coração nos dias da tua mocidade, e anda pelos caminhos do teu coração, e pela vista dos teus olhos; sabe, porém, que por todas estas coisas Deus te trará a juízo."
+      }
+    }
+  },
+  {
+    "id": "ecc-011-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 11,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Therefore remove sorrow from your heart , and put away evil from your flesh ; for youth and the dawn of life are vanity ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Afasta",
+        "fact": "Afasta, pois, do teu coração o desgosto, remove da tua carne o mal; porque a mocidade e a aurora da vida são vaidade."
       }
     }
   },
@@ -280,10 +4030,232 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Young people's identity",
         "fact": "Young people are urged to remember their Creator before difficult days come."
       },
       "pt-BR": {
+        "introduction": "A identidade dos jovens",
         "fact": "Os jovens são incentivados a lembrar do Criador antes que cheguem os dias difíceis."
+      }
+    }
+  },
+  {
+    "id": "ecc-012-002",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the sun's identity",
+        "fact": "Before the sun , the light, the moon , and the stars are darkened , and the clouds return after the rain ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "antes que se escureçam o sol e a luz, e a lua, e as estrelas, e tornem a vir as nuvens depois da chuva;"
+      }
+    }
+  },
+  {
+    "id": "ecc-012-003",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "in the day when the keepers of the house shall tremble , and the strong men shall bow themselves, and the grinders cease because they are few , and those who look out of the windows are darkened ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "no dia em que tremerem os guardas da casa, e se curvarem os homens fortes, e cessarem os moedores, por já serem poucos, e se escurecerem os que olham pelas janelas,"
+      }
+    }
+  },
+  {
+    "id": "ecc-012-004",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the doors' future",
+        "fact": "and the doors shall be shut in the street ; when the sound of the grinding is low , and one shall rise up at the voice of a bird , and all the daughters of music shall be brought low ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e as portas da rua se fecharem; quando for baixo o ruído da moedura, e nos levantarmos à voz das aves, e todas as filhas da música ficarem abatidas;"
+      }
+    }
+  },
+  {
+    "id": "ecc-012-005",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "yes' future",
+        "fact": "yes , they shall be afraid of heights, and terrors will be on the way ; and the almond tree shall blossom, and the grasshopper shall be a burden , and desire shall fail ; because man goes to his everlasting home , and the mourners go about the streets ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "como também quando temerem o que é alto, e houver espantos no caminho; e florescer a amendoeira, e o gafanhoto for um peso, e falhar o desejo; porque o homem se vai à sua casa eterna, e os pranteadores andarão rodeando pela praça;"
+      }
+    }
+  },
+  {
+    "id": "ecc-012-006",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the silver cord's identity",
+        "fact": "before the silver cord is severed, or the golden bowl is broken , or the pitcher is broken at the spring, or the wheel broken at the cistern,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "antes que se rompa a cadeia de prata, ou se quebre o copo de ouro, ou se despedace o cântaro junto à fonte, ou se desfaça a roda junto à cisterna,"
+      }
+    }
+  },
+  {
+    "id": "ecc-012-007",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "and the dust returns to the earth as it was , and the spirit returns to God who gave it ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "e o pó volte para a terra como o era, e o espírito volte a Deus que o deu."
+      }
+    }
+  },
+  {
+    "id": "ecc-012-008",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Vanity of vanities' identity",
+        "fact": "\" Vanity of vanities ,\" says the Preacher . \" All is vanity !\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vaidade de vaidades, diz o pregador, tudo é vaidade."
+      }
+    }
+  },
+  {
+    "id": "ecc-012-009",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Further's identity",
+        "fact": "Further , because the Preacher was wise , he still taught the people knowledge . Yes, he pondered , sought out , and set in order many proverbs ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Além de ser sábio, o pregador também ensinou ao povo o conhecimento, meditando, e estudando, e pondo em ordem muitos provérbios."
+      }
+    }
+  },
+  {
+    "id": "ecc-012-010",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The Preacher sought to find out acceptable words , and that which was written blamelessly, words of truth."
+      },
+      "pt-BR": {
+        "introduction": "A busca",
+        "fact": "Procurou o pregador achar palavras agradáveis, e escreveu com acerto discursos plenos de verdade."
+      }
+    }
+  },
+  {
+    "id": "ecc-012-011",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The words of the wise are like goads ; and like nails well fastened are words from the masters of assemblies, which are given from one shepherd ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de palavras dos sábios",
+        "fact": "As palavras dos sábios são como aguilhões; e como pregos bem fixados são as palavras coligidas dos mestres, as quais foram dadas pelo único pastor."
+      }
+    }
+  },
+  {
+    "id": "ecc-012-012",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Furthermore's identity",
+        "fact": "Furthermore, my son , be admonished : of making many books there is no end ; and much study is a weariness of the flesh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Além disso, filho meu, sê avisado. De fazer muitos livros não há fim; e o muito estudar é enfado da carne."
       }
     }
   },
@@ -298,10 +4270,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A conclusion",
         "fact": "The conclusion calls readers to revere God and keep his commandments."
       },
       "pt-BR": {
+        "introduction": "Uma conclusão",
         "fact": "A conclusão convida os leitores a temer a Deus e guardar seus mandamentos."
+      }
+    }
+  },
+  {
+    "id": "ecc-012-014",
+    "reference": {
+      "book": "ECC",
+      "chapter": 12,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "God's future",
+        "fact": "For God will bring every work into judgment , with every hidden thing , whether it is good , or whether it is evil ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque Deus há de trazer a juízo toda obra, e até tudo o que está encoberto, quer seja bom, quer seja mau."
       }
     }
   }

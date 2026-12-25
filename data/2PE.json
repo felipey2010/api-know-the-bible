@@ -1,5 +1,85 @@
 [
   {
+    "id": "2pe-001-001",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Simon Peter , a servant and apostle of Jesus Christ , to those who have obtained a like precious faith with us in the righteousness of our God and Savior , Jesus Christ :"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Simão Pedro, servo e apóstolo de Jesus Cristo, aos que conosco alcançaram fé igualmente preciosa na justiça do nosso Deus e Salvador Jesus Cristo:"
+      }
+    }
+  },
+  {
+    "id": "2pe-001-002",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Grace to you and peace be multiplied in the knowledge of God and of Jesus our Lord ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Graça e paz vos sejam multiplicadas no pleno conhecimento de Deus e de Jesus nosso Senhor;"
+      }
+    }
+  },
+  {
+    "id": "2pe-001-003",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "seeing that his divine power has granted to us all things that pertain to life and godliness , through the knowledge of him who called us by his own glory and virtue ,"
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "visto como o seu divino poder nos tem dado tudo o que diz respeito à vida e à piedade, pelo pleno conhecimento daquele que nos chamou por sua própria glória e virtude;"
+      }
+    }
+  },
+  {
+    "id": "2pe-001-004",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "by which he's possession",
+        "fact": "by which he has granted to us his precious and exceedingly great promises ; that through these you may become partakers of the divine nature , having escaped from the corruption that is in the world by lust ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de pelas quais ele nos",
+        "fact": "pelas quais ele nos tem dado as suas preciosas e grandíssimas promessas, para que por elas vos torneis participantes da natureza divina, havendo escapado da corrupção, que pela concupiscência há no mundo."
+      }
+    }
+  },
+  {
     "id": "2pe-001-005",
     "reference": {
       "book": "2PE",
@@ -10,10 +90,172 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The letter's list",
         "fact": "The letter lists qualities to add to faith, beginning with virtue and ending with love."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta lista qualidades a acrescentar à fé, começando com virtude e terminando com amor."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-008",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "if these things' identity",
+        "fact": "For if these things are yours and abound , they make you to not be idle or unfruitful in the knowledge of our Lord Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque, se em vós houver e abundarem estas coisas, elas não vos deixarão ociosos nem infrutíferos no pleno conhecimento de nosso Senhor Jesus Cristo."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-009",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For he who lacks these things is blind , seeing only what is near, having forgotten the cleansing from his old sins."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois aquele em quem não há estas coisas é cego, vendo somente o que está perto, havendo-se esquecido da purificação dos seus antigos pecados."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-010",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore's future",
+        "fact": "Therefore , brothers, be more diligent to make your calling and election sure. For if you do these things , you will never stumble ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, irmãos, procurai mais diligentemente fazer firme a vossa vocação e eleição; porque, fazendo isto, nunca jamais tropeçareis."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-011",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "thus you's future",
+        "fact": "For thus you will be richly supplied with the entrance into the eternal Kingdom of our Lord and Savior , Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque assim vos será amplamente concedida a entrada no reino eterno do nosso Senhor e Salvador Jesus Cristo."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-012",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore I's future",
+        "fact": "Therefore I will not be negligent to remind you of these things , though you know them and are established in the present truth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo que estarei sempre pronto para vos lembrar estas coisas, ainda que as saibais, e estejais confirmados na verdade que já está convosco."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-013",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I think it right , as long as I am in this tent, to stir you up by reminding you ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E tendo por justo, enquanto ainda estou neste tabernáculo, despertar-vos com admoestações,"
+      }
+    }
+  },
+  {
+    "id": "2pe-001-014",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A making",
+        "fact": "knowing that the putting off of my tent comes swiftly, even as our Lord Jesus Christ made clear to me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sabendo que brevemente hei de deixar este meu tabernáculo, assim como nosso Senhor Jesus Cristo já mo revelou."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-015",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yes' future",
+        "fact": "Yes , I will make every effort that you may always be able to remember these things even after my departure ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas procurarei diligentemente que também em toda ocasião depois da minha morte tenhais lembrança destas coisas."
       }
     }
   },
@@ -28,9 +270,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writer",
         "fact": "The writer recalls hearing a voice from heaven on the holy mountain."
       },
       "pt-BR": {
+        "introduction": "Um autor",
         "fact": "O autor recorda ter ouvido uma voz do céu no monte santo."
       }
     }
@@ -46,10 +290,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The prophetic word's identity",
         "fact": "The prophetic word is compared to a lamp shining in a dark place."
       },
       "pt-BR": {
+        "introduction": "Uma palavra",
         "fact": "A palavra profética é comparada a uma lâmpada que brilha em lugar escuro."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-020",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "knowing th's identity",
+        "fact": "knowing this first , that no prophecy of Scripture is of private interpretation ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sabendo primeiramente isto: que nenhuma profecia da Escritura é de particular interpretação."
+      }
+    }
+  },
+  {
+    "id": "2pe-001-021",
+    "reference": {
+      "book": "2PE",
+      "chapter": 1,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "prophecy ever's arrival",
+        "fact": "For no prophecy ever came by the will of man , but holy men of God spoke , being moved by the Holy Spirit ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade da profecia nunca",
+        "fact": "Porque a profecia nunca foi produzida por vontade dos homens, mas os homens da parte de Deus falaram movidos pelo Espírito Santo."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-001",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "But false prophets also arose among the people , as false teachers will also be among you , who will secretly bring in destructive heresies, denying even the Master who bought them , bringing on themselves swift destruction."
+      },
+      "pt-BR": {
+        "introduction": "O resgate",
+        "fact": "Mas houve também entre o povo falsos profetas, como entre vós haverá falsos mestres, os quais introduzirão encobertamente heresias destruidoras, negando até o Senhor que os resgatou, trazendo sobre si mesmos repentina destruição."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-002",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Many's future",
+        "fact": "Many will follow their immoral ways , and as a result, the way of the truth will be maligned."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E muitos seguirão as suas dissoluções, e por causa deles será blasfemado o caminho da verdade;"
+      }
+    }
+  },
+  {
+    "id": "2pe-002-003",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "covetousness they's future",
+        "fact": "In covetousness they will exploit you with deceptive words : whose sentence now from of old doesn' t linger, and their destruction will not slumber."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "também, movidos pela ganância, e com palavras fingidas, eles farão de vós negócio; a condenação dos quais já de largo tempo não tarda e a sua destruição não dormita."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-004",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For if God didn' t spare angels when they sinned, but cast them down to Tartarus, and committed them to pits of darkness to be reserved for judgment ;"
+      },
+      "pt-BR": {
+        "introduction": "O entrega",
+        "fact": "Porque se Deus não poupou a anjos quando pecaram, mas lançou-os no inferno, e os entregou aos abismos da escuridão, reservando-os para o juízo;"
       }
     }
   },
@@ -64,10 +430,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Noah's identity",
         "fact": "Noah is described as a preacher of righteousness."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Noé é descrito como pregador da justiça."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-006",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A making",
+        "fact": "and turning the cities of Sodom and Gomorrah into ashes , condemned them to destruction , having made them an example to those who would live in an ungodly way,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "se, reduzindo a cinza as cidades de Sodoma e Gomorra, condenou-as à destruição, havendo-as posto para exemplo aos que vivessem impiamente;"
       }
     }
   },
@@ -82,10 +470,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Lot's identity",
         "fact": "Lot is described as distressed by the lawless deeds he saw and heard."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Ló é descrito como alguém atormentado pelas ações perversas que via e ouvia."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-009",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "then the Lord knows how to deliver the godly out of temptation and to keep the unrighteous under punishment for the day of judgment ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "também sabe o Senhor livrar da tentação os piedosos, e reservar para o dia do juízo os injustos, que já estão sendo castigados;"
+      }
+    }
+  },
+  {
+    "id": "2pe-002-010",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "but chiefly those who walk after the flesh in the lust of defilement and despise authority . Daring , self-willed, they are not afraid to speak evil of dignitaries,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "especialmente aqueles que, seguindo a carne, andam em imundas concupiscências, e desprezam toda autoridade. Atrevidos, arrogantes, não receiam blasfemar das dignidades,"
+      }
+    }
+  },
+  {
+    "id": "2pe-002-011",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "whereas angels' possibility",
+        "fact": "whereas angels, though greater in might and power , don't bring a slanderous judgment against them before the Lord ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "enquanto que os anjos, embora maiores em força e poder, não pronunciam contra eles juízo blasfemo diante do Senhor."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-012",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "these's destruction",
+        "fact": "But these , as unreasoning creatures , born natural animals to be taken and destroyed , speaking evil in matters about which they are ignorant, will in their destroying surely be destroyed ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas estes, como criaturas irracionais, por natureza feitas para serem presas e mortas, blasfemando do que não entendem, perecerão na sua corrupção,"
+      }
+    }
+  },
+  {
+    "id": "2pe-002-013",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "receiving the wages of unrighteousness; people who count it pleasure to revel in the daytime , spots and defects, reveling in their deceit while they feast with you ;"
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "recebendo a paga da sua injustiça; pois que tais homens têm prazer em deleites à luz do dia; nódoas são eles e máculas, deleitando-se em suas dissimulações, quando se banqueteiam convosco;"
+      }
+    }
+  },
+  {
+    "id": "2pe-002-014",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "having eyes full of adultery , and who can't cease from sin, enticing unsettled souls , having a heart trained in greed , accursed children !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "tendo os olhos cheios de adultério e insaciáveis no pecar; engodando as almas inconstantes, tendo um coração exercitado na ganância, filhos de maldição;"
       }
     }
   },
@@ -100,10 +610,272 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Balaam's donkey's identity",
         "fact": "Balaam's donkey is remembered for rebuking a prophet in a human voice."
       },
       "pt-BR": {
+        "introduction": "Uma jumenta",
         "fact": "A jumenta de Balaão é lembrada por repreender um profeta com voz humana."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-017",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "These's identity",
+        "fact": "These are wells without water, clouds driven by a storm , for whom the blackness of darkness has been reserved forever."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Estes são fontes sem água, névoas levadas por uma tempestade, para os quais está reservado o negrume das trevas."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-018",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For , uttering great swelling words of emptiness, they entice in the lusts of the flesh , by licentiousness, those who are indeed escaping from those who live in error ;"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Porque, falando palavras arrogantes de vaidade, nas concupiscências da carne engodam com dissoluções aqueles que mal estão escapando aos que vivem no erro;"
+      }
+    }
+  },
+  {
+    "id": "2pe-002-019",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "prom's identity",
+        "fact": "promising them liberty , while they themselves are bondservants of corruption ; for a man is brought into bondage by whoever overcomes him ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de prometendo-lhes liberdade",
+        "fact": "prometendo-lhes liberdade, quando eles mesmos são escravos da corrupção; porque de quem um homem é vencido, do mesmo é feito escravo."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-020",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "if's identity",
+        "fact": "For if , after they have escaped the defilement of the world through the knowledge of the Lord and Savior Jesus Christ , they are again entangled in it and overcome , the last state has become worse for them than the first ."
+      },
+      "pt-BR": {
+        "introduction": "A mudança de Porquanto se",
+        "fact": "Porquanto se, depois de terem escapado das corrupções do mundo pelo pleno conhecimento do Senhor e Salvador Jesus Cristo, ficam de novo envolvidos nelas e vencidos, tornou-se-lhes o último estado pior que o primeiro."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-021",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "For it would be better for them not to have known the way of righteousness , than after knowing it , to turn back from the holy commandment delivered to them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque melhor lhes fora não terem conhecido o caminho da justiça, do que, conhecendo-o, desviarem-se do santo mandamento que lhes fora dado."
+      }
+    }
+  },
+  {
+    "id": "2pe-002-022",
+    "reference": {
+      "book": "2PE",
+      "chapter": 2,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "But it has happened to them according to the true proverb , \" The dog turns to his own vomit again ,\" and \" the sow that has washed to wallowing in the mire .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Deste modo sobreveio-lhes o que diz este provérbio verdadeiro; Volta o cão ao seu vômito, e a porca lavada volta a revolver-se no lamaçal."
+      }
+    }
+  },
+  {
+    "id": "2pe-003-001",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This is now , beloved, the second letter that I have written to you ; and in both of them I stir up your sincere mind by reminding you"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Amados, já é esta a segunda carta que vos escrevo; em ambas as quais desperto com admoestações o vosso ânimo sincero;"
+      }
+    }
+  },
+  {
+    "id": "2pe-003-002",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that you's instruction",
+        "fact": "that you should remember the words which were spoken before by the holy prophets and the commandment of us, the apostles of the Lord and Savior ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "para que vos lembreis das palavras que dantes foram ditas pelos santos profetas, e do mandamento do Senhor e Salvador, dado mediante os vossos apóstolos;"
+      }
+    }
+  },
+  {
+    "id": "2pe-003-003",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "knowing this first's future",
+        "fact": "knowing this first , that in the last days mockers will come , walking after their own lusts"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sabendo primeiro isto, que nos últimos dias virão escarnecedores com zombaria andando segundo as suas próprias concupiscências,"
+      }
+    }
+  },
+  {
+    "id": "2pe-003-004",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "saying's identity",
+        "fact": "and saying , \" Where is the promise of his coming ? For , from the day that the fathers fell asleep , all things continue as they were from the beginning of the creation .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e dizendo: Onde está a promessa da sua vinda? porque desde que os pais dormiram, todas as coisas permanecem como desde o princípio da criação."
+      }
+    }
+  },
+  {
+    "id": "2pe-003-005",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For they willfully forget that there were heavens from of old , and an earth formed out of water and amid water by the word of God ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Pois eles de propósito ignoram isto, que pela palavra de Deus já desde a antiguidade existiram os céus e a terra, que foi tirada da água e no meio da água subsiste;"
+      }
+    }
+  },
+  {
+    "id": "2pe-003-006",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "by which means the world that existed then , being overflowed with water , perished."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "pelas quais coisas pereceu o mundo de então, afogado em água;"
+      }
+    }
+  },
+  {
+    "id": "2pe-003-007",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But the heavens that exist now and the earth , by the same word have been stored up for fire , being reserved against the day of judgment and destruction of ungodly men ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão dos céus",
+        "fact": "mas os céus e a terra de agora, pela mesma palavra, têm sido guardados para o fogo, sendo reservados para o dia do juízo e da perdição dos homens ímpios."
       }
     }
   },
@@ -118,10 +890,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A letter",
         "fact": "The letter contrasts one day with a thousand years to illustrate God's patience."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta contrasta um dia com mil anos para ilustrar a paciência de Deus."
+      }
+    }
+  },
+  {
+    "id": "2pe-003-010",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "But the day of the Lord will come as a thief in the night, in which the heavens will pass away with a great noise , and the elements will be dissolved with fervent heat ; and the earth and the works that are in it will be burned up ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro de Virá",
+        "fact": "Virá, pois, como ladrão o dia do Senhor, no qual os céus passarão com grande estrondo, e os elementos, ardendo, se dissolverão, e a terra, e as obras que nela há, serão descobertas."
+      }
+    }
+  },
+  {
+    "id": "2pe-003-011",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore's future",
+        "fact": "Therefore , since all these things will be destroyed like this , what kind of people ought you to be in holy living and godliness ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, uma vez que todas estas coisas hão de ser assim dissolvidas, que pessoas não deveis ser em santidade e piedade,"
+      }
+    }
+  },
+  {
+    "id": "2pe-003-012",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "looking for's future",
+        "fact": "looking for and earnestly desiring the coming of the day of God , which will cause the burning heavens to be dissolved , and the elements will melt with fervent heat ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "aguardando, e desejando ardentemente a vinda do dia de Deus, em que os céus, em fogo se dissolverão, e os elementos, ardendo, se fundirão?"
       }
     }
   },
@@ -136,10 +970,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The's promise",
         "fact": "The promised new heavens and new earth are described as a home for righteousness."
       },
       "pt-BR": {
+        "introduction": "A identidade dos novos céus",
         "fact": "Os novos céus e a nova terra prometidos são descritos como morada da justiça."
+      }
+    }
+  },
+  {
+    "id": "2pe-003-014",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore's discovery",
+        "fact": "Therefore , beloved, seeing that you look for these things , be diligent to be found in peace , without defect and blameless in his sight."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo que, amados, como estais aguardando estas coisas, procurai diligentemente que por ele sejais achados imaculados e irrepreensível em paz;"
       }
     }
   },
@@ -154,10 +1010,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "Peter acknowledges that some parts of Paul's letters are difficult to understand."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Pedro reconhece que há trechos difíceis de entender nas cartas de Paulo."
+      }
+    }
+  },
+  {
+    "id": "2pe-003-017",
+    "reference": {
+      "book": "2PE",
+      "chapter": 3,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You therefore's burden",
+        "fact": "You therefore , beloved, knowing these things beforehand , beware , lest being carried away with the error of the wicked , you fall from your own steadfastness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vós, portanto, amados, sabendo isto de antemão, guardai-vos de que pelo engano dos homens perversos sejais juntamente arrebatados, e descaiais da vossa firmeza;"
       }
     }
   },
@@ -172,9 +1050,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The closing instruction's identity",
         "fact": "The closing instruction is to grow in grace and knowledge of Jesus Christ."
       },
       "pt-BR": {
+        "introduction": "Uma orientação",
         "fact": "A orientação final é crescer na graça e no conhecimento de Jesus Cristo."
       }
     }

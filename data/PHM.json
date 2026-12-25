@@ -10,10 +10,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A letter",
         "fact": "The letter greets Philemon and the church meeting in his house."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta saúda Filemom e a igreja que se reúne na casa dele."
+      }
+    }
+  },
+  {
+    "id": "phm-001-003",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Grace to you and peace from God our Father and the Lord Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Graças a vós, e paz da parte de Deus nosso Pai, e do Senhor Jesus Cristo."
       }
     }
   },
@@ -28,10 +50,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul thanks God when he remembers Philemon in prayer."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo agradece a Deus quando se lembra de Filemom em oração."
+      }
+    }
+  },
+  {
+    "id": "phm-001-005",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "hearing of your love and of the faith which you have toward the Lord Jesus and toward all the saints,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "ao ouvir falar do amor e da fé que tens para com o Senhor Jesus e para com todos os santos;"
+      }
+    }
+  },
+  {
+    "id": "phm-001-006",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "that the fellowship of your faith may become effective in the knowledge of every good thing which is in us in Christ Jesus ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para que a comunicação da tua fé se torne eficaz, no pleno conhecimento de todo o bem que em nós há para com Cristo."
+      }
+    }
+  },
+  {
+    "id": "phm-001-007",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For we have much joy and comfort in your love, because the hearts of the saints have been refreshed through you , brother."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de tive grande gozo",
+        "fact": "Pois tive grande gozo e consolação no teu amor, porque por ti, irmão, os corações dos santos têm sido reanimados."
+      }
+    }
+  },
+  {
+    "id": "phm-001-008",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Therefore though I have all boldness in Christ to command you that which is appropriate,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo que, embora tenha em Cristo plena liberdade para te mandar o que convém,"
       }
     }
   },
@@ -46,9 +150,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul appeals for Onesimus while imprisoned."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo intercede por Onésimo enquanto está preso."
       }
     }
@@ -64,10 +170,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Paul says Onesimus' possession",
         "fact": "Paul says Onesimus has become useful both to him and to Philemon."
       },
       "pt-BR": {
+        "introduction": "A mudança",
         "fact": "Paulo diz que Onésimo se tornou útil tanto para ele quanto para Filemom."
+      }
+    }
+  },
+  {
+    "id": "phm-001-012",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I am sending him back. Therefore receive him , that is , my own heart ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "eu to torno a enviar, a ele que é o meu próprio coração."
+      }
+    }
+  },
+  {
+    "id": "phm-001-013",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "whom I desired to keep with me , that on your behalf he might serve me in my chains for the Good News ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu bem quisera retê-lo comigo, para que em teu lugar me servisse nas prisões do evangelho;"
       }
     }
   },
@@ -82,9 +230,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul wanted Philemon's good deed to be voluntary."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo queria que a boa ação de Filemom fosse voluntária."
       }
     }
@@ -100,9 +250,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul asks Philemon to receive Onesimus as a beloved brother beyond his status as a slave."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo pede que Filemom receba Onésimo como irmão amado, além de sua condição de escravo."
       }
     }
@@ -118,10 +270,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul offers to pay any debt Onesimus owes Philemon."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo se oferece para pagar qualquer dívida de Onésimo com Filemom."
+      }
+    }
+  },
+  {
+    "id": "phm-001-020",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Yes , brother, let me have joy from you in the Lord . Refresh my heart in the Lord ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sim, irmão, eu quisera regozijar-me de ti no Senhor; reanima o meu coração em Cristo."
+      }
+    }
+  },
+  {
+    "id": "phm-001-021",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Having confidence in your obedience , I write to you , knowing that you will do even beyond what I say ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Escrevo-te confiado na tua obediência, sabendo que farás ainda mais do que peço."
       }
     }
   },
@@ -136,9 +330,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul asks Philemon to prepare a guest room for him."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo pede a Filemom que lhe prepare um quarto de hóspedes."
       }
     }
@@ -154,9 +350,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Epaphras sends greetings as Paul's fellow prisoner."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Epafras envia saudações como companheiro de prisão de Paulo."
       }
     }
@@ -172,10 +370,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul names Mark, Aristarchus, Demas and Luke as fellow workers."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo menciona Marcos, Aristarco, Demas e Lucas como colaboradores."
+      }
+    }
+  },
+  {
+    "id": "phm-001-025",
+    "reference": {
+      "book": "PHM",
+      "chapter": 1,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "our Lord's grace",
+        "fact": "The grace of our Lord Jesus Christ be with your spirit . Amen."
+      },
+      "pt-BR": {
+        "introduction": "Uma graça",
+        "fact": "A graça do Senhor Jesus Cristo seja com o vosso espírito."
       }
     }
   }

@@ -1,5 +1,45 @@
 [
   {
+    "id": "2th-001-001",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Paul , Silvanus , and Timothy , to the assembly of the Thessalonians in God our Father and the Lord Jesus Christ :"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Paulo, Silvano e Timóteo à igreja dos tessalonicenses, em Deus nosso Pai e no Senhor Jesus Cristo:"
+      }
+    }
+  },
+  {
+    "id": "2th-001-002",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Grace to you and peace from God our Father and the Lord Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Graças a vós, e paz da parte de Deus Pai e do Senhor Jesus Cristo."
+      }
+    }
+  },
+  {
     "id": "2th-001-003",
     "reference": {
       "book": "2TH",
@@ -10,9 +50,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writers",
         "fact": "The writers thank God for the Thessalonians' growing faith and increasing love for one another."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Os autores agradecem a Deus pelo crescimento da fé dos tessalonicenses e do amor que tinham uns pelos outros."
       }
     }
@@ -28,10 +70,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul praises the Thessalonians' endurance and faith amid persecution."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo elogia a perseverança e a fé dos tessalonicenses em meio às perseguições."
+      }
+    }
+  },
+  {
+    "id": "2th-001-005",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This is an obvious sign of the righteous judgment of God , to the end that you may be counted worthy of God 's Kingdom, for which you also suffer ."
+      },
+      "pt-BR": {
+        "introduction": "Um que",
+        "fact": "o que é prova clara do justo juízo de Deus, para que sejais havidos por dignos do reino de Deus, pelo qual também padeceis;"
+      }
+    }
+  },
+  {
+    "id": "2th-001-006",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For it is a righteous thing with God to repay affliction to those who afflict you ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "se de fato é justo diante de Deus que ele dê em paga tribulação aos que vos atribulam,"
+      }
+    }
+  },
+  {
+    "id": "2th-001-007",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "and to give relief to you who are afflicted with us when the Lord Jesus is revealed from heaven with his mighty angels in flaming fire,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e a vós, que sois atribulados, alívio juntamente conosco, quando do céu se manifestar o Senhor Jesus com os anjos do seu poder em chama de fogo,"
+      }
+    }
+  },
+  {
+    "id": "2th-001-008",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "punishing those who don' t know God , and to those who don' t obey the Good News of our Lord Jesus ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e tomar vingança dos que não conhecem a Deus e dos que não conhecem a Deus e dos que não obedecem ao evangelho de nosso Senhor Jesus;"
+      }
+    }
+  },
+  {
+    "id": "2th-001-009",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "who's future",
+        "fact": "who will pay the penalty : eternal destruction from the face of the Lord and from the glory of his might ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "os quais sofrerão, como castigo, a perdição eterna, banidos da face do senhor e da glória do seu poder,"
+      }
+    }
+  },
+  {
+    "id": "2th-001-010",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "when he comes in that day to be glorified in his saints and to be admired among all those who have believed , because our testimony to you was believed ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "quando naquele dia ele vier para ser glorificado nos seus santos e para ser admirado em todos os que tiverem crido {porquanto o nosso testemunho foi crido entre vós}."
       }
     }
   },
@@ -46,10 +210,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A future",
         "fact": "The writers pray that God will bring the readers' good intentions to fulfillment."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Os autores oram para que Deus leve a bom termo as boas intenções dos leitores."
+      }
+    }
+  },
+  {
+    "id": "2th-001-012",
+    "reference": {
+      "book": "2TH",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "that the name of our Lord Jesus may be glorified in you , and you in him , according to the grace of our God and the Lord Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para que o nome de nosso Senhor Jesus seja glorificado em vós, e vós nele, segundo a graça de nosso Deus e do Senhor Jesus Cristo."
       }
     }
   },
@@ -64,10 +250,252 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A possession",
         "fact": "The letter warns readers against reports that the day of the Lord had already come."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta alerta os leitores contra notícias de que o dia do Senhor já teria chegado."
+      }
+    }
+  },
+  {
+    "id": "2th-002-003",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Let no one deceive you in any way . For it will not be unless the rebellion comes first , and the man of sin is revealed, the son of destruction."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ninguém de modo algum vos engane; porque isto não sucederá sem que venha primeiro a apostasia e seja revelado o homem do pecado, o filho da perdição,"
+      }
+    }
+  },
+  {
+    "id": "2th-002-004",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "He opposes' identity",
+        "fact": "He opposes and exalts himself against all that is called God or that is worshiped, so that he sits as God in the temple of God , setting himself up as God ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "aquele que se opõe e se levanta contra tudo o que se chama Deus ou é objeto de adoração, de sorte que se assenta no santuário de Deus, apresentando-se como Deus."
+      }
+    }
+  },
+  {
+    "id": "2th-002-005",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Don't you remember that when I was still with you , I told you these things ?"
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Não vos lembrais de que eu vos dizia estas coisas quando ainda estava convosco?"
+      }
+    }
+  },
+  {
+    "id": "2th-002-006",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "you know what's identity",
+        "fact": "Now you know what is restraining him , to the end that he may be revealed in his own season ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E agora vós sabeis o que o detém para que a seu próprio tempo seja revelado."
+      }
+    }
+  },
+  {
+    "id": "2th-002-007",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For the mystery of lawlessness already works . Only there is one who restrains now , until he is taken out of the way ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois o mistério da iniqüidade já opera; somente há um que agora o detém até que seja posto fora;"
+      }
+    }
+  },
+  {
+    "id": "2th-002-008",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the lawless one's future",
+        "fact": "Then the lawless one will be revealed, whom the Lord will kill with the breath of his mouth and destroy by the manifestation of his coming ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e então será revelado esse iníquo, a quem o Senhor Jesus matará como o sopro de sua boca e destruirá com a manifestação da sua vinda;"
+      }
+    }
+  },
+  {
+    "id": "2th-002-009",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "even he whose coming's identity",
+        "fact": "even he whose coming is according to the working of Satan with all power and signs and lying wonders ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma esse",
+        "fact": "a esse iníquo cuja vinda é segundo a eficácia de Satanás com todo o poder e sinais e prodígios de mentira,"
+      }
+    }
+  },
+  {
+    "id": "2th-002-010",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "and with all deception of wickedness for those who are being lost, because they didn' t receive the love of the truth, that they might be saved ."
+      },
+      "pt-BR": {
+        "introduction": "A recebimento",
+        "fact": "e com todo o engano da injustiça para os que perecem, porque não receberam o amor da verdade para serem salvos."
+      }
+    }
+  },
+  {
+    "id": "2th-002-011",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "of this' instruction",
+        "fact": "Because of this , God sends them a powerful delusion , that they should believe a lie ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E por isso Deus lhes envia a operação do erro, para que creiam na mentira;"
+      }
+    }
+  },
+  {
+    "id": "2th-002-012",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that they all's possibility",
+        "fact": "that they all might be judged who didn' t believe the truth, but had pleasure in unrighteousness."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "para que sejam julgados todos os que não creram na verdade, antes tiveram prazer na injustiça."
+      }
+    }
+  },
+  {
+    "id": "2th-002-013",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But we are bound to always give thanks to God for you , brothers loved by the Lord , because God chose you from the beginning for salvation through sanctification of the Spirit and belief in the truth,"
+      },
+      "pt-BR": {
+        "introduction": "O escolha",
+        "fact": "Mas nós devemos sempre dar graças a Deus por vós, irmãos, amados do Senhor, porque Deus vos escolheu desde o princípio para a santificação do espírito e a fé na verdade,"
+      }
+    }
+  },
+  {
+    "id": "2th-002-014",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "to which he's calling",
+        "fact": "to which he called you through our Good News , for the obtaining of the glory of our Lord Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "O chamado de isso vos",
+        "fact": "e para isso vos chamou pelo nosso evangelho, para alcançardes a glória de nosso Senhor Jesus Cristo."
       }
     }
   },
@@ -82,10 +510,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A reception",
         "fact": "The letter asks readers to hold to teachings received by speech or letter."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta pede aos leitores que conservem os ensinamentos recebidos oralmente ou por carta."
+      }
+    }
+  },
+  {
+    "id": "2th-002-016",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A gift",
+        "fact": "Now our Lord Jesus Christ himself, and God our Father , who loved us and gave us eternal comfort and good hope through grace ,"
+      },
+      "pt-BR": {
+        "introduction": "O dom do próprio Senhor nosso",
+        "fact": "E o próprio Senhor nosso, Jesus Cristo, e Deus nosso Pai que nos amou e pela graça nos deu uma eterna consolação e boa esperança,"
+      }
+    }
+  },
+  {
+    "id": "2th-002-017",
+    "reference": {
+      "book": "2TH",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "comfort your hearts and establish you in every good work and word ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "console os vossos corações e os confirme em toda boa obra e palavra."
       }
     }
   },
@@ -100,10 +570,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writers",
         "fact": "The writers request prayer for the Lord's message to spread swiftly."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Os autores pedem oração para que a mensagem do Senhor se espalhe rapidamente."
+      }
+    }
+  },
+  {
+    "id": "2th-003-003",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Lord's identity",
+        "fact": "But the Lord is faithful , who will establish you and guard you from the evil one ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas fiel é o Senhor, o qual vos confirmará e guardará do maligno."
+      }
+    }
+  },
+  {
+    "id": "2th-003-004",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "We have confidence in the Lord concerning you , that you both do and will do the things we command ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E, quanto a vós, confiamos no Senhor que não só fazeis, mas fareis o que vos mandamos."
+      }
+    }
+  },
+  {
+    "id": "2th-003-005",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "May the Lord direct your hearts into God ' s love and into the perseverance of Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, o Senhor encaminhe os vossos corações no amor de Deus e na constância de Cristo."
+      }
+    }
+  },
+  {
+    "id": "2th-003-006",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "we command you's reception",
+        "fact": "Now we command you , brothers, in the name of our Lord Jesus Christ , that you withdraw yourselves from every brother who walks in rebellion and not after the tradition which they received from us ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "mandamo-vos, irmãos, em nome do Senhor Jesus Cristo, que vos aparteis de todo irmão que anda desordenadamente, e não segundo a tradição que de nós recebestes."
+      }
+    }
+  },
+  {
+    "id": "2th-003-007",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For you know how you ought to imitate us . For we didn't behave ourselves rebelliously among you ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque vós mesmos sabeis como deveis imitar-nos, pois que não nos portamos desordenadamente entre vós,"
       }
     }
   },
@@ -118,10 +690,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writers",
         "fact": "The writers worked night and day to avoid burdening anyone."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Os autores trabalharam noite e dia para não pesar sobre ninguém."
+      }
+    }
+  },
+  {
+    "id": "2th-003-009",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "This' identity",
+        "fact": "This was not because we don' t have the right , but to make ourselves an example to you , that you should imitate us ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não porque não tivéssemos direito, mas para vos dar nós mesmos exemplo, para nos imitardes."
       }
     }
   },
@@ -136,10 +730,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A warning",
         "fact": "The warning about eating concerns people unwilling to work."
       },
       "pt-BR": {
+        "introduction": "Uma advertência",
         "fact": "A advertência sobre comer se dirige a quem não quer trabalhar."
+      }
+    }
+  },
+  {
+    "id": "2th-003-013",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But you , brothers, don't be weary in doing what is right."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vós, porém, irmãos, não vos canseis de fazer o bem."
+      }
+    }
+  },
+  {
+    "id": "2th-003-014",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "If any man doesn' t obey our word in this letter , note that man and have no company with him , to the end that he may be ashamed ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas, se alguém não obedecer à nossa palavra por esta carta, notai-o e não tenhais relações com ele, para que se envergonhe;"
       }
     }
   },
@@ -154,10 +790,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul urges readers to warn a disobedient believer as a brother rather than treat him as an enemy."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo orienta os leitores a advertir o desobediente como irmão, sem tratá-lo como inimigo."
+      }
+    }
+  },
+  {
+    "id": "2th-003-016",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Now may the Lord of peace himself give you peace at all times in all ways. The Lord be with you all ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, o próprio Senhor da paz vos dê paz sempre e de toda maneira. O Senhor seja com todos vós."
       }
     }
   },
@@ -172,10 +830,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Paul's identity",
         "fact": "Paul identifies his handwritten greeting as a mark of his letters."
       },
       "pt-BR": {
+        "introduction": "A identidade de Paulo",
         "fact": "Paulo identifica a saudação escrita de próprio punho como marca de suas cartas."
+      }
+    }
+  },
+  {
+    "id": "2th-003-018",
+    "reference": {
+      "book": "2TH",
+      "chapter": 3,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "our Lord's grace",
+        "fact": "The grace of our Lord Jesus Christ be with you all . Amen."
+      },
+      "pt-BR": {
+        "introduction": "Uma graça",
+        "fact": "A graça de nosso Senhor Jesus Cristo seja com todos vós."
       }
     }
   }

@@ -1,5 +1,245 @@
 [
   {
+    "id": "eph-001-001",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Paul's future",
+        "fact": "Paul , an apostle of Christ Jesus through the will of God , to the saints who are at Ephesus , and the faithful in Christ Jesus :"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Paulo",
+        "fact": "Paulo, apóstolo de Cristo Jesus pela vontade de Deus, aos santos que estão em Éfeso, e fiéis em Cristo Jesus:"
+      }
+    }
+  },
+  {
+    "id": "eph-001-002",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Grace to you and peace from God our Father and the Lord Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Graça a vós, e paz da parte de Deus nosso Pai, e do Senhor Jesus Cristo."
+      }
+    }
+  },
+  {
+    "id": "eph-001-003",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A blessing",
+        "fact": "Blessed be the God and Father of our Lord Jesus Christ , who has blessed us with every spiritual blessing in the heavenly places in Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "A bênção de Bendito seja o Deus",
+        "fact": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, o qual nos abençoou com todas as bênçãos espirituais nas regiões celestes em Cristo;"
+      }
+    }
+  },
+  {
+    "id": "eph-001-004",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "even as he's choice",
+        "fact": "even as he chose us in him before the foundation of the world , that we would be holy and without defect before him in love,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "como também nos elegeu nele antes da fundação do mundo, para sermos santos e irrepreensíveis diante dele em amor;"
+      }
+    }
+  },
+  {
+    "id": "eph-001-005",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "having predestined us for adoption as children through Jesus Christ to himself , according to the good pleasure of his desire ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e nos predestinou para sermos filhos de adoção por Jesus Cristo, para si mesmo, segundo o beneplácito de sua vontade,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-006",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A gift",
+        "fact": "to the praise of the glory of his grace , by which he freely gave us favor in the Beloved."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "para o louvor da glória da sua graça, a qual nos deu gratuitamente no Amado;"
+      }
+    }
+  },
+  {
+    "id": "eph-001-007",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "In him we have our redemption through his blood, the forgiveness of our trespasses , according to the riches of his grace"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "em quem temos a redenção pelo seu sangue, a redenção dos nossos delitos, segundo as riquezas da sua graça,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-008",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "which he's making",
+        "fact": "which he made to abound toward us in all wisdom and prudence ,"
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "que ele fez abundar para conosco em toda a sabedoria e prudência,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-009",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "making known to us the mystery of his will , according to his good pleasure which he purposed in him"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "fazendo-nos conhecer o mistério da sua vontade, segundo o seu beneplácito, que nele propôs"
+      }
+    }
+  },
+  {
+    "id": "eph-001-010",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "to an administration of the fullness of the times , to sum up all things in Christ , the things in the heavens and the things on the earth , in him ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "para a dispensação da plenitude dos tempos, de fazer convergir em Cristo todas as coisas, tanto as que estão nos céus como as que estão na terra,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-011",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "We were also assigned an inheritance in him , having been foreordained according to the purpose of him who does all things after the counsel of his will ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "nele, digo, no qual também fomos feitos herança, havendo sido predestinados conforme o propósito daquele que faz todas as coisas segundo o conselho da sua vontade,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-012",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A instruction",
+        "fact": "to the end that we should be to the praise of his glory , we who had before hoped in Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "com o fim de sermos para o louvor da sua glória, nós, os que antes havíamos esperado em Cristo;"
+      }
+    }
+  },
+  {
     "id": "eph-001-013",
     "reference": {
       "book": "EPH",
@@ -10,10 +250,332 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The letter's description",
         "fact": "The letter describes the promised Holy Spirit as a seal and a guarantee of inheritance."
       },
       "pt-BR": {
+        "introduction": "A descrição da carta",
         "fact": "A carta descreve o Espírito Santo prometido como selo e garantia da herança."
+      }
+    }
+  },
+  {
+    "id": "eph-001-015",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "For this cause I also , having heard of the faith in the Lord Jesus which is among you and the love which you have toward all the saints,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso também eu, tendo ouvido falar da fé que entre vós há no Senhor Jesus e do vosso amor para com todos os santos,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-016",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "don' t cease to give thanks for you , making mention of you in my prayers ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "não cesso de dar graças por vós, lembrando-me de vós nas minhas orações,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-017",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "that the God of our Lord Jesus Christ , the Father of glory , may give to you a spirit of wisdom and revelation in the knowledge of him ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para que o Deus de nosso Senhor Jesus Cristo, o Pai da glória, vos dê o espírito de sabedoria e de revelação no pleno conhecimento dele;"
+      }
+    }
+  },
+  {
+    "id": "eph-001-018",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "having the eyes of your hearts enlightened , that you may know what is the hope of his calling , and what are the riches of the glory of his inheritance in the saints,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sendo iluminados os olhos do vosso coração, para que saibais qual seja a esperança da sua vocação, e quais as riquezas da glória da sua herança nos santos,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-019",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "what's identity",
+        "fact": "and what is the exceeding greatness of his power toward us who believe , according to that working of the strength of his might"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e qual a suprema grandeza do seu poder para conosco, os que cremos, segundo a operação da força do seu poder,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-020",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A making",
+        "fact": "which he worked in Christ when he raised him from the dead and made him to sit at his right hand in the heavenly places,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "que operou em Cristo, ressuscitando-o dentre os mortos e fazendo-o sentar-se à sua direita nos céus,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-021",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "far above all rule's identity",
+        "fact": "far above all rule, authority , power , dominion , and every name that is named , not only in this age, but also in that which is to come ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "muito acima de todo principado, e autoridade, e poder, e domínio, e de todo nome que se nomeia, não só neste século, mas também no vindouro;"
+      }
+    }
+  },
+  {
+    "id": "eph-001-022",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A gift",
+        "fact": "He put all things in subjection under his feet , and gave him to be head over all things for the assembly ,"
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "e sujeitou todas as coisas debaixo dos seus pés, e para ser cabeça sobre todas as coisas o deu à igreja,"
+      }
+    }
+  },
+  {
+    "id": "eph-001-023",
+    "reference": {
+      "book": "EPH",
+      "chapter": 1,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "which's identity",
+        "fact": "which is his body , the fullness of him who fills all in all ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "que é o seu corpo, o complemento daquele que cumpre tudo em todas as coisas."
+      }
+    }
+  },
+  {
+    "id": "eph-002-001",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "You were made alive when you were dead in transgressions and sins ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ele vos vivificou, estando vós mortos nos vossos delitos e pecados,"
+      }
+    }
+  },
+  {
+    "id": "eph-002-002",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "which you once's journey",
+        "fact": "in which you once walked according to the course of this world , according to the prince of the power of the air, the spirit who now works in the children of disobedience."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "nos quais outrora andastes, segundo o curso deste mundo, segundo o príncipe das potestades do ar, do espírito que agora opera nos filhos de desobediência,"
+      }
+    }
+  },
+  {
+    "id": "eph-002-003",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "We also all once's life",
+        "fact": "We also all once lived among them in the lusts of our flesh , doing the desires of the flesh and of the mind , and were by nature children of wrath , even as the rest ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "entre os quais todos nós também antes andávamos nos desejos da nossa carne, fazendo a vontade da carne e dos pensamentos; e éramos por natureza filhos da ira, como também os demais."
+      }
+    }
+  },
+  {
+    "id": "eph-002-004",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But God , being rich in mercy , for his great love with which he loved us ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas Deus, sendo rico em misericórdia, pelo seu muito amor com que nos amou,"
+      }
+    }
+  },
+  {
+    "id": "eph-002-005",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "even when we's identity",
+        "fact": "even when we were dead through our trespasses , made us alive together with Christ — by grace you have been saved —"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "estando nós ainda mortos em nossos delitos, nos vivificou juntamente com Cristo {pela graça sois salvos},"
+      }
+    }
+  },
+  {
+    "id": "eph-002-006",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A making",
+        "fact": "and raised us up with him , and made us to sit with him in the heavenly places in Christ Jesus ,"
+      },
+      "pt-BR": {
+        "introduction": "O feito de ressuscitou juntamente com ele",
+        "fact": "e nos ressuscitou juntamente com ele, e com ele nos fez sentar nas regiões celestes em Cristo Jesus,"
+      }
+    }
+  },
+  {
+    "id": "eph-002-007",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "that in the ages to come he might show the exceeding riches of his grace in kindness toward us in Christ Jesus ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para mostrar nos séculos vindouros a suprema riqueza da sua graça, pela sua bondade para conosco em Cristo Jesus."
       }
     }
   },
@@ -28,10 +590,172 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Salvation's identity",
         "fact": "Salvation is described as a gift of grace, and good works as a purpose for those created in Christ."
       },
       "pt-BR": {
+        "introduction": "A identidade",
         "fact": "A salvação é descrita como dádiva da graça, e as boas obras como propósito de quem foi criado em Cristo."
+      }
+    }
+  },
+  {
+    "id": "eph-002-011",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Therefore remember that once you , the Gentiles in the flesh , who are called \"uncircumcision\" by that which is called \" circumcision \" ( in the flesh , made by hands ),"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, lembrai-vos que outrora vós, gentios na carne, chamam circuncisão, feita pela mão dos homens,"
+      }
+    }
+  },
+  {
+    "id": "eph-002-012",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that you's identity",
+        "fact": "that you were at that time separate from Christ , alienated from the commonwealth of Israel , and strangers from the covenants of the promise , having no hope and without God in the world ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "estáveis naquele tempo sem Cristo, separados da comunidade de Israel, e estranhos aos pactos da promessa, não tendo esperança, e sem Deus no mundo."
+      }
+    }
+  },
+  {
+    "id": "eph-002-013",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But now in Christ Jesus you who once were far off are made near in the blood of Christ ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de agora",
+        "fact": "Mas agora, em Cristo Jesus, vós, que antes estáveis longe, já pelo sangue de Cristo chegastes perto."
+      }
+    }
+  },
+  {
+    "id": "eph-002-014",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For he is our peace , who made both one , and broke down the middle wall of separation,"
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Porque ele é a nossa paz, o qual de ambos os povos fez um; e, derrubando a parede de separação que estava no meio, na sua carne desfez a inimizade,"
+      }
+    }
+  },
+  {
+    "id": "eph-002-015",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "having abolished in his flesh the hostility , the law of commandments contained in ordinances , that he might create in himself one new man of the two , making peace ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "isto é, a lei dos mandamentos contidos em ordenanças, para criar, em si mesmo, dos dois um novo homem, assim fazendo a paz,"
+      }
+    }
+  },
+  {
+    "id": "eph-002-016",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "and might reconcile them both in one body to God through the cross , having killed the hostility through it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e pela cruz reconciliar ambos com Deus em um só corpo, tendo por ela matado a inimizade;"
+      }
+    }
+  },
+  {
+    "id": "eph-002-017",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A arrival",
+        "fact": "He came and preached peace to you who were far off and to those who were near ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "e, vindo, ele evangelizou paz a vós que estáveis longe, e paz aos que estavam perto;"
+      }
+    }
+  },
+  {
+    "id": "eph-002-018",
+    "reference": {
+      "book": "EPH",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For through him we both have our access in one Spirit to the Father ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque por ele ambos temos acesso ao Pai em um mesmo Espírito."
       }
     }
   },
@@ -46,10 +770,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Chr's identity",
         "fact": "Christ is called the cornerstone of a building whose foundation includes apostles and prophets."
       },
       "pt-BR": {
+        "introduction": "A lista",
         "fact": "Cristo é chamado de pedra angular de um edifício cujo fundamento inclui apóstolos e profetas."
+      }
+    }
+  },
+  {
+    "id": "eph-003-001",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For this cause I , Paul , am the prisoner of Christ Jesus on behalf of you Gentiles ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por esta razão eu, Paulo, o prisioneiro de Cristo Jesus por amor de vós gentios..."
+      }
+    }
+  },
+  {
+    "id": "eph-003-002",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "if it is so that you have heard of the administration of that grace of God which was given me toward you ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Se é que tendes ouvido a dispensação da graça de Deus, que para convosco me foi dada;"
+      }
+    }
+  },
+  {
+    "id": "eph-003-003",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "how that by revelation the mystery was made known to me , as I wrote before in few words ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de como pela revelação me",
+        "fact": "como pela revelação me foi manifestado o mistério, conforme acima em poucas palavras vos escrevi,"
+      }
+    }
+  },
+  {
+    "id": "eph-003-004",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "by which's reading",
+        "fact": "by which , when you read, you can perceive my understanding in the mystery of Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "pelo que, quando ledes, podeis perceber a minha compreensão do mistério de Cristo,"
+      }
+    }
+  },
+  {
+    "id": "eph-003-005",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "which in other generations' identity",
+        "fact": "which in other generations was not made known to the children of men , as it has now been revealed to his holy apostles and prophets in the Spirit ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "o qual em outras gerações não foi manifestado aos filhos dos homens, como se revelou agora no Espírito aos seus santos apóstolos e profetas,"
       }
     }
   },
@@ -64,10 +890,212 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The letter's description",
         "fact": "The letter describes Gentiles as fellow heirs and members of the same body."
       },
       "pt-BR": {
+        "introduction": "A descrição da carta",
         "fact": "A carta descreve os gentios como coerdeiros e membros do mesmo corpo."
+      }
+    }
+  },
+  {
+    "id": "eph-003-007",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "of which I's identity",
+        "fact": "of which I was made a servant according to the gift of that grace of God which was given me according to the working of his power ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de qual fui feito ministro",
+        "fact": "do qual fui feito ministro, segundo o dom da graça de Deus, que me foi dada conforme a operação do seu poder."
+      }
+    }
+  },
+  {
+    "id": "eph-003-008",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "To me's identity",
+        "fact": "To me , the very least of all saints, was this grace given , to preach to the Gentiles the unsearchable riches of Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade da mim",
+        "fact": "A mim, o mínimo de todos os santos, me foi dada esta graça de anunciar aos gentios as riquezas inescrutáveis de Cristo,"
+      }
+    }
+  },
+  {
+    "id": "eph-003-009",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "and to make all men see what is the administration of the mystery which for ages has been hidden in God , who created all things through Jesus Christ,"
+      },
+      "pt-BR": {
+        "introduction": "A criação",
+        "fact": "e demonstrar a todos qual seja a dispensação do mistério que desde os séculos esteve oculto em Deus, que tudo criou,"
+      }
+    }
+  },
+  {
+    "id": "eph-003-010",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "to the intent that now through the assembly the manifold wisdom of God might be made known to the principalities and the powers in the heavenly places,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para que agora seja manifestada, por meio da igreja, aos principados e potestades nas regiões celestes,"
+      }
+    }
+  },
+  {
+    "id": "eph-003-011",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "according to the eternal purpose which he accomplished in Christ Jesus our Lord ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "segundo o eterno propósito que fez em Cristo Jesus nosso Senhor,"
+      }
+    }
+  },
+  {
+    "id": "eph-003-012",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "In him we have boldness and access in confidence through our faith in him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "no qual temos ousadia e acesso em confiança, pela nossa fé nele."
+      }
+    }
+  },
+  {
+    "id": "eph-003-013",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Therefore I ask that you may not lose heart at my troubles for you , which are your glory ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Portanto vos peço que não desfaleçais diante das minhas tribulações por vós, as quais são a vossa glória."
+      }
+    }
+  },
+  {
+    "id": "eph-003-014",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For this cause , I bow my knees to the Father of our Lord Jesus Christ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por esta razão dobro os meus joelhos perante o Pai,"
+      }
+    }
+  },
+  {
+    "id": "eph-003-015",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "from whom every family in heaven and on earth is named ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "do qual toda família nos céus e na terra toma o nome,"
+      }
+    }
+  },
+  {
+    "id": "eph-003-016",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that he's possibility",
+        "fact": "that he would grant you , according to the riches of his glory , that you may be strengthened with power through his Spirit in the inner person,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para que, segundo as riquezas da sua glória, vos conceda que sejais robustecidos com poder pelo seu Espírito no homem interior;"
       }
     }
   },
@@ -82,10 +1110,552 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A prayer",
         "fact": "The prayer asks that believers grasp the breadth, length, height and depth of Christ's love."
       },
       "pt-BR": {
+        "introduction": "Uma oração",
         "fact": "A oração pede que os fiéis compreendam a largura, o comprimento, a altura e a profundidade do amor de Cristo."
+      }
+    }
+  },
+  {
+    "id": "eph-003-020",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "to him who's identity",
+        "fact": "Now to him who is able to do exceedingly abundantly above all that we ask or think , according to the power that works in us ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, àquele que é poderoso para fazer tudo muito mais abundantemente além daquilo que pedimos ou pensamos, segundo o poder que em nós opera,"
+      }
+    }
+  },
+  {
+    "id": "eph-003-021",
+    "reference": {
+      "book": "EPH",
+      "chapter": 3,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "to him be the glory in the assembly and in Christ Jesus to all generations , forever and ever . Amen."
+      },
+      "pt-BR": {
+        "introduction": "Uma esse",
+        "fact": "a esse seja glória na igreja e em Cristo Jesus, por todas as gerações, para todo o sempre. Amém."
+      }
+    }
+  },
+  {
+    "id": "eph-004-001",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I therefore's identity",
+        "fact": "I therefore , the prisoner in the Lord , beg you to walk worthily of the calling with which you were called ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Rogo-vos, pois, eu, o prisioneiro no Senhor, que andeis como é digno da vocação com que fostes chamados,"
+      }
+    }
+  },
+  {
+    "id": "eph-004-002",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "with all lowliness and humility , with patience , bearing with one another in love,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "com toda a humildade e mansidão, com longanimidade, suportando-vos uns aos outros em amor,"
+      }
+    }
+  },
+  {
+    "id": "eph-004-003",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "being eager to keep the unity of the Spirit in the bond of peace ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "procurando diligentemente guardar a unidade do Espírito no vínculo da paz."
+      }
+    }
+  },
+  {
+    "id": "eph-004-004",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is one body and one Spirit , even as you also were called in one hope of your calling ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Há um só corpo e um só Espírito, como também fostes chamados em uma só esperança da vossa vocação;"
+      }
+    }
+  },
+  {
+    "id": "eph-004-005",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "one Lord , one faith , one baptism,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "um só Senhor, uma só fé, um só batismo;"
+      }
+    }
+  },
+  {
+    "id": "eph-004-006",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "one God's identity",
+        "fact": "one God and Father of all , who is over all and through all and in us all ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "um só Deus e Pai de todos, o qual é sobre todos, e por todos e em todos."
+      }
+    }
+  },
+  {
+    "id": "eph-004-007",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But to each one of us , the grace was given according to the measure of the gift of Christ ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Mas a cada um de nós foi dada a graça conforme a medida do dom de Cristo."
+      }
+    }
+  },
+  {
+    "id": "eph-004-008",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore he says' gift",
+        "fact": "Therefore he says , \" When he ascended on high , he led captivity captive, and gave gifts to people .\""
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Por isso foi dito: Subindo ao alto, levou cativo o cativeiro, e deu dons aos homens."
+      }
+    }
+  },
+  {
+    "id": "eph-004-009",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "Now this , \" He ascended \", what is it but that he also first descended into the lower parts of the earth ?"
+      },
+      "pt-BR": {
+        "introduction": "O ascensão",
+        "fact": "Ora, isto-ele subiu-que é, senão que também desceu às partes mais baixas da terra?"
+      }
+    }
+  },
+  {
+    "id": "eph-004-010",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "He who descended's identity",
+        "fact": "He who descended is the one who also ascended far above all the heavens , that he might fill all things ."
+      },
+      "pt-BR": {
+        "introduction": "O descida de Aquele que",
+        "fact": "Aquele que desceu é também o mesmo que subiu muito acima de todos os céus, para cumprir todas as coisas."
+      }
+    }
+  },
+  {
+    "id": "eph-004-011",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A gift",
+        "fact": "He gave some to be apostles; and some , prophets ; and some , evangelists ; and some , shepherds and teachers ;"
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "E ele deu uns como apóstolos, e outros como profetas, e outros como evangelistas, e outros como pastores e mestres,"
+      }
+    }
+  },
+  {
+    "id": "eph-004-012",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "for the perfecting of the saints, to the work of serving , to the building up of the body of Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "tendo em vista o aperfeiçoamento dos santos, para a obra do ministério, para edificação do corpo de Cristo;"
+      }
+    }
+  },
+  {
+    "id": "eph-004-013",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "until we all attain to the unity of the faith and of the knowledge of the Son of God , to a full grown man , to the measure of the stature of the fullness of Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "até que todos cheguemos à unidade da fé e do pleno conhecimento do Filho de Deus, ao estado de homem feito, à medida da estatura da plenitude de Cristo;"
+      }
+    }
+  },
+  {
+    "id": "eph-004-014",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that we's possibility",
+        "fact": "that we may no longer be children , tossed back and forth and carried about with every wind of doctrine , by the trickery of men , in craftiness , after the wiles of error ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para que não mais sejamos meninos, inconstantes, levados ao redor por todo vento de doutrina, pela fraudulência dos homens, pela astúcia tendente à maquinação do erro;"
+      }
+    }
+  },
+  {
+    "id": "eph-004-015",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "speaking truth in love's possibility",
+        "fact": "but speaking truth in love, we may grow up in all things into him who is the head , Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "antes, seguindo a verdade em amor, cresçamos em tudo naquele que é a cabeça, Cristo,"
+      }
+    }
+  },
+  {
+    "id": "eph-004-016",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "from whom all the body , being fitted and knit together through that which every joint supplies , according to the working in measure of each individual part , makes the body increase to the building up of itself in love."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "do qual o corpo inteiro bem ajustado, e ligado pelo auxílio de todas as juntas, segundo a justa operação de cada parte, efetua o seu crescimento para edificação de si mesmo em amor."
+      }
+    }
+  },
+  {
+    "id": "eph-004-017",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "This I say therefore , and testify in the Lord , that you no longer walk as the rest of the Gentiles also walk , in the futility of their mind ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto digo isto, e testifico no Senhor, para que não mais andeis como andam os gentios, na verdade da sua mente,"
+      }
+    }
+  },
+  {
+    "id": "eph-004-018",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "being darkened in their understanding , alienated from the life of God because of the ignorance that is in them , because of the hardening of their hearts ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "entenebrecidos no entendimento, separados da vida de Deus pela ignorância que há neles, pela dureza do seu coração;"
+      }
+    }
+  },
+  {
+    "id": "eph-004-019",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A gift",
+        "fact": "They , having become callous, gave themselves up to lust, to work all uncleanness with greediness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "os quais, tendo-se tornado insensíveis, entregaram-se à lascívia para cometerem com avidez toda sorte de impureza."
+      }
+    }
+  },
+  {
+    "id": "eph-004-020",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But you didn' t learn Christ that way ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas vós não aprendestes assim a Cristo."
+      }
+    }
+  },
+  {
+    "id": "eph-004-021",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "indeed you's message",
+        "fact": "if indeed you heard him and were taught in him , even as truth is in Jesus :"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "se é que o ouvistes, e nele fostes instruídos, conforme é a verdade em Jesus,"
+      }
+    }
+  },
+  {
+    "id": "eph-004-022",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "that you put away, as concerning your former way of life, the old man that grows corrupt after the lusts of deceit,"
+      },
+      "pt-BR": {
+        "introduction": "Uma despojar",
+        "fact": "a despojar-vos, quanto ao procedimento anterior, do velho homem, que se corrompe pelas concupiscências do engano;"
+      }
+    }
+  },
+  {
+    "id": "eph-004-023",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "and that you be renewed in the spirit of your mind ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma vos",
+        "fact": "a vos renovar no espírito da vossa mente;"
+      }
+    }
+  },
+  {
+    "id": "eph-004-024",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "and put on the new man , who in the likeness of God has been created in righteousness and holiness of truth."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "e a vos revestir do novo homem, que segundo Deus foi criado em verdadeira justiça e santidade."
+      }
+    }
+  },
+  {
+    "id": "eph-004-025",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore's identity",
+        "fact": "Therefore , putting away falsehood , speak truth each one with his neighbor , for we are members of one another ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo que deixai a mentira, e falai a verdade cada um com o seu próximo, pois somos membros uns dos outros."
       }
     }
   },
@@ -100,10 +1670,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Readers' identity",
         "fact": "Readers are warned against letting the sun set on their anger."
       },
       "pt-BR": {
+        "introduction": "A identidade dos leitores",
         "fact": "Os leitores são advertidos a não deixar o sol se pôr sobre sua ira."
+      }
+    }
+  },
+  {
+    "id": "eph-004-028",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 28,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Let him who stole steal no more ; but rather let him labor , producing with his hands something that is good , that he may have something to give to him who has need ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Aquele que furtava",
+        "fact": "Aquele que furtava, não furte mais; antes trabalhe, fazendo com as mãos o que é bom, para que tenha o que repartir com o que tem necessidade."
       }
     }
   },
@@ -118,10 +1710,432 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Speech's instruction",
         "fact": "Speech should build others up according to their needs."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "As palavras devem edificar os outros conforme suas necessidades."
+      }
+    }
+  },
+  {
+    "id": "eph-004-030",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 30,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Don' t grieve the Holy Spirit of God , in whom you were sealed for the day of redemption."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E não entristeçais o Espírito Santo de Deus, no qual fostes selados para o dia da redenção."
+      }
+    }
+  },
+  {
+    "id": "eph-004-031",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let all bitterness , wrath , anger , outcry, and slander be put away from you , with all malice ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Toda a amargura, e cólera, e ira, e gritaria, e blasfêmia sejam tiradas dentre vós, bem como toda a malícia."
+      }
+    }
+  },
+  {
+    "id": "eph-004-032",
+    "reference": {
+      "book": "EPH",
+      "chapter": 4,
+      "from": 32,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "And be kind to one another , tender hearted, forgiving each other , just as God also in Christ forgave you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Antes sede bondosos uns para com os outros, compassivos, perdoando-vos uns aos outros, como também Deus vos perdoou em Cristo."
+      }
+    }
+  },
+  {
+    "id": "eph-005-001",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Be therefore imitators of God , as beloved children ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sede pois imitadores de Deus, como filhos amados;"
+      }
+    }
+  },
+  {
+    "id": "eph-005-002",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Walk in love's gift",
+        "fact": "Walk in love, even as Christ also loved us and gave himself up for us , an offering and a sacrifice to God for a sweet-smelling fragrance ."
+      },
+      "pt-BR": {
+        "introduction": "O entrega de andai em amor",
+        "fact": "e andai em amor, como Cristo também vos amou, e se entregou a si mesmo por nós, como oferta e sacrifício a Deus, em cheiro suave."
+      }
+    }
+  },
+  {
+    "id": "eph-005-003",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But sexual immorality , and all uncleanness or covetousness , let it not even be mentioned among you , as becomes saints;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas a prostituição, e toda sorte de impureza ou cobiça, nem sequer se nomeie entre vós, como convém a santos,"
+      }
+    }
+  },
+  {
+    "id": "eph-005-004",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "nor filthiness' identity",
+        "fact": "nor filthiness, nor foolish talking , nor jesting , which are not appropriate, but rather giving of thanks ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "nem baixeza, nem conversa tola, nem gracejos indecentes, coisas essas que não convêm; mas antes ações de graças."
+      }
+    }
+  },
+  {
+    "id": "eph-005-005",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Know th's identity",
+        "fact": "Know this for sure , that no sexually immoral person , nor unclean person , nor covetous man ( who is an idolater ), has any inheritance in the Kingdom of Christ and God ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de bem sabeis isto",
+        "fact": "Porque bem sabeis isto: que nenhum devasso, ou impuro, ou avarento, o qual é idólatra, tem herança no reino de Cristo e de Deus."
+      }
+    }
+  },
+  {
+    "id": "eph-005-006",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let no one deceive you with empty words , for because of these things the wrath of God comes on the children of disobedience."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ninguém vos engane com palavras vãs; porque por estas coisas vem a ira de Deus sobre os filhos da desobediência."
+      }
+    }
+  },
+  {
+    "id": "eph-005-007",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Therefore don't be partakers with them."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto não sejais participantes com eles;"
+      }
+    }
+  },
+  {
+    "id": "eph-005-008",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For you were once darkness , but are now light in the Lord . Walk as children of light ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "pois outrora éreis trevas, mas agora sois luz no Senhor; andai como filhos da luz"
+      }
+    }
+  },
+  {
+    "id": "eph-005-009",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "for the fruit of the Spirit is in all goodness and righteousness and truth,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "{pois o fruto da luz está em toda a bondade, e justiça e verdade},"
+      }
+    }
+  },
+  {
+    "id": "eph-005-010",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "proving what's identity",
+        "fact": "proving what is well pleasing to the Lord ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "provando o que é agradável ao Senhor;"
+      }
+    }
+  },
+  {
+    "id": "eph-005-011",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Have no fellowship with the unfruitful deeds of darkness , but rather even reprove them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e não vos associeis às obras infrutuosas das trevas, antes, porém, condenai-as;"
+      }
+    }
+  },
+  {
+    "id": "eph-005-012",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For it is a shame even to speak of the things which are done by them in secret ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque as coisas feitas por eles em oculto, até o dizê-las é vergonhoso."
+      }
+    }
+  },
+  {
+    "id": "eph-005-013",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "all things' identity",
+        "fact": "But all things , when they are reproved , are revealed by the light , for everything that reveals is light ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas todas estas coisas, sendo condenadas, se manifestam pela luz, pois tudo o que se manifesta é luz."
+      }
+    }
+  },
+  {
+    "id": "eph-005-014",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore he says' future",
+        "fact": "Therefore he says , \" Awake , you who sleep , and arise from the dead , and Christ will shine on you .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo que diz: Desperta, tu que dormes, e levanta-te dentre os mortos, e Cristo te iluminará."
+      }
+    }
+  },
+  {
+    "id": "eph-005-015",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Therefore watch carefully how you walk , not as unwise, but as wise ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, vede diligentemente como andais, não como néscios, mas como sábios,"
+      }
+    }
+  },
+  {
+    "id": "eph-005-016",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "redeeming the time's identity",
+        "fact": "redeeming the time , because the days are evil ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de usando bem cada oportunidade",
+        "fact": "usando bem cada oportunidade, porquanto os dias são maus."
+      }
+    }
+  },
+  {
+    "id": "eph-005-017",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore's identity",
+        "fact": "Therefore , don' t be foolish, but understand what the will of the Lord is ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso, não sejais insensatos, mas entendei qual seja a vontade do Senhor."
+      }
+    }
+  },
+  {
+    "id": "eph-005-018",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Don't be drunken with wine , in which is dissipation, but be filled with the Spirit ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E não vos embriagueis com vinho, no qual há devassidão, mas enchei-vos do Espírito,"
       }
     }
   },
@@ -136,10 +2150,532 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A letter",
         "fact": "The letter encourages singing psalms, hymns and spiritual songs with gratitude."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta incentiva a cantar salmos, hinos e cânticos espirituais com gratidão."
+      }
+    }
+  },
+  {
+    "id": "eph-005-021",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "subjecting yourselves to one another in the fear of Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sujeitando-vos uns aos outros no temor de Cristo."
+      }
+    }
+  },
+  {
+    "id": "eph-005-022",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Wives , be subject to your own husbands, as to the Lord ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vós, mulheres, submetei-vos a vossos maridos, como ao Senhor;"
+      }
+    }
+  },
+  {
+    "id": "eph-005-023",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the husband's identity",
+        "fact": "For the husband is the head of the wife , as Christ also is the head of the assembly , being himself the savior of the body ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque o marido é a cabeça da mulher, como também Cristo é a cabeça da igreja, sendo ele próprio o Salvador do corpo."
+      }
+    }
+  },
+  {
+    "id": "eph-005-024",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "as the assembly's identity",
+        "fact": "But as the assembly is subject to Christ , so let the wives also be to their own husbands in everything ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas, assim como a igreja está sujeita a Cristo, assim também as mulheres o sejam em tudo a seus maridos."
+      }
+    }
+  },
+  {
+    "id": "eph-005-025",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Husbands' gift",
+        "fact": "Husbands, love your wives , even as Christ also loved the assembly and gave himself up for her ,"
+      },
+      "pt-BR": {
+        "introduction": "O entrega",
+        "fact": "Vós, maridos, amai a vossas mulheres, como também Cristo amou a igreja, e a si mesmo se entregou por ela,"
+      }
+    }
+  },
+  {
+    "id": "eph-005-026",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that he's possibility",
+        "fact": "that he might sanctify her , having cleansed her by the washing of water with the word ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma fim",
+        "fact": "a fim de a santificar, tendo-a purificado com a lavagem da água, pela palavra,"
+      }
+    }
+  },
+  {
+    "id": "eph-005-027",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that he's possibility",
+        "fact": "that he might present the assembly to himself gloriously, not having spot or wrinkle or any such thing , but that she should be holy and without defect."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para apresentá-la a si mesmo igreja gloriosa, sem mácula, nem ruga, nem qualquer coisa semelhante, mas santa e irrepreensível."
+      }
+    }
+  },
+  {
+    "id": "eph-005-028",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 28,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Even so husbands also ought to love their own wives as their own bodies . He who loves his own wife loves himself ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim devem os maridos amar a suas próprias mulheres, como a seus próprios corpos. Quem ama a sua mulher, ama-se a si mesmo."
+      }
+    }
+  },
+  {
+    "id": "eph-005-029",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For no man ever hated his own flesh , but nourishes and cherishes it , even as the Lord also does the assembly ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois nunca ninguém aborreceu a sua própria carne, antes a nutre e preza, como também Cristo à igreja;"
+      }
+    }
+  },
+  {
+    "id": "eph-005-030",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 30,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "because we are members of his body , of his flesh and bones."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque somos membros do seu corpo."
+      }
+    }
+  },
+  {
+    "id": "eph-005-031",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "\" For this cause a man will leave his father and mother and will be joined to his wife . Then the two will become one flesh .\""
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "Por isso deixará o homem a seu pai e a sua mãe, e se unirá à sua mulher, e serão os dois uma só carne."
+      }
+    }
+  },
+  {
+    "id": "eph-005-032",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 32,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This mystery is great , but I speak concerning Christ and the assembly ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Grande é este mistério, mas eu falo em referência a Cristo e à igreja."
+      }
+    }
+  },
+  {
+    "id": "eph-005-033",
+    "reference": {
+      "book": "EPH",
+      "chapter": 5,
+      "from": 33,
+      "to": 33
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Nevertheless each of you's obligation",
+        "fact": "Nevertheless each of you must also love his own wife even as himself ; and let the wife see that she respects her husband."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todavia também vós, cada um de per si, assim ame a sua própria mulher como a si mesmo, e a mulher reverencie a seu marido."
+      }
+    }
+  },
+  {
+    "id": "eph-006-001",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Children's identity",
+        "fact": "Children , obey your parents in the Lord , for this is right ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vós, filhos, sede obedientes a vossos pais no Senhor, porque isto é justo."
+      }
+    }
+  },
+  {
+    "id": "eph-006-002",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Honor your father's identity",
+        "fact": "\" Honor your father and mother ,\" which is the first commandment with a promise :"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Honra a teu pai e a tua mãe {que é o primeiro mandamento com promessa},"
+      }
+    }
+  },
+  {
+    "id": "eph-006-003",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" that it's possibility",
+        "fact": "\" that it may be well with you , and you may live long on the earth .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para que te vá bem, e sejas de longa vida sobre a terra."
+      }
+    }
+  },
+  {
+    "id": "eph-006-004",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You fathers , don' t provoke your children to wrath , but nurture them in the discipline and instruction of the Lord ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E vós, pais, não provoqueis à ira vossos filhos, mas criai-os na disciplina e admoestação do Senhor."
+      }
+    }
+  },
+  {
+    "id": "eph-006-005",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Servants' identity",
+        "fact": "Servants , be obedient to those who according to the flesh are your masters , with fear and trembling , in singleness of your heart , as to Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vós, servos, obedecei a vossos senhores segundo a carne, com temor e tremor, na sinceridade de vosso coração, como a Cristo,"
+      }
+    }
+  },
+  {
+    "id": "eph-006-006",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "not in the way of service only when eyes are on you , as men pleasers, but as servants of Christ , doing the will of God from the heart ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "não servindo somente à vista, como para agradar aos homens, mas como servos de Cristo, fazendo de coração a vontade de Deus,"
+      }
+    }
+  },
+  {
+    "id": "eph-006-007",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "with good's future",
+        "fact": "with good will doing service as to the Lord and not to men ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "servindo de boa vontade como ao Senhor, e não como aos homens."
+      }
+    }
+  },
+  {
+    "id": "eph-006-008",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "knowing that whatever good thing each one does , he will receive the same good again from the Lord , whether he is bound or free ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sabendo que cada um, seja escravo, seja livre, receberá do Senhor todo bem que fizer."
+      }
+    }
+  },
+  {
+    "id": "eph-006-009",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You masters' identity",
+        "fact": "You masters , do the same things to them , and give up threatening, knowing that he who is both their Master and yours is in heaven , and there is no partiality with him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E vós, senhores, fazei o mesmo para com eles, deixando as ameaças, sabendo que o Senhor tanto deles como vosso está no céu, e que para com ele não há acepção de pessoas."
+      }
+    }
+  },
+  {
+    "id": "eph-006-010",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Finally's possibility",
+        "fact": "Finally , be strong in the Lord and in the strength of his might ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Finalmente, fortalecei-vos no Senhor e na força do seu poder."
+      }
+    }
+  },
+  {
+    "id": "eph-006-011",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Put on the whole armor of God , that you may be able to stand against the wiles of the devil ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Revesti-vos de toda a armadura de Deus, para poderdes permanecer firmes contra as ciladas do Diabo;"
+      }
+    }
+  },
+  {
+    "id": "eph-006-012",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "our wrestling's identity",
+        "fact": "For our wrestling is not against flesh and blood, but against the principalities, against the powers , against the world 's rulers of the darkness of this age, and against the spiritual forces of wickedness in the heavenly places."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "pois não é contra carne e sangue que temos que lutar, mas sim contra os principados, contra as potestades, conta os príncipes do mundo destas trevas, contra as hostes espirituais da iniqüidade nas regiões celestes."
+      }
+    }
+  },
+  {
+    "id": "eph-006-013",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Therefore put on the whole armor of God , that you may be able to withstand in the evil day , and having done all , to stand ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto tomai toda a armadura de Deus, para que possais resistir no dia mau e, havendo feito tudo, permanecer firmes."
       }
     }
   },
@@ -154,9 +2690,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "the armor of God's identity",
         "fact": "In the armor of God, faith is a shield and salvation a helmet."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Na armadura de Deus, a fé é um escudo e a salvação um capacete."
       }
     }
@@ -172,10 +2710,152 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "The sword of the Spirit is identified as God's word."
       },
       "pt-BR": {
+        "introduction": "Uma espada",
         "fact": "A espada do Espírito é identificada como a palavra de Deus."
+      }
+    }
+  },
+  {
+    "id": "eph-006-018",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "with all prayer and requests , praying at all times in the Spirit , and being watchful to this end in all perseverance and requests for all the saints."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "com toda a oração e súplica orando em todo tempo no Espírito e, para o mesmo fim, vigiando com toda a perseverança e súplica, por todos os santos,"
+      }
+    }
+  },
+  {
+    "id": "eph-006-019",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Pray for me's possibility",
+        "fact": "Pray for me , that utterance may be given to me in opening my mouth , to make known with boldness the mystery of the Good News ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e por mim, para que me seja dada a palavra, no abrir da minha boca, para, com intrepidez, fazer conhecido o mistério do evangelho,"
+      }
+    }
+  },
+  {
+    "id": "eph-006-020",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "for which I am an ambassador in chains ; that in it I may speak boldly , as I ought to speak ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "pelo qual sou embaixador em cadeias, para que nele eu tenha coragem para falar como devo falar."
+      }
+    }
+  },
+  {
+    "id": "eph-006-021",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that you also's possibility",
+        "fact": "But that you also may know my affairs , how I am doing , Tychicus , the beloved brother and faithful servant in the Lord , will make known to you all things ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, para que vós também possais saber como estou e o que estou fazendo, Tíquico, irmão amado e fiel ministro no Senhor, vos informará de tudo;"
+      }
+    }
+  },
+  {
+    "id": "eph-006-022",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I have's sending",
+        "fact": "I have sent him to you for this very purpose , that you may know our state and that he may comfort your hearts ."
+      },
+      "pt-BR": {
+        "introduction": "Um qual",
+        "fact": "o qual vos envio para este mesmo fim, para que saibais do nosso estado, e ele vos conforte o coração."
+      }
+    }
+  },
+  {
+    "id": "eph-006-023",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Peace be to the brothers, and love with faith , from God the Father and the Lord Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Paz seja com os irmãos, e amor com fé, da parte de Deus Pai e do Senhor Jesus Cristo."
+      }
+    }
+  },
+  {
+    "id": "eph-006-024",
+    "reference": {
+      "book": "EPH",
+      "chapter": 6,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Grace be with all those who love our Lord Jesus Christ with incorruptible love. Amen."
+      },
+      "pt-BR": {
+        "introduction": "Uma graça",
+        "fact": "A graça seja com todos os que amam a nosso Senhor Jesus Cristo com amor incorruptível."
       }
     }
   }

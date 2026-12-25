@@ -10,10 +10,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Nahum's prophecy concerns Nineveh."
       },
       "pt-BR": {
+        "introduction": "Uma profecia",
         "fact": "A profecia de Naum trata de Nínive."
+      }
+    }
+  },
+  {
+    "id": "nam-001-002",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh's identity",
+        "fact": "Yahweh is a jealous God \" (Elohim). and avenges. Yahweh avenges and is full of wrath . Yahweh takes vengeance on his adversaries , and he maintains wrath against his enemies ."
+      },
+      "pt-BR": {
+        "introduction": "Um Senhor",
+        "fact": "O Senhor é um Deus zeloso e vingador; o Senhor é vingador e cheio de indignação; o Senhor toma vingança contra os seus adversários, e guarda a ira contra os seus inimigos."
       }
     }
   },
@@ -28,10 +50,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Nahum's description",
         "fact": "Nahum describes the Lord as slow to anger and great in power."
       },
       "pt-BR": {
+        "introduction": "A descrição de Naum",
         "fact": "Naum descreve o Senhor como tardio em irar-se e grande em poder."
+      }
+    }
+  },
+  {
+    "id": "nam-001-004",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "He rebukes the sea and makes it dry , and dries up all the rivers . Bashan and Carmel languish. The flower of Lebanon languishes."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ele repreende o mar, e o faz secar, e esgota todos os rios; desfalecem Basã e Carmelo, e a flor do Líbano murcha."
+      }
+    }
+  },
+  {
+    "id": "nam-001-005",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A mountains",
+        "fact": "The mountains quake before him , and the hills melt away . The earth trembles at his presence , yes, the world , and all who dwell in it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os montes tremem perante ele, e os outeiros se derretem; e a terra fica devastada diante dele, sim, o mundo, e todos os que nele habitam."
+      }
+    }
+  },
+  {
+    "id": "nam-001-006",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's possibility",
+        "fact": "Who can stand before his indignation ? Who can endure the fierceness of his anger ? His wrath is poured out like fire, and the rocks are broken apart by him ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de Quem",
+        "fact": "Quem pode manter-se diante do seu furor? e quem pode subsistir diante do ardor da sua ira? a sua cólera se derramou como um fogo, e por ele as rochas são fendidas."
       }
     }
   },
@@ -46,10 +130,152 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The Lord's identity",
         "fact": "The Lord is described as a stronghold in times of distress."
       },
       "pt-BR": {
+        "introduction": "Um Senhor",
         "fact": "O Senhor é descrito como fortaleza em tempos de angústia."
+      }
+    }
+  },
+  {
+    "id": "nam-001-008",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "with an overflowing flood's future",
+        "fact": "But with an overflowing flood , he will make a full end of her place , and will pursue his enemies into darkness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E com uma inundação transbordante acabará duma vez com o lugar dela; e até para dentro das trevas perseguirá os seus inimigos."
+      }
+    }
+  },
+  {
+    "id": "nam-001-009",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "What do you plot against Yahweh ? He will make a full end . Affliction won't rise up the second time ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Que é o que projetais vós contra o Senhor? Ele destruirá de vez; não se levantará por duas vezes a angústia."
+      }
+    }
+  },
+  {
+    "id": "nam-001-010",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "entangled like thorns' identity",
+        "fact": "For entangled like thorns , and drunken as with their drink , they are consumed utterly like dry stubble ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "Pois ainda que eles se entrelacem como os espinhos, e se saturem de vinho como bêbados, serão inteiramente consumidos como restolho seco."
+      }
+    }
+  },
+  {
+    "id": "nam-001-011",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "One's possession",
+        "fact": "One has gone out of you who devises evil against Yahweh , who counsels wickedness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não saiu de ti um que maquinava o mal contra o Senhor, aconselhando maldade?"
+      }
+    }
+  },
+  {
+    "id": "nam-001-012",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh says' identity",
+        "fact": "Yahweh says : \"Though they are in full strength and likewise many , even so they will be cut down and pass away . Though I have afflicted you , I will afflict you no more ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro de diz o Senhor",
+        "fact": "Assim diz o Senhor: Por mais intatos que sejam, e por mais numerosos, assim mesmo serão exterminados e passarão. Ainda que te afligi, não te afligirei mais."
+      }
+    }
+  },
+  {
+    "id": "nam-001-013",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Now I will break his yoke from off you , and will burst your bonds apart .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas agora quebrarei o seu jugo de sobre ti, e romperei as tuas cadeias."
+      }
+    }
+  },
+  {
+    "id": "nam-001-014",
+    "reference": {
+      "book": "NAM",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh's possession",
+        "fact": "Yahweh has commanded concerning you : \" No more descendants will bear your name . Out of the house of your gods, I will cut off the engraved image and the molten image . I will make your grave , for you are vile .\""
+      },
+      "pt-BR": {
+        "introduction": "O dom de Contra ti",
+        "fact": "Contra ti, porém, o Senhor deu ordem que não haja mais linhagem do teu nome; da casa dos teus deuses exterminarei as imagens de escultura e as de fundição; farei o teu sepulcro, porque és vil."
       }
     }
   },
@@ -64,10 +290,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "A messenger on the mountains announces peace to Judah."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Um mensageiro nos montes anuncia paz a Judá."
+      }
+    }
+  },
+  {
+    "id": "nam-002-001",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He who dashes in pieces has come up against you . Keep the fortress! Watch the way ! Strengthen your waist! Fortify your power mightily!"
+      },
+      "pt-BR": {
+        "introduction": "Um destruidor",
+        "fact": "O destruidor sobe contra ti. Guarda tu a fortaleza, vigia o caminho, robustece os lombos, arregimenta bem as tuas forças."
+      }
+    }
+  },
+  {
+    "id": "nam-002-002",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A destruction",
+        "fact": "For Yahweh restores the excellency of Jacob as the excellency of Israel, for the destroyers have destroyed them and ruined their vine branches."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois o Senhor restaura a excelência de Jacó, qual a excelência de Israel; porque os saqueadores os despojaram e destruíram os seus sarmentos."
+      }
+    }
+  },
+  {
+    "id": "nam-002-003",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The shield of h's identity",
+        "fact": "The shield of his mighty men is made red. The valiant men are in scarlet. The chariots flash with steel in the day of his preparation, and the pine spears are brandished."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Os escudos dos seus valentes estão vermelhos, os homens valorosos estão vestidos de escarlate; os carros resplandecem como o aço no dia da sua preparação, e as lanças são brandidas."
       }
     }
   },
@@ -82,10 +370,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "Chariots racing through the streets are compared to flashes of lightning."
       },
       "pt-BR": {
+        "introduction": "A identidade",
         "fact": "Carros de guerra correndo pelas ruas são comparados a relâmpagos."
+      }
+    }
+  },
+  {
+    "id": "nam-002-005",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "He summons h's identity",
+        "fact": "He summons his picked troops. They stumble on their way. They dash to its wall, and the protective shield is put in place."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ele se lembra dos seus nobres; eles tropeçam na sua marcha; apressam-se para chegar ao muro de cidade, arma-se a manta."
+      }
+    }
+  },
+  {
+    "id": "nam-002-006",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The gates of the rivers are opened, and the palace is dissolved."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "As portas dos rios abrem-se, e o palácio está em confusão."
+      }
+    }
+  },
+  {
+    "id": "nam-002-007",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "It is decreed: she is uncovered, she is carried away ; and her servants moan as with the voice of doves, beating on their breasts."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E está decretado: ela é despida , e levada cativa; e as suas servas gemem como pombas, batendo em seus peitos."
       }
     }
   },
@@ -100,9 +450,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Nineveh's identity",
         "fact": "Nineveh is compared to a pool whose waters drain away."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Nínive é comparada a um tanque cujas águas se escoam."
       }
     }
@@ -118,10 +470,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A call",
         "fact": "The call to plunder Nineveh names silver and gold."
       },
       "pt-BR": {
+        "introduction": "Uma ordem",
         "fact": "A ordem de saquear Nínive menciona prata e ouro."
+      }
+    }
+  },
+  {
+    "id": "nam-002-010",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "She is empty, void, and waste. The heart melts, the knees knock together, their bodies and faces have grown pale."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ela está vazia, esgotada e devastada; derrete-se o coração, tremem os joelhos, e em todos os lombos há dor; o rosto de todos eles empalidece."
+      }
+    }
+  },
+  {
+    "id": "nam-002-011",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Where's identity",
+        "fact": "Where is the den of the lions, and the feeding place of the young lions, where the lion and the lioness walked with the lion's cubs, and no one made them afraid?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Onde está agora o covil dos leões, e a habitação dos leões novos, onde andavam o leão, e a leoa, e o cachorro do leão, sem haver ninguém que os espantasse?"
+      }
+    }
+  },
+  {
+    "id": "nam-002-012",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A lion",
+        "fact": "The lion tore in pieces enough for his cubs , and strangled prey for his lionesses , and filled his caves with the kill and his dens with prey."
+      },
+      "pt-BR": {
+        "introduction": "Um leão",
+        "fact": "O leão arrebatava o que bastava para os seus cachorros, e estrangulava a presa para as suas leoas, e enchia de presas as suas cavernas, e de rapina os seus covis."
+      }
+    }
+  },
+  {
+    "id": "nam-002-013",
+    "reference": {
+      "book": "NAM",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"Behold's future",
+        "fact": "\"Behold, I am against you ,\" says Yahweh of Armies, \" and I will burn her chariots in the smoke, and the sword will devour your young lions ; and I will cut off your prey from the earth, and the voice of your messengers will no longer be heard.\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eis que eu estou contra ti, diz o Senhor dos exércitos, e queimarei na fumaça os teus carros, e a espada devorará os teus leões novos; e exterminarei da terra a tua presa; e não se ouvira mais a voz dos teus embaixadores."
       }
     }
   },
@@ -136,10 +570,212 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Nahum calls Nineveh a city of bloodshed, lies and plunder."
       },
       "pt-BR": {
+        "introduction": "A descrição de Naum",
         "fact": "Naum descreve Nínive como cidade de sangue, mentiras e saques."
+      }
+    }
+  },
+  {
+    "id": "nam-003-002",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the whip's noise",
+        "fact": "The noise of the whip , the noise of the rattling of wheels, prancing horses , and bounding chariots ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eis o estrépito do açoite, e o estrondo das rodas, os cavalos que curveteiam e os carros que saltam;"
+      }
+    }
+  },
+  {
+    "id": "nam-003-003",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the horseman charging's identity",
+        "fact": "the horseman charging , and the flashing sword , the glittering spear , and a multitude of slain , and a great heap of corpses , and there is no end of the bodies . They stumble on their bodies"
+      },
+      "pt-BR": {
+        "introduction": "Um cavaleiro",
+        "fact": "o cavaleiro que monta, a espada rutilante, a lança reluzente, a, multidão de mortos, o montão de cadáveres, e defuntos inumeráveis; tropeçam nos cadáveres;"
+      }
+    }
+  },
+  {
+    "id": "nam-003-004",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "because of the multitude of the prostitution of the alluring prostitute , the mistress of witchcraft, who sells nations through her prostitution, and families through her witchcraft."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "tudo isso por causa da multidão dos adultérios, da meretriz formosa, da mestra das feitiçarias, que vende nações por seus deleites, e famílias pelas suas feitiçarias."
+      }
+    }
+  },
+  {
+    "id": "nam-003-005",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Behold's future",
+        "fact": "\" Behold , I am against you ,\" says Yahweh of Armies , \" and I will lift your skirts over your face . I will show the nations your nakedness , and the kingdoms your shame ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eis que eu estou contra ti, diz o Senhor dos exércitos; e levantarei as tuas fraldas sobre a tua face; e às nações mostrarei a tua nudez, e seus reinos a tua vergonha."
+      }
+    }
+  },
+  {
+    "id": "nam-003-006",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will throw abominable filth on you and make you vile , and will make you a spectacle ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Lançarei sobre ti imundícias e te tratarei com desprezo, e te porei como espetáculo."
+      }
+    }
+  },
+  {
+    "id": "nam-003-007",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "It will happen that all those who look at you will flee from you , and say, ‘ Nineveh is laid waste ! Who will mourn for her ?' Where will I seek comforters for you ?\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E há de ser todos os que te virem fugirão de ti, e dirão: Nínive esta destruída; quem terá compaixão dela? Donde te buscarei consoladores?"
+      }
+    }
+  },
+  {
+    "id": "nam-003-008",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Are you better than No-Amon , who was situated among the rivers , who had the waters around her , whose rampart was the sea , and her wall was of the sea ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "És tu melhor do que Tebas, que se sentava à beira do Nilo, cercada de águas, tendo por baluarte o mar, e as águas por muralha,"
+      }
+    }
+  },
+  {
+    "id": "nam-003-009",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Cush's identity",
+        "fact": "Cush and Egypt were her boundless strength . Put and Libya were her helpers ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Etiópia",
+        "fact": "Etiópia e Egito eram a sua força, que era inesgotável; Pute e Líbia eram teus aliados."
+      }
+    }
+  },
+  {
+    "id": "nam-003-010",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yet's identity",
+        "fact": "Yet was she carried away . She went into captivity . Her young children also were dashed in pieces at the head of all the streets , and they cast lots for her honorable men , and all her great men were bound in chains ."
+      },
+      "pt-BR": {
+        "introduction": "Uma jornada",
+        "fact": "Todavia ela foi levada, foi para o cativeiro; também os seus pequeninos foram despedaçados nas entradas de todas as ruas, e sobre os seus nobres lançaram sortes, e todos os seus grandes foram presos em grilhões."
+      }
+    }
+  },
+  {
+    "id": "nam-003-011",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You also's future",
+        "fact": "You also will be drunken . You will be hidden . You also will seek a stronghold because of the enemy."
+      },
+      "pt-BR": {
+        "introduction": "O futuro de Tu",
+        "fact": "Tu também serás embriagada, e ficarás escondida; e buscarás um refúgio do inimigo."
       }
     }
   },
@@ -154,10 +790,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The city's fortresses' identity",
         "fact": "The city's fortresses are compared to fig trees dropping ripe fruit when shaken."
       },
       "pt-BR": {
+        "introduction": "A identidade de fortalezas da cidade",
         "fact": "As fortalezas da cidade são comparadas a figueiras que soltam frutos maduros quando sacudidas."
+      }
+    }
+  },
+  {
+    "id": "nam-003-013",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's identity",
+        "fact": "Behold , your troops among you are women. The gates of your land are set wide open to your enemies. The fire has devoured your bars ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Eis que as tuas tropas no meio de ti são como mulheres; as portas da tua terra estão de todo abertas aos teus inimigos; o fogo consome os teus ferrolhos."
+      }
+    }
+  },
+  {
+    "id": "nam-003-014",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Draw water for the siege . Strengthen your fortresses . Go into the clay , and tread the mortar . Make the brick kiln strong ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tira água para o tempo do cerco; reforça as tuas fortalezas; entra no lodo, pisa o barro, pega na forma para os tijolos."
+      }
+    }
+  },
+  {
+    "id": "nam-003-015",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the fire's future",
+        "fact": "There the fire will devour you . The sword will cut you off . It will devour you like the grasshopper. Multiply like grasshoppers . Multiply like the locust ."
+      },
+      "pt-BR": {
+        "introduction": "Um fogo",
+        "fact": "O fogo ali te consumirá; a espada te exterminará; ela te devorará como a locusta. Multiplica-te como a locusta, multiplica-te como o gafanhoto."
+      }
+    }
+  },
+  {
+    "id": "nam-003-016",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You have increased your merchants more than the stars of the skies. The grasshopper strips and flees away ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Multiplicaste os teus negociantes mais do que as estrelas do céu; a locusta estende as asas e sai voando."
+      }
+    }
+  },
+  {
+    "id": "nam-003-017",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your guards' identity",
+        "fact": "Your guards are like the locusts , and your officials like the swarms of locusts , which settle on the walls on a cold day , but when the sun appears, they flee away , and their place is not known where they are ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos teus príncipes",
+        "fact": "Os teus príncipes são como os gafanhotos, e os teus chefes como enxames de gafanhotos, que se acampam nas sebes nos dias de frio; em subindo o sol voam, e não se sabe o lugar em que estão."
       }
     }
   },
@@ -172,10 +910,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "Nahum tells the king of Assyria that his people are scattered across the mountains."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Naum diz ao rei da Assíria que seu povo está disperso pelos montes."
+      }
+    }
+  },
+  {
+    "id": "nam-003-019",
+    "reference": {
+      "book": "NAM",
+      "chapter": 3,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is no healing your wound , for your injury is fatal. All who hear the report of you clap their hands over you , for who hasn't felt your endless cruelty ?"
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Não há cura para a tua ferida; a tua chaga é grave. Todos os que ouvirem a tua fama baterão as palmas sobre ti; porque, sobre quem não tem passado continuamente a tua malícia?"
       }
     }
   }

@@ -10,10 +10,312 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Micah's visions concerned Samaria and Jerusalem."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "As visões de Miqueias tratavam de Samaria e Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "mic-001-002",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Hear's identity",
+        "fact": "Hear , you peoples , all of you ! Listen , O earth, and all that is therein . Let the Lord Yahweh be witness against you , the Lord from his holy temple ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouvi, todos os povos; presta atenção, ó terra, e tudo o que nela há; e seja testemunha contra vós o Senhor Deus, o Senhor desde o seu santo templo."
+      }
+    }
+  },
+  {
+    "id": "mic-001-003",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "behold's identity",
+        "fact": "For behold , \", means look at, take notice, observe, see, or gaze at. It is often used as an interjection. Yahweh comes out of his place , and will come down and tread on the high places of the earth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque eis que o Senhor está a sair do seu lugar, e descerá, e andará sobre as alturas da terra."
+      }
+    }
+  },
+  {
+    "id": "mic-001-004",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The mountains melt under him , and the valleys split apart like wax before the fire, like waters that are poured down a steep place ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os montes debaixo dele se derreterão, e os vales se fenderão, como a cera diante do fogo, como as águas que se precipitam por um declive."
+      }
+    }
+  },
+  {
+    "id": "mic-001-005",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" All th's identity",
+        "fact": "\" All this is for the disobedience of Jacob , and for the sins of the house of Israel . What is the disobedience of Jacob ? Isn't it Samaria ? And what are the high places of Judah ? Aren't they Jerusalem ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sucede tudo isso por causa da transgressão de Jacó, e por causa dos pecados da casa de Israel. Qual é a transgressão de Jacó? não é Samária? e quais os altos de Judá? não é Jerusalém?"
+      }
+    }
+  },
+  {
+    "id": "mic-001-006",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore I's future",
+        "fact": "Therefore I will make Samaria like a rubble heap of the field , like places for planting vineyards ; and I will pour down its stones into the valley , and I will uncover its foundations ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso farei de Samária um montão de pedras do campo, uma terra de plantar vinhas; e farei rebolar as suas pedras para o vale, e descobrirei os seus fundamentos."
+      }
+    }
+  },
+  {
+    "id": "mic-001-007",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "All her idols' future",
+        "fact": "All her idols will be beaten to pieces , all her temple gifts will be burned with fire, and I will destroy all her images ; for of the hire of a prostitute has she gathered them , and to the hire of a prostitute shall they return .\""
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "Todas as suas imagens esculpidas serão despedaçadas, todos os seus salários serão queimados pelo fogo, e de todos os seus ídolos farei uma assolação; porque pelo salário de prostituta os ajuntou, e em salário de prostituta se tornarão."
+      }
+    }
+  },
+  {
+    "id": "mic-001-008",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "this I's future",
+        "fact": "For this I will lament and wail . I will go stripped and naked . I will howl like the jackals and mourn like the ostriches ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso lamentarei e uivarei, andarei despojado e nu farei lamentação como de chacais, e pranto como de avestruzes."
+      }
+    }
+  },
+  {
+    "id": "mic-001-009",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "her wounds' identity",
+        "fact": "For her wounds are incurable; for it has come even to Judah . It reaches to the gate of my people , even to Jerusalem ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade das suas feridas",
+        "fact": "Pois as suas feridas são incuráveis, e o mal chegou até Judá; estendeu-se até a porta do meu povo, até Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "mic-001-010",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Don't tell it in Gath . Don't weep at all . At Beth Ophrah I have rolled myself in the dust ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não o anuncieis em Gate, em Aco não choreis; em Bete-Le-Afra revolvei-vos no pó."
+      }
+    }
+  },
+  {
+    "id": "mic-001-011",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Pass on's future",
+        "fact": "Pass on , inhabitant of Shaphir , in nakedness and shame . The inhabitant of Zaanan won't come out . The wailing of Beth Ezel will take from you his protection."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Passa, ó moradora de Safir, em vergonhosa nudez; a moradora de Zaanã não saiu; o pranto de Bete-Ezel tomará de vós a sua morada."
+      }
+    }
+  },
+  {
+    "id": "mic-001-012",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "For the inhabitant of Maroth waits anxiously for good , because evil has come down from Yahweh to the gate of Jerusalem ."
+      },
+      "pt-BR": {
+        "introduction": "O descida",
+        "fact": "Pois a moradora de Marote espera ansiosamente pelo bem; porque desceu do Senhor o mal até a porta de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "mic-001-013",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Harness the chariot to the swift steed, inhabitant of Lachish . She was the beginning of sin to the daughter of Zion ; for the transgressions of Israel were found in you ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Ata ao carro o cavalo ligeiro, ó moradora de Laquis; esta foi o princípio do pecado para a filha de Sião; pois em ti se acharam as transgressões de Israel."
+      }
+    }
+  },
+  {
+    "id": "mic-001-014",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore you's future",
+        "fact": "Therefore you will give a parting gift to Moresheth Gath. The houses of Achzib will be a deceitful thing to the kings of Israel ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso darás a Moresete-Gate presentes de despedida; as casas de Aczibe se tornarão em engano para os reis de Israel."
+      }
+    }
+  },
+  {
+    "id": "mic-001-015",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will yet bring a conqueror to you , inhabitants of Mareshah . The glory of Israel will come to Adullam ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ainda trarei a ti, o moradora de Maressa, aquele que te possuirá; chegará até Adulão a glória de Israel."
+      }
+    }
+  },
+  {
+    "id": "mic-001-016",
+    "reference": {
+      "book": "MIC",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Shave your heads, and cut off your hair for the children of your delight . Enlarge your baldness like the vulture, for they have gone into captivity from you !"
+      },
+      "pt-BR": {
+        "introduction": "O futuro de Faze-te calva",
+        "fact": "Faze-te calva e tosquia-te por causa dos filhos das tuas delícias; alarga a tua calva como a águia, porque de ti serão levados para o cativeiro."
       }
     }
   },
@@ -28,10 +330,192 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Micah condemns those who plot at night to seize other people's fields."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Miqueias condena quem planeja à noite tomar os campos dos outros."
+      }
+    }
+  },
+  {
+    "id": "mic-002-003",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore Yahweh says' identity",
+        "fact": "Therefore Yahweh says : \" Behold , I am planning against these people a disaster , from which you will not remove your necks , neither will you walk haughtily , for it is an evil time ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, assim diz o Senhor. Eis que contra esta família maquino um mal, de que não retirareis os vossos pescoços; e não andareis arrogantemente; porque o tempo será mau."
+      }
+    }
+  },
+  {
+    "id": "mic-002-004",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that day they's future",
+        "fact": "In that day they will take up a parable against you , and lament with a doleful lamentation , saying, ‘ We are utterly ruined ! My people 's possession is divided up . Indeed he takes it from me and assigns our fields to traitors!'\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Naquele dia surgirá contra vós um motejo, e se levantará pranto lastimoso, dizendo: Nós estamos inteiramente despojados; a porção do meu povo ele a troca; como ele a remove de mim! aos rebeldes reparte os nossos campos."
+      }
+    }
+  },
+  {
+    "id": "mic-002-005",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore you's future",
+        "fact": "Therefore you will have no one who divides the land by lot in Yahweh 's assembly ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, não terás tu na congregação do Senhor quem lance o cordel pela sorte"
+      }
+    }
+  },
+  {
+    "id": "mic-002-006",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\"Don't prophesy !\"— they prophesy — \"Don't prophesy about these things . Disgrace won't overtake us.\""
+      },
+      "pt-BR": {
+        "introduction": "A obrigação de Não profetizeis",
+        "fact": "Não profetizeis; assim profetizam eles, não se deve profetizar tais coisas; não nos alcançará o opróbrio."
+      }
+    }
+  },
+  {
+    "id": "mic-002-007",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Shall it be said , O house of Jacob , \" Is Yahweh 's Spirit angry? Are these his doings ? Don't my words do good to him who walks blamelessly?\""
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Acaso dir-se-á isso",
+        "fact": "Acaso dir-se-á isso, ó casa de Jacó: tem-se restringido o Espírito do Senhor? são estas as suas obras? e não é assim que fazem bem as minhas palavras ao que anda retamente?"
+      }
+    }
+  },
+  {
+    "id": "mic-002-008",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But lately my people have risen up as an enemy. You strip the robe and clothing from those who pass by without a care, returning from battle ."
+      },
+      "pt-BR": {
+        "introduction": "O levante de há pouco se",
+        "fact": "Mas há pouco se levantou o meu povo como um inimigo; de sobre a vestidura arrancais o manto aos que passam seguros, como homens contrários à guerra."
+      }
+    }
+  },
+  {
+    "id": "mic-002-009",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You drive the women of my people out from their pleasant houses ; from their young children you take away my blessing forever ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "As mulheres do meu povo, vós as lançais das suas casas agradáveis; dos seus filhinhos tirais para sempre a minha glória."
+      }
+    }
+  },
+  {
+    "id": "mic-002-010",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ar's identity",
+        "fact": "Arise , and depart ! For this is not your resting place , because of uncleanness that destroys, even with a grievous destruction ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Levantai-vos, e ide-vos, pois este não é lugar de descanso; por causa da imundícia que traz destruição, sim, destruição enorme."
+      }
+    }
+  },
+  {
+    "id": "mic-002-011",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "If a man walking in a spirit of falsehood lies , saying, \" I will prophesy to you of wine and of strong drink ,\" he would be the prophet of this people ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se algum homem, andando em espírito de falsidade, mentir, dizendo: Eu te profetizarei acerca do vinho e da bebida forte; será esse tal o profeta deste povo."
       }
     }
   },
@@ -46,10 +530,232 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "God promises to gather the remnant of Israel like sheep in a fold."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus promete reunir os sobreviventes de Israel como ovelhas num aprisco."
+      }
+    }
+  },
+  {
+    "id": "mic-002-013",
+    "reference": {
+      "book": "MIC",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A passing",
+        "fact": "He who breaks open the way goes up before them . They break through the gate , and go out . Their king passes on before them , with Yahweh at their head ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Subirá diante deles aquele que abre o caminho; eles romperão, e entrarão pela porta, e sairão por ela; e o rei irá adiante deles, e o Senhor à testa deles."
+      }
+    }
+  },
+  {
+    "id": "mic-003-001",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "I said , \" Please listen , you heads of Jacob , and rulers of the house of Israel : Isn't it for you to know justice ?"
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "E disse eu: Ouvi, peço-vos, ó chefes de Jacó, e vós, ó príncipes da casa de Israel: não é a vós que pertence saber a justiça?"
+      }
+    }
+  },
+  {
+    "id": "mic-003-002",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You who hate the good , and love the evil ; who tear off their skin , and their flesh from off their bones ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma vós",
+        "fact": "A vós que aborreceis o bem, e amais o mal, que arrancais a pele de cima deles, e a carne de cima dos seus ossos,"
+      }
+    }
+  },
+  {
+    "id": "mic-003-003",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "who also eat the flesh of my people , and peel their skin from off them , and break their bones , and chop them in pieces , as for the pot , and as meat within the cauldron."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "os que também comeis a carne do meu povo e lhes arrancais a pele, e lhes esmiuçais os ossos, e os repartis em pedaços como para a panela e como carne dentro do caldeirão."
+      }
+    }
+  },
+  {
+    "id": "mic-003-004",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Then they will cry to Yahweh , but he will not answer them . Yes, he will hide his face from them at that time , because they made their deeds evil .\""
+      },
+      "pt-BR": {
+        "introduction": "A ação de clamarão ao Senhor",
+        "fact": "Então clamarão ao Senhor; ele, porém, não lhes responderá, antes esconderá deles a sua face naquele tempo, conforme eles fizeram mal nas suas obras."
+      }
+    }
+  },
+  {
+    "id": "mic-003-005",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Yahweh says concerning the prophets who lead my people astray — for those who feed their teeth , they proclaim , \" Peace !\" and whoever doesn't provide for their mouths , they prepare war against him :"
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Assim diz o Senhor a respeito dos profetas que fazem errar o meu povo, que clamam: Paz! enquanto têm o que comer, mas preparam a guerra contra aquele que nada lhes mete na boca."
+      }
+    }
+  },
+  {
+    "id": "mic-003-006",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Therefore night's identity",
+        "fact": "\" Therefore night is over you , with no vision , and it is dark to you , that you may not divine ; and the sun will go down on the prophets , and the day will be black over them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto se vos fará noite sem visão; e trevas sem adivinhação haverá para vós. Assim se porá o sol sobre os profetas, e sobre eles, obscurecerá o dia."
+      }
+    }
+  },
+  {
+    "id": "mic-003-007",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The seers' future",
+        "fact": "The seers shall be disappointed, and the diviners confounded . Yes , they shall all cover their lips , for there is no answer from God.\" \" (Elohim)."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E os videntes se envergonharão, e os adivinhadores se confundirão; sim, todos eles cobrirão os seus lábios, porque não haverá resposta de Deus."
+      }
+    }
+  },
+  {
+    "id": "mic-003-008",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "as for me's possibility",
+        "fact": "But as for me , I am full of power by Yahweh 's Spirit , and of judgment , and of might , to declare to Jacob his disobedience, and to Israel his sin ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quanto a mim, estou cheio do poder do Espírito do Senhor, assim como de justiça e de coragem, para declarar a Jacó a sua transgressão e a Israel o seu pecado."
+      }
+    }
+  },
+  {
+    "id": "mic-003-009",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Please listen to this , you heads of the house of Jacob , and rulers of the house of Israel , who abhor justice , and pervert all equity ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouvi agora isto, vós chefes da casa de Jacó, e vós governantes da casa de Israel, que abominais a justiça e perverteis tudo o que é direito,"
+      }
+    }
+  },
+  {
+    "id": "mic-003-010",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "who build up Zion with blood , and Jerusalem with iniquity ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "edificando a Sião com sangue, e a Jerusalém com iniqüidade."
       }
     }
   },
@@ -64,10 +770,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Micah criticizes judges who accept bribes and priests who teach for money."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Miqueias critica juízes que aceitam suborno e sacerdotes que ensinam por dinheiro."
+      }
+    }
+  },
+  {
+    "id": "mic-003-012",
+    "reference": {
+      "book": "MIC",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Therefore Zion for your sake will be plowed like a field , and Jerusalem will become heaps of rubble, and the mountain of the temple like the high places of a forest ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, por causa de vós, Sião será lavrada como um campo, e Jerusalém se tornará em montões de pedras, e o monte desta casa em lugares altos dum bosque."
+      }
+    }
+  },
+  {
+    "id": "mic-004-001",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "in the latter days' future",
+        "fact": "But in the latter days , it will happen that the mountain of Yahweh 's temple will be established on the top of the mountains , and it will be exalted above the hills ; and peoples will stream to it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas nos últimos dias acontecerá que o monte da casa do Senhor será estabelecido como o mais alto dos montes, e se exalçará sobre os outeiros, e a ele concorram os povos."
+      }
+    }
+  },
+  {
+    "id": "mic-004-002",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Many nations' future",
+        "fact": "Many nations will go and say , \" Come ! Let 's go up to the mountain of Yahweh , and to the house of the God of Jacob ; and he will teach us of his ways , and we will walk in his paths .\" For the law will go out of Zion , and Yahweh 's word from Jerusalem ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E irão muitas nações, e dirão: Vinde, e subamos ao monte do Senhor, e à casa do Deus de Jacó, para que nos ensine os seus caminhos, de sorte que andemos nas suas veredas; porque de Sião sairá a lei, e de Jerusalém a palavra do Senhor."
       }
     }
   },
@@ -82,9 +850,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Micah's description",
         "fact": "Micah describes nations turning swords into plowshares and spears into pruning hooks."
       },
       "pt-BR": {
+        "introduction": "A descrição de Miqueias",
         "fact": "Miqueias descreve nações transformando espadas em relhas de arado e lanças em podadeiras."
       }
     }
@@ -100,10 +870,212 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Peace's identity",
         "fact": "Peace is pictured as sitting under one's own vine and fig tree without fear."
       },
       "pt-BR": {
+        "introduction": "Uma paz",
         "fact": "A paz é retratada como sentar debaixo da própria videira e figueira sem medo."
+      }
+    }
+  },
+  {
+    "id": "mic-004-005",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Indeed all the nations' possibility",
+        "fact": "Indeed all the nations may walk in the name of their gods, but we will walk in the name of Yahweh our God forever and ever ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois todos os povos andam, cada um em nome do seu deus; mas nós andaremos para todo o sempre em o nome do Senhor nosso Deus."
+      }
+    }
+  },
+  {
+    "id": "mic-004-006",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" In that day's future",
+        "fact": "\" In that day ,\" says Yahweh , \" I will assemble that which is lame , and I will gather that which is driven away , and that which I have afflicted ;"
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Naquele dia",
+        "fact": "Naquele dia, diz o Senhor, congregarei a que coxeava, e recolherei a que tinha sido expulsa, e a que eu afligi."
+      }
+    }
+  },
+  {
+    "id": "mic-004-007",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "and I will make that which was lame a remnant , and that which was cast far off a strong nation : and Yahweh will reign over them on Mount Zion from then on , even forever .\""
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "E da que coxeava farei um resto, e da que tinha sido arrojada para longe, uma nação poderosa; e o Senhor reinará sobre eles no monte Sião, desde agora e para sempre."
+      }
+    }
+  },
+  {
+    "id": "mic-004-008",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You , tower of the flock , the hill of the daughter of Zion , to you it will come. Yes, the former dominion will come, the kingdom of the daughter of Jerusalem ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E a ti, ó torre do rebanho, outeiro da filha de Sião, a ti virá, sim, a ti virá o primeiro domínio, o reino da filha de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "mic-004-009",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Now why do you cry out aloud ? Is there no king in you ? Has your counselor perished, that pains have taken hold of you as of a woman in travail ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E agora, por que fazes tão grande pranto? Não há em ti rei? pereceu o teu conselheiro, de modo que se apoderaram de ti dores, como da que está de parto,"
+      }
+    }
+  },
+  {
+    "id": "mic-004-010",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Be in pain's future",
+        "fact": "Be in pain , and labor to give birth , daughter of Zion , like a woman in travail ; for now you will go out of the city , and will dwell in the field , and will come even to Babylon. There you will be rescued . There Yahweh will redeem you from the hand of your enemies."
+      },
+      "pt-BR": {
+        "introduction": "O futuro de Sofre dores",
+        "fact": "Sofre dores e trabalha, ó filha de Sião, como a que está de parto; porque agora sairás da cidade, e morarás no campo, e virás até Babilônia. Ali, porém serás livrada; ali te remirá o Senhor da mão de teus inimigos."
+      }
+    }
+  },
+  {
+    "id": "mic-004-011",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Now many nations have assembled against you , that say, \" Let her be defiled , and let our eye gloat over Zion .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Agora se congregaram muitas nações contra ti, que dizem: Seja ela profanada, e vejam o nossos olhos o seu desejo sobre Sião."
+      }
+    }
+  },
+  {
+    "id": "mic-004-012",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "But they don't know the thoughts of Yahweh , neither do they understand his counsel ; for he has gathered them like the sheaves to the threshing floor ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas, não sabem os pensamentos do Senhor, nem entendem o seu conselho; porque as ajuntou como gavelas para dentro da eira."
+      }
+    }
+  },
+  {
+    "id": "mic-004-013",
+    "reference": {
+      "book": "MIC",
+      "chapter": 4,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Arise's future",
+        "fact": "Arise and thresh , daughter of Zion , for I will make your horn iron , and I will make your hoofs bronze . You will beat in pieces many peoples . I will devote their gain to Yahweh , and their substance to the Lord of the whole earth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Levanta-te, e debulha, ó filha de Sião, porque eu farei de ferro o teu chifre, e de bronze as tuas unhas; e esmiuçarás a muitos povos; e dedicarás o seu ganho ao Senhor, e os seus bens ao Senhor de toda a terra."
+      }
+    }
+  },
+  {
+    "id": "mic-005-001",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Now you shall gather yourself in troops, daughter of troops. He has laid siege against us . They will strike the judge of Israel with a rod on the cheek."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Agora, ajunta-te em tropas, ó filha de tropas; pôr-se-á cerco contra nós; ferirão com a vara no queixo ao juiz de Israel."
       }
     }
   },
@@ -118,10 +1090,332 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A possibility",
         "fact": "Micah names Bethlehem Ephrathah as the place from which a ruler of Israel would come."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Miqueias aponta Belém Efrata como o lugar de onde viria um governante de Israel."
+      }
+    }
+  },
+  {
+    "id": "mic-005-003",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore he's future",
+        "fact": "Therefore he will abandon them until the time that she who is in labor gives birth. Then the rest of his brothers will return to the children of Israel."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto os entregará até o tempo em que a que está de parto tiver dado à luz; então o resto de seus irmãos voltará aos filhos de Israel."
+      }
+    }
+  },
+  {
+    "id": "mic-005-004",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "He shall stand , and shall shepherd in the strength of Yahweh , in the majesty of the name of Yahweh his God. They will live, for then he will be great to the ends of the earth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E ele permanecerá, e apascentará o povo na força do Senhor, na excelência do nome do Senhor seu Deus; e eles permanecerão, porque agora ele será grande até os fins da terra."
+      }
+    }
+  },
+  {
+    "id": "mic-005-005",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "He will be our peace when Assyria invades our land and when he marches through our fortresses, then we will raise against him seven shepherds , and eight leaders of men."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E este será a nossa paz. Quando a Assíria entrar em nossa terra, e quando pisar em nossos palácios, então suscitaremos contra ela sete pastores e oito príncipes dentre os homens."
+      }
+    }
+  },
+  {
+    "id": "mic-005-006",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They will rule the land of Assyria with the sword, and the land of Nimrod in its gates. He will deliver us from the Assyrian, when he invades our land , and when he marches within our border ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Esses consumirão a terra da Assíria à espada, e a terra de Ninrode nas suas entradas. Assim ele nos livrará da Assíria, quando entrar em nossa terra, e quando calcar os nossos termos."
+      }
+    }
+  },
+  {
+    "id": "mic-005-007",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The remnant of Jacob's future",
+        "fact": "The remnant of Jacob will be among many peoples like dew from Yahweh , like showers on the grass, that don't wait for man nor wait for the sons of men ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E o resto de Jacó estará no meio de muitos povos, como orvalho da parte do Senhor, como chuvisco sobre a erva, que não espera pelo homem, nem aguarda filhos de homens."
+      }
+    }
+  },
+  {
+    "id": "mic-005-008",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The remnant of Jacob's future",
+        "fact": "The remnant of Jacob will be among the nations, among many peoples, like a lion among the animals of the forest, like a young lion among the flocks of sheep; who , if he goes through , treads down and tears in pieces, and there is no one to deliver."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também o resto de Jacó estará entre as nações, no meio de muitos povos, como um leão entre os animais do bosque, como um leão novo entre os rebanhos de ovelhas, o qual, quando passar, as pisará e despedaçará, sem que haja quem as livre."
+      }
+    }
+  },
+  {
+    "id": "mic-005-009",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let your hand be lifted up above your adversaries, and let all of your enemies be cut off ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "A tua mão será exaltada sobre os teus adversários e serão exterminados todos os seus inimigos."
+      }
+    }
+  },
+  {
+    "id": "mic-005-010",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" It's future",
+        "fact": "\" It will happen in that day\", says Yahweh , \" that I will cut off your horses from among you and will destroy your chariots."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Naquele dia, diz o Senhor, exterminarei do meio de ti os teus cavalos, e destruirei os teus carros;"
+      }
+    }
+  },
+  {
+    "id": "mic-005-011",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will cut off the cities of your land and will tear down all your strongholds."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "destruirei as cidade da tua terra, e derribarei todas as tuas fortalezas."
+      }
+    }
+  },
+  {
+    "id": "mic-005-012",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will destroy witchcraft from your hand . You shall have no soothsayers."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tirarei as feitiçarias da tua mão, e não terás adivinhadores;"
+      }
+    }
+  },
+  {
+    "id": "mic-005-013",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will cut off your engraved images and your pillars from among you ; and you shall no more worship the work of your hands."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "arrancarei do meio de ti as tuas imagens esculpidas e as tuas colunas; e não adorarás mais a obra das tuas mãos."
+      }
+    }
+  },
+  {
+    "id": "mic-005-014",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will uproot your Asherah poles from among you ; and I will destroy your cities."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Do meio de ti arrancarei os teus aserins, e destruirei as tuas cidades."
+      }
+    }
+  },
+  {
+    "id": "mic-005-015",
+    "reference": {
+      "book": "MIC",
+      "chapter": 5,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will execute vengeance in anger and wrath on the nations that didn't listen.\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E com ira e com furor exercerei vingança sobre as nações que não obedeceram."
+      }
+    }
+  },
+  {
+    "id": "mic-006-001",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Listen now to what Yahweh says: \" Arise , plead your case before the mountains , and let the hills hear what you have to say ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouvi agora o que diz o Senhor: Levanta-te, contende perante os montes, e ouçam os outeiros a tua voz."
+      }
+    }
+  },
+  {
+    "id": "mic-006-002",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Hear's possession",
+        "fact": "Hear , you mountains , Yahweh 's indictment , and you enduring foundations of the earth; for Yahweh has a case against his people , and he will contend with Israel ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Ouvi",
+        "fact": "Ouvi, montes, a demanda do Senhor, e vós, fundamentos duradouros da terra; porque o Senhor tem uma demanda com o seu povo e com Israel entrará em juízo."
+      }
+    }
+  },
+  {
+    "id": "mic-006-003",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "My people , what have I done to you ? How have I burdened you ? Answer me !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ó povo meu, que é que te tenho feito? e em que te enfadei? testifica contra mim."
       }
     }
   },
@@ -136,10 +1430,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A sending",
         "fact": "God reminds Israel that he sent Moses, Aaron and Miriam to lead the people."
       },
       "pt-BR": {
+        "introduction": "O envio",
         "fact": "Deus lembra a Israel que enviou Moisés, Arão e Miriã para conduzir o povo."
+      }
+    }
+  },
+  {
+    "id": "mic-006-005",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My people's answer",
+        "fact": "My people , remember now what Balak king of Moab devised , and what Balaam the son of Beor answered him from Shittim to Gilgal , that you may know the righteous acts of Yahweh .\""
+      },
+      "pt-BR": {
+        "introduction": "A resposta de Povo meu",
+        "fact": "Povo meu, lembra-te agora da consulta de Balaque, rei de Meabe, e do que lhe respondeu Balaão, filho de Beor, e do que sucedeu desde Sitini até Gilgal, para que conheças as justiças do Senhor."
+      }
+    }
+  },
+  {
+    "id": "mic-006-006",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "How's future",
+        "fact": "How shall I come before Yahweh , and bow myself before the exalted God ? Shall I come before him with burnt offerings , with calves a year old ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Com que me apresentarei diante do Senhor, e me prostrarei perante o Deus excelso? Apresentar-me-ei diante dele com holocausto, com bezerros de um ano?"
+      }
+    }
+  },
+  {
+    "id": "mic-006-007",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Will Yahweh be pleased with thousands of rams? With tens of thousands of rivers of oil ? Shall I give my firstborn for my disobedience? The fruit of my body for the sin of my soul ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Agradar-se-á o Senhor de milhares de carneiros, ou de miríades de ribeiros de azeite? Darei o meu primogênito pela minha transgressão, o fruto das minhas entranhas pelo pecado da minha alma?"
       }
     }
   },
@@ -154,10 +1510,532 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Micah links doing justice and loving mercy with walking humbly with God."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Miqueias liga a prática da justiça e o amor à misericórdia a andar humildemente com Deus."
+      }
+    }
+  },
+  {
+    "id": "mic-006-009",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Yahweh 's voice calls to the city — and wisdom fears your name — \" Listen to the rod , and he who appointed it ."
+      },
+      "pt-BR": {
+        "introduction": "A ordem",
+        "fact": "A voz do Senhor clama à cidade, e o que é sábio temerá o teu nome. Escutai a vara, e quem a ordenou."
+      }
+    }
+  },
+  {
+    "id": "mic-006-010",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Are there yet treasures of wickedness in the house of the wicked , and a short ephah that is accursed?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porventura ainda há na casa do ímpio tesouros de impiedade? e a efa desfalcada, que é detestável?"
+      }
+    }
+  },
+  {
+    "id": "mic-006-011",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Shall I tolerate dishonest scales , and a bag of deceitful weights?"
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Justificarei ao que",
+        "fact": "Justificarei ao que tem balanças falsas, e uma bolsa de pesos enganosos?"
+      }
+    }
+  },
+  {
+    "id": "mic-006-012",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Her rich men's identity",
+        "fact": "Her rich men are full of violence , her inhabitants speak lies , and their tongue is deceitful in their speech ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos ricos da cidade",
+        "fact": "Pois os ricos da cidade estão cheios de violência, e os seus habitantes falam mentiras, e a língua deles é enganosa na sua boca."
+      }
+    }
+  },
+  {
+    "id": "mic-006-013",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A making",
+        "fact": "Therefore I also have struck you with a grievous wound. I have made you desolate because of your sins ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim eu também te enfraquecerei, ferindo-te e assolando-te, por causa dos teus pecados."
+      }
+    }
+  },
+  {
+    "id": "mic-006-014",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You shall eat, but not be satisfied . Your hunger will be within you . You will store up , but not save, and that which you save I will give up to the sword ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu comerás, mas não te fartarás; e a tua fome estará sempre contigo; removerás os teus bens, mas nada livrarás; e aquilo que livrares, eu o entregarei à espada."
+      }
+    }
+  },
+  {
+    "id": "mic-006-015",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You will sow , but won't reap . You will tread the olives , but won't anoint yourself with oil ; and crush grapes , but won't drink the wine ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu semearás, mas não segarás; pisarás a azeitona, mas não te ungirás de azeite; e pisarás a vindima, mas não beberás o vinho."
+      }
+    }
+  },
+  {
+    "id": "mic-006-016",
+    "reference": {
+      "book": "MIC",
+      "chapter": 6,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the statutes of Omri's identity",
+        "fact": "For the statutes of Omri are kept , and all the works of Ahab's house . You walk in their counsels , that I may make you a ruin, and your inhabitants a hissing . You will bear the reproach of my people .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque se observam os estatutos de Onri, e todas as obras da casa de Acabe, e vós andais nos conselhos deles; para que eu faça de ti uma desolação, e dos seus habitantes um assobio. Assim trareis sobre vós o opróbrio do meu povo."
+      }
+    }
+  },
+  {
+    "id": "mic-007-001",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "M's identity",
+        "fact": "Misery is mine! Indeed , I am like one who gathers the summer fruits , as gleanings of the vineyard. There is no cluster of grapes to eat. My soul desires to eat the early fig ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Ai de mim",
+        "fact": "Ai de mim! porque estou feito como quando são colhidas as frutas do verão, como os rabiscos da vindima; não há cacho de uvas para comer, nem figo temporão que a minha alma deseja."
+      }
+    }
+  },
+  {
+    "id": "mic-007-002",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The godly man's possession",
+        "fact": "The godly man has perished out of the earth, and there is no one upright among men . They all lie in wait for blood ; every man hunts his brother with a net ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pereceu da terra o homem piedoso; e entre os homens não há um que seja reto; todos armam ciladas para sangue; caça cada um a seu irmão com uma rede."
+      }
+    }
+  },
+  {
+    "id": "mic-007-003",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Their hands' identity",
+        "fact": "Their hands are on that which is evil to do it diligently . The ruler and judge ask for a bribe . The powerful man dictates the evil desire of his soul . Thus they conspire together ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de suas mãos",
+        "fact": "As suas mãos estão sobre o mal para o fazerem diligentemente; o príncipe e o juiz exigem a peita, e o grande manifesta o desejo mau da sua alma; e assim todos eles tecem o mal."
+      }
+    }
+  },
+  {
+    "id": "mic-007-004",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The best of them's identity",
+        "fact": "The best of them is like a brier . The most upright is worse than a thorn hedge . The day of your watchmen , even your visitation , has come ; now is the time of their confusion ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "O melhor deles é como um espinho; o mais reto é pior do que uma sebe de espinhos. Veio o dia dos seus vigias, a saber, a sua punição; agora começará a sua confusão."
+      }
+    }
+  },
+  {
+    "id": "mic-007-005",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Don't trust in a neighbor . Don't put confidence in a friend . With the woman lying in your embrace, be careful of the words of your mouth !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não creiais no amigo, nem confieis no companheiro; guarda as portas da tua boca daquela que repousa no teu seio."
+      }
+    }
+  },
+  {
+    "id": "mic-007-006",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For the son dishonors the father , the daughter rises up against her mother, the daughter-in-law against her mother-in-law ; a man 's enemies are the men of his own house ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Pois o filho despreza o pai, a filha se levanta contra a mãe, a nora contra a sogra; os inimigos do homem são os da própria casa."
+      }
+    }
+  },
+  {
+    "id": "mic-007-007",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "as for me's future",
+        "fact": "But as for me , I will look to Yahweh . I will wait for the God of my salvation . My God will hear me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu, porém, confiarei no Senhor; esperarei no Deus da minha salvação. O meu Deus me ouvirá."
+      }
+    }
+  },
+  {
+    "id": "mic-007-008",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Don't rejoice against me's future",
+        "fact": "Don't rejoice against me , my enemy. When I fall , I will arise . When I sit in darkness , Yahweh will be a light to me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não te alegres, inimiga minha, a meu respeito; quando eu cair, levantar-me-ei; quando me sentar nas trevas, o Senhor será a minha luz."
+      }
+    }
+  },
+  {
+    "id": "mic-007-009",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will bear the indignation of Yahweh , because I have sinned against him , until he pleads my case and executes judgment for me . He will bring me out to the light . I will see his righteousness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sofrerei a indignação do Senhor, porque tenho pecado contra ele; até que ele julgue a minha causa, e execute o meu direito. Ele me tirará para a luz, e eu verei a sua justiça."
+      }
+    }
+  },
+  {
+    "id": "mic-007-010",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "my enemy's future",
+        "fact": "Then my enemy will see it , and shame will cover her who said to me , \"Where is Yahweh your God ?\" My eyes will see her . Now she will be trodden down like the mire of the streets ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "E a minha inimiga verá isso, e cobri-la-á a confusão, a ela que me disse: Onde está o Senhor teu Deus? Os meus olhos a contemplarão; agora ela será pisada como a lama das ruas."
+      }
+    }
+  },
+  {
+    "id": "mic-007-011",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "A day to build your walls ! In that day , he will extend your boundary ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "É dia de reedificar os teus muros! Naquele dia será dilatado grandemente o teu termo."
+      }
+    }
+  },
+  {
+    "id": "mic-007-012",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that day they's future",
+        "fact": "In that day they will come to you from Assyria and the cities of Egypt , and from Egypt even to the River , and from sea to sea , and mountain to mountain ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Naquele dia virão a ti da Assíria e das cidades do Egito, e do Egito até o Rio, e de mar a mar, e de montanha a montanha."
+      }
+    }
+  },
+  {
+    "id": "mic-007-013",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yet the land's future",
+        "fact": "Yet the land will be desolate because of those who dwell therein , for the fruit of their doings ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas a terra será entregue à desolação por causa dos seus moradores, por causa do fruto das suas obras."
+      }
+    }
+  },
+  {
+    "id": "mic-007-014",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Shepherd your people with your staff , the flock of your heritage , who dwell by themselves in a forest . Let them feed in the middle of fertile pasture land , in Bashan and Gilead , as in the days of old ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Apascenta com a tua vara o teu povo, o rebanho da tua herança, que habita a sós no bosque, no meio do Carmelo; apascentem-se em Basã e Gileade, como nos dias antigos."
+      }
+    }
+  },
+  {
+    "id": "mic-007-015",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "\" As in the days of your coming out of the land of Egypt , I will show them marvelous things .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu lhes mostrarei maravilhas, como nos dias da tua saída da terra do Egito."
+      }
+    }
+  },
+  {
+    "id": "mic-007-016",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The nations' future",
+        "fact": "The nations will see and be ashamed of all their might . They will lay their hand on their mouth . Their ears will be deaf ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "As nações o verão, e envergonhar-se-ão, por causa de todo o seu poder; porão a mão sobre a boca, e os seus ouvidos ficarão surdos."
+      }
+    }
+  },
+  {
+    "id": "mic-007-017",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They will lick the dust like a serpent . Like crawling things of the earth , they will come trembling out of their dens. They will come with fear to Yahweh our God , and will be afraid because of you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Lamberão o pó como serpentes; como répteis da terra, tremendo, sairão dos seus esconderijos; com pavor virão ao Senhor nosso Deus, e terão medo de ti."
+      }
+    }
+  },
+  {
+    "id": "mic-007-018",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's identity",
+        "fact": "Who is a God like you , who pardons iniquity , and passes over the disobedience of the remnant of his heritage ? He doesn't retain his anger forever , because he delights in loving kindness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quem é Deus semelhante a ti, que perdoas a iniqüidade, e que te esqueces da transgressão do resto da tua herança? O Senhor não retém a sua ira para sempre, porque ele se deleita na benignidade."
       }
     }
   },
@@ -172,10 +2050,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Forgiven sins' identity",
         "fact": "Forgiven sins are pictured being thrown into the depths of the sea."
       },
       "pt-BR": {
+        "introduction": "A identidade dos pecados perdoados",
         "fact": "Os pecados perdoados são retratados sendo lançados nas profundezas do mar."
+      }
+    }
+  },
+  {
+    "id": "mic-007-020",
+    "reference": {
+      "book": "MIC",
+      "chapter": 7,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You will give truth to Jacob , and mercy to Abraham, as you have sworn to our fathers from the days of old ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mostrarás a Jacó a fidelidade, e a Abraão a benignidade, conforme juraste a nossos pais desde os dias antigos."
       }
     }
   }

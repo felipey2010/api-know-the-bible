@@ -18,7 +18,8 @@ const fact = facts.find((entry) => entry.id === id)
 console.log(book.name['pt-BR'], fact.reference, fact.copy['pt-BR'].fact)
 ```
 
-- Read the English version from `copy.en.fact`. Both versions share the same inclusive, one-based passage range. For a single verse, `from` equals `to`.
+- Read the localized introduction from `copy.en.introduction` or `copy['pt-BR'].introduction`, and the fact from the corresponding `fact` field. Fact text does not repeat the passage reference; the reference is stored separately in `reference`.
+- Both versions share the same inclusive, one-based passage range. For a single verse, `from` equals `to`.
 - Keep IDs stable across translation and wording edits. Use the lowercase book code, three-digit chapter and three-digit first verse. For additional facts starting at the same verse, append `-02`, `-03` and so on.
 - Keep new entries in passage order and update the book and collection totals in the index. Select facts on the strength of the passage, without a quota per book or chapter. Track verse review separately in the [audit reports](../reports/bible-facts/SUMMARY.md). Run `npm run check` with a migrated test database. To check just the files, run `npx tsx --test tests/facts.test.ts`.
 

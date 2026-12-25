@@ -1,5 +1,45 @@
 [
   {
+    "id": "1ti-001-001",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Paul , an apostle of Jesus Christ according to the commandment of God our Savior and the Lord Jesus Christ our hope ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Paulo, apóstolo de Cristo Jesus, segundo o mandado de Deus, nosso Salvador, e de Cristo Jesus, esperança nossa."
+      }
+    }
+  },
+  {
+    "id": "1ti-001-002",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "to Timothy , my true child in faith : Grace , mercy , and peace from God our Father and Christ Jesus our Lord ."
+      },
+      "pt-BR": {
+        "introduction": "Uma Timóteo",
+        "fact": "a Timóteo, meu verdadeiro filho na fé: graça, misericórdia e paz da parte de Deus Pai e de Cristo Jesus, nosso Senhor."
+      }
+    }
+  },
+  {
     "id": "1ti-001-003",
     "reference": {
       "book": "1TI",
@@ -10,10 +50,232 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Paul's request",
         "fact": "Paul asked Timothy to stay in Ephesus to address false teaching."
       },
       "pt-BR": {
+        "introduction": "O pedido de Paulo",
         "fact": "Paulo pediu a Timóteo que ficasse em Éfeso para combater ensinamentos falsos."
+      }
+    }
+  },
+  {
+    "id": "1ti-001-004",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "and not to pay attention to myths and endless genealogies , which cause disputes rather than God 's stewardship , which is in faith ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "nem se preocupassem com fábulas ou genealogias intermináveis, pois que produzem antes discussões que edificação para com Deus, que se funda na fé..."
+      }
+    }
+  },
+  {
+    "id": "1ti-001-005",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the goal of th's identity",
+        "fact": "But the goal of this command is love from a pure heart , a good conscience , and sincere faith ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas o fim desta admoestação é o amor que procede de um coração puro, de uma boa consciência, e de uma fé não fingida;"
+      }
+    }
+  },
+  {
+    "id": "1ti-001-006",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "from which things some , having missed the mark, have turned away to vain talking,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "das quais coisas alguns se desviaram, e se entregaram a discursos vãos,"
+      }
+    }
+  },
+  {
+    "id": "1ti-001-007",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "desiring to be teachers of the law , though they understand neither what they say nor about what they strongly affirm ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "querendo ser doutores da lei, embora não entendam nem o que dizem nem o que com tanta confiança afirmam."
+      }
+    }
+  },
+  {
+    "id": "1ti-001-008",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But we know that the law is good if a person uses it lawfully ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sabemos, porém, que a lei é boa, se alguém dela usar legitimamente,"
+      }
+    }
+  },
+  {
+    "id": "1ti-001-009",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "knowing th's identity",
+        "fact": "as knowing this , that law is not made for a righteous person , but for the lawless and insubordinate, for the ungodly and sinners, for the unholy and profane, for murderers of fathers and murderers of mothers , for manslayers,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "reconhecendo que a lei não é feita para o justo, mas para os transgressores e insubordinados, os irreverentes e pecadores, os ímpios e profanos, para os parricidas, matricidas e homicidas,"
+      }
+    }
+  },
+  {
+    "id": "1ti-001-010",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "for the sexually immoral , for homosexuals, for slave-traders, for liars , for perjurers , and for any other thing contrary to the sound doctrine ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para os devassos, os sodomitas, os roubadores de homens, os mentirosos, os perjuros, e para tudo que for contrário à sã doutrina,"
+      }
+    }
+  },
+  {
+    "id": "1ti-001-011",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A blessing",
+        "fact": "according to the Good News of the glory of the blessed God , which was committed to my trust ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "segundo o evangelho da glória do Deus bendito, que me foi confiado."
+      }
+    }
+  },
+  {
+    "id": "1ti-001-012",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I thank him who enabled me , Christ Jesus our Lord , because he counted me faithful , appointing me to service ,"
+      },
+      "pt-BR": {
+        "introduction": "O juízo",
+        "fact": "Dou graças àquele que me fortaleceu, a Cristo Jesus nosso Senhor, porque me julgou fiel, pondo-me no seu ministério,"
+      }
+    }
+  },
+  {
+    "id": "1ti-001-013",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A action",
+        "fact": "although I used to be a blasphemer, a persecutor , and insolent . However, I obtained mercy because I did it ignorantly in unbelief."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de ainda que outrora eu",
+        "fact": "ainda que outrora eu era blasfemador, perseguidor, e injuriador; mas alcancei misericórdia, porque o fiz por ignorância, na incredulidade;"
+      }
+    }
+  },
+  {
+    "id": "1ti-001-014",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The grace of our Lord abounded exceedingly with faith and love which is in Christ Jesus ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e a graça de nosso Senhor superabundou com a fé e o amor que há em Cristo Jesus."
       }
     }
   },
@@ -28,10 +290,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A arrival",
         "fact": "Paul counts himself foremost among the sinners Christ came to save."
       },
       "pt-BR": {
+        "introduction": "A chegada",
         "fact": "Paulo se considera o principal dos pecadores que Cristo veio salvar."
+      }
+    }
+  },
+  {
+    "id": "1ti-001-016",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "However's possibility",
+        "fact": "However, for this cause I obtained mercy , that in me first , Jesus Christ might display all his patience for an example of those who were going to believe in him for eternal life ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "mas por isso alcancei misericórdia, para que em mim, o principal, Cristo Jesus mostrasse toda a sua longanimidade, a fim de que eu servisse de exemplo aos que haviam de crer nele para a vida eterna."
+      }
+    }
+  },
+  {
+    "id": "1ti-001-017",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "to the King eternal's identity",
+        "fact": "Now to the King eternal, immortal, invisible, to God who alone is wise, be honor and glory forever and ever . Amen."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, ao Rei dos séculos, imortal, invisível, ao único Deus, seja honra e glória para todo o sempre. Amém."
+      }
+    }
+  },
+  {
+    "id": "1ti-001-018",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I commit this instruction to you , my child Timothy , according to the prophecies which were given to you before , that by them you may wage the good warfare ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Esta admoestação te dirijo, filho Timóteo, que segundo as profecias que houve acerca de ti, por elas pelejes a boa peleja,"
+      }
+    }
+  },
+  {
+    "id": "1ti-001-019",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "holding faith's making",
+        "fact": "holding faith and a good conscience , which some having thrust away made a shipwreck concerning the faith ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "conservando a fé, e uma boa consciência, a qual alguns havendo rejeitado, naufragando no tocante à fé;"
+      }
+    }
+  },
+  {
+    "id": "1ti-001-020",
+    "reference": {
+      "book": "1TI",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "of whom's identity",
+        "fact": "of whom are Hymenaeus and Alexander, whom I delivered to Satan that they might be taught not to blaspheme."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e entre esses Himeneu e Alexandre, os quais entreguei a Satanás, para que aprendam a não blasfemar."
       }
     }
   },
@@ -46,10 +410,292 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Timothy's identity",
         "fact": "Timothy is urged to include kings and authorities in prayer."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Timóteo é incentivado a incluir reis e autoridades nas orações."
+      }
+    }
+  },
+  {
+    "id": "1ti-002-003",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "For this is good and acceptable in the sight of God our Savior ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois isto é bom e agradável diante de Deus nosso Salvador,"
+      }
+    }
+  },
+  {
+    "id": "1ti-002-004",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A deliverance",
+        "fact": "who desires all people to be saved and come to full knowledge of the truth."
+      },
+      "pt-BR": {
+        "introduction": "Um qual",
+        "fact": "o qual deseja que todos os homens sejam salvos e cheguem ao pleno conhecimento da verdade."
+      }
+    }
+  },
+  {
+    "id": "1ti-002-005",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "there's identity",
+        "fact": "For there is one God and one mediator between God and men, the man Christ Jesus ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque há um só Deus, e um só Mediador entre Deus e os homens, Cristo Jesus, homem,"
+      }
+    }
+  },
+  {
+    "id": "1ti-002-006",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "who's gift",
+        "fact": "who gave himself as a ransom for all , the testimony at the proper time ,"
+      },
+      "pt-BR": {
+        "introduction": "O dom do qual se",
+        "fact": "o qual se deu a si mesmo em resgate por todos, para servir de testemunho a seu tempo;"
+      }
+    }
+  },
+  {
+    "id": "1ti-002-007",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "to which I's identity",
+        "fact": "to which I was appointed a preacher and an apostle— I am telling the truth in Christ, not lying — a teacher of the Gentiles in faith and truth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para o que {digo a verdade, não minto} eu fui constituído pregador e apóstolo, mestre dos gentios na fé e na verdade."
+      }
+    }
+  },
+  {
+    "id": "1ti-002-008",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I desire therefore that the men in every place pray , lifting up holy hands without anger and doubting ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quero, pois, que os homens orem em todo lugar, levantando mãos santas, sem ira nem contenda."
+      }
+    }
+  },
+  {
+    "id": "1ti-002-009",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "In the same way , that women also adorn themselves in decent clothing , with modesty and propriety, not with braided hair , gold , pearls , or expensive clothing ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quero, do mesmo modo, que as mulheres se ataviem com traje decoroso, com modéstia e sobriedade, não com tranças, ou com ouro, ou pérolas, ou vestidos custosos,"
+      }
+    }
+  },
+  {
+    "id": "1ti-002-010",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "with good works' identity",
+        "fact": "but with good works , which is appropriate for women professing godliness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "mas {como convém a mulheres que fazem profissão de servir a Deus} com boas obras."
+      }
+    }
+  },
+  {
+    "id": "1ti-002-011",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let a woman learn in quietness with full submission."
+      },
+      "pt-BR": {
+        "introduction": "Uma mulher",
+        "fact": "A mulher aprenda em silêncio com toda a submissão."
+      }
+    }
+  },
+  {
+    "id": "1ti-002-012",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But I don't permit a woman to teach , nor to exercise authority over a man , but to be in quietness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois não permito que a mulher ensine, nem tenha domínio sobre o homem, mas que esteja em silêncio."
+      }
+    }
+  },
+  {
+    "id": "1ti-002-013",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Adam's identity",
+        "fact": "For Adam was formed first , then Eve ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de primeiro",
+        "fact": "Porque primeiro foi formado Adão, depois Eva."
+      }
+    }
+  },
+  {
+    "id": "1ti-002-014",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Adam wasn' t deceived's possession",
+        "fact": "Adam wasn' t deceived , but the woman , being deceived , has fallen into disobedience;"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Adão não",
+        "fact": "E Adão não foi enganado, mas a mulher, sendo enganada, caiu em transgressão;"
+      }
+    }
+  },
+  {
+    "id": "1ti-002-015",
+    "reference": {
+      "book": "1TI",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "but she will be saved through her childbearing , if they continue in faith , love, and holiness with sobriety ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "salvar-se-á, todavia, dando à luz filhos, se permanecer com sobriedade na fé, no amor e na santificação."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-001",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This is a faithful saying : someone who seeks to be an overseer desires a good work ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Fiel é esta palavra: Se alguém aspira ao episcopado, excelente obra deseja."
       }
     }
   },
@@ -64,10 +710,492 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Hospitality's identity",
         "fact": "Hospitality and ability to teach are among the qualifications for an overseer."
       },
       "pt-BR": {
+        "introduction": "A identidade de Hospitalidade",
         "fact": "Hospitalidade e capacidade de ensinar estão entre as qualificações de um líder da igreja."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-004",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "one who rules his own house well , having children in subjection with all reverence;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "que governe bem a sua própria casa, tendo seus filhos em sujeição, com todo o respeito"
+      }
+    }
+  },
+  {
+    "id": "1ti-003-005",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "( for how's possibility",
+        "fact": "( for how could someone who doesn' t know how to rule his own house take care of God 's assembly ?)"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "{pois, se alguém não sabe governar a sua própria casa, como cuidará da igreja de Deus?};"
+      }
+    }
+  },
+  {
+    "id": "1ti-003-006",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "not a new convert , lest being puffed up he fall into the same condemnation as the devil ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "não neófito, para que não se ensoberbeça e venha a cair na condenação do Diabo."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-007",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Moreover he's obligation",
+        "fact": "Moreover he must have good testimony from those who are outside , to avoid falling into reproach and the snare of the devil ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Também é necessário que tenha bom testemunho dos que estão de fora, para que não caia em opróbrio, e no laço do Diabo."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-008",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Servants' obligation",
+        "fact": "Servants , in the same way , must be reverent, not double-tongued , not addicted to much wine , not greedy for money,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Da mesma forma os diáconos sejam sérios, não de língua dobre, não dados a muito vinho, não cobiçosos de torpe ganância,"
+      }
+    }
+  },
+  {
+    "id": "1ti-003-009",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "holding the mystery of the faith in a pure conscience ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "guardando o mistério da fé numa consciência pura."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-010",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Let them also first be tested ; then let them serve if they are blameless."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E também estes sejam primeiro provados, depois exercitem o diaconato, se forem irrepreensíveis."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-011",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A obligation",
+        "fact": "Their wives in the same way must be reverent, not slanderers , temperate , and faithful in all things ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Da mesma sorte as mulheres sejam sérias, não maldizentes, temperantes, e fiéis em tudo."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-012",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let servants be husbands of one wife , ruling their children and their own houses well ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os diáconos sejam maridos de uma só mulher, e governem bem a seus filhos e suas próprias casas."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-013",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "those who have's service",
+        "fact": "For those who have served well gain for themselves a good standing and great boldness in the faith which is in Christ Jesus ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque os que servirem bem como diáconos, adquirirão para si um lugar honroso e muita confiança na fé que há em Cristo Jesus."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-014",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "These things I write to you , hoping to come to you shortly ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Escrevo-te estas coisas, embora esperando ir ver-te em breve,"
+      }
+    }
+  },
+  {
+    "id": "1ti-003-015",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "if I wait long's possibility",
+        "fact": "but if I wait long , that you may know how men ought to behave themselves in God 's house , which is the assembly of the living God , the pillar and ground of the truth."
+      },
+      "pt-BR": {
+        "introduction": "A obrigação de que",
+        "fact": "para que, no caso de eu tardar, saibas como se deve proceder na casa de Deus, a qual é a igreja do Deus vivo, coluna e esteio da verdade."
+      }
+    }
+  },
+  {
+    "id": "1ti-003-016",
+    "reference": {
+      "book": "1TI",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Without controversy's identity",
+        "fact": "Without controversy , the mystery of godliness is great : God was revealed in the flesh , justified in the spirit , seen by angels, preached among the nations , believed on in the world , and received up in glory ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "E, sem dúvida alguma, grande é o mistério da piedade: Aquele que se manifestou em carne, foi justificado em espírito, visto dos anjos, pregado entre os gentios, crido no mundo, e recebido acima na glória."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-001",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "But the Spirit says expressly that in later times some will fall away from the faith , paying attention to seducing spirits and doctrines of demons ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas o Espírito expressamente diz que em tempos posteriores alguns apostatarão da fé, dando ouvidos a espíritos enganadores, e a doutrinas de demônios,"
+      }
+    }
+  },
+  {
+    "id": "1ti-004-002",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "through the hypocrisy of men who speak lies , branded in their own conscience as with a hot iron ,"
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "pela hipocrisia de homens que falam mentiras e têm a sua própria consciência cauterizada,"
+      }
+    }
+  },
+  {
+    "id": "1ti-004-003",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "forbidding marriage's creation",
+        "fact": "forbidding marriage and commanding to abstain from foods which God created to be received with thanksgiving by those who believe and know the truth."
+      },
+      "pt-BR": {
+        "introduction": "A criação de proibindo o casamento",
+        "fact": "proibindo o casamento, e ordenando a abstinência de alimentos que Deus criou para serem recebidos com ações de graças pelos que são fiéis e que conhecem bem a verdade;"
+      }
+    }
+  },
+  {
+    "id": "1ti-004-004",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "every creature of God's identity",
+        "fact": "For every creature of God is good , and nothing is to be rejected if it is received with thanksgiving ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "pois todas as coisas criadas por Deus são boas, e nada deve ser rejeitado se é recebido com ações de graças;"
+      }
+    }
+  },
+  {
+    "id": "1ti-004-005",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For it is sanctified through the word of God and prayer ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de palavra de Deus",
+        "fact": "porque pela palavra de Deus e pela oração são santificadas."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-006",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "If you instruct the brothers of these things , you will be a good servant of Christ Jesus , nourished in the words of the faith and of the good doctrine which you have followed ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "Propondo estas coisas aos irmãos, serás bom ministro de Cristo Jesus, nutrido pelas palavras da fé e da boa doutrina que tens seguido;"
+      }
+    }
+  },
+  {
+    "id": "1ti-004-007",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But refuse profane and old wives' fables . Exercise yourself toward godliness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "mas rejeita as fábulas profanas e de velhas. Exercita-te a ti mesmo na piedade."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-008",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "bodily exerc's identity",
+        "fact": "For bodily exercise has some value , but godliness has value in all things , having the promise of the life which is now and of that which is to come ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Pois o exercício corporal para pouco aproveita, mas a piedade para tudo é proveitosa, visto que tem a promessa da vida presente e da que há de vir."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-009",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This saying is faithful and worthy of all acceptance."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Fiel é esta palavra e digna de toda aceitação."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-010",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "to th's identity",
+        "fact": "For to this end we both labor and suffer reproach , because we have set our trust in the living God , who is the Savior of all men , especially of those who believe ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois para isto é que trabalhamos e lutamos, porque temos posto a nossa esperança no Deus vivo, que é o Salvador de todos os homens, especialmente dos que crêem."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-011",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Command and teach these things ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Manda estas coisas e ensina-as."
       }
     }
   },
@@ -82,9 +1210,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Timothy's youth need not prevent him from setting an example in conduct and speech."
       },
       "pt-BR": {
+        "introduction": "Uma juventude",
         "fact": "A juventude de Timóteo não o impedia de ser exemplo na conduta e nas palavras."
       }
     }
@@ -100,10 +1230,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Timothy's identity",
         "fact": "Timothy is urged to devote himself to public reading and teaching."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Timóteo é incentivado a se dedicar à leitura pública e ao ensino."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-014",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Don' t neglect the gift that is in you , which was given to you by prophecy with the laying on of the hands of the elders ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Não negligencies o dom que há em ti, o qual te foi dado por profecia, com a imposição das mãos do presbítero."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-015",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Be diligent in these things . Give yourself wholly to them , that your progress may be revealed to all ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ocupa-te destas coisas, dedica-te inteiramente a elas, para que o teu progresso seja manifesto a todos."
+      }
+    }
+  },
+  {
+    "id": "1ti-004-016",
+    "reference": {
+      "book": "1TI",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Pay attention to yourself's future",
+        "fact": "Pay attention to yourself and to your teaching . Continue in these things , for in doing this you will save both yourself and those who hear you ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Tem cuidado de ti mesmo e do teu ensino; persevera nestas coisas; porque, fazendo isto, te salvarás, tanto a ti mesmo como aos que te ouvem."
       }
     }
   },
@@ -118,10 +1310,412 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Timothy's identity",
         "fact": "Timothy is told to treat older people as parents and younger people as siblings."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Timóteo é orientado a tratar os mais velhos como pais e os mais jovens como irmãos."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-003",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Honor widows who's identity",
+        "fact": "Honor widows who are widows indeed ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Honra as viúvas que",
+        "fact": "Honra as viúvas que são verdadeiramente viúvas."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-004",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "if any widow's possession",
+        "fact": "But if any widow has children or grandchildren , let them learn first to show piety toward their own family and to repay their parents , for this is acceptable in the sight of God ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas, se alguma viúva tiver filhos, ou netos, aprendam eles primeiro a exercer piedade para com a sua própria família, e a recompensar seus progenitores; porque isto é agradável a Deus."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-005",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "she who's identity",
+        "fact": "Now she who is a widow indeed and desolate , has her hope set on God and continues in petitions and prayers night and day ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, a que é verdadeiramente viúva e desamparada espera em Deus, e persevera de noite e de dia em súplicas e orações;"
+      }
+    }
+  },
+  {
+    "id": "1ti-005-006",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But she who gives herself to pleasure is dead while she lives ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "mas a que vive em prazeres, embora viva, está morta."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-007",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Also command these things' possibility",
+        "fact": "Also command these things , that they may be without reproach."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Manda, pois, estas coisas, para que elas sejam irrepreensíveis."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-008",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But if anyone doesn' t provide for his own , and especially his own household , he has denied the faith and is worse than an unbeliever."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Mas, se alguém não cuida dos seus, e especialmente dos da sua família, tem negado a fé, e é pior que um incrédulo."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-009",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let no one be enrolled as a widow under sixty years old , having been the wife of one man ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não seja inscrita como viúva nenhuma que tenha menos de sessenta anos, e só a que tenha sido mulher de um só marido,"
+      }
+    }
+  },
+  {
+    "id": "1ti-005-010",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "being approved by good works , if she has brought up children , if she has been hospitable to strangers , if she has washed the saints' feet , if she has relieved the afflicted , and if she has diligently followed every good work ."
+      },
+      "pt-BR": {
+        "introduction": "A criação",
+        "fact": "aprovada com testemunho de boas obras, se criou filhos, se exercitou hospitalidade, se lavou os pés aos santos, se socorreu os atribulados, se praticou toda sorte de boas obras."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-011",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But refuse younger widows , for when they have grown wanton against Christ , they desire to marry ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas rejeita as viúvas mais novas, porque, quando se tornam levianas contra Cristo, querem casar-se;"
+      }
+    }
+  },
+  {
+    "id": "1ti-005-012",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "having condemnation , because they have rejected their first pledge ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "tendo já a sua condenação por haverem violado a primeira fé;"
+      }
+    }
+  },
+  {
+    "id": "1ti-005-013",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Besides , they also learn to be idle, going about from house to house . Not only idle, but also gossips and busybodies , saying things which they ought not ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e, além disto, aprendem também a ser ociosas, andando de casa em casa; e não somente ociosas, mas também faladeiras e intrigantes, falando o que não convém."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-014",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I desire therefore that the younger widows marry , bear children , rule the household, and give no occasion to the adversary for insulting."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quero pois que as mais novas se casem, tenham filhos, dirijam a sua casa, e não dêem ocasião ao adversário de maldizer;"
+      }
+    }
+  },
+  {
+    "id": "1ti-005-015",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For already some have turned away after Satan ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque já algumas se desviaram, indo após Satanás."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-016",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "any man's possession",
+        "fact": "If any man or woman who believes has widows , let them relieve them , and don' t let the assembly be burdened, that it might relieve those who are widows indeed ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de alguma mulher crente",
+        "fact": "Se alguma mulher crente tem viúvas, socorra-as, e não se sobrecarregue a igreja, para que esta possa socorrer as que são verdadeiramente viúvas."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-017",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let the elders who rule well be counted worthy of double honor , especially those who labor in the word and in teaching ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os anciãos que governam bem sejam tidos por dignos de duplicada honra, especialmente os que labutam na pregação e no ensino."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-018",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Scripture says' future",
+        "fact": "For the Scripture says , \" You shall not muzzle the ox when it treads out the grain.\" And , \" The laborer is worthy of his wages .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque diz a Escritura: Não atarás a boca ao boi quando debulha. E: Digno é o trabalhador do seu salário."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-019",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Don't receive an accusation against an elder except at the word of two or three witnesses ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não aceites acusação contra um ancião, senão com duas ou três testemunhas."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-020",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Those who sin's possibility",
+        "fact": "Those who sin, reprove in the sight of all , that the rest also may be in fear ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Aos que vivem no pecado, repreende-os na presença de todos, para que também os outros tenham temor."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-021",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I command you in the sight of God , and the Lord Jesus Christ , and the chosen angels, that you observe these things without prejudice , doing nothing by partiality ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Conjuro-te diante de Deus, e de Cristo Jesus, e dos anjos eleitos, que sem prevenção guardes estas coisas, nada fazendo com parcialidade."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-022",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Lay hands hastily on no one . Don't be a participant in other people's sins. Keep yourself pure."
+      },
+      "pt-BR": {
+        "introduction": "Uma ninguém",
+        "fact": "A ninguém imponhas precipitadamente as mãos, nem participes dos pecados alheios; conserva-te a ti mesmo puro."
       }
     }
   },
@@ -136,10 +1730,232 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul advised Timothy to use a little wine for his stomach and frequent illnesses."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo aconselhou Timóteo a tomar um pouco de vinho por causa do estômago e das frequentes enfermidades."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-024",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Some men 's sins' identity",
+        "fact": "Some men 's sins are evident , preceding them to judgment , and some also follow later."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Os pecados de alguns homens são manifestos antes de entrarem em juízo, enquanto os de outros descobrem-se depois."
+      }
+    }
+  },
+  {
+    "id": "1ti-005-025",
+    "reference": {
+      "book": "1TI",
+      "chapter": 5,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "In the same way also there are good works that are obvious , and those that are otherwise can ' t be hidden ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Da mesma forma também as boas obras são manifestas antecipadamente; e as que não o são não podem ficar ocultas."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-001",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Let as many as' identity",
+        "fact": "Let as many as are bondservants under the yoke count their own masters worthy of all honor , that the name of God and the doctrine not be blasphemed."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Todos os servos que",
+        "fact": "Todos os servos que estão debaixo do jugo considerem seus senhores dignos de toda honra, para que o nome de Deus e a doutrina não sejam blasfemados."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-002",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Those who have believing masters , let them not despise them because they are brothers, but rather let them serve them , because those who partake of the benefit are believing and beloved. Teach and exhort these things ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão dos que",
+        "fact": "E os que têm senhores crentes não os desprezem, porque são irmãos; antes os sirvam melhor, porque eles, que se utilizam do seu bom serviço, são crentes e amados. Ensina estas coisas."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-003",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "If anyone teaches a different doctrine and doesn' t consent to sound words , the words of our Lord Jesus Christ , and to the doctrine which is according to godliness ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se alguém ensina alguma doutrina diversa, e não se conforma com as sãs palavras de nosso Senhor Jesus Cristo, e com a doutrina que é segundo a piedade,"
+      }
+    }
+  },
+  {
+    "id": "1ti-006-004",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "he is conceited , knowing nothing , but obsessed with arguments, disputes , and word battles, from which come envy , strife , insulting, evil suspicions ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "é soberbo, e nada sabe, mas delira acerca de questões e contendas de palavras, das quais nascem invejas, porfias, injúrias, suspeitas maliciosas,"
+      }
+    }
+  },
+  {
+    "id": "1ti-006-005",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "constant friction of people of corrupt minds and destitute of the truth, who suppose that godliness is a means of gain . Withdraw yourself from such ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "disputas de homens corruptos de entendimento, e privados da verdade, cuidando que a piedade é fonte de lucro;"
+      }
+    }
+  },
+  {
+    "id": "1ti-006-006",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "godliness with contentment's identity",
+        "fact": "But godliness with contentment is great gain ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e, de fato, é grande fonte de lucro a piedade com o contentamento."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-007",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A bringing",
+        "fact": "For we brought nothing into the world , and we certainly can ' t carry anything out ."
+      },
+      "pt-BR": {
+        "introduction": "A trazida de nada",
+        "fact": "Porque nada trouxe para este mundo, e nada podemos daqui levar;"
+      }
+    }
+  },
+  {
+    "id": "1ti-006-008",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "having food's future",
+        "fact": "But having food and clothing, we will be content with that ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "tendo, porém, alimento e vestuário, estaremos com isso contentes."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-009",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "those who's identity",
+        "fact": "But those who are determined to be rich fall into a temptation , a snare , and many foolish and harmful lusts , such as drown men in ruin and destruction ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas os que querem tornar-se ricos caem em tentação e em laço, e em muitas concupiscências loucas e nocivas, as quais submergem os homens na ruína e na perdição."
       }
     }
   },
@@ -154,10 +1970,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A warning",
         "fact": "The warning concerns the love of money as a root of many evils."
       },
       "pt-BR": {
+        "introduction": "Uma advertência",
         "fact": "A advertência aponta o amor ao dinheiro como raiz de muitos males."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-011",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But you , man of God , flee these things , and follow after righteousness , godliness , faith , love, perseverance , and gentleness ."
+      },
+      "pt-BR": {
+        "introduction": "A linhagem de tu",
+        "fact": "Mas tu, ó homem de Deus, foge destas coisas, e segue a justiça, a piedade, a fé, o amor, a constância, a mansidão."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-012",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Fight the good fight of faith . Take hold of the eternal life to which you were called , and you confessed the good confession in the sight of many witnesses ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Peleja a boa peleja da fé, apodera-te da vida eterna, para a qual foste chamado, tendo já feito boa confissão diante de muitas testemunhas."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-013",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I command you before God who gives life to all things , and before Christ Jesus who before Pontius Pilate testified the good confession ,"
+      },
+      "pt-BR": {
+        "introduction": "O dom de Diante de",
+        "fact": "Diante de Deus, que todas as coisas vivifica, e de Cristo Jesus, que perante Pôncio Pilatos deu o testemunho da boa confissão, exorto-te"
+      }
+    }
+  },
+  {
+    "id": "1ti-006-014",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "that you keep the commandment without spot, blameless until the appearing of our Lord Jesus Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma que",
+        "fact": "a que guardes este mandamento sem mácula e irrepreensível até a vinda de nosso Senhor Jesus Cristo;"
+      }
+    }
+  },
+  {
+    "id": "1ti-006-015",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "which at the right time he will show , who is the blessed and only Ruler, the King of kings and Lord of lords ."
+      },
+      "pt-BR": {
+        "introduction": "Uma qual",
+        "fact": "a qual, no tempo próprio, manifestará o bem-aventurado e único soberano, Rei dos reis e Senhor dos senhores;"
+      }
+    }
+  },
+  {
+    "id": "1ti-006-016",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "He alone's possession",
+        "fact": "He alone has immortality, dwelling in unapproachable light , whom no man has seen nor can see , to whom be honor and eternal power . Amen."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de aquele que possui",
+        "fact": "aquele que possui, ele só, a imortalidade, e habita em luz inacessível; a quem nenhum dos homens tem visto nem pode ver; ao qual seja honra e poder sempiterno. Amém."
       }
     }
   },
@@ -172,10 +2110,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Wealthy believers' identity",
         "fact": "Wealthy believers are urged to be generous and ready to share."
       },
       "pt-BR": {
+        "introduction": "A identidade dos fiéis ricos",
         "fact": "Os fiéis ricos são incentivados a ser generosos e dispostos a repartir."
+      }
+    }
+  },
+  {
+    "id": "1ti-006-020",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Timothy's identity",
+        "fact": "Timothy , guard that which is committed to you , turning away from the empty chatter and oppositions of what is falsely called knowledge ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Ó Timóteo",
+        "fact": "Ó Timóteo, guarda o depósito que te foi confiado, evitando as conversas vãs e profanas e as oposições da falsamente chamada ciência;"
+      }
+    }
+  },
+  {
+    "id": "1ti-006-021",
+    "reference": {
+      "book": "1TI",
+      "chapter": 6,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "which some profess, and thus have wandered from the faith . Grace be with you . Amen."
+      },
+      "pt-BR": {
+        "introduction": "Uma qual",
+        "fact": "a qual professando-a alguns, se desviaram da fé. A graça seja convosco."
       }
     }
   }

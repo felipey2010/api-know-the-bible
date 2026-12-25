@@ -1,5 +1,85 @@
 [
   {
+    "id": "2ti-001-001",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Paul's identity",
+        "fact": "Paul , an apostle of Jesus Christ through the will of God , according to the promise of the life which is in Christ Jesus ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Paulo, apóstolo de Cristo Jesus pela vontade de Deus, segundo a promessa da vida que está em Cristo Jesus,"
+      }
+    }
+  },
+  {
+    "id": "2ti-001-002",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "to Timothy , my beloved child : Grace , mercy , and peace , from God the Father and Christ Jesus our Lord ."
+      },
+      "pt-BR": {
+        "introduction": "Uma Timóteo",
+        "fact": "a Timóteo, amado filho: Graça, misericórdia e paz da parte de Deus Pai e de Cristo Jesus nosso Senhor."
+      }
+    }
+  },
+  {
+    "id": "2ti-001-003",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I thank God's action",
+        "fact": "I thank God , whom I serve as my forefathers did , with a pure conscience . How unceasing is my memory of you in my petitions, night and day"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Dou graças a Deus, a quem desde os meus antepassados sirvo com uma consciência pura, de que sem cessar faço menção de ti em minhas súplicas de noite e de dia;"
+      }
+    }
+  },
+  {
+    "id": "2ti-001-004",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "longing to see you's possibility",
+        "fact": "longing to see you , remembering your tears , that I may be filled with joy ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e, recordando-me das tuas lágrimas, desejo muito ver-te, para me encher de gozo;"
+      }
+    }
+  },
+  {
     "id": "2ti-001-005",
     "reference": {
       "book": "2TI",
@@ -10,10 +90,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Timothy's faith's identity",
         "fact": "Timothy's faith is linked to his grandmother Lois and mother Eunice."
       },
       "pt-BR": {
+        "introduction": "Uma f",
         "fact": "A fé de Timóteo é ligada à de sua avó Loide e de sua mãe Eunice."
+      }
+    }
+  },
+  {
+    "id": "2ti-001-006",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "For this cause , I remind you that you should stir up the gift of God which is in you through the laying on of my hands ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por esta razão te lembro que despertes o dom de Deus, que há em ti pela imposição das minhas mãos."
       }
     }
   },
@@ -28,10 +130,252 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A letter",
         "fact": "The letter contrasts fear with power, love and self-control."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta contrasta o medo com o poder, o amor e o domínio próprio."
+      }
+    }
+  },
+  {
+    "id": "2ti-001-008",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Therefore don' t be ashamed of the testimony of our Lord , nor of me his prisoner ; but endure hardship for the Good News according to the power of God ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto não te envergonhes do testemunho de nosso Senhor, nem de mim, que sou prisioneiro seu; antes participa comigo dos sofrimentos do evangelho segundo o poder de Deus,"
+      }
+    }
+  },
+  {
+    "id": "2ti-001-009",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "who's deliverance",
+        "fact": "who saved us and called us with a holy calling , not according to our works , but according to his own purpose and grace , which was given to us in Christ Jesus before times eternal,"
+      },
+      "pt-BR": {
+        "introduction": "A salvação de nos",
+        "fact": "que nos salvou, e chamou com uma santa vocação, não segundo as nossas obras, mas segundo o seu próprio propósito e a graça que nos foi dada em Cristo Jesus antes dos tempos eternos,"
+      }
+    }
+  },
+  {
+    "id": "2ti-001-010",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "but has now been revealed by the appearing of our Savior , Christ Jesus , who abolished death , and brought life and immortality to light through the Good News ."
+      },
+      "pt-BR": {
+        "introduction": "A destruição",
+        "fact": "e que agora se manifestou pelo aparecimento de nosso Salvador Cristo Jesus, o qual destruiu a morte, e trouxe à luz a vida e a imortalidade pelo evangelho,"
+      }
+    }
+  },
+  {
+    "id": "2ti-001-011",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "this I's identity",
+        "fact": "For this I was appointed as a preacher , an apostle, and a teacher of the Gentiles."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "do qual fui constituído pregador, apóstolo e mestre."
+      }
+    }
+  },
+  {
+    "id": "2ti-001-012",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "For this cause I also suffer these things . Yet I am not ashamed , for I know him whom I have believed , and I am persuaded that he is able to guard that which I have committed to him against that day ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por esta razão sofro também estas coisas, mas não me envergonho; porque eu sei em quem tenho crido, e estou certo de que ele é poderoso para guardar o meu depósito até aquele dia."
+      }
+    }
+  },
+  {
+    "id": "2ti-001-013",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "Hold the pattern of sound words which you have heard from me , in faith and love which is in Christ Jesus ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Conserva o modelo das sãs palavras que de mim tens ouvido na fé e no amor que há em Cristo Jesus;"
+      }
+    }
+  },
+  {
+    "id": "2ti-001-014",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "That good thing which's identity",
+        "fact": "That good thing which was committed to you , guard through the Holy Spirit who dwells in us ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "guarda o bom depósito com o auxílio do Espírito Santo, que habita em nós."
+      }
+    }
+  },
+  {
+    "id": "2ti-001-015",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "This you know's identity",
+        "fact": "This you know , that all who are in Asia turned away from me , of whom are Phygelus and Hermogenes ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Bem sabes isto",
+        "fact": "Bem sabes isto, que me abandonaram todos os que estão na Ásia, entre eles Fígelo e Hermógenes."
+      }
+    }
+  },
+  {
+    "id": "2ti-001-016",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "May the Lord grant mercy to the house of Onesiphorus , for he often refreshed me , and was not ashamed of my chain,"
+      },
+      "pt-BR": {
+        "introduction": "Um Senhor",
+        "fact": "O Senhor conceda misericórdia à casa de Onesíforo, porque muitas vezes ele me recreou, e não se envergonhou das minhas cadeias;"
+      }
+    }
+  },
+  {
+    "id": "2ti-001-017",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "when he's identity",
+        "fact": "but when he was in Rome , he sought me diligently and found me"
+      },
+      "pt-BR": {
+        "introduction": "A chegada de quando",
+        "fact": "antes quando veio a Roma, diligentemente me procurou e me achou."
+      }
+    }
+  },
+  {
+    "id": "2ti-001-018",
+    "reference": {
+      "book": "2TI",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A service",
+        "fact": "( the Lord grant to him to find the Lord ' s mercy in that day ); and in how many things he served at Ephesus , you know very well ."
+      },
+      "pt-BR": {
+        "introduction": "Um Senhor",
+        "fact": "O Senhor lhe conceda que naquele dia ache misericórdia diante do Senhor. E quantos serviços prestou em Éfeso melhor o sabes tu."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-001",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You therefore's identity",
+        "fact": "You therefore , my child , be strengthened in the grace that is in Christ Jesus ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu, pois, meu filho, fortifica-te na graça que há em Cristo Jesus;"
       }
     }
   },
@@ -46,9 +390,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Timothy's identity",
         "fact": "Timothy is to entrust what he learned to reliable people able to teach others."
       },
       "pt-BR": {
+        "introduction": "A obrigação de Timóteo",
         "fact": "Timóteo deve confiar o que aprendeu a pessoas fiéis capazes de ensinar outras."
       }
     }
@@ -64,10 +410,672 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "A soldier, an athlete and a farmer illustrate perseverance in service."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Um soldado, um atleta e um agricultor ilustram a perseverança no serviço."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-007",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Consider what I say's possibility",
+        "fact": "Consider what I say , and may the Lord give you understanding in all things ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Considera o que digo, porque o Senhor te dará entendimento em tudo."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-008",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Remember Jesus Christ , risen from the dead , of the offspring of David , according to my Good News ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma linhagem",
+        "fact": "Lembra-te de Jesus Cristo, ressurgido dentre os mortos, descendente de Davi, segundo o meu evangelho,"
+      }
+    }
+  },
+  {
+    "id": "2ti-002-009",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "in which I suffer hardship to the point of chains as a criminal . But God 's word isn' t chained."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "pelo qual sofro a ponto de ser preso como malfeitor; mas a palavra de Deus não está presa."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-010",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Therefore I endure all things for the chosen ones' sake , that they also may obtain the salvation which is in Christ Jesus with eternal glory ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso, tudo suporto por amor dos eleitos, para que também eles alcancem a salvação que há em Cristo Jesus com glória eterna."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-011",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This saying is trustworthy : \" For if we died with him , we will also live with him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Fiel é esta palavra: Se, pois, já morremos com ele, também com ele viveremos;"
+      }
+    }
+  },
+  {
+    "id": "2ti-002-012",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "we endure's future",
+        "fact": "If we endure , we will also reign with him . If we deny him , he also will deny us ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "se perseveramos, com ele também reinaremos; se o negarmos, também ele nos negará;"
+      }
+    }
+  },
+  {
+    "id": "2ti-002-013",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "If we are faithless, he remains faithful ; for he can 't deny himself .\""
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de somos infiéis",
+        "fact": "se somos infiéis, ele permanece fiel; porque não pode negar-se a si mesmo."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-014",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Remind them of these things , charging them in the sight of the Lord that they don' t argue about words to no profit , to the subverting of those who hear."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Lembra-lhes estas coisas, conjurando-os diante de Deus que não tenham contendas de palavras, que para nada aproveitam, senão para subverter os ouvintes."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-015",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Give diligence to present yourself approved by God , a workman who doesn' t need to be ashamed, properly handling the Word of Truth."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Procura apresentar-te diante de Deus aprovado, como obreiro que não tem de que se envergonhar, que maneja bem a palavra da verdade."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-016",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "shun empty chatter's future",
+        "fact": "But shun empty chatter , for it will go further in ungodliness,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas evita as conversas vãs e profanas; porque os que delas usam passarão a impiedade ainda maior,"
+      }
+    }
+  },
+  {
+    "id": "2ti-002-017",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "those words' future",
+        "fact": "and those words will consume like gangrene , of whom is Hymenaeus and Philetus :"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "e as suas palavras alastrarão como gangrena; entre os quais estão Himeneu e Fileto,"
+      }
+    }
+  },
+  {
+    "id": "2ti-002-018",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "men who have erred concerning the truth, saying that the resurrection is already past , and overthrowing the faith of some ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "que se desviaram da verdade, dizendo que a ressurreição é já passada, e assim pervertem a fé a alguns."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-019",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "However's identity",
+        "fact": "However , God ' s firm foundation stands , having this seal : \" The Lord knows those who are his ,\" and , \" Let every one who names the name of the Lord depart from unrighteousness.\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todavia o firme fundamento de Deus permanece, tendo este selo: O Senhor conhece os seus, e: Aparte-se da injustiça todo aquele que profere o nome do Senhor."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-020",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Now in a large house there are not only vessels of gold and of silver, but also of wood and of clay . Some are for honor and some for dishonor."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, numa grande casa, não somente há vasos de ouro e de prata, mas também de madeira e de barro; e uns, na verdade, para uso honroso, outros, porém, para uso desonroso."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-021",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "If anyone therefore purges himself from these , he will be a vessel for honor , sanctified , and suitable for the master 's use , prepared for every good work ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se, pois, alguém se purificar destas coisas, será vaso para honra, santificado e útil ao Senhor, preparado para toda boa obra."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-022",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Flee from youthful lusts ; but pursue righteousness , faith , love, and peace with those who call on the Lord out of a pure heart ."
+      },
+      "pt-BR": {
+        "introduction": "A linhagem",
+        "fact": "Foge também das paixões da mocidade, e segue a justiça, a fé, o amor, a paz com os que, de coração puro, invocam o Senhor."
+      }
+    }
+  },
+  {
+    "id": "2ti-002-023",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But refuse foolish and ignorant questionings, knowing that they generate strife."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E rejeita as questões tolas e desassisadas, sabendo que geram contendas;"
+      }
+    }
+  },
+  {
+    "id": "2ti-002-024",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A obligation",
+        "fact": "The Lord ' s servant must not quarrel, but be gentle toward all , able to teach , patient,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e ao servo do Senhor não convém contender, mas sim ser brando para com todos, apto para ensinar, paciente;"
+      }
+    }
+  },
+  {
+    "id": "2ti-002-025",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "in gentleness correcting those who oppose him . Perhaps God may give them repentance leading to a full knowledge of the truth,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "corrigindo com mansidão os que resistem, na esperança de que Deus lhes conceda o arrependimento para conhecerem plenamente a verdade,"
+      }
+    }
+  },
+  {
+    "id": "2ti-002-026",
+    "reference": {
+      "book": "2TI",
+      "chapter": 2,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "and they may recover themselves out of the devil 's snare , having been taken captive by him to do his will ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e que se desprendam dos laços do Diabo {por quem haviam sido presos}, para cumprirem a vontade de Deus."
+      }
+    }
+  },
+  {
+    "id": "2ti-003-001",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "know this' future",
+        "fact": "But know this : that in the last days , grievous times will come ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sabe, porém, isto, que nos últimos dias sobrevirão tempos penosos;"
+      }
+    }
+  },
+  {
+    "id": "2ti-003-002",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "men's future",
+        "fact": "For men will be lovers of self , lovers of money , boastful, arrogant , blasphemers, disobedient to parents , unthankful, unholy,"
+      },
+      "pt-BR": {
+        "introduction": "O futuro dos homens",
+        "fact": "pois os homens serão amantes de si mesmos, gananciosos, presunçosos, soberbos, blasfemos, desobedientes a seus pais, ingratos, ímpios,"
+      }
+    }
+  },
+  {
+    "id": "2ti-003-003",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "without natural affection, unforgiving, slanderers , without self-control, fierce, not lovers of good,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sem afeição natural, implacáveis, caluniadores, incontinentes, cruéis, inimigos do bem,"
+      }
+    }
+  },
+  {
+    "id": "2ti-003-004",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "traitors , headstrong, conceited , lovers of pleasure rather than lovers of God ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "traidores, atrevidos, orgulhosos, mais amigos dos deleites do que amigos de Deus,"
+      }
+    }
+  },
+  {
+    "id": "2ti-003-005",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "holding a form of godliness but having denied its power . Turn away from these , also ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "tendo aparência de piedade, mas negando-lhe o poder. Afasta-te também desses."
+      }
+    }
+  },
+  {
+    "id": "2ti-003-006",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "some of these's identity",
+        "fact": "For some of these are people who creep into houses and take captive gullible women loaded down with sins, led away by various lusts ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de deste número",
+        "fact": "Porque deste número são os que se introduzem pelas casas, e levam cativas mulheres néscias carregadas de pecados, levadas de várias concupiscências;"
+      }
+    }
+  },
+  {
+    "id": "2ti-003-007",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "always learning and never able to come to the knowledge of the truth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sempre aprendendo, mas nunca podendo chegar ao pleno conhecimento da verdade."
+      }
+    }
+  },
+  {
+    "id": "2ti-003-008",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Even as Jannes' identity",
+        "fact": "Even as Jannes and Jambres opposed Moses , so these also oppose the truth, men corrupted in mind , who concerning the faith are rejected."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E assim como Janes e Jambres resistiram a Moisés, assim também estes resistem à verdade, sendo homens corruptos de entendimento e réprobos quanto à fé."
+      }
+    }
+  },
+  {
+    "id": "2ti-003-009",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "But they will proceed no further . For their folly will be evident to all men , as theirs also came to be ."
+      },
+      "pt-BR": {
+        "introduction": "Uma jornada",
+        "fact": "Não irão, porém, avante; porque a todos será manifesta a sua insensatez, como também o foi a daqueles."
+      }
+    }
+  },
+  {
+    "id": "2ti-003-010",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But you followed my teaching , conduct, purpose , faith , patience , love, steadfastness ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu, porém, tens observado a minha doutrina, procedimento, intenção, fé, longanimidade, amor, perseverança,"
+      }
+    }
+  },
+  {
+    "id": "2ti-003-011",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "persecutions' deliverance",
+        "fact": "persecutions , and sufferings — those things that happened to me at Antioch, Iconium , and Lystra . I endured those persecutions . The Lord delivered me out of them all ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "as minhas perseguições e aflições, quais as que sofri em Antioquia, em Icônio, em Listra; quantas perseguições suportei! e de todas o Senhor me livrou."
+      }
+    }
+  },
+  {
+    "id": "2ti-003-012",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yes' future",
+        "fact": "Yes , and all who desire to live godly in Christ Jesus will suffer persecution ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E na verdade todos os que querem viver piamente em Cristo Jesus padecerão perseguições."
+      }
+    }
+  },
+  {
+    "id": "2ti-003-013",
+    "reference": {
+      "book": "2TI",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "evil men's future",
+        "fact": "But evil men and impostors will grow worse and worse , deceiving and being deceived ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas os homens maus e impostores irão de mal a pior, enganando e sendo enganados."
       }
     }
   },
@@ -82,9 +1090,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Timothy's possession",
         "fact": "Timothy had known the sacred writings since childhood."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Timóteo conhecia as Escrituras Sagradas desde a infância."
       }
     }
@@ -100,10 +1110,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Scripture's identity",
         "fact": "Scripture is described as useful for teaching, correction and training in righteousness."
       },
       "pt-BR": {
+        "introduction": "Uma Escritura",
         "fact": "A Escritura é descrita como útil para ensinar, corrigir e instruir na justiça."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-001",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I command you therefore before God and the Lord Jesus Christ , who will judge the living and the dead at his appearing and his Kingdom:"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Conjuro-te diante de Deus e de Cristo Jesus, que há de julgar os vivos e os mortos, pela sua vinda e pelo seu reino;"
+      }
+    }
+  },
+  {
+    "id": "2ti-004-002",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "preach the word ; be urgent in season and out of season ; reprove , rebuke , and exhort with all patience and teaching ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "prega a palavra, insta a tempo e fora de tempo, admoesta, repreende, exorta, com toda longanimidade e ensino."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-003",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the time's future",
+        "fact": "For the time will come when they will not listen to the sound doctrine , but having itching ears, will heap up for themselves teachers after their own lusts ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque virá tempo em que não suportarão a sã doutrina; mas, tendo grande desejo de ouvir coisas agradáveis, ajuntarão para si mestres segundo os seus próprios desejos,"
+      }
+    }
+  },
+  {
+    "id": "2ti-004-004",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "and will turn away their ears from the truth, and turn away to fables ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e não só desviarão os ouvidos da verdade, mas se voltarão às fábulas."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-005",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But you be sober in all things , suffer hardship , do the work of an evangelist , and fulfill your ministry ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu, porém, sê sóbrio em tudo, sofre as aflições, faze a obra de um evangelista, cumpre o teu ministério."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-006",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I am already being's offering",
+        "fact": "For I am already being offered , and the time of my departure has come ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quanto a mim, já estou sendo derramado como libação, e o tempo da minha partida está próximo."
       }
     }
   },
@@ -118,10 +1250,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul compares his completed work to finishing a race."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo compara seu trabalho concluído ao fim de uma corrida."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-008",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "From now on's identity",
+        "fact": "From now on , the crown of righteousness is stored up for me , which the Lord , the righteous judge , will give to me on that day ; and not to me only , but also to all those who have loved his appearing ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Desde agora, a coroa da justiça me está guardada, a qual o Senhor, justo juiz, me dará naquele dia; e não somente a mim, mas também a todos os que amarem a sua vinda."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-009",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Be diligent to come to me soon ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Procura vir ter comigo breve;"
+      }
+    }
+  },
+  {
+    "id": "2ti-004-010",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Demas left me's journey",
+        "fact": "for Demas left me , having loved this present world, and went to Thessalonica ; Crescens to Galatia ; and Titus to Dalmatia ."
+      },
+      "pt-BR": {
+        "introduction": "Uma jornada",
+        "fact": "pois Demas me abandonou, tendo amado o mundo presente, e foi para Tessalônica, Crescente para a Galácia, Tito para a Dalmácia;"
       }
     }
   },
@@ -136,10 +1330,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Paul's request",
         "fact": "Paul asked Timothy to bring Mark because he was useful for ministry."
       },
       "pt-BR": {
+        "introduction": "O pedido de Paulo",
         "fact": "Paulo pediu a Timóteo que trouxesse Marcos porque ele era útil para o ministério."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-012",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A sending",
+        "fact": "But I sent Tychicus to Ephesus ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quanto a Tíquico, enviei-o a Éfeso."
       }
     }
   },
@@ -154,10 +1370,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul asks Timothy to bring his cloak, books and especially the parchments."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo pede que Timóteo traga sua capa, os livros e especialmente os pergaminhos."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-014",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Alexander the coppersmith's action",
+        "fact": "Alexander the coppersmith did much evil to me . The Lord will repay him according to his deeds ."
+      },
+      "pt-BR": {
+        "introduction": "O feito de Alexandre",
+        "fact": "Alexandre, o latoeiro, me fez muito mal; o Senhor lhe retribuirá segundo as suas obras."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-015",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Beware of him , for he greatly opposed our words ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu também guarda-te dele; porque resistiu muito às nossas palavras."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-016",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "my first defense's arrival",
+        "fact": "At my first defense, no one came to help me , but all left me . May it not be held against them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Na minha primeira defesa ninguém me assistiu, antes todos me desampararam. Que isto não lhes seja imputado."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-017",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Lord's stand",
+        "fact": "But the Lord stood by me and strengthened me , that through me the message might be fully proclaimed, and that all the Gentiles might hear. So I was delivered out of the mouth of the lion ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas o Senhor esteve ao meu lado e me fortaleceu, para que por mim fosse cumprida a pregação, e a ouvissem todos os gentios; e fiquei livre da boca do leão,"
+      }
+    }
+  },
+  {
+    "id": "2ti-004-018",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Lord's future",
+        "fact": "And the Lord will deliver me from every evil work and will preserve me for his heavenly Kingdom. To him be the glory forever and ever . Amen."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E o Senhor me livrará de toda má obra, e me levará salvo para o seu reino celestial; a quem seja glória para todo o sempre. Amém."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-019",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Greet Prisca and Aquila, and the house of Onesiphorus ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Saúda a Prisca e a Áquila e à casa de Onesíforo."
       }
     }
   },
@@ -172,10 +1510,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul left Trophimus sick in Miletus."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo deixou Trófimo doente em Mileto."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-021",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Be diligent to come before winter . Eubulus salutes you , as do Pudens , Linus , Claudia , and all the brothers."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Apressa-te a vir antes do inverno. Saúdam-te Êubulo, Pudente, Lino, Cláudia, e todos os irmãos."
+      }
+    }
+  },
+  {
+    "id": "2ti-004-022",
+    "reference": {
+      "book": "2TI",
+      "chapter": 4,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A lord",
+        "fact": "The Lord Jesus Christ be with your spirit . Grace be with you . Amen."
+      },
+      "pt-BR": {
+        "introduction": "Um Senhor",
+        "fact": "O Senhor seja com o teu espírito. A graça seja convosco. ^Z"
       }
     }
   }

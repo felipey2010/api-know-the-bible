@@ -10,9 +10,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A elder",
         "fact": "The elder addresses a chosen lady and her children."
       },
       "pt-BR": {
+        "introduction": "Um presbítero",
         "fact": "O presbítero se dirige a uma senhora eleita e a seus filhos."
       }
     }
@@ -28,10 +30,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A future",
         "fact": "The elder says that the truth lives in believers and will remain with them forever."
       },
       "pt-BR": {
+        "introduction": "Um presbítero",
         "fact": "O presbítero diz que a verdade vive nos fiéis e permanecerá com eles para sempre."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-003",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Grace's future",
+        "fact": "Grace , mercy , and peace will be with us , from God the Father and from the Lord Jesus Christ , the Son of the Father , in truth and love."
+      },
+      "pt-BR": {
+        "introduction": "O futuro de Graça",
+        "fact": "Graça, misericórdia, paz, da parte de Deus Pai e da parte de Jesus Cristo, o Filho do Pai, serão conosco em verdade e amor."
       }
     }
   },
@@ -46,9 +70,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "The elder rejoices that some of the children are walking in truth."
       },
       "pt-BR": {
+        "introduction": "Um presbítero",
         "fact": "O presbítero se alegra porque alguns dos filhos andam na verdade."
       }
     }
@@ -64,9 +90,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "The command to love one another is described as known from the beginning."
       },
       "pt-BR": {
+        "introduction": "Um mandamento",
         "fact": "O mandamento de amar uns aos outros é apresentado como conhecido desde o princípio."
       }
     }
@@ -82,9 +110,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A letter",
         "fact": "The letter defines love as living according to God's commandments."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta define o amor como viver segundo os mandamentos de Deus."
       }
     }
@@ -100,9 +130,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A arrival",
         "fact": "The letter warns about deceivers who deny that Jesus Christ came in the flesh."
       },
       "pt-BR": {
+        "introduction": "A chegada",
         "fact": "A carta adverte contra enganadores que negam que Jesus Cristo veio em carne."
       }
     }
@@ -118,10 +150,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Readers' identity",
         "fact": "Readers are urged to watch themselves so they may receive a full reward."
       },
       "pt-BR": {
+        "introduction": "A identidade dos leitores",
         "fact": "Os leitores são exortados a vigiar a si mesmos para receberem a recompensa completa."
+      }
+    }
+  },
+  {
+    "id": "2jn-001-009",
+    "reference": {
+      "book": "2JN",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Whoever transgresses' possession",
+        "fact": "Whoever transgresses and doesn' t remain in the teaching of Christ doesn' t have God . He who remains in the teaching has both the Father and the Son ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Todo aquele que vai além do ensino de Cristo e não permanece nele, não tem a Deus; quem permanece neste ensino, esse tem tanto ao Pai como ao Filho."
       }
     }
   },
@@ -136,9 +190,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A letter",
         "fact": "The letter warns that greeting someone who rejects Christ's teaching makes one a participant in that person's evil deeds."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta alerta que saudar quem rejeita o ensino de Cristo é participar das más obras dessa pessoa."
       }
     }
@@ -154,9 +210,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A elder",
         "fact": "The elder prefers a personal visit to communicating everything with paper and ink."
       },
       "pt-BR": {
+        "introduction": "Um presbítero",
         "fact": "O presbítero prefere uma visita pessoal a comunicar tudo com papel e tinta."
       }
     }
@@ -172,9 +230,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A closing",
         "fact": "The closing greeting comes from the children of the recipient's sister."
       },
       "pt-BR": {
+        "introduction": "Uma saudação",
         "fact": "A saudação final vem dos filhos da irmã da destinatária."
       }
     }

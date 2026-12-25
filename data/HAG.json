@@ -10,9 +10,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Haggai's deliverance",
         "fact": "Haggai delivered the Lord's message to Zerubbabel the governor and Joshua the high priest."
       },
       "pt-BR": {
+        "introduction": "A condução de Ageu",
         "fact": "Ageu levou a mensagem do Senhor ao governador Zorobabel e ao sumo sacerdote Josué."
       }
     }
@@ -28,10 +30,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Haggai contrasts the people's paneled homes with the ruined temple."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Ageu contrasta as casas revestidas de madeira do povo com o templo em ruínas."
+      }
+    }
+  },
+  {
+    "id": "hag-001-005",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "therefore th's identity",
+        "fact": "Now therefore this is what Yahweh of Armies says : ‘ Consider your ways ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora pois, assim diz o Senhor dos exércitos: Considerai os vossos caminhos."
       }
     }
   },
@@ -46,10 +70,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Scarce earnings' identity",
         "fact": "Scarce earnings are compared to wages put into a bag with holes."
       },
       "pt-BR": {
+        "introduction": "A identidade dos ganhos escassos",
         "fact": "Os ganhos escassos são comparados a salários guardados numa bolsa furada."
+      }
+    }
+  },
+  {
+    "id": "hag-001-007",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Th's identity",
+        "fact": "\" This is what Yahweh of Armies says : ‘ Consider your ways ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim diz o Senhor dos exércitos: Considerai os vossos caminhos."
       }
     }
   },
@@ -64,10 +110,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The people's identity",
         "fact": "The people are told to bring timber from the hills to rebuild the temple."
       },
       "pt-BR": {
+        "introduction": "Um povo",
         "fact": "O povo recebe a ordem de trazer madeira dos montes para reconstruir o templo."
+      }
+    }
+  },
+  {
+    "id": "hag-001-009",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" You's sight",
+        "fact": "\" You looked for much , and , behold , \", means look at, take notice, observe, see, or gaze at. It is often used as an interjection. it came to little ; and when you brought it home , I blew it away . Why ?\" says Yahweh of Armies , \" Because of my house that lies waste , while each of you is busy with his own house ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada de Esperastes o muito",
+        "fact": "Esperastes o muito, mas eis que veio a ser pouco; e esse pouco, quando o trouxestes para casa, eu o dissipei com um assopro. Por que causa? diz o Senhor dos exércitos. Por causa da minha casa, que está em ruínas, enquanto correis, cada um de vós, à sua própria casa."
+      }
+    }
+  },
+  {
+    "id": "hag-001-010",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Therefore for your sake the heavens withhold the dew , and the earth withholds its fruit ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso os céus por cima de vós retêm o orvalho, e a terra retém os seus frutos."
+      }
+    }
+  },
+  {
+    "id": "hag-001-011",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A calling",
+        "fact": "I called for a drought on the land, on the mountains , on the grain , on the new wine , on the oil , on that which the ground produces , on men , on livestock, and on all the labor of the hands .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E mandei vir a seca sobre a terra, e sobre as colinas, sobre o trigo e o mosto e o azeite, e sobre tudo o que a terra produz; como também sobre os homens e os animais, e sobre todo o seu trabalho."
+      }
+    }
+  },
+  {
+    "id": "hag-001-012",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A obedience",
+        "fact": "Then Zerubbabel the son of Shealtiel and Joshua the son of Jehozadak , the high priest , with all the remnant of the people , obeyed Yahweh their God 's \" (Elohim). voice , and the words of Haggai the prophet , as Yahweh their God had sent him ; and the people feared Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Zorobabel",
+        "fact": "Então Zorobabel, filho de Sealtiel, e o sumo sacerdote Josué, filho de Jeozadaque, juntamente com todo o resto do povo, obedeceram a voz do Senhor seu Deus, e as palavras do profeta Ageu, como o Senhor seu Deus o tinha enviado; e temeu o povo diante do Senhor."
+      }
+    }
+  },
+  {
+    "id": "hag-001-013",
+    "reference": {
+      "book": "HAG",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Haggai's message",
+        "fact": "Then Haggai , Yahweh 's messenger , spoke Yahweh 's message to the people , saying, \" I am with you ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de Ageu",
+        "fact": "Então Ageu, o mensageiro do Senhor, falou ao povo, conforme a mensagem do Senhor, dizendo: Eu sou convosco, e diz o Senhor."
       }
     }
   },
@@ -82,10 +230,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Work on the temple's beginning",
         "fact": "Work on the temple began on the twenty-fourth day of the sixth month of Darius's second year."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "As obras do templo começaram no dia vinte e quatro do sexto mês do segundo ano de Dario."
+      }
+    }
+  },
+  {
+    "id": "hag-002-001",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the seventh month's arrival",
+        "fact": "In the seventh month , in the twenty-first day of the month , Yahweh 's word came by Haggai the prophet , saying ,"
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "No segundo ano do rei Dario, no sétimo mês, ao vigésimo primeiro do mês, veio a palavra do Senhor por intermédio do profeta Ageu, dizendo:"
+      }
+    }
+  },
+  {
+    "id": "hag-002-002",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\"Speak now to Zerubbabel the son of Shealtiel , governor of Judah , and to Joshua the son of Jehozadak , the high priest , and to the remnant of the people , saying,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Fala agora ao governador de Judá, Zorobabel, filho de Sealtiel, e ao sumo sacerdote Josué, filho de Jeozadaque, e ao resto do povo, dizendo:"
       }
     }
   },
@@ -100,10 +290,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "God encourages those who remember the former temple to keep working."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus encoraja os que se lembram do antigo templo a continuar trabalhando."
+      }
+    }
+  },
+  {
+    "id": "hag-002-005",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This is the word that I covenanted with you when you came out of Egypt , and my Spirit lived among you . ‘Don't be afraid .'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "segundo o pacto que fiz convosco, quando saístes do Egito, e o meu Espírito habita no meio de vós; não temais."
+      }
+    }
+  },
+  {
+    "id": "hag-002-006",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "For this is what Yahweh of Armies says : ‘ Yet once more , it is a little while , and I will shake the heavens , the earth , the sea , and the dry land ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois assim diz o Senhor dos exércitos; Ainda uma vez, daqui a pouco, e abalarei os céus e a terra, o mar e a terra seca."
+      }
+    }
+  },
+  {
+    "id": "hag-002-007",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "and I will shake all nations . The treasure of all nations will come , and I will fill this house with glory , says Yahweh of Armies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Abalarei todas as nações; e as coisas preciosas de todas as nações virão, e encherei de glória esta casa, diz o Senhor dos exércitos."
       }
     }
   },
@@ -118,9 +370,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "God declares that the silver and gold belong to him."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus declara que a prata e o ouro lhe pertencem."
       }
     }
@@ -136,10 +390,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A future",
         "fact": "God promises that the temple's future glory will surpass its former glory."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus promete que a glória futura do templo superará a anterior."
+      }
+    }
+  },
+  {
+    "id": "hag-002-010",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A arrival",
+        "fact": "In the twenty-fourth day of the ninth month, in the second year of Darius , Yahweh 's word came by Haggai the prophet , saying ,"
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "Ao vigésimo quarto dia do mês nono, no segundo ano de Dario, veio a palavra do Senhor ao profeta Ageu, dizendo:"
       }
     }
   },
@@ -154,10 +430,192 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Haggai's question",
         "fact": "Haggai questioned the priests about how holiness and uncleanness were transmitted by touch."
       },
       "pt-BR": {
+        "introduction": "A pergunta de Ageu",
         "fact": "Ageu perguntou aos sacerdotes sobre a transmissão da santidade e da impureza pelo contato."
+      }
+    }
+  },
+  {
+    "id": "hag-002-014",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Haggai's answer",
+        "fact": "Then Haggai answered , \"‘ So is this people , and so is this nation before me ,' says Yahweh ; ‘ and so is every work of their hands . That which they offer there is unclean ."
+      },
+      "pt-BR": {
+        "introduction": "A resposta de Ao que",
+        "fact": "Ao que respondeu Ageu, dizendo: Assim é este povo, e assim é esta nação diante de mim, diz o Senhor; assim é toda a obra das suas mãos; e tudo o que ali oferecem imundo é."
+      }
+    }
+  },
+  {
+    "id": "hag-002-015",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Now , please consider from this day and backward, before a stone was laid on a stone in Yahweh 's temple ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Agora considerai o que acontece desde aquele dia. Antes que se lançasse pedra sobre pedra no templo do Senhor,"
+      }
+    }
+  },
+  {
+    "id": "hag-002-016",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Through all that time's arrival",
+        "fact": "Through all that time , when one came to a heap of twenty measures , there were only ten . When one came to the wine vat to draw out fifty , there were only twenty ."
+      },
+      "pt-BR": {
+        "introduction": "A existência",
+        "fact": "quando alguém vinha a um montão de trigo de vinte medidas, havia somente dez; quando vinha ao lagar para tirar cinqüenta, havia somente vinte."
+      }
+    }
+  },
+  {
+    "id": "hag-002-017",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I struck you with blight , mildew , and hail in all the work of your hands ; yet you didn't turn to me ,' says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Feri-vos com mangra, e com ferrugem, e com saraiva, em todas as obras das vossas mãos; e não houve entre vós quem voltasse para mim, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "hag-002-018",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "‘ Consider's identity",
+        "fact": "‘ Consider , please , from this day and backward, from the twenty-fourth day of the ninth month, since the day that the foundation of Yahweh 's temple was laid , consider it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Considerai, pois, eu vos rogo, desde este dia em diante, desde o vigésimo quarto dia do mês nono, desde o dia em que se lançaram os alicerces do templo do Senhor, sim, considerai essas coisas."
+      }
+    }
+  },
+  {
+    "id": "hag-002-019",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Is the seed yet in the barn ? Yes, the vine , the fig tree , the pomegranate , and the olive tree haven't produced. From today I will bless you .'\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Está ainda semente no celeiro? A videira, a figueira, a romeira, e a oliveira ainda não dão os seus frutos? Desde este dia hei de vos abençoar."
+      }
+    }
+  },
+  {
+    "id": "hag-002-020",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh 's word's arrival",
+        "fact": "Yahweh 's word came the second time to Haggai in the twenty-fourth day of the month , saying ,"
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "Veio pela segunda vez a palavra do Senhor a Ageu, aos vinte e quatro do mês, dizendo:"
+      }
+    }
+  },
+  {
+    "id": "hag-002-021",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"Speak to Zerubbabel's future",
+        "fact": "\"Speak to Zerubbabel , governor of Judah , saying, ‘I will shake the heavens and the earth ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Fala a Zorobabel, governador de Judá, dizendo: Abalarei os céus e a terra;"
+      }
+    }
+  },
+  {
+    "id": "hag-002-022",
+    "reference": {
+      "book": "HAG",
+      "chapter": 2,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will overthrow the throne of kingdoms . I will destroy the strength of the kingdoms of the nations . I will overthrow the chariots and those who ride in them . The horses and their riders will come down , everyone by the sword of his brother."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e derrubarei o trono dos reinos, e destruirei a força dos reinos das nações; destruirei o carro e os que nele andam; os cavalos e os seus cavaleiros cairão, cada um pela espada do seu irmão."
       }
     }
   },
@@ -172,9 +630,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "God compares his chosen servant Zerubbabel to a signet ring."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus compara seu servo escolhido Zorobabel a um anel de selar."
       }
     }

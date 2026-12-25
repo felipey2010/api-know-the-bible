@@ -1,5 +1,105 @@
 [
   {
+    "id": "mal-001-001",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "A revelation, Yahweh 's word to Israel by Malachi ."
+      },
+      "pt-BR": {
+        "introduction": "Uma palavra",
+        "fact": "A palavra do Senhor a Israel, por intermédio de Malaquias."
+      }
+    }
+  },
+  {
+    "id": "mal-001-002",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\" I have loved you ,\" says Yahweh . Yet you say, \" How have you loved us?\" \"Wasn't Esau Jacob 's brother?\" says Yahweh , \" Yet I loved Jacob ;"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Eu vos tenho amado",
+        "fact": "Eu vos tenho amado, diz o Senhor. Mas vós dizeis: Em que nos tens amado? Acaso não era Esaú irmão de Jacó? diz o Senhor; todavia amei a Jacó,"
+      }
+    }
+  },
+  {
+    "id": "mal-001-003",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esau I hated's making",
+        "fact": "but Esau I hated , and made his mountains a desolation , and gave his heritage to the jackals of the wilderness .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e aborreci a Esaú; e fiz dos seus montes uma desolação, e dei a sua herança aos chacais do deserto."
+      }
+    }
+  },
+  {
+    "id": "mal-001-004",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Whereas Edom says' identity",
+        "fact": "Whereas Edom says , \" We are beaten down , but we will return and build the waste places ,\" Yahweh of Armies says , \" They shall build , but I will throw down ; and men will call them ‘ The Wicked Land ,' even the people against whom Yahweh shows wrath forever .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ainda que Edom diga: Arruinados estamos, porém tornaremos e edificaremos as ruínas; assim diz o Senhor dos exércitos: Eles edificarão, eu, porém, demolirei; e lhes chamarão: Termo de impiedade, e povo contra quem o Senhor está irado para sempre."
+      }
+    }
+  },
+  {
+    "id": "mal-001-005",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your eyes' future",
+        "fact": "Your eyes will see , and you will say , \" Yahweh is great — even beyond the border of Israel !\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E os vossos olhos o verão, e direis: Engrandecido é o Senhor ainda além dos termos de Israel."
+      }
+    }
+  },
+  {
     "id": "mal-001-006",
     "reference": {
       "book": "MAL",
@@ -10,10 +110,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Malachi challenges priests who offer blind or sick animals."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Malaquias confronta os sacerdotes que oferecem animais cegos ou doentes."
+      }
+    }
+  },
+  {
+    "id": "mal-001-009",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Now's possibility",
+        "fact": "\" Now , please entreat the favor of God , \" (Elohim). that he may be gracious to us . With this , will he accept any of you ?\" says Yahweh of Armies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Agora, pois, suplicai o favor de Deus, para que se compadeça de nós. Com tal oferta da vossa mão, aceitará ele a vossa pessoa? diz o Senhor dos exércitos."
+      }
+    }
+  },
+  {
+    "id": "mal-001-010",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Oh that there's identity",
+        "fact": "\" Oh that there were one among you who would shut the doors , that you might not kindle fire on my altar in vain ! I have no pleasure in you ,\" says Yahweh of Armies , \" neither will I accept an offering at your hand ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Oxalá que entre vós houvesse até um que fechasse as portas para que não acendesse debalde o fogo do meu altar. Eu não tenho prazer em vós, diz o Senhor dos exércitos, nem aceitarei oferta da vossa mão."
       }
     }
   },
@@ -28,10 +170,192 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The Lord's name's identity",
         "fact": "The Lord's name is honored among nations from sunrise to sunset."
       },
       "pt-BR": {
+        "introduction": "Um nome",
         "fact": "O nome do Senhor é honrado entre as nações do nascer ao pôr do sol."
+      }
+    }
+  },
+  {
+    "id": "mal-001-012",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"'s identity",
+        "fact": "\" But you profane it when you say, ‘ Yahweh 's table is polluted , and its fruit , even its food, is contemptible.'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas vós o profanais, quando dizeis: A mesa do Senhor é profana, e o seu produto, isto é, a sua comida, é desprezível."
+      }
+    }
+  },
+  {
+    "id": "mal-001-013",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You say also's identity",
+        "fact": "You say also , ‘ Behold , \", means look at, take notice, observe, see, or gaze at. It is often used as an interjection. what a weariness it is !' And you have sniffed at it \", says Yahweh of Armies ; \" and you have brought that which was taken by violence , the lame , and the sick ; thus you bring the offering . Should I accept this at your hand ?\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Dizeis",
+        "fact": "Dizeis também: Eis aqui, que canseira! e o lançastes ao desprezo, diz o Senhor dos exércitos; e tendes trazido o que foi roubado, e o coxo e o doente; assim trazeis a oferta. Aceitaria eu isso de vossa mão? diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "mal-001-014",
+    "reference": {
+      "book": "MAL",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"'s identity",
+        "fact": "\" But the deceiver is cursed who has in his flock a male , and vows and sacrifices to the Lord a defective thing ; for I am a great King ,\" says Yahweh of Armies , \" and my name is awesome among the nations .\""
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Mas seja maldito o enganador que, tendo animal macho no seu rebanho, o vota, e sacrifica ao Senhor o que tem mácula; porque eu sou grande Rei, diz o Senhor dos exércitos, e o meu nome é temível entre as nações."
+      }
+    }
+  },
+  {
+    "id": "mal-002-001",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Now's identity",
+        "fact": "\" Now , you priests , this commandment is for you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Agora, ó sacerdotes, este mandamento e para vós."
+      }
+    }
+  },
+  {
+    "id": "mal-002-002",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "If you will not listen , and if you will not take it to heart , to give glory to my name ,\" says Yahweh of Armies , \" then I will send the curse on you , and I will curse your blessings . Indeed , I have cursed them already, because you do not take it to heart ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se não ouvirdes, e se não propuserdes no vosso coração dar honra ao meu nome, diz o Senhor dos exércitos, enviarei a maldição contra vós, e amaldiçoarei as vossas bênçãos; e já as tenho amaldiçoado, porque não aplicais a isso o vosso coração."
+      }
+    }
+  },
+  {
+    "id": "mal-002-003",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's future",
+        "fact": "Behold , I will rebuke your offspring , and will spread dung on your faces , even the dung of your feasts ; and you will be taken away with it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eis que vos reprovarei a posteridade, e espalharei sobre os vossos rostos o esterco, sim, o esterco dos vossos sacrifícios; e juntamente com este sereis levados para fora."
+      }
+    }
+  },
+  {
+    "id": "mal-002-004",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You will know that I have sent this commandment to you , that my covenant may be with Levi ,\" says Yahweh of Armies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Então sabereis que eu vos enviei este mandamento, para que o meu pacto fosse com Levi, diz o Senhor dos exércitos."
+      }
+    }
+  },
+  {
+    "id": "mal-002-005",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" My covenant's identity",
+        "fact": "\" My covenant was with him of life and peace ; and I gave them to him that he might be reverent toward me ; and he was reverent toward me , and stood in awe of my name ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Meu pacto com ele",
+        "fact": "Meu pacto com ele foi de vida e de paz; e eu lhas dei para que me temesse; e ele me temeu, e assombrou-se por causa do meu nome."
+      }
+    }
+  },
+  {
+    "id": "mal-002-006",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The law of truth's identity",
+        "fact": "The law of truth was in his mouth , and unrighteousness was not found in his lips . He walked with me in peace and uprightness , and turned many away from iniquity ."
+      },
+      "pt-BR": {
+        "introduction": "A descoberta",
+        "fact": "A lei da verdade esteve na sua boca, e a impiedade não se achou nos seus lábios; ele andou comigo em paz e em retidão, e da iniqüidade apartou a muitos."
       }
     }
   },
@@ -46,10 +370,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The priest's lips' identity",
         "fact": "The priest's lips are expected to preserve knowledge."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Espera-se que os lábios do sacerdote preservem o conhecimento."
+      }
+    }
+  },
+  {
+    "id": "mal-002-008",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But you have turned away from the path . You have caused many to stumble in the law . You have corrupted the covenant of Levi ,\" says Yahweh of Armies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas vós vos desviastes do caminho; a muitos fizestes tropeçar na lei; corrompestes o pacto de Levi, diz o Senhor dos exércitos."
+      }
+    }
+  },
+  {
+    "id": "mal-002-009",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A making",
+        "fact": "\" Therefore I have also made you contemptible and wicked before all the people , according to the way you have not kept my ways , but have had respect for persons in the law ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso também eu vos fiz desprezíveis, e indignos diante de todo o povo, visto que não guardastes os meus caminhos, mas fizestes acepção de pessoas na lei."
       }
     }
   },
@@ -64,10 +430,152 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A creation",
         "fact": "Malachi asks whether one God created them all."
       },
       "pt-BR": {
+        "introduction": "A criação",
         "fact": "Malaquias pergunta se um só Deus criou a todos."
+      }
+    }
+  },
+  {
+    "id": "mal-002-011",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Judah's possession",
+        "fact": "Judah has dealt treacherously, and an abomination is committed in Israel and in Jerusalem ; for Judah has profaned the holiness of Yahweh which he loves, and has married the daughter of a foreign god ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Judá se",
+        "fact": "Judá se tem havido aleivosamente, e abominação se cometeu em Israel e em Jerusalém; porque Judá profanou o santuário do Senhor, o qual ele ama, e se casou com a filha de deus estranho."
+      }
+    }
+  },
+  {
+    "id": "mal-002-012",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh's future",
+        "fact": "Yahweh will cut off the man who does this , him who wakes and him who answers , out of the tents of Jacob and him who offers an offering to Yahweh of Armies ."
+      },
+      "pt-BR": {
+        "introduction": "Um Senhor",
+        "fact": "O Senhor extirpará das tendas de Jacó o homem que fizer isto, o que vela, e o que responde, e o que oferece dons ao Senhor dos exércitos."
+      }
+    }
+  },
+  {
+    "id": "mal-002-013",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "\" This again you do : you cover Yahweh 's altar with tears , with weeping , and with sighing, because he doesn't regard the offering any more , neither receives it with good will at your hand ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ainda fazeis isto: cobris o altar do Senhor de lágrimas, de choros e de gemidos, porque ele não olha mais para a oferta, nem a aceitará com prazer da vossa mão."
+      }
+    }
+  },
+  {
+    "id": "mal-002-014",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yet you say's possession",
+        "fact": "Yet you say, ‘ Why ?' Because Yahweh has been witness between you and the wife of your youth , against whom you have dealt treacherously, though she is your companion and the wife of your covenant ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Todavia perguntais",
+        "fact": "Todavia perguntais: Por que? Porque o Senhor tem sido testemunha entre ti e a mulher da tua mocidade, para com a qual procedeste deslealmente sendo ela a tua companheira e a mulher da tua aliança."
+      }
+    }
+  },
+  {
+    "id": "mal-002-015",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A action",
+        "fact": "Did he not make you one , although he had the residue of the Spirit ? Why one ? He sought godly offspring . Therefore take heed to your spirit , and let no one deal treacherously against the wife of his youth ."
+      },
+      "pt-BR": {
+        "introduction": "O feito de não",
+        "fact": "E não fez ele somente um, ainda que lhe sobejava espírito? E por que somente um? Não é que buscava descendência piedosa? Portanto guardai-vos em vosso espírito, e que ninguém seja infiel para com a mulher da sua mocidade."
+      }
+    }
+  },
+  {
+    "id": "mal-002-016",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "One who hates and divorces \", says Yahweh , the God of Israel , \" covers his garment with violence !\" says Yahweh of Armies . \" Therefore pay attention to your spirit , that you don't be unfaithful."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois eu detesto o divórcio, diz o Senhor Deus de Israel, e aquele que cobre de violência o seu vestido; portanto cuidai de vós mesmos, diz o Senhor dos exércitos; e não sejais infiéis."
+      }
+    }
+  },
+  {
+    "id": "mal-002-017",
+    "reference": {
+      "book": "MAL",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "You have wearied Yahweh with your words . Yet you say , ‘ How have we wearied him ?' In that you say , ‘ Everyone who does evil is good in Yahweh 's sight , and he delights in them ;' or ‘ Where is the God of justice ?'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tendes enfadado ao Senhor com vossas palavras; e ainda dizeis: Em que o havemos enfadado? Nisto que dizeis: Qualquer que faz o mal passa por bom aos olhos do Senhor, e desses é que ele se agrada; ou: Onde está o Deus do juízo?"
       }
     }
   },
@@ -82,10 +590,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A coming messenger's identity",
         "fact": "A coming messenger is announced, and purification is compared to refining silver."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Um mensageiro é anunciado, e a purificação é comparada ao refino da prata."
+      }
+    }
+  },
+  {
+    "id": "mal-003-004",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the offering of Judah's future",
+        "fact": "Then the offering of Judah and Jerusalem will be pleasant to Yahweh as in the days of old and as in ancient years ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Então a oferta de Judá e de Jerusalém será agradável ao Senhor, como nos dias antigos, e como nos primeiros anos."
+      }
+    }
+  },
+  {
+    "id": "mal-003-005",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will come near to you to judgment . I will be a swift witness against the sorcerers , against the adulterers , against the perjurers, and against those who oppress the hireling in his wages , the widow, and the fatherless , and who deprive the foreigner of justice , and don't fear me ,\" says Yahweh of Armies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E chegar-me-ei a vós para juízo; e serei uma testemunha veloz contra os feiticeiros, contra os adúlteros, contra os que juram falsamente, contra os que defraudam o trabalhador em seu salário, a viúva, e o órfão, e que pervertem o direito do estrangeiro, e não me temem, diz o Senhor dos exércitos."
+      }
+    }
+  },
+  {
+    "id": "mal-003-006",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" For I's identity",
+        "fact": "\" For I , Yahweh , don't change ; therefore you , sons of Jacob , are not consumed ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois eu, o Senhor, não mudo; por isso vós, ó filhos de Jacó, não sois consumidos."
+      }
+    }
+  },
+  {
+    "id": "mal-003-007",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A keeping",
+        "fact": "From the days of your fathers you have turned away from my ordinances and have not kept them . Return to me , and I will return to you ,\" says Yahweh of Armies . \" But you say , ‘ How shall we return ?'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Desde os dias de vossos pais vos desviastes dos meus estatutos, e não os guardastes. Tornai vós para mim, e eu tornarei para vós diz o Senhor dos exércitos. Mas vós dizeis: Em que havemos de tornar?"
+      }
+    }
+  },
+  {
+    "id": "mal-003-008",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Will a man rob God? Yet you rob me ! But you say, ‘ How have we robbed you ?' In tithes and offerings ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Roubará o homem a Deus? Todavia vós me roubais, e dizeis: Em que te roubamos? Nos dízimos e nas ofertas alçadas."
+      }
+    }
+  },
+  {
+    "id": "mal-003-009",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "You are cursed with the curse ; for you rob me , even this whole nation ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vós sois amaldiçoados com a maldição; porque a mim me roubais, sim, vós, esta nação toda."
       }
     }
   },
@@ -100,10 +730,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The people's identity",
         "fact": "The people are asked to bring the whole tithe into the storehouse."
       },
       "pt-BR": {
+        "introduction": "Um povo",
         "fact": "O povo é chamado a levar o dízimo completo ao depósito."
+      }
+    }
+  },
+  {
+    "id": "mal-003-011",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will rebuke the devourer for your sakes, and he shall not destroy the fruits of your ground ; neither shall your vine cast its fruit before its time in the field ,\" says Yahweh of Armies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também por amor de vós reprovarei o devorador, e ele não destruirá os frutos da vossa terra; nem a vossa vide no campo lançará o seu fruto antes do tempo, diz o Senhor dos exércitos."
+      }
+    }
+  },
+  {
+    "id": "mal-003-012",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" All nations' future",
+        "fact": "\" All nations shall call you blessed, for you will be a delightful land,\" says Yahweh of Armies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E todas as nações vos chamarão bem-aventurados; porque vós sereis uma terra deleitosa, diz o Senhor dos Exércitos."
+      }
+    }
+  },
+  {
+    "id": "mal-003-013",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\" Your words have been harsh against me ,\" says Yahweh . \" Yet you say , ‘ What have we spoken against you ?'"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de vossas palavras",
+        "fact": "As vossas palavras foram agressivas para mim, diz o Senhor. Mas vós dizeis: Que temos falado contra ti?"
+      }
+    }
+  },
+  {
+    "id": "mal-003-014",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You have's message",
+        "fact": "You have said, ‘ It is vain to serve God ,' and ‘ What profit is it that we have followed his instructions and that we have walked mournfully before Yahweh of Armies ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vós tendes dito: inútil é servir a Deus. Que nos aproveita termos cuidado em guardar os seus preceitos, e em andar de luto diante do Senhor dos exércitos?"
+      }
+    }
+  },
+  {
+    "id": "mal-003-015",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Now we call the proud happy; yes , those who work wickedness are built up ; yes , they tempt God, and escape .'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora pois, nós reputamos por bem-aventurados os soberbos; também os que cometem impiedade prosperam; sim, eles tentam a Deus, e escapam."
       }
     }
   },
@@ -118,10 +850,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A book of remembrance's identity",
         "fact": "A book of remembrance was written for those who feared the Lord and honored his name."
       },
       "pt-BR": {
+        "introduction": "A identidade de Um livro de memórias",
         "fact": "Um livro de memórias foi escrito para os que temiam o Senhor e honravam seu nome."
+      }
+    }
+  },
+  {
+    "id": "mal-003-017",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They shall be mine,\" says Yahweh of Armies , \" my own possession in the day that I make . I will spare them , as a man spares his own son who serves him ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "E eles serão meus, diz o Senhor dos exércitos, minha possessão particular naquele dia que prepararei; poupá-los-ei, como um homem poupa a seu filho, que o serve."
+      }
+    }
+  },
+  {
+    "id": "mal-003-018",
+    "reference": {
+      "book": "MAL",
+      "chapter": 3,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Then you shall return and discern between the righteous and the wicked , between him who serves God and him who doesn't serve him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Então vereis outra vez a diferença entre o justo e o ímpio; entre o que serve a Deus, e o que o não serve."
+      }
+    }
+  },
+  {
+    "id": "mal-004-001",
+    "reference": {
+      "book": "MAL",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"For behold's future",
+        "fact": "\"For behold, the day comes, burning like a furnace, when all the proud and all who work wickedness will be stubble. The day that comes will burn them up,\" says Yahweh of Armies, \"so that it will leave them neither root nor branch."
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "Pois eis que aquele dia vem ardendo como fornalha; todos os soberbos, e todos os que cometem impiedade, serão como restolho; e o dia que está para vir os abrasará, diz o Senhor dos exércitos, de sorte que não lhes deixará nem raiz nem ramo."
       }
     }
   },
@@ -136,10 +930,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The sun of righteousness' identity",
         "fact": "The sun of righteousness is pictured rising with healing in its wings."
       },
       "pt-BR": {
+        "introduction": "Um sol",
         "fact": "O sol da justiça é retratado nascendo com cura em suas asas."
+      }
+    }
+  },
+  {
+    "id": "mal-004-003",
+    "reference": {
+      "book": "MAL",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You shall tread down the wicked; for they will be ashes under the soles of your feet in the day that I make,\" says Yahweh of Armies."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E pisareis os ímpios, porque se farão cinza debaixo das plantas de vossos pés naquele dia que prepararei, diz o Senhor dos exércitos."
       }
     }
   },
@@ -154,9 +970,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Malachi urges the people to remember the law given to Moses at Horeb."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Malaquias exorta o povo a lembrar a lei dada a Moisés em Horebe."
       }
     }
@@ -172,9 +990,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Malachi announces Elijah's coming before the day of the Lord."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Malaquias anuncia a vinda de Elias antes do dia do Senhor."
       }
     }

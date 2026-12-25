@@ -1,5 +1,185 @@
 [
   {
+    "id": "est-001-001",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Now in the days of Ahasuerus ( this is Ahasuerus who reigned from India even to Ethiopia , over one hundred twenty-seven provinces ),"
+      },
+      "pt-BR": {
+        "introduction": "O reinado",
+        "fact": "Sucedeu nos dias de Assuero, o Assuero que reinou desde a Índia até a Etiópia, sobre cento e vinte e seis províncias,"
+      }
+    }
+  },
+  {
+    "id": "est-001-002",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "those days' sitting",
+        "fact": "in those days , when the King Ahasuerus sat on the throne of his kingdom , which was in Susa the palace ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "que, estando o rei Assuero assentado no seu trono do seu reino em Susã, a capital,"
+      }
+    }
+  },
+  {
+    "id": "est-001-003",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A making",
+        "fact": "in the third year of his reign , he made a feast for all his princes and his servants ; the army of Persia and Media , the nobles and princes of the provinces being before him ."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "no terceiro ano de seu reinado, deu um banquete a todos os seus príncipes e seus servos, estando assim perante ele o poder da Pérsia e da Média, os nobres e os oficiais das províncias."
+      }
+    }
+  },
+  {
+    "id": "est-001-004",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "He displayed the riches of his glorious kingdom and the honor of his excellent majesty many days , even one hundred eighty days ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nessa ocasião ostentou as riquezas do seu glorioso reino, e o esplendor da sua excelente grandeza, por muitos dias, a saber cento e oitenta dias."
+      }
+    }
+  },
+  {
+    "id": "est-001-005",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "these days' identity",
+        "fact": "When these days were fulfilled , the king made a seven day feast for all the people who were present in Susa the palace , both great and small , in the court of the garden of the king 's palace ."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "E, acabado aqueles dias, deu o rei um banquete a todo povo que se achava em Susã, a capital, tanto a grandes como a pequenos, por sete dias, no pátio do jardim do palácio real."
+      }
+    }
+  },
+  {
+    "id": "est-001-006",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There were hangings of white and blue material, fastened with cords of fine linen and purple to silver rings and marble pillars . The couches were of gold and silver , on a pavement of red, white , yellow, and black marble ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de cortinas",
+        "fact": "As cortinas eram de pano branco verde e azul celeste, atadas com cordões de linho fino e de púrpura a argola de prata e a colunas de mármore; os leitos eram de ouro e prata sobre um pavimento mosaico de pórfiro, de mármore, de madrepérola e de pedras preciosas."
+      }
+    }
+  },
+  {
+    "id": "est-001-007",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A gift",
+        "fact": "They gave them drinks in golden vessels of various kinds , including royal wine in abundance , according to the bounty of the king ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Dava-se de beber em copos de ouro, os quais eram diferentes uns dos outros; e havia vinho real em abundância, segundo a generosidade do rei."
+      }
+    }
+  },
+  {
+    "id": "est-001-008",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "accordance with the law's identity",
+        "fact": "In accordance with the law , the drinking was not compulsory; for so the king had instructed all the officials of his house , that they should do according to every man 's pleasure ."
+      },
+      "pt-BR": {
+        "introduction": "A situação de bebiam como",
+        "fact": "E bebiam como estava prescrito, sem constrangimento; pois o rei tinha ordenado a todos os oficiais do palácio que fizessem conforme a vontade de cada um."
+      }
+    }
+  },
+  {
+    "id": "est-001-009",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Also Vashti the queen's making",
+        "fact": "Also Vashti the queen made a feast for the women in the royal house which belonged to King Ahasuerus."
+      },
+      "pt-BR": {
+        "introduction": "O dom de Também a rainha Vasti",
+        "fact": "Também a rainha Vasti deu um banquete às mulheres no palácio do rei Assuero."
+      }
+    }
+  },
+  {
     "id": "est-001-010",
     "reference": {
       "book": "EST",
@@ -10,10 +190,332 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Queen Vashti's refusal",
         "fact": "Queen Vashti refused to appear at the king's banquet."
       },
       "pt-BR": {
+        "introduction": "A recusa da rainha Vasti se",
         "fact": "A rainha Vasti se recusou a comparecer ao banquete do rei."
+      }
+    }
+  },
+  {
+    "id": "est-001-013",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the king's message",
+        "fact": "Then the king said to the wise men , who knew the times ( for it was the king 's custom to consult those who knew law and judgment ;"
+      },
+      "pt-BR": {
+        "introduction": "A pergunta",
+        "fact": "Então perguntou o rei aos sábios que conheciam os tempos {pois assim se tratavam os negócios do rei, na presença de todos os que sabiam a lei e o direito;"
+      }
+    }
+  },
+  {
+    "id": "est-001-014",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "next to him's identity",
+        "fact": "and next to him were Carshena , Shethar , Admatha, Tarshish , Meres , Marsena , and Memucan , the seven princes of Persia and Media , who saw the king 's face , and sat first in the kingdom ),"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "e os mais chegados a ele eram: Carsena, Setar, Admata, Társis, Meres, Marsena, Memucã, os sete príncipes da Pérsia e da Média, que viam o rosto do rei e ocupavam os primeiros assentos no reino}"
+      }
+    }
+  },
+  {
+    "id": "est-001-015",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" What's future",
+        "fact": "\" What shall we do to Queen Vashti according to law , because she has not done the bidding of the King Ahasuerus by the eunuchs ?\""
+      },
+      "pt-BR": {
+        "introduction": "Um que",
+        "fact": "o que se devia fazer, segundo a lei, à rainha Vasti, por não haver cumprido a ordem do rei Assuero dada por intermédio dos eunucos."
+      }
+    }
+  },
+  {
+    "id": "est-001-016",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Memucan's answer",
+        "fact": "Memucan answered before the king and the princes , \" Vashti the queen has not done wrong to just the king , but also to all the princes , and to all the people who are in all the provinces of the King Ahasuerus."
+      },
+      "pt-BR": {
+        "introduction": "A resposta",
+        "fact": "Respondeu Memucã na presença do rei e dos príncipes: Não somente contra o rei pecou a rainha Vasti, mas também contra todos os príncipes, e contra todos os povos que há em todas as províncias do rei Assuero."
+      }
+    }
+  },
+  {
+    "id": "est-001-017",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "For this deed of the queen will become known to all women, causing them to show contempt for their husbands when it is reported , ‘ King Ahasuerus commanded Vashti the queen to be brought in before him , but she didn't come .'"
+      },
+      "pt-BR": {
+        "introduction": "O feito do que a rainha",
+        "fact": "Pois o que a rainha fez chegará ao conhecimento de todas as mulheres, induzindo-as a desprezarem seus maridos quando se disser: O rei Assuero mandou que introduzissem à sua presença a rainha Vasti, e ela não veio."
+      }
+    }
+  },
+  {
+    "id": "est-001-018",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Today's message",
+        "fact": "Today , the princesses of Persia and Media who have heard of the queen 's deed will tell all the king 's princes . This will cause much contempt and wrath ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "E neste mesmo dia as princesas da Pérsia e da Média, sabendo do que fez a rainha, dirão o mesmo a todos os príncipes do rei; e assim haverá muito desprezo e indignação."
+      }
+    }
+  },
+  {
+    "id": "est-001-019",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "\"If it pleases the king , let a royal commandment go from him , and let it be written among the laws of the Persians and the Medes , so that it cannot be altered , that Vashti may never again come before King Ahasuerus; and let the king give her royal estate to another who is better than she ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se bem parecer ao rei, saia da sua parte um edito real, e escreva-se entre as leis dos persas e dos medos para que não seja alterado, que Vasti não entre mais na presença do rei Assuero, e dê o rei os seus direitos de rainha a outra que seja melhor do que ela."
+      }
+    }
+  },
+  {
+    "id": "est-001-020",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "When the king 's decree which he shall make is published throughout all his kingdom ( for it is great ), all the wives will give their husbands honor , both great and small .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E quando o decreto que o rei baixar for publicado em todo o seu reino, grande como é, todas as mulheres darão honra a seus maridos, tanto aos nobres como aos humildes."
+      }
+    }
+  },
+  {
+    "id": "est-001-021",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A action",
+        "fact": "This advice pleased the king and the princes , and the king did according to the word of Memucan :"
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Pareceu bem este conselho ao rei e aos príncipes; e o rei fez conforme a palavra de Memucã,"
+      }
+    }
+  },
+  {
+    "id": "est-001-022",
+    "reference": {
+      "book": "EST",
+      "chapter": 1,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A sending",
+        "fact": "for he sent letters into all the king 's provinces , into every province according to its writing , and to every people in their language , that every man should rule his own house , speaking in the language of his own people ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "enviando cartas a todas as províncias do rei, a cada província segundo o seu modo de escrever e a cada povo segundo a sua língua, mandando que cada homem fosse senhor em sua casa, e que falasse segundo a língua de seu povo."
+      }
+    }
+  },
+  {
+    "id": "est-002-001",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "these things' identity",
+        "fact": "After these things , when the wrath of King Ahasuerus was pacified , he remembered Vashti , and what she had done , and what was decreed against her ."
+      },
+      "pt-BR": {
+        "introduction": "A ação de Passadas estas coisas",
+        "fact": "Passadas estas coisas e aplacada a ira do rei Assuero, lembrou-se ele de Vasti, do que ela fizera e do que se decretara a seu respeito."
+      }
+    }
+  },
+  {
+    "id": "est-002-002",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A service",
+        "fact": "Then the king 's servants who served him said, \"Let beautiful young virgins be sought for the king ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Então disseram os servos do rei que lhe ministravam: Busquem-se para o rei moças virgens e formosas."
+      }
+    }
+  },
+  {
+    "id": "est-002-003",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Let the king appoint officers in all the provinces of his kingdom , that they may gather together all the beautiful young virgins to the citadel of Susa , to the women 's house , to the custody of Hegai the king 's eunuch , keeper of the women . Let cosmetics be given them ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ponha o rei em todas as províncias do seu reino oficiais que ajuntem todas as moças virgens e formosas em Susã, a capital, na casa das mulheres, sob a custódia de Hegai, eunuco do rei, guarda das mulheres; e dêem-se-lhes os seus cosméticos."
+      }
+    }
+  },
+  {
+    "id": "est-002-004",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A action",
+        "fact": "and let the maiden who pleases the king be queen instead of Vashti .\" The thing pleased the king , and he did so ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "E a donzela que agradar ao rei seja rainha em lugar de Vasti. E isso pareceu bem ao rei; e ele assim fez."
+      }
+    }
+  },
+  {
+    "id": "est-002-005",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There was a certain Jew in the citadel of Susa whose name was Mordecai , the son of Jair , the son of Shimei , the son of Kish , a Benjamite ,"
+      },
+      "pt-BR": {
+        "introduction": "A existência",
+        "fact": "Havia então em Susã, a capital, certo judeu, benjamita, cujo nome era Mordecai, filho de Jair, filho de Simei, filho de Quis,"
+      }
+    }
+  },
+  {
+    "id": "est-002-006",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "who's possession",
+        "fact": "who had been carried away from Jerusalem with the captives who had been carried away with Jeconiah king of Judah , whom Nebuchadnezzar the king of Babylon had carried away ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "que tinha sido levado de Jerusalém com os cativos que foram deportados com Jeconias, rei de Judá, o qual Nabucodonosor, rei de Babilônia, transportara."
       }
     }
   },
@@ -28,10 +530,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Mordecai raised his orphaned cousin Esther as his own daughter."
       },
       "pt-BR": {
+        "introduction": "A criação de Mardoqueu",
         "fact": "Mardoqueu criou sua prima órfã Ester como filha."
+      }
+    }
+  },
+  {
+    "id": "est-002-008",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "So , when the king 's commandment and his decree was heard , and when many maidens were gathered together to the citadel of Susa , to the custody of Hegai , Esther was taken into the king 's house , to the custody of Hegai , keeper of the women ."
+      },
+      "pt-BR": {
+        "introduction": "A tomada",
+        "fact": "Tendo se divulgado a ordem do rei e o seu edito, e ajuntando-se muitas donzelas em Susã, a capital, sob a custódia de Hegai, levaram também Ester ao palácio do rei, à custódia de Hegai, guarda das mulheres."
+      }
+    }
+  },
+  {
+    "id": "est-002-009",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The maiden pleased him's gift",
+        "fact": "The maiden pleased him , and she obtained kindness from him . He quickly gave her cosmetics and her portions of food , and the seven choice maidens who were to be given her out of the king 's house . He moved her and her maidens to the best place in the women 's house ."
+      },
+      "pt-BR": {
+        "introduction": "O feito da donzela gradou-lhe",
+        "fact": "E a donzela gradou-lhe, e alcançou o favor dele; pelo que ele se apressou em dar-lhe os cosméticos e os devidos alimentos, como também sete donzelas escolhidas do palácio do rei; e a fez passar com as suas donzelas ao melhor lugar na casa das mulheres."
       }
     }
   },
@@ -46,10 +590,212 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Esther initially's keeping",
         "fact": "Esther initially kept her ancestry secret at Mordecai's instruction."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Por orientação de Mardoqueu, Ester inicialmente manteve sua origem em segredo."
+      }
+    }
+  },
+  {
+    "id": "est-002-011",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Mordecai's journey",
+        "fact": "Mordecai walked every day in front of the court of the women's house , to find out how Esther was doing , and what would become of her ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E cada dia Mordecai passeava diante do pátio da casa das mulheres, para lhe informar como Ester passava e do que lhe sucedia."
+      }
+    }
+  },
+  {
+    "id": "est-002-012",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A arrival",
+        "fact": "Each young woman 's turn came to go in to King Ahasuerus after her purification for twelve months ( for so were the days of their purification accomplished , six months with oil of myrrh , and six months with sweet fragrances and with preparations for beautifying women )."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, quando chegava a vez de cada donzela vir ao Rei Assuero, depois que fora feito a cada uma segundo prescrito para as mulheres, por doze meses {pois assim se cumpriam os dias de seus preparativos, a saber, seis meses com óleo de mirra, e seis meses com especiarias e ungüentos em uso entre as mulheres};"
+      }
+    }
+  },
+  {
+    "id": "est-002-013",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The young woman then's arrival",
+        "fact": "The young woman then came to the king like this : whatever she desired was given her to go with her out of the women 's house to the king 's house ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "desta maneira vinha a donzela ao rei: dava-lhe tudo quanto ela quisesse para levar consigo da casa das mulheres para o palácio do rei;"
+      }
+    }
+  },
+  {
+    "id": "est-002-014",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the evening she's journey",
+        "fact": "In the evening she went , and on the next day she returned into the second women's house , to the custody of Shaashgaz , the king 's eunuch , who kept the concubines . She came in to the king no more , unless the king delighted in her , and she was called by name ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "à tarde ela entrava, e pela manhã voltava para a segunda casa das mulheres, à custódia de Saasgaz, eunuco do rei, guarda das concubinas; ela não tornava mais ao rei, salvo se o rei desejasse, e fosse ela chamada por nome."
+      }
+    }
+  },
+  {
+    "id": "est-002-015",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Now when the turn of Esther, the daughter of Abihail the uncle of Mordecai , who had taken her for his daughter , came to go in to the king , she required nothing but what Hegai the king 's eunuch , the keeper of the women , advised. Esther obtained favor in the sight of all those who looked at her ."
+      },
+      "pt-BR": {
+        "introduction": "O pedido",
+        "fact": "Ora, quando chegou a vez de Ester, filha de Abiail, tio de Mordecai, que a tomara por sua filha, para ir ao rei, coisa nenhuma pediu senão o que indicou Hegai, eunuco do rei, guarda das mulheres. Mas Ester alcançava graça aos olhos de todos quantos a viam."
+      }
+    }
+  },
+  {
+    "id": "est-002-016",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther's identity",
+        "fact": "So Esther was taken to King Ahasuerus into his royal house in the tenth month , which is the month Tebeth , in the seventh year of his reign ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Ester",
+        "fact": "Ester foi levada ao rei Assuero, ao palácio real, no décimo mês, que é o mês de tebete, no sétimo ano de seu reinado."
+      }
+    }
+  },
+  {
+    "id": "est-002-017",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A placement",
+        "fact": "The king loved Esther more than all the women , and she obtained favor and kindness in his sight more than all the virgins ; so that he set the royal crown on her head , and made her queen instead of Vashti ."
+      },
+      "pt-BR": {
+        "introduction": "A colocação",
+        "fact": "E o rei amou a Ester mais do que a todas mulheres, e ela alcançou graça e favor diante dele mais do que todas as virgens; de sorte que lhe pôs sobre a cabeça a coroa real, e afez rainha em lugar de Vasti."
+      }
+    }
+  },
+  {
+    "id": "est-002-018",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the king's making",
+        "fact": "Then the king made a great feast for all his princes and his servants , even Esther's feast ; and he proclaimed a holiday in the provinces , and gave gifts according to the king 's bounty ."
+      },
+      "pt-BR": {
+        "introduction": "O dom do rei",
+        "fact": "Então o rei deu um grande banquete a todos os seus príncipes e aos seus servos; era um banquete em honra de Ester; e concedeu alívio às províncias, e fez presentes com régia liberalidade."
+      }
+    }
+  },
+  {
+    "id": "est-002-019",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the virgins' identity",
+        "fact": "When the virgins were gathered together the second time , Mordecai was sitting in the king 's gate ."
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Quando pela segunda vez se ajuntavam as virgens, Mordecai estava sentado à porta do rei."
+      }
+    }
+  },
+  {
+    "id": "est-002-020",
+    "reference": {
+      "book": "EST",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther's possession",
+        "fact": "Esther had not yet made known her relatives nor her people , as Mordecai had commanded her ; for Esther obeyed Mordecai , like she did when she was brought up by him ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Ester",
+        "fact": "Ester, porém, como Mordecai lhe ordenara, não tinha declarado a sua parentela nem o seu povo: porque obedecia as ordens de Mordecai como quando estava sendo criada em casa dele."
       }
     }
   },
@@ -64,10 +810,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A message",
         "fact": "Mordecai uncovered a plot against the king and told Esther."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Mardoqueu descobriu uma conspiração contra o rei e avisou Ester."
+      }
+    }
+  },
+  {
+    "id": "est-003-001",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A placement",
+        "fact": "After these things King Ahasuerus promoted Haman the son of Hammedatha the Agagite, and advanced him , and set his seat above all the princes who were with him ."
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Depois destas coisas o rei Assuero engrandeceu a Hamã, filho de Hamedata, o agagita, e o exaltou, pondo-lhe o assento acima dos de todos os príncipes que estavam com ele."
       }
     }
   },
@@ -82,10 +850,452 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Mordecai's refusal",
         "fact": "Mordecai refused to bow to Haman."
       },
       "pt-BR": {
+        "introduction": "A recusa de Mardoqueu se",
         "fact": "Mardoqueu se recusou a se curvar diante de Hamã."
+      }
+    }
+  },
+  {
+    "id": "est-003-006",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "But he scorned the thought of laying hands on Mordecai alone, for they had made known to him Mordecai 's people . Therefore Haman sought to destroy all the Jews who were throughout the whole kingdom of Ahasuerus, even Mordecai 's people ."
+      },
+      "pt-BR": {
+        "introduction": "A descoberta",
+        "fact": "Mas, achou pouco tirar a vida somente a Mordecai; porque lhe haviam declarado o povo de Mordecai. Por esse motivo Hamã procurou destruir todos os judeus, o povo de Mordecai, que havia em todo o reino de Assuero."
+      }
+    }
+  },
+  {
+    "id": "est-003-007",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the first month's identity",
+        "fact": "In the first month , which is the month Nisan , in the twelfth year of King Ahasuerus, they cast Pur , that is , the lot , before Haman from day to day , and from month to month , and chose the twelfth month , which is the month Adar."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "No primeiro mês, que é o mês de nisã, no ano duodécimo do rei Assuero, se lançou Pur, isto é, a sorte, perante Hamã, para cada dia e para mês, até o duodécimo, que é o mês de adar."
+      }
+    }
+  },
+  {
+    "id": "est-003-008",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Haman's message",
+        "fact": "Haman said to King Ahasuerus, \" There is a certain people scattered abroad and dispersed among the peoples in all the provinces of your kingdom , and their laws are different from other people 's. They don't keep the king 's laws . Therefore it is not for the king 's profit to allow them to remain."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de Hamã",
+        "fact": "E Hamã disse ao rei Assuero: Existe espalhado e disperso entre os povos em todas as províncias do teu reino um povo, cujas leis são diferentes das leis de todos os povos, e que não cumprem as leis do rei; pelo que não convém ao rei tolerá-lo."
+      }
+    }
+  },
+  {
+    "id": "est-003-009",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "it pleases the king's destruction",
+        "fact": "If it pleases the king , let it be written that they be destroyed; and I will pay ten thousand talents of silver into the hands of those who are in charge of the king 's business , to bring it into the king 's treasuries .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se bem parecer ao rei, decrete-se que seja destruído; e eu pagarei dez mil talentos de prata aos encarregados dos negócios do rei, para os recolherem ao tesouro do rei."
+      }
+    }
+  },
+  {
+    "id": "est-003-010",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The king's taking",
+        "fact": "The king took his ring from his hand , and gave it to Haman the son of Hammedatha the Agagite, the Jews ' enemy ."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "Então o rei tirou do seu dedo o anel, e o deu a Hamã, filho de Hamedata, o agagita, o inimigo dos judeus;"
+      }
+    }
+  },
+  {
+    "id": "est-003-011",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The king's message",
+        "fact": "The king said to Haman , \" The silver is given to you , the people also , to do with them as it seems good to you .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "e disse o rei a Hamã: Essa prata te é dada, como também esse povo, para fazeres dele o que bem parecer aos teus olhos."
+      }
+    }
+  },
+  {
+    "id": "est-003-012",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the king 's scribes' identity",
+        "fact": "Then the king 's scribes were called in on the first month , on the thirteenth day of the month ; and all that Haman commanded was written to the king 's local governors , and to the governors who were over every province , and to the princes of every people , to every province according to its writing , and to every people in their language . It was written in the name of King Ahasuerus, and it was sealed with the king 's ring ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Então foram chamados os secretários do rei no primeiro mês, no dia treze do mesmo e, conforme tudo, quando Hamã ordenou, se escreveu aos sátrapas do rei, e aos governadores que havia sobre todas as províncias, e aos príncipes de todos os povos; a cada província segundo o seu modo de escrever, e a cada povo segundo a sua língua; em nome do rei Assuero se escreveu, e com o anel do rei se selou."
+      }
+    }
+  },
+  {
+    "id": "est-003-013",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Letters' identity",
+        "fact": "Letters were sent by couriers into all the king 's provinces , to destroy , to kill , and to cause to perish, all Jews , both young and old , little children and women , in one day , even on the thirteenth day of the twelfth month , which is the month Adar, and to plunder their possessions ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Entiaram-se as cartas pelos correios a todas províncias do rei, para que destruíssem, matassem, e fizessem perecer todos os judeus, moços e velhos, crianças e mulheres, em um mesmo dia, a treze do duodécimo mês, que é o mês de adar, e para que lhes saqueassem os bens."
+      }
+    }
+  },
+  {
+    "id": "est-003-014",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A instruction",
+        "fact": "A copy of the letter , that the decree should be given out in every province , was published to all the peoples , that they should be ready against that day ."
+      },
+      "pt-BR": {
+        "introduction": "A existência de Uma cópia do documento",
+        "fact": "Uma cópia do documento havia de ser publicada como decreto em cada província, para que todos os povos estivessem preparados para aquele dia."
+      }
+    }
+  },
+  {
+    "id": "est-003-015",
+    "reference": {
+      "book": "EST",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The couriers' journey",
+        "fact": "The couriers went out in haste by the king 's commandment , and the decree was given out in the citadel of Susa . The king and Haman sat down to drink ; but the city of Susa was perplexed."
+      },
+      "pt-BR": {
+        "introduction": "A partida dos correios",
+        "fact": "Os correios saíram às pressas segundo a ordem do rei, e o decreto foi proclamado em Susã, a capital. Então, o rei e Hamã se assentaram a beber, mas a cidade de Susã estava perplexa."
+      }
+    }
+  },
+  {
+    "id": "est-004-001",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "when Mordecai's discovery",
+        "fact": "Now when Mordecai found out all that was done , Mordecai tore his clothes and put on sackcloth with ashes, and went out into the middle of the city , and wailed loudly and bitterly ."
+      },
+      "pt-BR": {
+        "introduction": "A existência",
+        "fact": "Quando Mordecai soube tudo quanto se havia passado, rasgou as suas vestes, vestiu-se de saco e de cinza, e saiu pelo meio da cidade, clamando com grande e amargo clamor;"
+      }
+    }
+  },
+  {
+    "id": "est-004-002",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A arrival",
+        "fact": "He came even before the king 's gate , for no one is allowed inside the king 's gate clothed with sackcloth ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e chegou até diante da porta do rei, pois ninguém vestido de saco podia entrar elas portas do rei."
+      }
+    }
+  },
+  {
+    "id": "est-004-003",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "every province's arrival",
+        "fact": "In every province , wherever the king 's commandment and his decree came , there was great mourning among the Jews , and fasting , and weeping , and wailing ; and many lay in sackcloth and ashes."
+      },
+      "pt-BR": {
+        "introduction": "A existência",
+        "fact": "Em todas as províncias aonde chegava a ordem do rei, e o seu decreto, havia entre os judeus grande pranto, com jejum, e choro, e lamentação; e muitos se deitavam em saco e em cinza."
+      }
+    }
+  },
+  {
+    "id": "est-004-004",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther's maidens' arrival",
+        "fact": "Esther's maidens and her eunuchs came and told her this , and the queen was exceedingly grieved . She sent clothing to Mordecai , to replace his sackcloth , but he didn't receive it ."
+      },
+      "pt-BR": {
+        "introduction": "A ação",
+        "fact": "Quando vieram as moças de Ester e os eunucos lho fizeram saber, a rainha muito se entristeceu; e enviou roupa para Mordecai, a fim de que, despindo-lhe o saco, lha vestissem; ele, porém, não a aceitou."
+      }
+    }
+  },
+  {
+    "id": "est-004-005",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther's calling",
+        "fact": "Then Esther called for Hathach , one of the king 's eunuchs , whom he had appointed to attend her , and commanded him to go to Mordecai , to find out what this was , and why it was ."
+      },
+      "pt-BR": {
+        "introduction": "A ordem de Ester",
+        "fact": "Então Ester mandou chamar Hataque, um dos eunucos do rei, que este havia designado para a servir, e o mandou ir ter com Mordecai para saber que era aquilo, e por que era."
+      }
+    }
+  },
+  {
+    "id": "est-004-006",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Hathach's journey",
+        "fact": "So Hathach went out to Mordecai , to the city square which was before the king 's gate ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Hataque, pois, saiu a ter com Mordecai à praça da cidade, diante da porta do rei;"
+      }
+    }
+  },
+  {
+    "id": "est-004-007",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Mordecai's message",
+        "fact": "Mordecai told him of all that had happened to him , and the exact sum of the money that Haman had promised to pay to the king 's treasuries for the destruction of the Jews ."
+      },
+      "pt-BR": {
+        "introduction": "O feito de Mordecai lhe",
+        "fact": "e Mordecai lhe fez saber tudo quanto lhe tinha sucedido, como também a soma exata do dinheiro que Hamã prometera pagar ao tesouro do rei pela destruição dos judeus."
+      }
+    }
+  },
+  {
+    "id": "est-004-008",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "He also's gift",
+        "fact": "He also gave him the copy of the writing of the decree that was given out in Susa to destroy them , to show it to Esther, and to declare it to her , and to urge her to go in to the king to make supplication to him , and to make request before him for her people ."
+      },
+      "pt-BR": {
+        "introduction": "O dom de Também lhe",
+        "fact": "Também lhe deu a cópia do decreto escrito que se publicara em Susã para os destruir, para que a mostrasse a Ester, e lha explicasse, ordenando-lhe que fosse ter com o rei, e lhe pedisse misericórdia e lhe fizesse súplica ao seu povo."
+      }
+    }
+  },
+  {
+    "id": "est-004-009",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Hathach's arrival",
+        "fact": "Hathach came and told Esther the words of Mordecai ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "Veio, pois, Hataque, e referiu a Ester as palavras de Mordecai."
+      }
+    }
+  },
+  {
+    "id": "est-004-010",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther's message",
+        "fact": "Then Esther spoke to Hathach , and gave him a message to Mordecai :"
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então falou Ester a Hataque, mandando-o dizer a Mordecai:"
+      }
+    }
+  },
+  {
+    "id": "est-004-011",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A calling",
+        "fact": "\" All the king 's servants and the people of the king 's provinces know that whoever , whether man or woman , comes to the king into the inner court without being called , there is one law for him , that he be put to death , except those to whom the king might hold out the golden scepter , that he may live . I have not been called to come in to the king these thirty days .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todos os servos do rei, e o povo das províncias do rei, bem sabem que, para todo homem ou mulher que entrar à presença do rei no pátio interior sem ser chamado, não há senão uma sentença, a de morte, a menos que o rei estenda para ele o cetro de ouro, para que viva; mas eu já há trinta dias não sou chamada para entrar a ter com o rei."
+      }
+    }
+  },
+  {
+    "id": "est-004-012",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "They told Esther's words to Mordecai ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E referiram a Mordecai as palavras de Ester."
       }
     }
   },
@@ -100,9 +1310,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Mordecai's request",
         "fact": "Mordecai asked whether Esther had become queen for precisely that moment."
       },
       "pt-BR": {
+        "introduction": "A pergunta de Mardoqueu",
         "fact": "Mardoqueu perguntou se Ester teria se tornado rainha justamente para aquele momento."
       }
     }
@@ -118,10 +1330,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Esther's request",
         "fact": "Esther asked the Jews in Susa to fast for three days before she approached the king."
       },
       "pt-BR": {
+        "introduction": "O pedido de Ester",
         "fact": "Ester pediu aos judeus de Susã que jejuassem por três dias antes de ela ir ao rei."
+      }
+    }
+  },
+  {
+    "id": "est-004-017",
+    "reference": {
+      "book": "EST",
+      "chapter": 4,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Mordecai's journey",
+        "fact": "So Mordecai went his way , and did according to all that Esther had commanded him ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Mordecai",
+        "fact": "Então Mordecai foi e fez conforme tudo quanto Ester lhe ordenara."
       }
     }
   },
@@ -136,10 +1370,252 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A king",
         "fact": "The king extended his golden scepter to Esther."
       },
       "pt-BR": {
+        "introduction": "Um rei",
         "fact": "O rei estendeu seu cetro de ouro a Ester."
+      }
+    }
+  },
+  {
+    "id": "est-005-003",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the king's request",
+        "fact": "Then the king asked her , \" What would you like , queen Esther? What is your request ? It shall be given you even to the half of the kingdom .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem do rei lhe",
+        "fact": "Então o rei lhe disse: O que é, rainha Ester? qual é a tua petição? Até metade do reino se te dará."
+      }
+    }
+  },
+  {
+    "id": "est-005-004",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther's message",
+        "fact": "Esther said, \"If it seems good to the king , let the king and Haman come today to the banquet that I have prepared for him .\""
+      },
+      "pt-BR": {
+        "introduction": "A resposta de Ester",
+        "fact": "Ester respondeu: Se parecer bem ao rei, venha hoje com Hamã ao banquete que tenho preparado para o rei."
+      }
+    }
+  },
+  {
+    "id": "est-005-005",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the king's message",
+        "fact": "Then the king said , \" Bring Haman quickly , so that it may be done as Esther has said .\" So the king and Haman came to the banquet that Esther had prepared ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então disse o rei: Fazei Hamã apressar-se para que se cumpra a vontade de Ester. Vieram, pois, o rei e Hamã ao banquete que Ester tinha preparado."
+      }
+    }
+  },
+  {
+    "id": "est-005-006",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The king's message",
+        "fact": "The king said to Esther at the banquet of wine , \" What is your petition ? It shall be granted you . What is your request ? Even to the half of the kingdom it shall be performed .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de novo",
+        "fact": "De novo disse o rei a Ester, no banquete do vinho: Qual é a tua petição? e ser-te-á concedida; e qual é o teu rogo? e se te dará, ainda que seja metade do reino."
+      }
+    }
+  },
+  {
+    "id": "est-005-007",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther's answer",
+        "fact": "Then Esther answered and said , \" My petition and my request is this."
+      },
+      "pt-BR": {
+        "introduction": "A resposta de Ester",
+        "fact": "Ester respondeu, dizendo; Eis a minha petição e o meu rogo:"
+      }
+    }
+  },
+  {
+    "id": "est-005-008",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I have's discovery",
+        "fact": "If I have found favor in the sight of the king , and if it pleases the king to grant my petition and to perform my request , let the king and Haman come to the banquet that I will prepare for them , and I will do tomorrow as the king has said .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se tenho alcançado favor do rei, e se parecer bem ao rei concerder-me a minha petição e cumprir o meu rogo, venha o rei com Hamã ao banquete que lhes hei de preparar, e amanhã farei conforme a palavra do rei."
+      }
+    }
+  },
+  {
+    "id": "est-005-009",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Haman's journey",
+        "fact": "Then Haman went out that day joyful and glad of heart , but when Haman saw Mordecai in the king 's gate , that he didn't stand up nor move for him , he was filled with wrath against Mordecai ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Então naquele dia Hamã saiu alegre e de bom ânimo; porém, vendo Mordecai à porta do rei, e que ele não se levantava nem tremia diante dele, Hamã se encheu de furor contra Mordecai."
+      }
+    }
+  },
+  {
+    "id": "est-005-010",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A journey",
+        "fact": "Nevertheless Haman restrained himself, and went home . There, he sent and called for his friends and Zeresh his wife."
+      },
+      "pt-BR": {
+        "introduction": "Uma jornada",
+        "fact": "Contudo Hamã se refreou, e foi para casa; enviou e mandou vir os seus amigos, e Zéres, sua mulher."
+      }
+    }
+  },
+  {
+    "id": "est-005-011",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Haman recounted to them the glory of his riches , the multitude of his children , all the things in which the king had promoted him , and how he had advanced him above the princes and servants of the king ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "E contou-lhes Hamã a glória de suas riquezas, a multidão de seus filhos, e tudo em que o rei o tinha engrandecido, e como o havia exaltado sobre os príncipes e servos do rei."
+      }
+    }
+  },
+  {
+    "id": "est-005-012",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Haman also's message",
+        "fact": "Haman also said , \" Yes , Esther the queen let no man come in with the king to the banquet that she had prepared but myself ; and tomorrow I am also invited by her together with the king ."
+      },
+      "pt-BR": {
+        "introduction": "O feito de acrescentou",
+        "fact": "E acrescentou: Tampouco a rainha Ester a ninguém fez vir com o rei ao banquete que preparou, senão a mim; e também para amanhã estou convidado por ela juntamente com o rei."
+      }
+    }
+  },
+  {
+    "id": "est-005-013",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Yet all this avails me nothing , so long as I see Mordecai the Jew sitting at the king 's gate .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todavia tudo isso não me satisfaz, enquanto eu vir o judeu Mordecai sentado à porta do rei."
+      }
+    }
+  },
+  {
+    "id": "est-005-014",
+    "reference": {
+      "book": "EST",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Zeresh his wife's message",
+        "fact": "Then Zeresh his wife and all his friends said to him , \" Let a gallows be made fifty cubits high , and in the morning speak to the king about hanging Mordecai on it . Then go in merrily with the king to the banquet .\" This pleased Haman , so he had the gallows made ."
+      },
+      "pt-BR": {
+        "introduction": "A ordem de lhe disseram Zéres",
+        "fact": "Então lhe disseram Zéres, sua mulher, e todos os seus amigos: Faça-se uma forca de cinqüenta côvados de altura, e pela manhã dize ao rei que nela seja enforcado Mordecai; e então entra alegre com o rei para o banquete. E este conselho agradou a Hamã, que mandou fazer a forca."
       }
     }
   },
@@ -154,10 +1630,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Unable to sleep's possession",
         "fact": "Unable to sleep, the king had the royal records read aloud."
       },
       "pt-BR": {
+        "introduction": "A ordem de Sem conseguir dormir",
         "fact": "Sem conseguir dormir, o rei mandou ler em voz alta os registros reais."
+      }
+    }
+  },
+  {
+    "id": "est-006-004",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The king's message",
+        "fact": "The king said, \" Who is in the court ?\" Now Haman had come into the outer court of the king 's house , to speak to the king about hanging Mordecai on the gallows that he had prepared for him ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então disse o rei: Quem está no pátio? Ora, Hamã acabara de entrar no pátio exterior do palácio real para falar com o rei, a fim de que se enforcasse Mordecai na forca que lhe tinha preparado."
+      }
+    }
+  },
+  {
+    "id": "est-006-005",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The king 's servants' message",
+        "fact": "The king 's servants said to him , \" Behold , \", means look at, take notice, observe, see, or gaze at. It is often used as an interjection. Haman stands in the court .\" The king said, \"Let him come in .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "E os servos do rei lhe responderam: Eis que Hamã está esperando no pátio. E disse o rei que entrasse."
+      }
+    }
+  },
+  {
+    "id": "est-006-006",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Haman's arrival",
+        "fact": "So Haman came in . The king said to him , \" What shall be done to the man whom the king delights to honor ?\" Now Haman said in his heart , \" Who would the king delight to honor more than myself ?\""
+      },
+      "pt-BR": {
+        "introduction": "A pergunta de Hamã",
+        "fact": "Hamã, pois, entrou. Perguntou-lhe o rei: Que se fará ao homem a quem o rei se agrada honrar? Então Hamã disse consigo mesmo: A quem se agradaria o rei honrar mais do que a mim?"
+      }
+    }
+  },
+  {
+    "id": "est-006-007",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Haman's message",
+        "fact": "Haman said to the king , \" For the man whom the king delights to honor ,"
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de que",
+        "fact": "Pelo que disse Hamã ao rei: Para o homem a quem o rei se agrada honrar,"
+      }
+    }
+  },
+  {
+    "id": "est-006-008",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "let royal clothing be's bringing",
+        "fact": "let royal clothing be brought which the king uses to wear , and the horse that the king rides on , and on the head of which a royal crown is set ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sejam trazidos trajes reais que o rei tenha usado, e o cavalo em que o rei costuma andar, e ponha-se-lhe na cabeça uma coroa real;"
+      }
+    }
+  },
+  {
+    "id": "est-006-009",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Let the clothing's deliverance",
+        "fact": "Let the clothing and the horse be delivered to the hand of one of the king 's most noble princes , that they may array the man whom the king delights to honor with them , and have him ride on horseback through the city square , and proclaim before him , ‘ Thus it shall be done to the man whom the king delights to honor !'\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sejam entregues os trajes e o cavalo à mão dum dos príncipes mais nobres do rei, e vistam deles aquele homem a quem o rei se agrada honrar, e façam-no andar montado pela praça da cidade, e proclamem diante dele: Assim se faz ao homem a quem o rei se agrada honrar!"
       }
     }
   },
@@ -172,10 +1770,232 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Haman's possession",
         "fact": "Haman had to lead Mordecai through the city on the king's horse."
       },
       "pt-BR": {
+        "introduction": "A possessão de Hamã",
         "fact": "Hamã teve de conduzir Mardoqueu pela cidade no cavalo do rei."
+      }
+    }
+  },
+  {
+    "id": "est-006-012",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Mordecai's arrival",
+        "fact": "Mordecai came back to the king 's gate , but Haman hurried to his house , mourning and having his head covered ."
+      },
+      "pt-BR": {
+        "introduction": "O retorno de disto Mordecai",
+        "fact": "Depois disto Mordecai voltou para a porta do rei; porém Hamã se recolheu a toda pressa para sua casa, lamentando-se e de cabeça coberta."
+      }
+    }
+  },
+  {
+    "id": "est-006-013",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Haman recounted to Zeresh his wife and all his friends everything that had happened to him . Then his wise men and Zeresh his wife said to him , \" If Mordecai , before whom you have begun to fall , is of Jewish descent , you will not prevail against him , but you will surely fall before him .\""
+      },
+      "pt-BR": {
+        "introduction": "A possessão de contou Hamã a Zerés",
+        "fact": "E contou Hamã a Zerés, sua mulher, e a todos os seus amigos tudo quanto lhe tinha sucedido. Então os seus sábios e Zerés, sua mulher, lhe disseram: Se Mordecai, diante de quem já começaste a cair, é da linhagem dos judeus, não prevalecerás contra ele, antes certamente cairás diante dele."
+      }
+    }
+  },
+  {
+    "id": "est-006-014",
+    "reference": {
+      "book": "EST",
+      "chapter": 6,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "While they were yet talking with him , the king 's eunuchs came , and hurried to bring Haman to the banquet that Esther had prepared ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "Enquanto estes ainda falavam com ele, chegaram os eunucos do rei, e se apressaram a levar Hamã ao banquete que Ester preparara."
+      }
+    }
+  },
+  {
+    "id": "est-007-001",
+    "reference": {
+      "book": "EST",
+      "chapter": 7,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the king's arrival",
+        "fact": "So the king and Haman came to banquet with Esther the queen ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Entraram, pois, o rei e Hamã para se banquetearem com a rainha Ester."
+      }
+    }
+  },
+  {
+    "id": "est-007-002",
+    "reference": {
+      "book": "EST",
+      "chapter": 7,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The king's message",
+        "fact": "The king said again to Esther on the second day at the banquet of wine , \" What is your petition , queen Esther? It shall be granted you . What is your request ? Even to the half of the kingdom it shall be performed .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de Ainda outra vez",
+        "fact": "Ainda outra vez disse o rei a Ester, no segundo dia, durante o banquete do vinho: Qual é a tua petição, rainha Ester? e ser-te-á concedida; e qual é o teu rogo? Até metade do reino se te dará."
+      }
+    }
+  },
+  {
+    "id": "est-007-003",
+    "reference": {
+      "book": "EST",
+      "chapter": 7,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther the queen's answer",
+        "fact": "Then Esther the queen answered , \"If I have found favor in your sight , O king , and if it pleases the king , let my life be given me at my petition , and my people at my request ."
+      },
+      "pt-BR": {
+        "introduction": "A resposta",
+        "fact": "Então respondeu a rainha Ester, e disse: Ó rei! se eu tenho alcançado o teu favor, e se parecer bem ao rei, seja-me concedida a minha vida, eis a minha petição, e o meu povo, eis o meu rogo;"
+      }
+    }
+  },
+  {
+    "id": "est-007-004",
+    "reference": {
+      "book": "EST",
+      "chapter": 7,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For we are sold , I and my people , to be destroyed , to be slain , and to perish. But if we had been sold for male and female slaves , I would have held my peace , although the adversary could not have compensated for the king 's loss.\""
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de fomos vendidos",
+        "fact": "porque fomos vendidos, eu e o meu povo, para sermos destruídos, mortos e exterminados; se ainda por servos e por servas nos tivessem vendido, eu teria me calado, ainda que o adversário não poderia ter compensado a perda do rei."
+      }
+    }
+  },
+  {
+    "id": "est-007-005",
+    "reference": {
+      "book": "EST",
+      "chapter": 7,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "King Ahasuerus' message",
+        "fact": "Then King Ahasuerus said to Esther the queen , \" Who is he , and where is he who dared presume in his heart to do so ?\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então falou o rei Assuero, e disse à rainha Ester: Quem é e onde está esse, cujo coração o instigou a fazer assim?"
+      }
+    }
+  },
+  {
+    "id": "est-007-006",
+    "reference": {
+      "book": "EST",
+      "chapter": 7,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther's message",
+        "fact": "Esther said, \" An adversary and an enemy , even this wicked Haman !\" Then Haman was afraid before the king and the queen ."
+      },
+      "pt-BR": {
+        "introduction": "A resposta",
+        "fact": "Respondeu Ester: Um adversário e inimigo, este perverso Hamã! Então Hamã ficou aterrorizado perante o rei e a rainha."
+      }
+    }
+  },
+  {
+    "id": "est-007-007",
+    "reference": {
+      "book": "EST",
+      "chapter": 7,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A journey",
+        "fact": "The king arose in his wrath from the banquet of wine and went into the palace garden . Haman stood up to make request for his life to Esther the queen , for he saw that there was evil determined against him by the king ."
+      },
+      "pt-BR": {
+        "introduction": "O levante do rei",
+        "fact": "E o rei, no seu furor, se levantou do banquete do vinho e entrou no jardim do palácio; Hamã, porém, ficou para rogar à rainha Ester pela sua vida, porque viu que já o mal lhe estava determinado pelo rei."
+      }
+    }
+  },
+  {
+    "id": "est-007-008",
+    "reference": {
+      "book": "EST",
+      "chapter": 7,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the king's return",
+        "fact": "Then the king returned out of the palace garden into the place of the banquet of wine ; and Haman had fallen on the couch where Esther was . Then the king said , \" Will he even assault the queen in front of me in the house ?\" As the word went out of the king 's mouth , they covered Haman 's face ."
+      },
+      "pt-BR": {
+        "introduction": "O retorno",
+        "fact": "Ora, o rei voltou do jardim do palácio à sala do banquete do vinho; e Hamã havia caído prostrado sobre o leito em que estava Ester. Então disse o rei: Porventura quereria ele também violar a rainha perante mim na minha própria casa? Ao sair essa palavra da boca do rei, cobriram a Hamã o rosto."
       }
     }
   },
@@ -190,10 +2010,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Haman's death",
         "fact": "Haman died on the structure he had prepared for Mordecai."
       },
       "pt-BR": {
+        "introduction": "A morte de Hamã",
         "fact": "Hamã morreu na estrutura que havia preparado para Mardoqueu."
+      }
+    }
+  },
+  {
+    "id": "est-008-001",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that day's gift",
+        "fact": "On that day , King Ahasuerus gave the house of Haman , the Jews ' enemy , to Esther the queen . Mordecai came before the king ; for Esther had told what he was to her ."
+      },
+      "pt-BR": {
+        "introduction": "O dom de Naquele mesmo dia",
+        "fact": "Naquele mesmo dia deu o rei Assuero à rainha Ester a casa de Hamã, o inimigo dos judeus. E Mordecai apresentou-se perante o rei, pois Ester tinha declarado o que ele era."
       }
     }
   },
@@ -208,10 +2050,692 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The king's gift",
         "fact": "The king gave Mordecai the signet ring taken from Haman."
       },
       "pt-BR": {
+        "introduction": "O dom do rei",
         "fact": "O rei deu a Mardoqueu o anel de selar que havia tirado de Hamã."
+      }
+    }
+  },
+  {
+    "id": "est-008-003",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther's message",
+        "fact": "Esther spoke yet again before the king , and fell down at his feet and begged him with tears to put away the mischief of Haman the Agagite, and his plan that he had planned against the Jews ."
+      },
+      "pt-BR": {
+        "introduction": "A mudança",
+        "fact": "Tornou Ester a falar perante o rei e, lançando-se-lhe aos pés, com lágrimas suplicou que revogasse a maldade de Hamã, o agagita, e o intento que este projetara contra os judeus."
+      }
+    }
+  },
+  {
+    "id": "est-008-004",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A stand",
+        "fact": "Then the king held out to Esther the golden scepter . So Esther arose , and stood before the king ."
+      },
+      "pt-BR": {
+        "introduction": "O levante",
+        "fact": "Então o rei estendeu para Ester o cetro de ouro. Ester, pois, levantou-se e, pondo-se em pé diante do rei,"
+      }
+    }
+  },
+  {
+    "id": "est-008-005",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "She said , \" If it pleases the king , and if I have found favor in his sight , and the thing seems right to the king , and I am pleasing in his eyes , let it be written to reverse the letters devised by Haman , the son of Hammedatha the Agagite, which he wrote to destroy the Jews who are in all the king 's provinces ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "disse: Se parecer bem ao rei, e se eu tenho alcançado o seu favor, e se este negócio é reto diante do rei, e se eu lhe agrado, escreva-se que se revoguem as cartas concebidas por Hamã, filho de Hamedata, o agagita, as quais ele escreveu para destruir os judeus que há em todas as províncias do rei."
+      }
+    }
+  },
+  {
+    "id": "est-008-006",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "how's possibility",
+        "fact": "For how can I endure to see the evil that would come to my people ? How can I endure to see the destruction of my relatives ?\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois como poderei ver a calamidade que sobrevirá ao meu povo? ou como poderei ver a destruição da minha parentela?"
+      }
+    }
+  },
+  {
+    "id": "est-008-007",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "King Ahasuerus' message",
+        "fact": "Then King Ahasuerus said to Esther the queen and to Mordecai the Jew , \" See , I have given Esther the house of Haman , and they have hanged him on the gallows because he laid his hand on the Jews ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Então disse o rei Assuero à rainha Ester e ao judeu Mordecai: Eis que dei a Ester a casa de Hamã, e a ele enforcaram, porquanto estenderá as mãos contra os judeus."
+      }
+    }
+  },
+  {
+    "id": "est-008-008",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Write also to the Jews as it pleases you , in the king 's name , and seal it with the king 's ring ; for the writing which is written in the king 's name , and sealed with the king 's ring , may not be reversed by any man .\""
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade",
+        "fact": "Escrevei vós também a respeito dos judeus, em nome do rei, como vos parecer bem, e selai-o com o anel do rei; pois um documento escrito em nome do rei e selado com o anel do rei não se pode revogar."
+      }
+    }
+  },
+  {
+    "id": "est-008-009",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the king 's scribes' identity",
+        "fact": "Then the king 's scribes were called at that time , in the third month , which is the month Sivan , on the twenty-third day of the month ; and it was written according to all that Mordecai commanded to the Jews , and to the local governors , and the governors and princes of the provinces which are from India to Ethiopia , one hundred twenty-seven provinces , to every province according to its writing , and to every people in their language , and to the Jews in their writing , and in their language ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Então foram chamados os secretários do rei naquele mesmo tempo, no terceiro mês, que é o mês de sivã, no vigésimo terceiro dia; e se escreveu conforme tudo quanto Mordecai ordenou a respeito dos judeus, aos sátrapas, aos governadores e aos príncipes das províncias, que se estendem da Índia até a Etiópia, cento e vinte e sete províncias, a cada província segundo o seu modo de escrever, e a cada povo conforme a sua língua; como também aos judeus segundo o seu modo de escrever e conforme a tua língua."
+      }
+    }
+  },
+  {
+    "id": "est-008-010",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A writing",
+        "fact": "He wrote in the name of King Ahasuerus, and sealed it with the king 's ring , and sent letters by courier on horseback , riding on royal horses that were bred from swift steeds ."
+      },
+      "pt-BR": {
+        "introduction": "O escrito de Mordecai",
+        "fact": "Mordecai escreveu as cartas em nome do rei Assuero e, selando-as com anel do rei, enviou-as pela mão dos correios montados, que cavalgavam sobre ginetes que se usavam no serviço real e que eram da coudelaria do rei."
+      }
+    }
+  },
+  {
+    "id": "est-008-011",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "those letters' identity",
+        "fact": "In those letters, the king granted the Jews who were in every city to gather themselves together and to defend their lives — to destroy , to kill , and to cause to perish all the power of the people and province that would assault them , their little ones and women, and to plunder their possessions ,"
+      },
+      "pt-BR": {
+        "introduction": "A existência",
+        "fact": "Nestas cartas o rei concedia aos judeus que havia em cada cidade que se reunissem e se dispusessem para defenderem as suas vidas, e para destruírem, matarem e esterminarem todas as forças do povo e da província que os quisessem assaltar, juntamente com os seus pequeninos e as suas mulheres, e que saqueassem os seus bens,"
+      }
+    }
+  },
+  {
+    "id": "est-008-012",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "on one day in all the provinces of King Ahasuerus, on the thirteenth day of the twelfth month , which is the month Adar."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "num mesmo dia, em todas as províncias do rei Assuero, do dia treze do duodécimo mês, que é o mês de adar."
+      }
+    }
+  },
+  {
+    "id": "est-008-013",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A instruction",
+        "fact": "A copy of the letter , that the decree should be given out in every province , was published to all the peoples , that the Jews should be ready for that day to avenge themselves on their enemies."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de uma cópia da carta",
+        "fact": "E uma cópia da carta, que seria divulgada como decreto em todas as províncias, foi publicada entre todos os povos, para que os judeus estivessem preparados para aquele dia, a fim de se vingarem de seus inimigos."
+      }
+    }
+  },
+  {
+    "id": "est-008-014",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A journey",
+        "fact": "So the couriers who rode on royal horses went out , hastened and pressed on by the king 's commandment . The decree was given out in the citadel of Susa ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Partiram",
+        "fact": "Partiram, pois, os correios montados em ginetes que se usavam no serviço real, apressados e impelidos pela ordem do rei; e foi proclamado o decreto em Susã, a capital."
+      }
+    }
+  },
+  {
+    "id": "est-008-015",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Mordecai's journey",
+        "fact": "Mordecai went out of the presence of the king in royal clothing of blue and white , and with a great crown of gold , and with a robe of fine linen and purple ; and the city of Susa shouted and was glad ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Então Mordecai saiu da presença do rei, vestido de um traje real azul celeste e branco, trazendo uma grande coroa de ouro, e um manto de linho fino e de púrpura, e a cidade de Susã exultou e se alegrou."
+      }
+    }
+  },
+  {
+    "id": "est-008-016",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The Jews' possession",
+        "fact": "The Jews had light, gladness , joy , and honor ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E para os judeus houve luz e alegria, gozo e honra."
+      }
+    }
+  },
+  {
+    "id": "est-008-017",
+    "reference": {
+      "book": "EST",
+      "chapter": 8,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "every province's arrival",
+        "fact": "In every province and in every city , wherever the king 's commandment and his decree came , the Jews had gladness , joy , a feast and a holiday . Many from among the peoples of the land became Jews , for the fear of the Jews had fallen on them ."
+      },
+      "pt-BR": {
+        "introduction": "A existência",
+        "fact": "Também em toda a província, e em toda cidade, aonde chegava a ordem do rei ao seu decreto, havia entre os judeus alegria e gozo, banquetes e festas; e muitos, dentre os povos da terra, se fizeram judeus, pois o medo dos judeus tinha caído sobre eles."
+      }
+    }
+  },
+  {
+    "id": "est-009-001",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "in the twelfth month's identity",
+        "fact": "Now in the twelfth month , which is the month Adar, on the thirteenth day of the month , when the king 's commandment and his decree came near to be put in execution , on the day that the enemies of the Jews hoped to conquer them , ( but it turned out that the opposite happened , that the Jews conquered those who hated them ),"
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Ora, no duodécimo mês que é o mês de adar, no dia treze do mês, em que a ordem do rei e o seu decreto estavam para se executar, no dia em que os inimigos dos judeus esperavam assenhorar-se deles, sucedeu o contrário, de modo que os judeus foram os que se assenhorearam do que os odiavam."
+      }
+    }
+  },
+  {
+    "id": "est-009-002",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Jews' gathering",
+        "fact": "the Jews gathered themselves together in their cities throughout all the provinces of the King Ahasuerus, to lay hands on those who wanted to harm them . No one could withstand them , because the fear of them had fallen on all the people ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ajuntaram-se, pois os judeus nas suas cidades, em todas as províncias do rei Assuero, para pôr as mãos naqueles que procuravam o seu mal; e ninguém podia resistir-lhes, porque o medo deles caíra sobre todos aqueles povos."
+      }
+    }
+  },
+  {
+    "id": "est-009-003",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A action",
+        "fact": "All the princes of the provinces , the local governors , the governors , and those who did the king 's business helped the Jews , because the fear of Mordecai had fallen on them ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "E todos os príncipes das províncias, os sátrapas, os governadores e os que executavam os negócios do rei auxiliavam aos judeus, porque tinha caído sobre eles o medo de Mordecai."
+      }
+    }
+  },
+  {
+    "id": "est-009-004",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Mordecai's identity",
+        "fact": "For Mordecai was great in the king 's house , and his fame went out throughout all the provinces , for the man Mordecai grew greater and greater ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Mordecai",
+        "fact": "Pois Mordecai era grande na casa do rei, e a sua fama se espalhava por todas as províncias, porque o homem ia se tornando cada vez mais poderoso."
+      }
+    }
+  },
+  {
+    "id": "est-009-005",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A action",
+        "fact": "The Jews struck all their enemies with the stroke of the sword , and with slaughter and destruction, and did what they wanted to those who hated them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Feriram, pois, os judeus a todos os seus inimigos a golpes de espada, matando-os e destruindo-os; e aos que os odiavam trataram como quiseram."
+      }
+    }
+  },
+  {
+    "id": "est-009-006",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the citadel of Susa's death",
+        "fact": "In the citadel of Susa , the Jews killed and destroyed five hundred men."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E em Susã, a capital, os judeus mataram e destruíram quinhentos homens;"
+      }
+    }
+  },
+  {
+    "id": "est-009-007",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A death",
+        "fact": "They killed Parshandatha , Dalphon , Aspatha,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "como também mataram Parsandata, Dalfom, Aspata,"
+      }
+    }
+  },
+  {
+    "id": "est-009-008",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Poratha , Adalia, Aridatha,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E a Porata, e a Adália, e a Aridata,"
+      }
+    }
+  },
+  {
+    "id": "est-009-009",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Parmashta , Arisai, Aridai, and Vaizatha ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Parmasta, Arisai, Aridai e Vaizata,"
+      }
+    }
+  },
+  {
+    "id": "est-009-010",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A ten",
+        "fact": "the ten sons of Haman the son of Hammedatha , the Jews ' enemy , but they didn't lay their hand on the plunder."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "os dez filhos de Hamã, filho de Hamedata, o inimigo dos judeus; porém ao despojo não estenderam a mão."
+      }
+    }
+  },
+  {
+    "id": "est-009-011",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that day's identity",
+        "fact": "On that day , the number of those who were slain in the citadel of Susa was brought before the king ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada de Nesse mesmo dia",
+        "fact": "Nesse mesmo dia veio ao conhecimento do rei o número dos mortos em Susã, a capital."
+      }
+    }
+  },
+  {
+    "id": "est-009-012",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The king's message",
+        "fact": "The king said to Esther the queen , \" The Jews have slain and destroyed five hundred men in the citadel of Susa , including the ten sons of Haman ; what then have they done in the rest of the king 's provinces ! Now what is your petition ? It shall be granted you . What is your further request ? It shall be done .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "E disse o rei à rainha Ester: Em Susã, a capital, os judeus mataram e destruíram quinhentos homens e os dez filhos de Hamã; que não teriam feito nas demais províncias do rei? Agora, qual é a tua petição? e te será concedida; e qual é ainda o teu rogo? e atender-se-á."
+      }
+    }
+  },
+  {
+    "id": "est-009-013",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther's message",
+        "fact": "Then Esther said, \" If it pleases the king , let it be granted to the Jews who are in Susa to do tomorrow also according to today 's decree , and let Haman 's ten sons be hanged on the gallows .\""
+      },
+      "pt-BR": {
+        "introduction": "A resposta",
+        "fact": "Respondeu Ester: Se parecer bem ao rei, conceda aos judeus se acham em Susã que façam ainda amanhã conforme o decreto de hoje; e que os dez filhos de Hamã sejam pendurados na forca."
+      }
+    }
+  },
+  {
+    "id": "est-009-014",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The king's command",
+        "fact": "The king commanded this to be done . A decree was given out in Susa ; and they hanged Haman 's ten sons ."
+      },
+      "pt-BR": {
+        "introduction": "A ordem do rei",
+        "fact": "Então o rei mandou que assim se fizesse; e foi publicado em edito em Susã, e os dez filhos de Hamã foram dependurados."
+      }
+    }
+  },
+  {
+    "id": "est-009-015",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The Jews who's identity",
+        "fact": "The Jews who were in Susa gathered themselves together on the fourteenth day also of the month Adar, and killed three hundred men in Susa ; but they didn't lay their hand on the plunder."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os judeus que se achavam em Susã reuniram-se também no dia catorze do mês de adar, e mataram em Susã trezentos homens; porém ao despojo não estenderam a mão."
+      }
+    }
+  },
+  {
+    "id": "est-009-016",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The other Jews who's identity",
+        "fact": "The other Jews who were in the king 's provinces gathered themselves together , defended their lives , had rest from their enemies , and killed seventy-five thousand of those who hated them ; but they didn't lay their hand on the plunder."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Da mesma sorte os demais judeus que se achavam nas províncias do rei se reuniram e se dispuseram em defesa das suas vidas, e tiveram repouso dos seus inimigos, matando dos que os odiavam setenta e cinco mil; porém ao despojo não estenderam a mão."
+      }
+    }
+  },
+  {
+    "id": "est-009-017",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "This' identity",
+        "fact": "This was done on the thirteenth day of the month Adar; and on the fourteenth day of that month they rested and made it a day of feasting and gladness ."
+      },
+      "pt-BR": {
+        "introduction": "A ação",
+        "fact": "Sucedeu isso no dia treze do mês de adar e no dia catorze descansaram, e o fizeram dia de banquetes e de alegria."
+      }
+    }
+  },
+  {
+    "id": "est-009-018",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Jews who's identity",
+        "fact": "But the Jews who were in Susa assembled together on the thirteenth and on the fourteenth days of the month; and on the fifteenth day of that month, they rested , and made it a day of feasting and gladness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas os judeus que se achavam em Susã se ajuntaram no dia treze como também no dia catorze; e descansaram no dia quinze, fazendo-o dia de banquetes e de alegria."
+      }
+    }
+  },
+  {
+    "id": "est-009-019",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Therefore the Jews of the villages , who live in the unwalled towns , make the fourteenth day of the month Adar a day of gladness and feasting , a holiday , and a day of sending presents of food to one another ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto os judeus das aldeias, que habitam nas cidades não muradas, fazem do dia catorze do mês de adar dia de alegria e de banquetes, e de festas, e dia de mandarem porções escolhidas uns aos outros."
       }
     }
   },
@@ -226,10 +2750,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Mordecai's calling",
         "fact": "Mordecai called for celebration with gifts of food and aid to the poor."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Mardoqueu propôs uma celebração com troca de alimentos e ajuda aos pobres."
+      }
+    }
+  },
+  {
+    "id": "est-009-023",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "The Jews accepted the custom that they had begun , as Mordecai had written to them ,"
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "E os judeus se comprometeram a fazer como já tinham começado, e como Mordecai lhes tinha escrito;"
+      }
+    }
+  },
+  {
+    "id": "est-009-024",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "because Haman the son of Hammedatha , the Agagite, the enemy of all the Jews , had plotted against the Jews to destroy them , and had cast \" Pur \", that is the lot , to consume them and to destroy them ;"
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Hamã",
+        "fact": "porque Hamã, filho de Hamedata, o agagita, o inimigo de todos os judeus, tinha intentado destruir os judeus, e tinha lançado Pur, isto é, a sorte, para os assolar e destruir;"
+      }
+    }
+  },
+  {
+    "id": "est-009-025",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "when this' change",
+        "fact": "but when this became known to the king , he commanded by letters that his wicked plan , which he had planned against the Jews , should return on his own head , and that he and his sons should be hanged on the gallows ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada de quando isto",
+        "fact": "mas quando isto veio perante o rei, ordenou ele por cartas que o mau intento que Hamã formara contra os judeus recaísse sobre a sua cabeça, e que ele e seus filhos fossem pendurados na forca."
       }
     }
   },
@@ -244,10 +2830,172 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The name Purim's arrival",
         "fact": "The name Purim came from the word Pur, meaning lot."
       },
       "pt-BR": {
+        "introduction": "A chegada do nome Purim",
         "fact": "O nome Purim veio da palavra Pur, que significa sorteio."
+      }
+    }
+  },
+  {
+    "id": "est-009-027",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Jews' covenant",
+        "fact": "the Jews established and imposed on themselves , on their descendants , and on all those who joined themselves to them , so that it should not fail that they would keep these two days according to what was written and according to its appointed time every year ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "os judeus concordaram e se comprometeram por si, sua descendência, e por todos os que haviam de unir-se com eles, a não deixarem de guardar estes dois dias, conforme o que se escreveras a respeito deles, e segundo o seu tempo determinado, todos os anos;"
+      }
+    }
+  },
+  {
+    "id": "est-009-028",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 28,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that these days' instruction",
+        "fact": "and that these days should be remembered and kept throughout every generation , every family , every province , and every city ; and that these days of Purim should not fail from among the Jews , nor their memory perish from their offspring ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e a fazerem com que esses dias fossem lembrados e guardados por toda geração, família, província e cidade; e que esses dias de Purim não fossem revogados entre os judeus, e que a memória deles nunca perecesse dentre a sua descendência."
+      }
+    }
+  },
+  {
+    "id": "est-009-029",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Esther the queen's writing",
+        "fact": "Then Esther the queen , the daughter of Abihail, and Mordecai the Jew wrote with all authority to confirm this second letter of Purim ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Então a rainha Ester, filha de Abiail, e o judeu Mordecai escreveram cartas com toda a autoridade para confirmar esta segunda carta a respeito de Purim,"
+      }
+    }
+  },
+  {
+    "id": "est-009-030",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 30,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A sending",
+        "fact": "He sent letters to all the Jews in the hundred twenty-seven provinces of the kingdom of Ahasuerus with words of peace and truth,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e enviaram-nas a todos os judeus, às cento e vinte e sete províncias do reino de Assuero, com palavras de paz e de verdade,"
+      }
+    }
+  },
+  {
+    "id": "est-009-031",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "to confirm these days of Purim in their appointed times , as Mordecai the Jew and Esther the queen had decreed , and as they had imposed upon themselves and their descendants in the matter of the fastings and their mourning."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para confirmar esses dias de Purim nos seus tempos determinados, como o judeu Mordecai e a rainha Ester lhes tinham ordenado, e como eles se haviam obrigado por si e pela sua descendência no tocante a seus jejuns e suas lamentações."
+      }
+    }
+  },
+  {
+    "id": "est-009-032",
+    "reference": {
+      "book": "EST",
+      "chapter": 9,
+      "from": 32,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The commandment of Esther confirmed these matters of Purim ; and it was written in the book ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "A ordem de Ester confirmou o que dizia respeito ao Purim; e foi isso registrado nos anais."
+      }
+    }
+  },
+  {
+    "id": "est-010-001",
+    "reference": {
+      "book": "EST",
+      "chapter": 10,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "King Ahasuerus laid a tribute on the land and on the islands of the sea ."
+      },
+      "pt-BR": {
+        "introduction": "Um rei",
+        "fact": "O rei Assuero impôs tributo à terra e às ilhas do mar."
+      }
+    }
+  },
+  {
+    "id": "est-010-002",
+    "reference": {
+      "book": "EST",
+      "chapter": 10,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Aren't all the acts of his power and of his might , and the full account of the greatness of Mordecai , to which the king advanced him , written in the book of the chronicles of the kings of Media and Persia ?"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Quanto a todos os atos do seu poder e do seu valor, e a narrativa completa da grandeza de Mordecai, com que o rei o exaltou, porventura não estão eles escritos no livro dos anais dos reis da Média e da Pérsia?"
       }
     }
   },
@@ -262,9 +3010,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Mordecai ranked second to the king and worked for his people's welfare."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Mardoqueu ocupava o segundo posto depois do rei e trabalhava pelo bem de seu povo."
       }
     }

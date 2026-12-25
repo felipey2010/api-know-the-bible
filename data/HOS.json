@@ -1,5 +1,25 @@
 [
   {
+    "id": "hos-001-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh 's word that's arrival",
+        "fact": "Yahweh 's word that came to Hosea the son of Beeri, in the days of Uzziah , Jotham , Ahaz, and Hezekiah , kings of Judah , and in the days of Jeroboam the son of Joash , king of Israel ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada da palavra do Senhor",
+        "fact": "A palavra do Senhor, que veio a Oséias, filho de Beeri, nos dias de Uzias, Jotão, Acaz e Ezequias, reis de Judá, e nos dias de Jeroboão, filho de Joás, rei de Israel."
+      }
+    }
+  },
+  {
     "id": "hos-001-002",
     "reference": {
       "book": "HOS",
@@ -10,9 +30,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Hosea's marriage",
         "fact": "Hosea married Gomer, daughter of Diblaim."
       },
       "pt-BR": {
+        "introduction": "O casamento de Oseias se",
         "fact": "Oseias se casou com Gômer, filha de Diblaim."
       }
     }
@@ -28,10 +50,512 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "God's message",
         "fact": "God told Hosea to name his son Jezreel."
       },
       "pt-BR": {
+        "introduction": "A ordem de Deus",
         "fact": "Deus ordenou a Oseias que chamasse seu filho de Jezreel."
+      }
+    }
+  },
+  {
+    "id": "hos-001-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "It will happen in that day that I will break the bow of Israel in the valley of Jezreel .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E naquele dia quebrarei o arco de Israel no vale de Jizreel."
+      }
+    }
+  },
+  {
+    "id": "hos-001-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "She conceived again's message",
+        "fact": "She conceived again , and bore a daughter . Then he said to him , \" Call her name Lo-Ruhamah , for I will no longer have mercy on the house of Israel , that I should in any way pardon them ."
+      },
+      "pt-BR": {
+        "introduction": "A mudança",
+        "fact": "E tornou ela a conceber, e deu à luz uma filha. E o Senhor disse a Oséias: Põe-lhe o nome de Lo-Ruama; porque não tornarei mais a compadecer-me da casa de Israel, nem a perdoar-lhe de maneira alguma."
+      }
+    }
+  },
+  {
+    "id": "hos-001-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "But I will have mercy on the house of Judah , and will save them by Yahweh their God , \" (Elohim). and will not save them by bow , sword , battle , horses , or horsemen .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas da casa se Judá me compadecerei, e os salvarei pelo Senhor seu Deus, pois não os salvarei pelo arco, nem pela espada, nem pela guerra, nem pelos cavalos, nem pelos cavaleiros."
+      }
+    }
+  },
+  {
+    "id": "hos-001-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "when she's possession",
+        "fact": "Now when she had weaned Lo-Ruhamah , she conceived , and bore a son ."
+      },
+      "pt-BR": {
+        "introduction": "O nascimento",
+        "fact": "Ora depois de haver desmamado a Lo-Ruama, concebeu e deu à luz um filho."
+      }
+    }
+  },
+  {
+    "id": "hos-001-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "He said , \" Call his name Lo-Ammi , for you are not my people , and I will not be yours."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem do Senhor",
+        "fact": "E o Senhor disse: Põe-lhe o nome de Lo-Ami; porque vós não sois meu povo, nem sou eu vosso Deus."
+      }
+    }
+  },
+  {
+    "id": "hos-001-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Yet the number of the children of Israel will be as the sand of the sea, which can't be measured or counted; and it will come to pass that, in the place where it was said to them, ‘You are not my people,' they will be called ‘sons of the living God.'"
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade",
+        "fact": "Todavia o número dos filhos de Israel será como a areia do mar, que não pode ser medida nem contada; e no lugar onde se lhes dizia: Vós não sois meu povo, se lhes dirá: Vós sois os filhos do Deus vivo."
+      }
+    }
+  },
+  {
+    "id": "hos-001-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The children of Judah's future",
+        "fact": "The children of Judah and the children of Israel will be gathered together, and they will appoint themselves one head, and will go up from the land; for great will be the day of Jezreel."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E os filhos de Judá e os filhos de Israel juntos se congregarão, e constituirão sobre si uma só cabeça, e subirão da terra; pois grande será o dia de Jizreel."
+      }
+    }
+  },
+  {
+    "id": "hos-002-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\" Say to your brothers , ‘ My people !' and to your sisters, ‘ My loved one !'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Dizei a vossos irmãos: Ami; e a vossas irmãs: Ruama."
+      }
+    }
+  },
+  {
+    "id": "hos-002-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Contend with your mother's identity",
+        "fact": "Contend with your mother! Contend, for she is not my wife, neither am I her husband; and let her put away her prostitution from her face, and her adulteries from between her breasts;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Contendei com vossa mãe, contendei; porque ela não é minha mulher, e eu não sou seu marido; para que ela afaste as suas prostituições da sua face e os seus adultérios de entre os seus seios;"
+      }
+    }
+  },
+  {
+    "id": "hos-002-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A birth",
+        "fact": "lest I strip her naked, and make her bare as in the day that she was born, and make her like a wilderness, and set her like a dry land, and kill her with thirst."
+      },
+      "pt-BR": {
+        "introduction": "O nascimento",
+        "fact": "para que eu não a deixe despida, e a ponha como no dia em que nasceu, e a faça como um deserto, e a torne como uma terra seca, e a mate à sede."
+      }
+    }
+  },
+  {
+    "id": "hos-002-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Indeed's future",
+        "fact": "Indeed , on her children I will have no mercy, for they are children of unfaithfulness."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Até de seus filhos não me compadecerei; porquanto são filhos de prostituições."
+      }
+    }
+  },
+  {
+    "id": "hos-002-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "their mother's possession",
+        "fact": "For their mother has played the prostitute. She who conceived them has done shamefully; for she said, ‘ I will go after my lovers, who give me my bread and my water, my wool and my flax, my oil and my drink.'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque sua mãe se prostituiu; aquela que os concebeu houve-se torpemente; porque diz: Irei após os meus amantes, que me dão o meu pão e a minha água, a minha lã e o meu linho, o meu óleo e as minhas bebidas."
+      }
+    }
+  },
+  {
+    "id": "hos-002-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore behold's identity",
+        "fact": "Therefore behold , \", means look at, take notice, observe, see, or gaze at. It is often used as an interjection. I will hedge up your way with thorns, and I will build a wall against her , that she can 't find her way."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, eis que lhe cercarei o caminho com espinhos, e contra ela levantarei uma sebe, para que ela não ache as suas veredas."
+      }
+    }
+  },
+  {
+    "id": "hos-002-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "She will follow after her lovers, but she won't overtake them ; and she will seek them , but won't find them . Then she will say, ‘ I will go and return to my first husband, for then it was better with me than now .'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ela irá em seguimento de seus amantes, mas não os alcançará; buscá-los-á, mas não os achará; então dirá: Irei, e voltarei a meu primeiro marido, porque melhor me ia então do que agora."
+      }
+    }
+  },
+  {
+    "id": "hos-002-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A gift",
+        "fact": "For she didn't know that I gave her the grain, the new wine, and the oil, and multiplied to her silver and gold, which they used for Baal."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, ela não reconhece que fui eu o que lhe dei o grão, e o vinho, e o azeite, e que lhe multipliquei a prata e o ouro, que eles usaram para Baal."
+      }
+    }
+  },
+  {
+    "id": "hos-002-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore I's future",
+        "fact": "Therefore I will take back my grain in its time , and my new wine in its season, and will pluck away my wool and my flax which should have covered her nakedness."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, tornarei a tirar o meu grão a seu tempo e o meu vinho no seu tempo determinado; e arrebatarei a minha lã e o meu linho, com que cobriam a sua nudez."
+      }
+    }
+  },
+  {
+    "id": "hos-002-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Now I will uncover her lewdness in the sight of her lovers, and no one will deliver her out of my hand ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E agora descobrirei a sua vileza diante dos olhos dos seus amantes, e ninguém a livrará da minha mão."
+      }
+    }
+  },
+  {
+    "id": "hos-002-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will also cause all her celebrations to cease : her feasts , her new moons, her Sabbaths, and all her solemn assemblies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também farei cessar todo o seu gozo, as suas festas, as suas luas novas, e os seus sábados, e todas as suas assembléias solenes."
+      }
+    }
+  },
+  {
+    "id": "hos-002-012",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will lay waste her vines and her fig trees, about which she has said, ‘These are my wages that my lovers have given me ,' and I will make them a forest, and the animals of the field shall eat them ."
+      },
+      "pt-BR": {
+        "introduction": "A doação de devastarei a sua vide",
+        "fact": "E devastarei a sua vide e a sua figueira, de que ela diz: É esta a paga que me deram os meus amantes; eu, pois, farei delas um bosque, e as feras do campo as devorarão."
+      }
+    }
+  },
+  {
+    "id": "hos-002-013",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will visit on her the days of the Baals, to which she burned incense when she decked herself with her earrings and her jewels, and went after her lovers and forgot me ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Castigá-la-ei pelos dias dos baalins, nos quais elas lhes queimava incenso, e se adornava com as suas arrecadas e as suas jóias, e, indo atrás dos seus amantes, se esquecia de mim, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "hos-002-014",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"Therefore behold's future",
+        "fact": "\"Therefore behold, I will allure her , and bring her into the wilderness, and speak tenderly to her ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, eis que eu a atrairei, e a levarei para o deserto, e lhe falarei ao coração."
+      }
+    }
+  },
+  {
+    "id": "hos-002-015",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will give her vineyards from there , and the valley of Achor for a door of hope; and she will respond there as in the days of her youth, and as in the day when she came up out of the land of Egypt."
+      },
+      "pt-BR": {
+        "introduction": "O ascensão",
+        "fact": "E lhe darei as suas vinhas dali, e o vale de Acor por porta de esperança; e ali responderá, como nos dias da sua mocidade, e como no dia em que subiu da terra do Egito."
+      }
+    }
+  },
+  {
+    "id": "hos-002-016",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "It will be in that day,\" says Yahweh , \" that you will call me ‘ my husband,' and no longer call me ‘ my master.'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E naquele dia, diz o Senhor, ela me chamará meu marido; e não me chamará mais meu Baal."
+      }
+    }
+  },
+  {
+    "id": "hos-002-017",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For I will take away the names of the Baals out of her mouth, and they will no longer be mentioned by name."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois da sua boca tirarei os nomes dos baalins, e não mais se fará menção desses nomes."
+      }
+    }
+  },
+  {
+    "id": "hos-002-018",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that day I's future",
+        "fact": "In that day I will make a covenant for them with the animals of the field, and with the birds of the sky, and with the creeping things of the ground. I will break the bow, the sword, and the battle out of the land, and will make them lie down safely."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Naquele dia farei por eles aliança com as feras do campo, e com as aves do céu, e com os répteis da terra; e da terra tirarei o arco, e a espada, e a guerra, e os farei deitar em segurança."
       }
     }
   },
@@ -46,10 +570,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "God uses the image of betrothal to promise lasting faithfulness."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus usa a imagem do noivado para prometer fidelidade duradoura."
+      }
+    }
+  },
+  {
+    "id": "hos-002-021",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "It will happen in that day, that I will respond,\" says Yahweh . \"I will respond to the heavens, and they will respond to the earth;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Naquele dia responderei, diz o Senhor; responderei aos céus, e estes responderão a terra;"
+      }
+    }
+  },
+  {
+    "id": "hos-002-022",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the earth's future",
+        "fact": "and the earth will respond to the grain, and the new wine, and the oil; and they will respond to Jezreel."
+      },
+      "pt-BR": {
+        "introduction": "Uma terra",
+        "fact": "a terra responderá ao trigo, e ao vinho, e ao azeite, e estes responderão a Jizreel."
+      }
+    }
+  },
+  {
+    "id": "hos-002-023",
+    "reference": {
+      "book": "HOS",
+      "chapter": 2,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will sow her to me in the earth ; and I will have mercy on her who had not obtained mercy ; and I will tell those who were not my people , ‘ You are my people ;' and they will say, ‘ You are My God !'\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E semeá-lo-ei para mim na terra, e compadecer-me-ei de Lo-Ruama; e a e Lo-Ami direi: Tu és meu povo; e ele dirá: Tu és o meu Deus."
       }
     }
   },
@@ -64,10 +650,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Hosea paid silver's identity",
         "fact": "Hosea paid silver and barley to bring back a woman he was told to love."
       },
       "pt-BR": {
+        "introduction": "A recebimento de Oseias pagou prata",
         "fact": "Oseias pagou prata e cevada pela mulher que recebeu a ordem de amar."
+      }
+    }
+  },
+  {
+    "id": "hos-003-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "I said to her , \" You shall stay with me many days . You shall not play the prostitute , and you shall not be with any other man. I will also be so toward you .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de lhe",
+        "fact": "e lhe disse: Por muitos dias tu ficarás esperando por mim; não te prostituirás, nem serás mulher de outro homem; assim também eu esperarei por ti."
+      }
+    }
+  },
+  {
+    "id": "hos-003-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the children of Israel's future",
+        "fact": "For the children of Israel shall live many days without king , without prince , without sacrifice , without sacred stone, and without ephod or idols ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois os filhos de Israel ficarão por muitos dias sem rei, sem príncipe, sem sacrifício, sem coluna, e sem éfode ou terafins."
+      }
+    }
+  },
+  {
+    "id": "hos-003-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Afterward the children of Israel shall return and seek Yahweh their God , and David their king , and shall come with trembling to Yahweh and to his blessings in the last days ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Depois tornarão os filhos de Israel, e buscarão ao Senhor, seu Deus, e a Davi, seu rei; e com temor chegarão nos últimos dias ao Senhor, e à sua bondade."
       }
     }
   },
@@ -82,10 +730,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A list",
         "fact": "The complaint against the land includes a lack of faithfulness, kindness and knowledge of God."
       },
       "pt-BR": {
+        "introduction": "A lista",
         "fact": "A acusação contra a terra inclui a falta de fidelidade, bondade e conhecimento de Deus."
+      }
+    }
+  },
+  {
+    "id": "hos-004-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There is cursing, lying , murder , stealing , and committing adultery ; they break boundaries, and bloodshed causes bloodshed ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Só prevalecem o perjurar, o mentir, o matar, o furtar, e o adulterar; há violências e homicídios sobre homicídios."
+      }
+    }
+  },
+  {
+    "id": "hos-004-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore the land's future",
+        "fact": "Therefore the land will mourn , and everyone who dwells in it will waste away , with all living things in her , even the animals of the field and the birds of the sky ; yes , the fish of the sea also die."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso a terra se lamenta, e todo o que nela mora desfalece, juntamente com os animais do campo e com as aves do céu; e até os peixes do mar perecem."
+      }
+    }
+  },
+  {
+    "id": "hos-004-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "\" Yet let no man bring a charge, neither let any man accuse ; for your people are like those who bring charges against a priest ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todavia ninguém contenda, ninguém repreenda; pois é contigo a minha contenda, ó sacerdote."
+      }
+    }
+  },
+  {
+    "id": "hos-004-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You will stumble in the day , and the prophet will also stumble with you in the night ; and I will destroy your mother."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso tu tropeçarás de dia, e o profeta contigo tropeçará de noite; e destruirei a tua mãe."
       }
     }
   },
@@ -100,10 +830,532 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Hosea links the people's destruction to lack of knowledge."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Oseias relaciona a destruição do povo à falta de conhecimento."
+      }
+    }
+  },
+  {
+    "id": "hos-004-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "As they were multiplied , so they sinned against me . I will change their glory into shame ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quanto mais eles se multiplicaram tanto mais contra mim pecaram: eu mudarei a sua honra em vergonha."
+      }
+    }
+  },
+  {
+    "id": "hos-004-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A placement",
+        "fact": "They feed on the sin of my people , and set their heart on their iniquity ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Alimentavam-se do pecado do meu povo, e de coração desejam a iniqüidade dele."
+      }
+    }
+  },
+  {
+    "id": "hos-004-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "It will be like people , like priest ; and I will punish them for their ways , and will repay them for their deeds ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso, como é o povo, assim será o sacerdote; e castigá-lo-ei conforme os seus caminhos, e lhe darei a recompensa das suas obras."
+      }
+    }
+  },
+  {
+    "id": "hos-004-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They will eat, and not have enough . They will play the prostitute , and will not increase ; because they have abandoned listening to Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Comerão, mas não se fartarão; entregar-se-ão à luxúria, mas não se multiplicarão; porque deixaram de atentar para o Senhor."
+      }
+    }
+  },
+  {
+    "id": "hos-004-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Prostitution , wine , and new wine take away understanding ."
+      },
+      "pt-BR": {
+        "introduction": "Uma incontinência",
+        "fact": "A incontinência, e o vinho, e o mosto tiram o entendimento."
+      }
+    }
+  },
+  {
+    "id": "hos-004-012",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "My people consult with their wooden idol, and answer to a stick of wood . Indeed the spirit of prostitution has led them astray , and they have been unfaithful to their God."
+      },
+      "pt-BR": {
+        "introduction": "Um meu",
+        "fact": "O meu povo consulta ao seu pau, e a sua vara lhe dá respostas, porque o espírito de luxúria os enganou, e eles, prostituindo-se, abandonam o seu Deus."
+      }
+    }
+  },
+  {
+    "id": "hos-004-013",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "They sacrifice on the tops of the mountains , and burn incense on the hills , under oaks, poplars , and terebinths, because its shade is good . Therefore your daughters play the prostitute , and your brides commit adultery ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sacrificam sobre os cumes dos montes; e queimam incenso sobre os outeiros, debaixo do carvalho, do álamo, e do terebinto, porque é boa a sua sombra; por isso vossas filhas se prostituem, e as vossas noras adulteram."
+      }
+    }
+  },
+  {
+    "id": "hos-004-014",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will not punish your daughters when they play the prostitute , nor your brides when they commit adultery ; because the men consort with prostitutes , and they sacrifice with the shrine prostitutes ; so the people without understanding will come to ruin."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Eu não castigarei vossas filhas, quando se prostituem, nem vossas noras, quando adulteram; porque os homens mesmos com as prostitutas se desviam, e com as meretrizes sacrificam; pois o povo que não tem entendimento será transtornado."
+      }
+    }
+  },
+  {
+    "id": "hos-004-015",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\"Though you , Israel , play the prostitute , yet don't let Judah offend; and don't come to Gilgal , neither go up to Beth Aven, nor swear , ‘ As Yahweh lives .'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ainda que tu, ó Israel, te queiras prostituir contudo não se faça culpado Judá; não venhais a Gilgal, e não subais a Bete-Ávem nem jureis, dizendo: Vive o Senhor."
+      }
+    }
+  },
+  {
+    "id": "hos-004-016",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Israel's possession",
+        "fact": "For Israel has behaved extremely stubbornly , like a stubborn heifer . Then how will Yahweh feed them like a lamb in a meadow?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque como novilha obstinada se rebelou Israel; agora o Senhor os apascentará como a um cordeiro num lugar espaçoso."
+      }
+    }
+  },
+  {
+    "id": "hos-004-017",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim's identity",
+        "fact": "Ephraim is joined to idols . Leave him alone !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Efraim está entregue aos ídolos; deixa-o."
+      }
+    }
+  },
+  {
+    "id": "hos-004-018",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Their drink's possession",
+        "fact": "Their drink has become sour . They play the prostitute continually . Her rulers dearly love their shameful way."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Acabando eles de beber, lançam-se à luxúria; certamente os seus príncipes amam a vergonha."
+      }
+    }
+  },
+  {
+    "id": "hos-004-019",
+    "reference": {
+      "book": "HOS",
+      "chapter": 4,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The wind's possession",
+        "fact": "The wind has wrapped her up in its wings ; and they shall be disappointed because of their sacrifices ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Um vento os envolveu nas suas asas; e eles se envergonharão por causa dos seus sacrifícios."
+      }
+    }
+  },
+  {
+    "id": "hos-005-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" L's identity",
+        "fact": "\" Listen to this , you priests ! Listen , house of Israel , and give ear , house of the king ! For the judgment is against you ; for you have been a snare at Mizpah , and a net spread on Tabor ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouvi isto, ó sacerdotes, e escutai, ó casa de Israel, e dai ouvidos, ó casa do rei; porque contra vós se dirige este juízo; pois que vos tornastes um laço para Mizpá, e uma rede estendida sobre o Tabor."
+      }
+    }
+  },
+  {
+    "id": "hos-005-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The rebels' identity",
+        "fact": "The rebels are deep in slaughter , but I discipline all of them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os revoltosos se aprofundaram na corrupção; mas eu os castigarei a todos eles."
+      }
+    }
+  },
+  {
+    "id": "hos-005-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I know Ephraim's identity",
+        "fact": "I know Ephraim, and Israel is not hidden from me ; for now , Ephraim, you have played the prostitute . Israel is defiled ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu conheço a Efraim, e Israel não se me esconde; porque agora te tens prostituído, ó Efraim, e Israel se contaminou."
+      }
+    }
+  },
+  {
+    "id": "hos-005-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Their deeds won't allow them to turn to their God , for the spirit of prostitution is within them , and they don't know Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "As suas ações não lhes permitem voltar para o seu Deus; porque o espírito da prostituição está no meio deles, e não conhecem ao Senhor."
+      }
+    }
+  },
+  {
+    "id": "hos-005-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "The pride of Israel testifies to his face . Therefore Israel and Ephraim will stumble in their iniquity . Judah also will stumble with them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma soberba",
+        "fact": "A soberba de Israel testifica contra eles; e Israel e Efraim cairão pela sua iniqüidade, e Judá cairá juntamente com eles."
+      }
+    }
+  },
+  {
+    "id": "hos-005-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They will go with their flocks and with their herds to seek Yahweh , but they won't find him . He has withdrawn himself from them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eles irão com os seus rebanhos e com as suas manadas, para buscarem ao Senhor, mas não o acharão; ele se retirou deles."
+      }
+    }
+  },
+  {
+    "id": "hos-005-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "They are unfaithful to Yahweh ; for they have borne illegitimate children . Now the new moon will devour them with their fields."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Aleivosamente se houveram contra o Senhor, porque geraram filhos estranhos; agora a festa da lua nova os consumirá, juntamente com as suas porções."
+      }
+    }
+  },
+  {
+    "id": "hos-005-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\" Blow the cornet in Gibeah , and the trumpet in Ramah ! Sound a battle cry at Beth Aven, behind you, Benjamin !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tocai a corneta em Gibeá, a trombeta em Ramá; soltai o alarma em Bete-Áven; após ti, ó Benjamim."
+      }
+    }
+  },
+  {
+    "id": "hos-005-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim's future",
+        "fact": "Ephraim will become a desolation in the day of rebuke . Among the tribes of Israel , I have made known that which will surely be ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Efraim será para assolação no dia do castigo: entre as tribos de Israel declaro o que é certo."
+      }
+    }
+  },
+  {
+    "id": "hos-005-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The princes of Judah's identity",
+        "fact": "The princes of Judah are like those who remove a landmark . I will pour out my wrath on them like water ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos príncipes de Judá",
+        "fact": "Os príncipes de Judá são como os que removem os marcos; derramarei, pois, o meu furor sobre eles como água."
+      }
+    }
+  },
+  {
+    "id": "hos-005-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim's identity",
+        "fact": "Ephraim is oppressed , he is crushed in judgment , because he is intent in his pursuit of idols."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Efraim está oprimido",
+        "fact": "Efraim está oprimido e quebrantado no juízo, porque foi do seu agrado andar após a vaidade."
+      }
+    }
+  },
+  {
+    "id": "hos-005-012",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Therefore I am to Ephraim like a moth , and to the house of Judah like rottenness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto para Efraim serei como a traça e para a casa de Judá como a podridão."
+      }
+    }
+  },
+  {
+    "id": "hos-005-013",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" When Ephraim's vision",
+        "fact": "\" When Ephraim saw his sickness , and Judah his wound , then Ephraim went to Assyria, and sent to King Jareb : but he is not able to heal you , neither will he cure you of your wound ."
+      },
+      "pt-BR": {
+        "introduction": "A visão de Efraim",
+        "fact": "Quando Efraim viu a sua enfermidade, e Judá a sua chaga, recorreu Efraim à Assíria e enviou ao rei Jarebe; mas ele não pode curar-vos, nem sarar a vossa chaga."
       }
     }
   },
@@ -118,10 +1370,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "God compares himself to a lion confronting Ephraim and Judah."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus se compara a um leão diante de Efraim e Judá."
+      }
+    }
+  },
+  {
+    "id": "hos-005-015",
+    "reference": {
+      "book": "HOS",
+      "chapter": 5,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will go and return to my place , until they acknowledge their offense, and seek my face . In their affliction they will seek me earnestly .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Irei, e voltarei para o meu lugar, até que se reconheçam culpados e busquem a minha face; estando eles aflitos, ansiosamente me buscarão."
+      }
+    }
+  },
+  {
+    "id": "hos-006-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Come's possession",
+        "fact": "\" Come ! Let 's return to Yahweh ; for he has torn us to pieces , and he will heal us ; he has injured us , and he will bind up our wounds ."
+      },
+      "pt-BR": {
+        "introduction": "O feito de Vinde",
+        "fact": "Vinde, e tornemos para o Senhor, porque ele despedaçou e nos sarará; fez a ferida, e no-la atará."
+      }
+    }
+  },
+  {
+    "id": "hos-006-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "two days he's future",
+        "fact": "After two days he will revive us . On the third day he will raise us up , and we will live before him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Depois de dois dias nos ressuscitará: ao terceiro dia nos levantará, e viveremos diante dele."
+      }
+    }
+  },
+  {
+    "id": "hos-006-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Let's acknowledge Yahweh's future",
+        "fact": "Let's acknowledge Yahweh . Let's press on to know Yahweh . As surely as the sun rises, Yahweh will appear. He will come to us like the rain , like the spring rain that waters the earth.\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Conheçamos, e prossigamos em conhecer ao Senhor; a sua saída, como a alva, é certa; e ele a nós virá como a chuva, como a chuva serôdia que rega a terra."
       }
     }
   },
@@ -136,10 +1470,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The people's fleeting loyalty's identity",
         "fact": "The people's fleeting loyalty is compared to a morning cloud and early dew."
       },
       "pt-BR": {
+        "introduction": "Uma lealdade",
         "fact": "A lealdade passageira do povo é comparada à nuvem da manhã e ao orvalho da madrugada."
+      }
+    }
+  },
+  {
+    "id": "hos-006-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A death",
+        "fact": "Therefore I have cut them to pieces with the prophets ; I killed them with the words of my mouth . Your judgments are like a flash of lightning."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por isso os abati pelos profetas; pela palavra da minha boca os matei; e os meus juízos a teu respeito sairão como a luz."
       }
     }
   },
@@ -154,10 +1510,252 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "God values faithful love and knowledge of him above sacrifices."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus valoriza o amor fiel e o conhecimento dele acima dos sacrifícios."
+      }
+    }
+  },
+  {
+    "id": "hos-006-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But they , like Adam, have broken the covenant . They were unfaithful to me there ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eles, porém, como Adão, transgrediram o pacto; nisso eles se portaram aleivosamente contra mim."
+      }
+    }
+  },
+  {
+    "id": "hos-006-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Gilead's identity",
+        "fact": "Gilead is a city of those who work iniquity; it is stained with blood ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Gileade é cidade de malfeitores, está manchada de sangue."
+      }
+    }
+  },
+  {
+    "id": "hos-006-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "As gangs of robbers wait to ambush a man, so the company of priests murder on the path toward Shechem , committing shameful crimes."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Como hordas de salteadores que espreitam alguém, assim é a companhia dos sacerdotes que matam no caminho para Siquém; sim, cometem a vilania."
+      }
+    }
+  },
+  {
+    "id": "hos-006-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the house of's identity",
+        "fact": "In the house of Israel I have seen a horrible thing . There is prostitution in Ephraim. Israel is defiled ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vejo uma coisa horrenda na casa de Israel; ali está a prostituição de Efraim; Israel está contaminado."
+      }
+    }
+  },
+  {
+    "id": "hos-006-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 6,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Also's identity",
+        "fact": "\" Also , Judah , there is a harvest appointed for you , when I restore the fortunes of my people ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também para ti, ó Judá, está determinada uma ceifa. Ao querer eu trazer do cativeiro o meu povo,"
+      }
+    }
+  },
+  {
+    "id": "hos-007-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "When I would heal Israel , then the iniquity of Ephraim is uncovered , also the wickedness of Samaria ; for they commit falsehood , and the thief enters in , and the gang of robbers ravages outside ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "ao querer eu sarar a Israel, descobrem-se a corrupção de Efraim e as maldades de Samária; porque praticam a falsidade; o ladrão entra, e a horda dos salteadores despoja por fora."
+      }
+    }
+  },
+  {
+    "id": "hos-007-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "They don't consider in their hearts that I remember all their wickedness . Now their own deeds have engulfed them . They are before my face ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Não consideram no seu coração que eu me lembro de toda a sua maldade; agora, pois, os cercam as suas obras; diante da minha face estão."
+      }
+    }
+  },
+  {
+    "id": "hos-007-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "They make the king glad with their wickedness , and the princes with their lies ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Com a sua malícia alegram ao rei, e com as suas mentiras aos príncipes."
+      }
+    }
+  },
+  {
+    "id": "hos-007-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "They are all adulterers . They are burning like an oven that the baker stops stirring, from the kneading of the dough , until it is leavened ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Todos eles",
+        "fact": "Todos eles são adúlteros; são semelhantes ao forno aceso, cujo padeiro cessa de atear o fogo desde o amassar a massa até que seja levedada."
+      }
+    }
+  },
+  {
+    "id": "hos-007-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A making",
+        "fact": "On the day of our king , the princes made themselves sick with the heat of wine . He joined his hand with mockers."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E no dia do nosso rei os príncipes se tornaram doentes com a excitação do vinho; o rei estendeu a sua mão com escarnecedores."
+      }
+    }
+  },
+  {
+    "id": "hos-007-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "they have's preparation",
+        "fact": "For they have prepared their heart like an oven , while they lie in wait. Their anger smolders all night . In the morning it burns as a flaming fire."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Pois têm preparado o coração como um forno, enquanto estão de espreita; toda a noite dorme a sua ira; pela manhã arde como fogo de chama."
+      }
+    }
+  },
+  {
+    "id": "hos-007-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "They are all hot as an oven , and devour their judges . All their kings have fallen . There is no one among them who calls to me ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Eles estão todos quentes como um forno, e devoram os seus juízes; todos os seus reis caem; ninguém entre eles há que me invoque."
       }
     }
   },
@@ -172,10 +1770,292 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Ephraim's identity",
         "fact": "Ephraim is compared to a flatbread left unturned."
       },
       "pt-BR": {
+        "introduction": "A identidade",
         "fact": "Efraim é comparado a um pão que não foi virado ao assar."
+      }
+    }
+  },
+  {
+    "id": "hos-007-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Strangers have devoured his strength , and he doesn't realize it . Indeed , gray hairs are here and there on him , and he doesn't realize it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Estrangeiros lhe devoram a força, e ele não o sabe; também as cãs se espalham sobre ele, e não o sabe."
+      }
+    }
+  },
+  {
+    "id": "hos-007-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A return",
+        "fact": "The pride of Israel testifies to his face ; yet they haven't returned to Yahweh their God , nor sought him , for all this ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E a soberba de Israel testifica contra ele; todavia, não voltam para o Senhor seu Deus, nem o buscam em tudo isso."
+      }
+    }
+  },
+  {
+    "id": "hos-007-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"Ephraim's identity",
+        "fact": "\"Ephraim is like an easily deceived dove , without understanding . They call to Egypt . They go to Assyria."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois Efraim é como uma pomba, insensata, sem entendimento; invocam o Egito, vão para a Assíria."
+      }
+    }
+  },
+  {
+    "id": "hos-007-012",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "they go's future",
+        "fact": "When they go , I will spread my net on them . I will bring them down like the birds of the sky . I will chastise them , as their congregation has heard ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de forem",
+        "fact": "Quando forem, sobre eles estenderei a minha rede, e como aves do céu os farei descer; castigá-los-ei, conforme o que eles têm ouvido na sua congregação."
+      }
+    }
+  },
+  {
+    "id": "hos-007-013",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Woe to them's possibility",
+        "fact": "Woe to them ! For they have wandered from me . Destruction to them ! For they have trespassed against me . Though I would redeem them , yet they have spoken lies against me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ai deles! porque se erraram de mim; destruição sobre eles! porque se rebelaram contra mim. Quisera eu remi-los, mas falam mentiras contra mim."
+      }
+    }
+  },
+  {
+    "id": "hos-007-014",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "They haven't cried to me with their heart , but they howl on their beds . They assemble themselves for grain and new wine . They turn away from me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não clamam a mim de coração, mas uivam nas suas camas; para o trigo e para o mosto se ajuntam, mas contra mim se rebelam."
+      }
+    }
+  },
+  {
+    "id": "hos-007-015",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Though I have taught and strengthened their arms , yet they plot evil against me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Contudo fui eu que os ensinei, e lhes fortaleci os braços; entretanto maquinam o mal contra mim."
+      }
+    }
+  },
+  {
+    "id": "hos-007-016",
+    "reference": {
+      "book": "HOS",
+      "chapter": 7,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "They return's identity",
+        "fact": "They return , but not to the Most High . They are like a faulty bow . Their princes will fall by the sword for the rage of their tongue . This will be their derision in the land of Egypt ."
+      },
+      "pt-BR": {
+        "introduction": "A ação de Eles voltam",
+        "fact": "Eles voltam, mas não para o Altíssimo. Fizeram-se como um arco enganador; caem à espada os seus príncipes, por causa da insolência da sua língua; este será o seu escárnio na terra do Egito."
+      }
+    }
+  },
+  {
+    "id": "hos-008-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "\" Put the trumpet to your lips ! Something like an eagle is over Yahweh 's house , because they have broken my covenant and rebelled against my law ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Põe a trombeta à tua boca. Ele vem como águia contra a casa do Senhor; porque eles transgrediram o meu pacto, e se rebelaram contra a minha lei."
+      }
+    }
+  },
+  {
+    "id": "hos-008-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "They cry to me , ‘ My God, we , Israel , acknowledge you !'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E a mim clamam: Deus meu, nós, Israel, te conhecemos."
+      }
+    }
+  },
+  {
+    "id": "hos-008-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Israel has cast off that which is good . The enemy will pursue him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Israel desprezou o bem; o inimigo persegui-lo-á."
+      }
+    }
+  },
+  {
+    "id": "hos-008-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "They have's placement",
+        "fact": "They have set up kings , but not by me . They have made princes , and I didn't approve. Of their silver and their gold they have made themselves idols , that they may be cut off ."
+      },
+      "pt-BR": {
+        "introduction": "A ação",
+        "fact": "Eles fizeram reis, mas não por mim; constituíram príncipes, mas sem a minha aprovação; da sua prata e do seu ouro fizeram ídolos para si, para serem destruídos."
+      }
+    }
+  },
+  {
+    "id": "hos-008-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Let Samaria throw out his calf idol! My anger burns against them ! How long will it be until they are capable of purity?"
+      },
+      "pt-BR": {
+        "introduction": "O futuro do teu bezerro",
+        "fact": "O teu bezerro, ó Samária, é rejeitado; a minha ira se acendeu contra eles; até quando serão eles incapazes da inocência?"
+      }
+    }
+  },
+  {
+    "id": "hos-008-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "For this is even from Israel ! The workman made it , and it is no God ; indeed , the calf of Samaria shall be broken in pieces ."
+      },
+      "pt-BR": {
+        "introduction": "O feito de isso procede de Israel",
+        "fact": "Pois isso procede de Israel; um artífice o fez, e não é Deus. Será desfeito em pedaços o bezerro de Samária"
       }
     }
   },
@@ -190,10 +2070,332 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Sowing wind and harvesting a whirlwind illustrate the consequences of Israel's actions."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Semear vento e colher tempestade ilustram as consequências dos atos de Israel."
+      }
+    }
+  },
+  {
+    "id": "hos-008-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Israel is swallowed up . Now they are among the nations like a worthless thing ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Israel",
+        "fact": "Israel foi devorado; agora está entre as nações como um vaso em que ninguém tem prazer."
+      }
+    }
+  },
+  {
+    "id": "hos-008-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "For they have gone up to Assyria, like a wild donkey wandering alone. Ephraim has hired lovers for himself."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque subiram à Assíria, qual asno selvagem andando sozinho; mercou Efraim amores."
+      }
+    }
+  },
+  {
+    "id": "hos-008-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "But although they sold themselves among the nations , I will now gather them ; and they begin to waste away because of the oppression of the king of mighty ones."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todavia, ainda que eles merquem entre as nações, eu as congregarei; já começaram a ser diminuídos por causa da carga do rei dos príncipes."
+      }
+    }
+  },
+  {
+    "id": "hos-008-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim's possession",
+        "fact": "Because Ephraim has multiplied altars for sinning , they became for him altars for sinning ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Ainda que Efraim",
+        "fact": "Ainda que Efraim tem multiplicado altares, estes se lhe tornaram altares para pecar."
+      }
+    }
+  },
+  {
+    "id": "hos-008-012",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A writing",
+        "fact": "I wrote for him the many things of my law , but they were regarded as a strange thing ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Escrevi para ele miríades de coisas da minha lei; mas isso é para ele como coisa estranha."
+      }
+    }
+  },
+  {
+    "id": "hos-008-013",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "As for the sacrifices of my offerings , they sacrifice meat and eat it , but Yahweh doesn't accept them . Now he will remember their iniquity , and punish their sins . They will return to Egypt ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quanto aos sacrifícios das minhas ofertas, eles sacrificam carne, e a comem; mas o Senhor não os aceita; agora se lembrará da iniqüidade deles, e punirá os seus pecados; eles voltarão para o Egito."
+      }
+    }
+  },
+  {
+    "id": "hos-008-014",
+    "reference": {
+      "book": "HOS",
+      "chapter": 8,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Israel's possession",
+        "fact": "For Israel has forgotten his Maker and built palaces ; and Judah has multiplied fortified cities ; but I will send a fire on his cities , and it will devour its fortresses.\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois Israel se esqueceu do seu Criador, e edificou palácios, e Judá multiplicou cidades fortificadas. Mas eu enviarei sobre as suas cidades um fogo que consumirá os seus castelos."
+      }
+    }
+  },
+  {
+    "id": "hos-009-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Don't rejoice's identity",
+        "fact": "Don't rejoice , Israel , to jubilation like the nations ; for you were unfaithful to your God. You love the wages of a prostitute at every grain threshing floor ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não te alegres, ó Israel, não exultes como os povos; pois te prostituíste, apartando-te do teu Deus; amaste a paga de meretriz sobre todas as eiras de trigo."
+      }
+    }
+  },
+  {
+    "id": "hos-009-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The threshing floor's future",
+        "fact": "The threshing floor and the wine press won't feed them , and the new wine will fail her."
+      },
+      "pt-BR": {
+        "introduction": "Uma eira",
+        "fact": "A eira e o lagar não os manterão, e o vinho novo lhes faltará."
+      }
+    }
+  },
+  {
+    "id": "hos-009-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They won't dwell in Yahweh 's land; but Ephraim will return to Egypt , and they will eat unclean food in Assyria."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Na terra do Senhor não permanecerão; mas Efraim tornará ao Egito, e na Assíria comerão comida imunda."
+      }
+    }
+  },
+  {
+    "id": "hos-009-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They won't pour out wine offerings to Yahweh , neither will they be pleasing to him . Their sacrifices will be to them like the bread of mourners; all who eat of it will be polluted ; for their bread will be for their appetite . It will not come into Yahweh 's house ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "Não derramarão libações de vinho ao Senhor, nem lhe agradarão com as suas ofertas. O pão deles será como pão de pranteadores; todos os que dele comerem serão imundos; pois o seu pão será somente para o seu apetite; não entrará na casa do Senhor."
+      }
+    }
+  },
+  {
+    "id": "hos-009-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "What's future",
+        "fact": "What will you do in the day of solemn assembly , and in the day of the feast of Yahweh ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Que fareis vós no dia da solenidade, e no dia da festa do Senhor?"
+      }
+    }
+  },
+  {
+    "id": "hos-009-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For , behold , when they flee destruction , Egypt will gather them up . Memphis will bury them . Nettles will possess their pleasant things of silver . Thorns will be in their tents."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Porque, eis que eles se foram por causa da destruição, mas o Egito os recolherá, Mênfis os sepultará; as suas coisas preciosas de prata as urtigas as possuirão; espinhos crescerão nas suas tendas."
+      }
+    }
+  },
+  {
+    "id": "hos-009-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The days of v's identity",
+        "fact": "The days of visitation have come . The days of reckoning have come . Israel will consider the prophet to be a fool, and the man who is inspired to be insane, because of the abundance of your sins , and because your hostility is great ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "Chegaram os dias da punição, chegaram os dias da retribuição; Israel o saberá; o profeta é um insensato, o homem possesso de espírito é um louco; por causa da abundância da tua iniqüidade e do teu grande ódio."
+      }
+    }
+  },
+  {
+    "id": "hos-009-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "A prophet watches over Ephraim with my God. A fowler 's snare is on all of his paths , and hostility in the house of his God."
+      },
+      "pt-BR": {
+        "introduction": "Um profeta",
+        "fact": "O profeta é a sentinela de Efraim, o povo do meu Deus; contudo um laço de caçador de aves se acha em todos os seus caminhos, e inimizade na casa do seu Deus."
+      }
+    }
+  },
+  {
+    "id": "hos-009-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They have deeply corrupted themselves , as in the days of Gibeah . He will remember their iniquity . He will punish them for their sins ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Muito profundamente se corromperam, como nos dias de Gibeá; ele se lembrará das iniqüidades deles, e punirá os seus pecados."
       }
     }
   },
@@ -208,10 +2410,372 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "God compares finding Israel to discovering grapes in the wilderness."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus compara o encontro com Israel à descoberta de uvas no deserto."
+      }
+    }
+  },
+  {
+    "id": "hos-009-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "for Ephraim's future",
+        "fact": "As for Ephraim, their glory will fly away like a bird . There will be no birth , no one with child , and no conception ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quanto a Efraim, a sua glória como ave voará; não haverá nascimento, nem gravidez, nem concepção."
+      }
+    }
+  },
+  {
+    "id": "hos-009-012",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Though they bring up their children , yet I will bereave them , so that not a man shall be left . Indeed , woe also to them when I depart from them !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ainda que venham criar seus filhos, eu os privarei deles, para que não fique nenhum homem. Ai deles, quando deles eu me apartar!"
+      }
+    }
+  },
+  {
+    "id": "hos-009-013",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I have seen Ephraim's future",
+        "fact": "I have seen Ephraim, like Tyre , planted in a pleasant place ; but Ephraim will bring out his children to the murderer ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Efraim, assim como vi a Tiro, está plantado num lugar aprazível; mas Efraim levará seus filhos ao matador."
+      }
+    }
+  },
+  {
+    "id": "hos-009-014",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Give them — Yahweh what will you give ? Give them a miscarrying womb and dry breasts ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Dá-lhes, ó Senhor; mas que lhes darás? dá-lhes uma madre que aborte e seios ressecados."
+      }
+    }
+  },
+  {
+    "id": "hos-009-015",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" All their wickedness' identity",
+        "fact": "\" All their wickedness is in Gilgal ; for there I hated them . Because of the wickedness of their deeds , I will drive them out of my house ! I will love them no more . All their princes are rebels ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Toda a sua malícia se acha em Gilgal; pois ali é que lhes concebi ódio; por causa da maldade das suas obras lançá-los-ei fora de minha casa. Não os amarei mais; todos os seus príncipes são rebeldes."
+      }
+    }
+  },
+  {
+    "id": "hos-009-016",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim's identity",
+        "fact": "Ephraim is struck . Their root has dried up . They will bear no fruit . Even though they give birth , yet I will kill the beloved ones of their womb.\""
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Efraim",
+        "fact": "Efraim foi ferido, secou-se a sua raiz; eles não darão fruto; sim, ainda que gerem, eu matarei os frutos desejáveis do seu ventre."
+      }
+    }
+  },
+  {
+    "id": "hos-009-017",
+    "reference": {
+      "book": "HOS",
+      "chapter": 9,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My God's future",
+        "fact": "My God will cast them away , because they didn't listen to him ; and they will be wanderers among the nations ."
+      },
+      "pt-BR": {
+        "introduction": "Um meu",
+        "fact": "O meu Deus os rejeitará, porque não o ouviram; e errantes andarão entre as nações."
+      }
+    }
+  },
+  {
+    "id": "hos-010-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Israel is a luxuriant vine that produces his fruit . According to the abundance of his fruit he has multiplied his altars . As their land has prospered , they have adorned their sacred stones."
+      },
+      "pt-BR": {
+        "introduction": "A ação",
+        "fact": "Israel é vide frondosa que dá o seu fruto; conforme a abundância do seu fruto, assim multiplicou os altares; conforme a prosperidade da terra, assim fizeram belas colunas."
+      }
+    }
+  },
+  {
+    "id": "hos-010-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Their heart's identity",
+        "fact": "Their heart is divided . Now they will be found guilty. He will demolish their altars . He will destroy their sacred stones."
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "O seu coração está dividido, por isso serão culpados; ele derribará os altares deles, e lhes destruirá as colunas."
+      }
+    }
+  },
+  {
+    "id": "hos-010-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Surely now they's future",
+        "fact": "Surely now they will say, \" We have no king ; for we don't fear Yahweh ; and the king , what can he do for us ?\""
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de Certamente agora dirão",
+        "fact": "Certamente agora dirão: Não temos rei, porque não tememos ao Senhor; e o rei, que pode ele fazer por nós?"
+      }
+    }
+  },
+  {
+    "id": "hos-010-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "They make promises , swearing falsely in making covenants . Therefore judgment springs up like poisonous weeds in the furrows of the field ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Falam palavras vãs; juram falsamente, fazendo pactos; por isso brota o juízo como erva peçonhenta nos sulcos dos campos."
+      }
+    }
+  },
+  {
+    "id": "hos-010-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The inhabitants of Samaria's future",
+        "fact": "The inhabitants of Samaria will be in terror for the calves of Beth Aven, for its people will mourn over it , along with its priests who rejoiced over it , for its glory , because it has departed from it ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro dos moradores de Samária",
+        "fact": "Os moradores de Samária serão atemorizados por causa do bezerro de Bete-Áven. O seu povo se lamentará por causa dele, como também prantearão os seus sacerdotes idólatras por causa da sua glória, que se apartou dela."
+      }
+    }
+  },
+  {
+    "id": "hos-010-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "It also's future",
+        "fact": "It also will be carried to Assyria for a present to a great king . Ephraim will receive shame , and Israel will be ashamed of his own counsel ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também será ele levado para Assíria como um presente ao rei Jarebe; Efraim ficará confuso, e Israel se envergonhará por causa do seu próprio conselho."
+      }
+    }
+  },
+  {
+    "id": "hos-010-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Samaria and her king float away like a twig on the water ."
+      },
+      "pt-BR": {
+        "introduction": "Um rei",
+        "fact": "O rei de Samária será desfeito como a espuma sobre a face da água."
+      }
+    }
+  },
+  {
+    "id": "hos-010-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "The high places also of Aven, the sin of Israel , will be destroyed . The thorn and the thistle will come up on their altars . They will tell the mountains , \" Cover us !\" and the hills , \" Fall on us !\""
+      },
+      "pt-BR": {
+        "introduction": "O futuro dos altos de Áven",
+        "fact": "E os altos de Áven, pecado de Israel, serão destruídos; espinhos e cardos crescerão sobre os seus altares; e dirão aos montes: Cobri-nos! e aos outeiros: Caí sobre nós!"
+      }
+    }
+  },
+  {
+    "id": "hos-010-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Israel's continuance",
+        "fact": "\" Israel , you have sinned from the days of Gibeah . There they remained . The battle against the children of iniquity doesn't overtake them in Gibeah ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Desde os dias de Gibeá tens pecado, ó Israel; ali permaneceram; a peleja contra os filhos da iniqüidade não os alcançará em Gibeá."
+      }
+    }
+  },
+  {
+    "id": "hos-010-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "When it is my desire, I will chastise them ; and the nations will be gathered against them when they are bound to their two transgressions."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quando eu quiser, castigá-los-ei; e os povos se congregarão contra eles, quando forem castigados pela sua dupla transgressão."
+      }
+    }
+  },
+  {
+    "id": "hos-010-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim's identity",
+        "fact": "Ephraim is a trained heifer that loves to thresh , so I will put a yoke on her beautiful neck . I will set a rider on Ephraim. Judah will plow . Jacob will break his clods ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Efraim",
+        "fact": "Porque Efraim era uma novilha domada, que gostava de trilhar; e eu poupava a formosura do seu pescoço; mas porei arreios sobre Efraim; Judá lavrará; Jacó desfará os torrões."
       }
     }
   },
@@ -226,10 +2790,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Hosea urges the people to sow righteousness and break up unplowed ground."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Oseias incentiva o povo a semear justiça e preparar a terra para o cultivo."
+      }
+    }
+  },
+  {
+    "id": "hos-010-013",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You have plowed wickedness . You have reaped iniquity . You have eaten the fruit of lies , for you trusted in your way , in the multitude of your mighty men ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Lavrastes a impiedade, segastes a iniqüidade, e comestes o fruto da mentira; porque confiaste no teu caminho, na multidão dos teus valentes."
+      }
+    }
+  },
+  {
+    "id": "hos-010-014",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore a battle roar's future",
+        "fact": "Therefore a battle roar will arise among your people , and all your fortresses will be destroyed , as Shalman destroyed Beth Arbel in the day of battle . The mother was dashed in pieces with her children ."
+      },
+      "pt-BR": {
+        "introduction": "O futuro de Portanto",
+        "fact": "Portanto, entre o teu povo se levantará tumulto de guerra, e todas as tuas fortalezas serão destruídas, como Salmã destruiu a Bete-Arbel no dia da batalha; a mãe ali foi despedaçada juntamente com os filhos."
+      }
+    }
+  },
+  {
+    "id": "hos-010-015",
+    "reference": {
+      "book": "HOS",
+      "chapter": 10,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Bethel's future",
+        "fact": "So Bethel will do to you because of your great wickedness . At daybreak the king of Israel will be destroyed ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Assim vos fará Betel, por causa da vossa grande malícia; de madrugada será o rei de Israel totalmente destruído."
       }
     }
   },
@@ -244,10 +2870,392 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "God recalls teaching Ephraim to walk and carrying him in his arms."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus recorda como ensinou Efraim a andar e o carregou nos braços."
+      }
+    }
+  },
+  {
+    "id": "hos-011-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 11,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "\" They won't return into the land of Egypt ; but the Assyrian will be their king , because they refused to repent ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não voltarão para a terra do Egito; mas a Assíria será seu rei; porque recusam converter-se."
+      }
+    }
+  },
+  {
+    "id": "hos-011-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 11,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The sword's future",
+        "fact": "The sword will fall on their cities , and will destroy the bars of their gates, and will put an end to their plans."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Cairá a espada sobre as suas cidades, e consumirá os seus ferrolhos; e os devorará nas suas fortalezas."
+      }
+    }
+  },
+  {
+    "id": "hos-011-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 11,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My people's identity",
+        "fact": "My people are determined to turn from me . Though they call to the Most High , he certainly won't exalt them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque o meu povo é inclinado a desviar-se de mim; ainda que clamem ao Altíssimo, nenhum deles o exalta."
+      }
+    }
+  },
+  {
+    "id": "hos-011-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 11,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"How's possibility",
+        "fact": "\"How can I give you up , Ephraim? How can I hand you over , Israel ? How can I make you like Admah? How can I make you like Zeboiim ? My heart is turned within me , my compassion is aroused."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Como te deixaria, ó Efraim? como te entregaria, ó Israel? como te faria como Admá? ou como Zeboim? Está comovido em mim o meu coração, as minhas compaixões à uma se acendem."
+      }
+    }
+  },
+  {
+    "id": "hos-011-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 11,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will not execute the fierceness of my anger . I will not return to destroy Ephraim, for I am God , and not man— the Holy One among you . I will not come in wrath ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não executarei o furor da minha ira; não voltarei para destruir a Efraim, porque eu sou Deus e não homem, o Santo no meio de ti; eu não virei com ira."
+      }
+    }
+  },
+  {
+    "id": "hos-011-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 11,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They will walk after Yahweh , who will roar like a lion; for he will roar , and the children will come trembling from the west ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Andarão após o Senhor; ele bramará como leão; e, bramando ele, os filhos, tremendo, virão do ocidente."
+      }
+    }
+  },
+  {
+    "id": "hos-011-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 11,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "They will come trembling like a bird out of Egypt , and like a dove out of the land of Assyria; and I will settle them in their houses ,\" says Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também, tremendo, virão como um passarinho os do Egito, e como uma pomba os da terra da Assíria; e os farei habitar em suas casas, diz o Senhor."
+      }
+    }
+  },
+  {
+    "id": "hos-011-012",
+    "reference": {
+      "book": "HOS",
+      "chapter": 11,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Ephraim surrounds me with falsehood, and the house of Israel with deceit. Judah still strays from God, and is unfaithful to the Holy One."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Efraim me cercou com mentira, e a casa de Israel com engano; mas Judá ainda domina com Deus, e com o Santo está fiel."
+      }
+    }
+  },
+  {
+    "id": "hos-012-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim feeds on wind's identity",
+        "fact": "Ephraim feeds on wind, and chases the east wind. He continually multiplies lies and desolation. They make a covenant with Assyria, and oil is carried into Egypt."
+      },
+      "pt-BR": {
+        "introduction": "A linhagem de Efraim apascenta o vento",
+        "fact": "Efraim apascenta o vento, segue o vento oriental todo o dia; multiplica a mentira e a destruição; e fazem aliança com a Assíria, e o azeite se leva ao Egito"
+      }
+    }
+  },
+  {
+    "id": "hos-012-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh also's possession",
+        "fact": "Yahweh also has a controversy with Judah, and will punish Jacob according to his ways; according to his deeds he will repay him ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "O Senhor também com Judá tem contenda, e castigará a Jacó segundo os seus caminhos; segundo as suas obras o recompensará."
+      }
+    }
+  },
+  {
+    "id": "hos-012-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the womb he's taking",
+        "fact": "In the womb he took his brother by the heel, and in his manhood he contended with God ."
+      },
+      "pt-BR": {
+        "introduction": "A batalha",
+        "fact": "No ventre pegou do calcanhar de seu irmão; e na sua idade varonil lutou com Deus."
+      }
+    }
+  },
+  {
+    "id": "hos-012-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Indeed's making",
+        "fact": "Indeed, he struggled with the angel, and prevailed; he wept, and made supplication to him. He found him at Bethel, and there he spoke with us—"
+      },
+      "pt-BR": {
+        "introduction": "A batalha",
+        "fact": "Lutou com o anjo, e prevaleceu; chorou, e lhe fez súplicas. Em Betel o achou, e ali falou Deus com ele;"
+      }
+    }
+  },
+  {
+    "id": "hos-012-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "even Yahweh's identity",
+        "fact": "even Yahweh , the God of Armies. Yahweh is his name of renown!"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sim, o Senhor, o Deus dos exércitos; o Senhor e o seu nome."
+      }
+    }
+  },
+  {
+    "id": "hos-012-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Therefore turn to your God . Keep kindness and justice, and wait continually for your God ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu, pois, converte-te a teu Deus; guarda a benevolência e a justiça, e em teu Deus espera sempre."
+      }
+    }
+  },
+  {
+    "id": "hos-012-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A merchant's possession",
+        "fact": "A merchant has dishonest scales in his hand. He loves to defraud."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Quanto a Canaã",
+        "fact": "Quanto a Canaã, tem nas mãos balança enganadora; ama a opressão."
+      }
+    }
+  },
+  {
+    "id": "hos-012-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim's message",
+        "fact": "Ephraim said, \"Surely I have become rich. I have found myself wealth. In all my wealth they won't find in me any iniquity that is sin.\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Diz Efraim: Certamente eu me tenho enriquecido, tenho adquirido para mim grandes bens; em todo o meu trabalho não acharão em mim iniqüidade alguma que seja pecado."
+      }
+    }
+  },
+  {
+    "id": "hos-012-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"'s future",
+        "fact": "\" But I am Yahweh your God from the land of Egypt. I will yet again make you dwell in tents, as in the days of the solemn feast."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas eu sou o Senhor teu Deus, desde a terra do Egito; eu ainda te farei habitar de novo em tendas, como nos dias da festa solene."
+      }
+    }
+  },
+  {
+    "id": "hos-012-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I have also spoken to the prophets, and I have multiplied visions; and by the ministry of the prophets I have used parables."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também falei aos profetas, e multipliquei as visões; e pelo ministério dos profetas usei de parábolas."
+      }
+    }
+  },
+  {
+    "id": "hos-012-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Gilead's identity",
+        "fact": "If Gilead is wicked, surely they are worthless. In Gilgal they sacrifice bulls. Indeed, their altars are like heaps in the furrows of the field."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Não é Gileade iniqüidade",
+        "fact": "Não é Gileade iniqüidade? pura vaidade são eles. Em Gilgal sacrificam bois; os seus altares são como montões de pedras nos sulcos dos campos."
       }
     }
   },
@@ -262,10 +3270,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Hosea recalls Jacob tending sheep to obtain a wife."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Oseias recorda que Jacó cuidou de ovelhas para conseguir uma esposa."
+      }
+    }
+  },
+  {
+    "id": "hos-012-013",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "By a prophet Yahweh's bringing",
+        "fact": "By a prophet Yahweh brought Israel up out of Egypt, and by a prophet he was preserved ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Mas o Senhor por meio dum profeta fez subir a Israel do Egito, e por um profeta foi ele preservado."
+      }
+    }
+  },
+  {
+    "id": "hos-012-014",
+    "reference": {
+      "book": "HOS",
+      "chapter": 12,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim's possession",
+        "fact": "Ephraim has bitterly provoked anger. Therefore his blood will be left on him , and his Lord will repay his contempt."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Efraim mui amargamente provocou-lhe a ira; portanto sobre ele será deixado o seu sangue, e o seu Senhor fará cair sobre ele o seu opróbrio."
+      }
+    }
+  },
+  {
+    "id": "hos-013-001",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim's message",
+        "fact": "When Ephraim spoke , there was trembling . He exalted himself in Israel , but when he became guilty through Baal , he died ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Efraim falava",
+        "fact": "Quando Efraim falava, tremia-se; foi exaltado em Israel; mas quando ele se fez culpado no tocante a Baal, morreu."
+      }
+    }
+  },
+  {
+    "id": "hos-013-002",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "they sin more's making",
+        "fact": "Now they sin more and more , and have made themselves molten images of their silver , even idols according to their own understanding , all of them the work of the craftsmen . They say of them , ‘ They offer human sacrifice and kiss the calves .'"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E agora pecam mais e mais, e da sua prata fazem imagens fundidas, ídolos segundo o seu entendimento, todos eles obra de artífices, e dizem: Oferecei sacrifícios a estes. Homens beijam aos bezerros!"
       }
     }
   },
@@ -280,10 +3370,272 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The people's identity",
         "fact": "The people are compared to morning mist and vanishing dew."
       },
       "pt-BR": {
+        "introduction": "Um povo",
         "fact": "O povo é comparado à neblina da manhã e ao orvalho que desaparece."
+      }
+    }
+  },
+  {
+    "id": "hos-013-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "\" Yet I am Yahweh your God from the land of Egypt ; and you shall acknowledge no god but me , and besides me there is no savior ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todavia, eu sou o Senhor teu Deus desde a terra do Egito; portanto não conhecerás outro deus além de mim, porque não há salvador senão eu."
+      }
+    }
+  },
+  {
+    "id": "hos-013-005",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I knew you in the wilderness , in the land of great drought ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu te conheci no deserto, em terra muito seca."
+      }
+    }
+  },
+  {
+    "id": "hos-013-006",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "According to their pasture's identity",
+        "fact": "According to their pasture , so were they filled ; they were filled , and their heart was exalted . Therefore they have forgotten me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Depois eles se fartaram em proporção do seu pasto; e estando fartos, ensoberbeceu-se-lhes o coração, por isso esqueceram de mim."
+      }
+    }
+  },
+  {
+    "id": "hos-013-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Therefore I am like a lion to them . Like a leopard , I will lurk by the path ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto serei para eles como leão; como leopardo espreitarei junto ao caminho;"
+      }
+    }
+  },
+  {
+    "id": "hos-013-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will meet them like a bear that is bereaved of her cubs , and will tear the covering of their heart . There I will devour them like a lioness . The wild animal will tear them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Como ursa roubada dos seus cachorros lhes sairei ao encontro, e lhes romperei as teias do coração; e ali os devorarei como leoa; as feras do campo os despedaçarão."
+      }
+    }
+  },
+  {
+    "id": "hos-013-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "You are destroyed , Israel , because you are against me , against your helper ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de Destruir-te-ei",
+        "fact": "Destruir-te-ei, ó Israel; quem te pode socorrer?"
+      }
+    }
+  },
+  {
+    "id": "hos-013-010",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Where's identity",
+        "fact": "Where is your king now , that he may save you in all your cities ? And your judges , of whom you said, ‘ Give me a king and princes '?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Onde está agora o teu rei, para que te salve em todas as tuas cidades? e os teus juízes, dos quais disseste: Dá-me rei e príncipes?"
+      }
+    }
+  },
+  {
+    "id": "hos-013-011",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I have given you a king in my anger , and have taken him away in my wrath ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Dei-te um rei na minha ira, e tirei-o no meu furor."
+      }
+    }
+  },
+  {
+    "id": "hos-013-012",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The guilt of Ephraim's identity",
+        "fact": "The guilt of Ephraim is stored up . His sin is stored up ."
+      },
+      "pt-BR": {
+        "introduction": "Uma iniqüidade",
+        "fact": "A iniqüidade de Efraim está atada, o seu pecado está armazenado."
+      }
+    }
+  },
+  {
+    "id": "hos-013-013",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "The sorrows of a travailing woman will come on him . He is an unwise son , for when it is time , he doesn't come to the opening of the womb ."
+      },
+      "pt-BR": {
+        "introduction": "A obrigação",
+        "fact": "Dores de mulher de parto lhe sobrevirão; ele é filho insensato; porque é tempo e não está no lugar em que deve vir à luz."
+      }
+    }
+  },
+  {
+    "id": "hos-013-014",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "I will ransom them from the power of Sheol . I will redeem them from death ! Death , where are your plagues ? Sheol , where is your destruction ? \" Compassion will be hidden from my eyes ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Eu os remirei do poder do Seol, e os resgatarei da morte. Onde estão, ó morte, as tuas pragas? Onde está, ó Seol, a tua destruição? A compaixão está escondida de meus olhos."
+      }
+    }
+  },
+  {
+    "id": "hos-013-015",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Though he's identity",
+        "fact": "Though he is fruitful among his brothers, an east wind will come , the breath of Yahweh coming up from the wilderness ; and his spring will become dry , and his fountain will be dried up . He will plunder the storehouse of treasure."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ainda que ele dê fruto entre os seus irmãos, virá o vento oriental, vento do Senhor, subindo do deserto, e secar-se-á a sua nascente, e se estancará a sua fonte; ele saqueará o tesouro de todos os vasos desejáveis."
+      }
+    }
+  },
+  {
+    "id": "hos-013-016",
+    "reference": {
+      "book": "HOS",
+      "chapter": 13,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Samaria's future",
+        "fact": "Samaria will bear her guilt, for she has rebelled against her God. They will fall by the sword. Their infants will be dashed in pieces, and their pregnant women will be ripped open.\""
+      },
+      "pt-BR": {
+        "introduction": "O futuro",
+        "fact": "Samária levará sobre si a sua culpa, porque se rebelou contra o seu Deus; cairá à espada; seus filhinhos serão despedaçados, e as suas mulheres grávidas serão fendidas."
       }
     }
   },
@@ -298,10 +3650,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Hosea urges Israel to return to God with words asking forgiveness."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Oseias convida Israel a voltar a Deus com palavras de arrependimento e pedido de perdão."
+      }
+    }
+  },
+  {
+    "id": "hos-014-003",
+    "reference": {
+      "book": "HOS",
+      "chapter": 14,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Assyria's possibility",
+        "fact": "Assyria can 't save us . We won't ride on horses; neither will we say any more to the work of our hands, ‘ Our gods!' for in you the fatherless finds mercy .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não nos salvará a Assíria, não iremos montados em cavalos; e à obra das nossas mãos já não diremos: Tu és o nosso Deus; porque em ti o órfão acha a misericórdia."
+      }
+    }
+  },
+  {
+    "id": "hos-014-004",
+    "reference": {
+      "book": "HOS",
+      "chapter": 14,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" I's future",
+        "fact": "\" I will heal their waywardness. I will love them freely; for my anger is turned away from them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu sararei a sua apostasia, eu voluntariamente os amarei; porque a minha ira se apartou deles."
       }
     }
   },
@@ -316,10 +3710,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "Israel's recovery is pictured as a blooming lily and spreading branches."
       },
       "pt-BR": {
+        "introduction": "Uma recuperação",
         "fact": "A recuperação de Israel é retratada como um lírio florescendo e ramos se espalhando."
+      }
+    }
+  },
+  {
+    "id": "hos-014-007",
+    "reference": {
+      "book": "HOS",
+      "chapter": 14,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Men's future",
+        "fact": "Men will dwell in his shade. They will revive like the grain, and blossom like the vine. Their fragrance will be like the wine of Lebanon ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Voltarão os que habitam à sua sombra; reverdecerão como o trigo, e florescerão como a vide; o seu renome será como o do vinho do Líbano."
+      }
+    }
+  },
+  {
+    "id": "hos-014-008",
+    "reference": {
+      "book": "HOS",
+      "chapter": 14,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Ephraim's future",
+        "fact": "Ephraim, what have I to do any more with idols? I answer , and will take care of him . I am like a green cypress tree ; from me your fruit is found.\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ó Efraim, que tenho eu com os ídolos? Sou eu que respondo, e cuido de ti. Eu sou como a faia verde; de mim é achado o teu fruto."
+      }
+    }
+  },
+  {
+    "id": "hos-014-009",
+    "reference": {
+      "book": "HOS",
+      "chapter": 14,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's identity",
+        "fact": "Who is wise, that he may understand these things? Who is prudent, that he may know them ? For the ways of Yahweh are right, and the righteous walk in them , but the rebellious stumble in them ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Quem é sábio",
+        "fact": "Quem é sábio, para que entenda estas coisas? prudente, para que as saiba? porque os caminhos do Senhor são retos, e os justos andarão neles; mas os transgressores neles cairão."
       }
     }
   }

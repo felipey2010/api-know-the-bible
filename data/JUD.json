@@ -10,10 +10,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Jude introduces himself as a servant of Jesus Christ and brother of James."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Judas se apresenta como servo de Jesus Cristo e irmão de Tiago."
+      }
+    }
+  },
+  {
+    "id": "jud-001-002",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "May mercy , peace , and love be multiplied to you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Misericórdia, paz e amor vos sejam multiplicados."
       }
     }
   },
@@ -28,10 +50,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Jude urges readers to defend the faith entrusted to the believers."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Judas incentiva os leitores a defender a fé confiada aos fiéis."
+      }
+    }
+  },
+  {
+    "id": "jud-001-004",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "there's identity",
+        "fact": "For there are certain men who crept in secretly, even those who were long ago written about for this condemnation : ungodly men , turning the grace of our God into indecency, and denying our only Master , God , and Lord , Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Porque se introduziram furtivamente certos homens, que já desde há muito estavam destinados para este juízo, homens ímpios, que convertem em dissolução a graça de nosso Deus, e negam o nosso único Soberano e Senhor, Jesus Cristo."
+      }
+    }
+  },
+  {
+    "id": "jud-001-005",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A deliverance",
+        "fact": "Now I desire to remind you , though you already know this , that the Lord , having saved a people out of the land of Egypt, afterward destroyed those who didn' t believe ."
+      },
+      "pt-BR": {
+        "introduction": "A destruição",
+        "fact": "Ora, quero lembrar-vos, se bem que já de uma vez para sempre soubestes tudo isto, que, havendo o Senhor salvo um povo, tirando-o da terra do Egito, destruiu depois os que não creram;"
       }
     }
   },
@@ -46,10 +110,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Jude's description",
         "fact": "Jude describes angels who left their dwelling and are kept in chains for judgment."
       },
       "pt-BR": {
+        "introduction": "A descrição de Judas",
         "fact": "Judas descreve anjos que abandonaram sua morada e são mantidos em correntes para o juízo."
+      }
+    }
+  },
+  {
+    "id": "jud-001-007",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Even as Sodom's identity",
+        "fact": "Even as Sodom and Gomorrah and the cities around them , having in the same way as these given themselves over to sexual immorality and gone after strange flesh , are shown as an example , suffering the punishment of eternal fire ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de como Sodoma",
+        "fact": "assim como Sodoma e Gomorra, e as cidades circunvizinhas, que, havendo-se prostituído como aqueles anjos, e ido após outra carne, foram postas como exemplo, sofrendo a pena do fogo eterno."
+      }
+    }
+  },
+  {
+    "id": "jud-001-008",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Yet in the same way , these also in their dreaming defile the flesh , despise authority , and slander celestial beings."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Contudo, semelhantemente também estes falsos mestres, sonhando, contaminam a sua carne, rejeitam toda autoridade e blasfemam das dignidades."
       }
     }
   },
@@ -64,10 +170,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Michael the archangel's identity",
         "fact": "Michael the archangel is described disputing with the devil over Moses' body."
       },
       "pt-BR": {
+        "introduction": "Um arcanjo",
         "fact": "O arcanjo Miguel é descrito discutindo com o diabo a respeito do corpo de Moisés."
+      }
+    }
+  },
+  {
+    "id": "jud-001-010",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But these speak evil of whatever things they don' t know . They are destroyed in these things that they understand naturally , like the creatures without reason."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Estes, porém, blasfemam de tudo o que não entendem; e, naquilo que compreendem de modo natural, como os seres irracionais, mesmo nisso se corrompem."
       }
     }
   },
@@ -82,9 +210,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Jude names Cain, Balaam and Korah as warning examples."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Judas cita Caim, Balaão e Corá como exemplos de advertência."
       }
     }
@@ -100,9 +230,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Jude compares misleading people to waterless clouds and fruitless trees."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Judas compara os enganadores a nuvens sem água e árvores sem frutos."
       }
     }
@@ -118,10 +250,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Enoch's identity",
         "fact": "Enoch is identified as the seventh generation from Adam."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Enoque é identificado como o sétimo a partir de Adão."
+      }
+    }
+  },
+  {
+    "id": "jud-001-015",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "to execute judgment on all , and to convict all the ungodly of all their works of ungodliness which they have done in an ungodly way , and of all the hard things which ungodly sinners have spoken against him .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para executar juízo sobre todos e convencer a todos os ímpios de todas as obras de impiedade, que impiamente cometeram, e de todas as duras palavras que ímpios pecadores contra ele proferiram."
+      }
+    }
+  },
+  {
+    "id": "jud-001-016",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "These's identity",
+        "fact": "These are murmurers and complainers , walking after their lusts — and their mouth speaks proud things —showing respect of persons to gain advantage ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Estes são murmuradores, queixosos, andando segundo as suas concupiscências; e a sua boca diz coisas muito arrogantes, adulando pessoas por causa do interesse."
       }
     }
   },
@@ -136,10 +310,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A possibility",
         "fact": "Jude recalls the apostles' prediction that mockers would come in the last days."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Judas lembra a previsão dos apóstolos de que surgiriam zombadores nos últimos dias."
+      }
+    }
+  },
+  {
+    "id": "jud-001-019",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "These's identity",
+        "fact": "These are those who cause divisions and are sensual , not having the Spirit ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Estes são os que causam divisões; são sensuais, e não têm o Espírito."
       }
     }
   },
@@ -154,10 +350,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Jude urges believers to pray in the Holy Spirit and remain in God's love."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Judas incentiva os fiéis a orar no Espírito Santo e permanecer no amor de Deus."
+      }
+    }
+  },
+  {
+    "id": "jud-001-022",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "On some have compassion, making a distinction ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de apiedai-vos de alguns que",
+        "fact": "E apiedai-vos de alguns que estão na dúvida,"
+      }
+    }
+  },
+  {
+    "id": "jud-001-023",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "and some save , snatching them out of the fire with fear , hating even the clothing stained by the flesh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e salvai-os, arrebatando-os do fogo; e de outros tende misericórdia com temor, abominação até a túnica manchada pela carne."
       }
     }
   },
@@ -172,10 +410,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A closing",
         "fact": "The closing words praise God's ability to keep believers from stumbling."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "As palavras finais louvam o poder de Deus de guardar os fiéis de tropeçar."
+      }
+    }
+  },
+  {
+    "id": "jud-001-025",
+    "reference": {
+      "book": "JUD",
+      "chapter": 1,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "to God our Savior's identity",
+        "fact": "to God our Savior , who alone is wise, be glory and majesty , dominion and power , both now and forever . Amen."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "ao único Deus, nosso Salvador, por Jesus Cristo nosso Senhor, glória, majestade, domínio e poder, antes de todos os séculos, e agora, e para todo o sempre. Amém."
       }
     }
   }

@@ -1,5 +1,85 @@
 [
   {
+    "id": "sng-001-001",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The Song of songs' identity",
+        "fact": "The Song of songs , which is Solomon 's. Beloved"
+      },
+      "pt-BR": {
+        "introduction": "Um cântico",
+        "fact": "O cântico dos cânticos, que é de Salomão."
+      }
+    }
+  },
+  {
+    "id": "sng-001-002",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Let him k's identity",
+        "fact": "Let him kiss me with the kisses of his mouth ; for your love is better than wine ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Beije-me ele com os beijos da sua boca; porque melhor é o seu amor do que o vinho."
+      }
+    }
+  },
+  {
+    "id": "sng-001-003",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Your oils have a pleasing fragrance . Your name is oil poured out , therefore the virgins love you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Suave é o cheiro dos teus perfumes; como perfume derramado é o teu nome; por isso as donzelas te amam."
+      }
+    }
+  },
+  {
+    "id": "sng-001-004",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Take me away with you . Let 's hurry. The king has brought me into his rooms . Friends We will be glad and rejoice in you . We will praise your love more than wine ! Beloved They are right to love you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Leva-me tu; correremos após ti. O rei me introduziu nas suas recâmaras; em ti nos alegraremos e nos regozijaremos; faremos menção do teu amor mais do que do vinho; com razão te amam."
+      }
+    }
+  },
+  {
     "id": "sng-001-005",
     "reference": {
       "book": "SNG",
@@ -10,10 +90,192 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A woman",
         "fact": "The woman compares her dark complexion to the tents of Kedar."
       },
       "pt-BR": {
+        "introduction": "Uma mulher",
         "fact": "A mulher compara sua pele escura às tendas de Quedar."
+      }
+    }
+  },
+  {
+    "id": "sng-001-006",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Don't stare at me because I am dark , because the sun has scorched me . My mother's sons were angry with me . They made me keeper of the vineyards . I haven't kept my own vineyard ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não repareis em eu ser morena, porque o sol crestou-me a tez; os filhos de minha mãe indignaram-se contra mim, e me puseram por guarda de vinhas; a minha vinha, porém, não guardei."
+      }
+    }
+  },
+  {
+    "id": "sng-001-007",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Tell me's instruction",
+        "fact": "Tell me , you whom my soul loves, where you graze your flock , where you rest them at noon ; for why should I be as one who is veiled beside the flocks of your companions ? Lover"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Dize-me, ó tu, a quem ama a minha alma: Onde apascentas o teu rebanho, onde o fazes deitar pelo meio-dia; pois, por que razão seria eu como a que anda errante pelos rebanhos de teus companheiros?"
+      }
+    }
+  },
+  {
+    "id": "sng-001-008",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "If you don't know , most beautiful among women, follow the tracks of the sheep . Graze your young goats beside the shepherds ' tents ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se não o sabes, ó tu, a mais formosa entre as mulheres, vai seguindo as pisadas das ovelhas, e apascenta os teus cabritos junto às tendas dos pastores."
+      }
+    }
+  },
+  {
+    "id": "sng-001-009",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I have compared you, my love , to a steed in Pharaoh 's chariots ."
+      },
+      "pt-BR": {
+        "introduction": "Uma uma",
+        "fact": "A uma égua dos carros de Faraó eu te comparo, ó amada minha."
+      }
+    }
+  },
+  {
+    "id": "sng-001-010",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your cheeks' identity",
+        "fact": "Your cheeks are beautiful with earrings, your neck with strings of jewels. Friends"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Formosas",
+        "fact": "Formosas são as tuas faces entre as tuas tranças, e formoso o teu pescoço com os colares."
+      }
+    }
+  },
+  {
+    "id": "sng-001-011",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "We will make you earrings of gold , with studs of silver . Beloved"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nós te faremos umas tranças de ouro, marchetadas de pontinhos de prata."
+      }
+    }
+  },
+  {
+    "id": "sng-001-012",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the king's sitting",
+        "fact": "While the king sat at his table , my perfume spread its fragrance ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Enquanto o rei se assentava à sua mesa, dava o meu nardo o seu cheiro."
+      }
+    }
+  },
+  {
+    "id": "sng-001-013",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My beloved's identity",
+        "fact": "My beloved is to me a sachet of myrrh , that lies between my breasts ."
+      },
+      "pt-BR": {
+        "introduction": "Um meu",
+        "fact": "O meu amado é para mim como um saquitel de mirra, que repousa entre os meus seios."
+      }
+    }
+  },
+  {
+    "id": "sng-001-014",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My beloved's identity",
+        "fact": "My beloved is to me a cluster of henna blossoms from the vineyards of En Gedi. Lover"
+      },
+      "pt-BR": {
+        "introduction": "Um meu",
+        "fact": "O meu amado é para mim como um ramalhete de hena nas vinhas de En-Gedi."
       }
     }
   },
@@ -28,10 +290,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The beloved's eyes' identity",
         "fact": "The beloved's eyes are compared to doves."
       },
       "pt-BR": {
+        "introduction": "A identidade dos olhos da amada",
         "fact": "Os olhos da amada são comparados a pombas."
+      }
+    }
+  },
+  {
+    "id": "sng-001-016",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's identity",
+        "fact": "Behold , you are beautiful , my beloved , yes , pleasant ; and our couch is verdant. Lover"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eis que és formoso, ó amado meu, como amável és também; o nosso leito é viçoso."
+      }
+    }
+  },
+  {
+    "id": "sng-001-017",
+    "reference": {
+      "book": "SNG",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The beams of our house are cedars. Our rafters are firs."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de traves da nossa casa",
+        "fact": "As traves da nossa casa são de cedro, e os caibros de cipreste."
+      }
+    }
+  },
+  {
+    "id": "sng-002-001",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I am a's rise",
+        "fact": "I am a rose of Sharon , a lily of the valleys . Lover"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu sou a rosa de Sarom, o lírio dos vales."
+      }
+    }
+  },
+  {
+    "id": "sng-002-002",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "a lily among thorns' identity",
+        "fact": "As a lily among thorns , so is my love among the daughters . Beloved"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Qual o lírio entre os espinhos, tal é a minha amada entre as filhas."
       }
     }
   },
@@ -46,10 +390,152 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A woman",
         "fact": "The woman compares her beloved among the young men to an apple tree among forest trees."
       },
       "pt-BR": {
+        "introduction": "Uma mulher",
         "fact": "A mulher compara seu amado entre os jovens a uma macieira entre as árvores da floresta."
+      }
+    }
+  },
+  {
+    "id": "sng-002-004",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A bringing",
+        "fact": "He brought me to the banquet hall . His banner over me is love."
+      },
+      "pt-BR": {
+        "introduction": "A condução",
+        "fact": "Levou-me à sala do banquete, e o seu estandarte sobre mim era o amor."
+      }
+    }
+  },
+  {
+    "id": "sng-002-005",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Strengthen me with raisins, refresh me with apples ; for I am faint with love."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sustentai-me com passas, confortai-me com maçãs, porque desfaleço de amor."
+      }
+    }
+  },
+  {
+    "id": "sng-002-006",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "H's identity",
+        "fact": "His left hand is under my head . His right hand embraces me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma sua",
+        "fact": "A sua mão esquerda esteja debaixo da minha cabeça, e a sua mão direita me abrace."
+      }
+    }
+  },
+  {
+    "id": "sng-002-007",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I adjure you , daughters of Jerusalem , by the roes , or by the hinds of the field , that you not stir up , nor awaken love , until it so desires ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Conjuro-vos, ó filhas de Jerusalém, pelas gazelas e cervas do campo, que não acordeis nem desperteis o amor, até que ele o queira."
+      }
+    }
+  },
+  {
+    "id": "sng-002-008",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "my beloved's voice",
+        "fact": "The voice of my beloved ! Behold , he comes, leaping on the mountains , skipping on the hills ."
+      },
+      "pt-BR": {
+        "introduction": "Uma voz",
+        "fact": "A voz do meu amado! eis que vem aí, saltando sobre os montes, pulando sobre os outeiros."
+      }
+    }
+  },
+  {
+    "id": "sng-002-009",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My beloved's identity",
+        "fact": "My beloved is like a roe or a young deer. Behold , he stands behind our wall ! He looks in at the windows . He glances through the lattice ."
+      },
+      "pt-BR": {
+        "introduction": "Um meu",
+        "fact": "O meu amado é semelhante ao gamo, ou ao filho do veado; eis que está detrás da nossa parede, olhando pelas janelas, lançando os olhos pelas grades."
+      }
+    }
+  },
+  {
+    "id": "sng-002-010",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My beloved's message",
+        "fact": "My beloved spoke , and said to me , \" Rise up , my love , my beautiful one , and come away ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Fala o meu amado e me diz: Levanta-te, amada minha, formosa minha, e vem."
       }
     }
   },
@@ -64,10 +550,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Flowers and the call of a turtledove signal the passing of winter."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Flores e o canto da rolinha anunciam o fim do inverno."
+      }
+    }
+  },
+  {
+    "id": "sng-002-014",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "My dove in the clefts of the rock , in the hiding places of the mountainside, let me see your face . Let me hear your voice ; for your voice is sweet and your face is lovely ."
+      },
+      "pt-BR": {
+        "introduction": "A revelação de Pomba minha",
+        "fact": "Pomba minha, que andas pelas fendas das penhas, no oculto das ladeiras, mostra-me o teu semblante faze-me ouvir a tua voz; porque a tua voz é doce, e o teu semblante formoso."
       }
     }
   },
@@ -82,10 +590,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A lovers",
         "fact": "The lovers call for the little foxes that damage flowering vineyards to be caught."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Os apaixonados pedem que capturem as raposinhas que estragam as vinhas em flor."
+      }
+    }
+  },
+  {
+    "id": "sng-002-016",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My beloved's identity",
+        "fact": "My beloved is mine, and I am his . He browses among the lilies ."
+      },
+      "pt-BR": {
+        "introduction": "Um meu",
+        "fact": "O meu amado é meu, e eu sou dele; ele apascenta o seu rebanho entre os lírios."
+      }
+    }
+  },
+  {
+    "id": "sng-002-017",
+    "reference": {
+      "book": "SNG",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Until the day's identity",
+        "fact": "Until the day is cool , and the shadows flee away , turn , my beloved , and be like a roe or a young deer on the mountains of Bether ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Antes que refresque o dia, e fujam as sombras, volta, amado meu, e faze-te semelhante ao gamo ou ao filho dos veados sobre os montes de Beter."
       }
     }
   },
@@ -100,10 +650,372 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A woman",
         "fact": "The woman searches the city streets for the one she loves."
       },
       "pt-BR": {
+        "introduction": "Uma mulher",
         "fact": "A mulher procura pelas ruas da cidade aquele a quem ama."
+      }
+    }
+  },
+  {
+    "id": "sng-003-005",
+    "reference": {
+      "book": "SNG",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I adjure you , daughters of Jerusalem , by the roes , or by the hinds of the field , that you not stir up nor awaken love , until it so desires ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Conjuro-vos, ó filhos de Jerusalém, pelas gazelas e cervas do campo, que não acordeis, nem desperteis o amor, até que ele o queira."
+      }
+    }
+  },
+  {
+    "id": "sng-003-006",
+    "reference": {
+      "book": "SNG",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's identity",
+        "fact": "Who is this who comes up from the wilderness like pillars of smoke , perfumed with myrrh and frankincense , with all spices of the merchant ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Que é isso que sobe do deserto, como colunas de fumaça, perfumado de mirra, de incenso, e de toda sorte de pós aromáticos do mercador?"
+      }
+    }
+  },
+  {
+    "id": "sng-003-007",
+    "reference": {
+      "book": "SNG",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's identity",
+        "fact": "Behold , it is Solomon 's carriage! Sixty mighty men are around it , of the mighty men of Israel ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Eis que é a liteira de Salomão; estão ao redor dela sessenta valentes, dos valentes de Israel,"
+      }
+    }
+  },
+  {
+    "id": "sng-003-008",
+    "reference": {
+      "book": "SNG",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "They all handle the sword , and are expert in war . Every man has his sword on his thigh , because of fear in the night ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "todos armados de espadas, destros na guerra, cada um com a sua espada a cinta, por causa dos temores noturnos."
+      }
+    }
+  },
+  {
+    "id": "sng-003-009",
+    "reference": {
+      "book": "SNG",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "King Solomon's making",
+        "fact": "King Solomon made himself a carriage of the wood of Lebanon ."
+      },
+      "pt-BR": {
+        "introduction": "O feito do rei Salomão",
+        "fact": "O rei Salomão fez para si um palanquim de madeira do Líbano."
+      }
+    }
+  },
+  {
+    "id": "sng-003-010",
+    "reference": {
+      "book": "SNG",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A making",
+        "fact": "He made its pillars of silver , its bottom of gold , its seat of purple, the middle of it being paved with love, from the daughters of Jerusalem ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Fez-lhe as colunas de prata, o estrado de ouro, o assento de púrpura, o interior carinhosamente revestido pelas filhas de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "sng-003-011",
+    "reference": {
+      "book": "SNG",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Go out's possession",
+        "fact": "Go out , you daughters of Zion , and see King Solomon , with the crown with which his mother has crowned him , in the day of his weddings, in the day of the gladness of his heart ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Saí, ó filhas de Sião, e contemplai o rei Salomão com a coroa de que sua mãe o coroou no dia do seu desposório, no dia do júbilo do seu coração."
+      }
+    }
+  },
+  {
+    "id": "sng-004-001",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's identity",
+        "fact": "Behold , you are beautiful , my love . Behold , you are beautiful . Your eyes are like doves behind your veil . Your hair is as a flock of goats , that descend from Mount Gilead ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Como és formosa",
+        "fact": "Como és formosa, amada minha, eis que és formosa! os teus olhos são como pombas por detrás do teu véu; o teu cabelo é como o rebanho de cabras que descem pelas colinas de Gileade."
+      }
+    }
+  },
+  {
+    "id": "sng-004-002",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your teeth's identity",
+        "fact": "Your teeth are like a newly shorn flock , which have come up from the washing , where every one of them has twins . None is bereaved among them ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos teus dentes",
+        "fact": "Os teus dentes são como o rebanho das ovelhas tosquiadas, que sobem do lavadouro, e das quais cada uma tem gêmeos, e nenhuma delas é desfilhada."
+      }
+    }
+  },
+  {
+    "id": "sng-004-003",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your lips' identity",
+        "fact": "Your lips are like scarlet thread . Your mouth is lovely . Your temples are like a piece of a pomegranate behind your veil ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos teus lábios",
+        "fact": "Os teus lábios são como um fio de escarlate, e a tua boca e formosa; as tuas faces são como as metades de uma romã por detrás do teu véu."
+      }
+    }
+  },
+  {
+    "id": "sng-004-004",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your neck's identity",
+        "fact": "Your neck is like David 's tower built for an armory, on which a thousand shields hang , all the shields of the mighty men ."
+      },
+      "pt-BR": {
+        "introduction": "Um teu",
+        "fact": "O teu pescoço é como a torre de Davi, edificada para sala de armas; no qual pendem mil broquéis, todos escudos de guerreiros valentes."
+      }
+    }
+  },
+  {
+    "id": "sng-004-005",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your two breasts' identity",
+        "fact": "Your two breasts are like two fawns that are twins of a roe, which feed among the lilies ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos teus seios",
+        "fact": "Os teus seios são como dois filhos gêmeos da gazela, que se apascentam entre os lírios."
+      }
+    }
+  },
+  {
+    "id": "sng-004-006",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Until the day's identity",
+        "fact": "Until the day is cool , and the shadows flee away , I will go to the mountain of myrrh , to the hill of frankincense ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Antes que refresque o dia e fujam as sombras, irei ao monte da mirra e ao outeiro do incenso."
+      }
+    }
+  },
+  {
+    "id": "sng-004-007",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "You are all beautiful , my love . There is no spot in you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu és toda formosa, amada minha, e em ti não há mancha."
+      }
+    }
+  },
+  {
+    "id": "sng-004-008",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A place list",
+        "fact": "Come with me from Lebanon , my bride , with me from Lebanon . Look from the top of Amana, from the top of Senir and Hermon , from the lions' dens , from the mountains of the leopards ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vem comigo do Líbano, noiva minha, vem comigo do Líbano. Olha desde o cume de Amana, desde o cume de Senir e de Hermom, desde os covis dos leões, desde os montes dos leopardos."
+      }
+    }
+  },
+  {
+    "id": "sng-004-009",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You have ravished my heart , my sister, my bride . You have ravished my heart with one of your eyes , with one chain of your neck ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Enlevaste-me o coração, minha irmã, noiva minha; enlevaste-me o coração com um dos teus olhares, com um dos colares do teu pescoço."
+      }
+    }
+  },
+  {
+    "id": "sng-004-010",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "How beautiful's identity",
+        "fact": "How beautiful is your love , my sister, my bride ! How much better is your love than wine , the fragrance of your perfumes than all kinds of spices !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quão doce é o teu amor, minha irmã, noiva minha! quanto melhor é o teu amor do que o vinho! e o aroma dos teus ungüentos do que o de toda sorte de especiarias!"
+      }
+    }
+  },
+  {
+    "id": "sng-004-011",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your lips' identity",
+        "fact": "Your lips , my bride , drip like the honeycomb . Honey and milk are under your tongue . The smell of your garments is like the smell of Lebanon ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Os teus lábios destilam o mel, noiva minha; mel e leite estão debaixo da tua língua, e o cheiro dos teus vestidos é como o cheiro do Líbano."
       }
     }
   },
@@ -118,10 +1030,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The bride's identity",
         "fact": "The bride is compared to an enclosed garden and a sealed spring."
       },
       "pt-BR": {
+        "introduction": "Uma noiva",
         "fact": "A noiva é comparada a um jardim fechado e a uma fonte selada."
+      }
+    }
+  },
+  {
+    "id": "sng-004-013",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your shoots' identity",
+        "fact": "Your shoots are an orchard of pomegranates , with precious fruits , henna with spikenard plants ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos teus renovos",
+        "fact": "Os teus renovos são um pomar de romãs, com frutos excelentes; a hena juntamente com nardo,"
+      }
+    }
+  },
+  {
+    "id": "sng-004-014",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "spikenard and saffron , calamus and cinnamon , with every kind of incense tree ; myrrh and aloes, with all the best spices ,"
+      },
+      "pt-BR": {
+        "introduction": "Um nardo",
+        "fact": "o nardo, e o açafrão, o cálamo, e o cinamomo, com toda sorte de árvores de incenso; a mirra e o aloés, com todas as principais especiarias."
+      }
+    }
+  },
+  {
+    "id": "sng-004-015",
+    "reference": {
+      "book": "SNG",
+      "chapter": 4,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "a fountain of gardens , a well of living waters , flowing streams from Lebanon . Beloved"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "És fonte de jardim, poço de águas vivas, correntes que manam do Líbano!"
       }
     }
   },
@@ -136,10 +1110,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A speaker",
         "fact": "The speaker invites the north and south winds to spread the garden's fragrance."
       },
       "pt-BR": {
+        "introduction": "Uma voz",
         "fact": "A voz do poema convida os ventos norte e sul a espalhar o perfume do jardim."
+      }
+    }
+  },
+  {
+    "id": "sng-005-001",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A gathering",
+        "fact": "I have come into my garden , my sister, my bride . I have gathered my myrrh with my spice ; I have eaten my honeycomb with my honey ; I have drunk my wine with my milk . Friends Eat, friends ! Drink , yes, drink abundantly , beloved . Beloved"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Venho ao meu jardim, minha irmã, noiva minha, para colher a minha mirra com o meu bálsamo, para comer o meu favo com o meu mel, e beber o meu vinho com o meu leite. Comei, amigos, bebei abundantemente, ó amados."
       }
     }
   },
@@ -154,10 +1150,232 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A woman",
         "fact": "The woman opens the door only to find her beloved gone."
       },
       "pt-BR": {
+        "introduction": "Uma mulher",
         "fact": "A mulher abre a porta e descobre que seu amado já partiu."
+      }
+    }
+  },
+  {
+    "id": "sng-005-007",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A discovery",
+        "fact": "The watchmen who go about the city found me . They beat me . They bruised me . The keepers of the walls took my cloak away from me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Encontraram-me os guardas que rondavam pela cidade; espancaram-me, feriram-me; tiraram-me o manto os guardas dos muros."
+      }
+    }
+  },
+  {
+    "id": "sng-005-008",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I adjure you , daughters of Jerusalem , If you find my beloved , that you tell him that I am faint with love . Friends"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Conjuro-vos, ó filhas de Jerusalém, se encontrardes o meu amado, que lhe digais que estou enferma de amor."
+      }
+    }
+  },
+  {
+    "id": "sng-005-009",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "How's identity",
+        "fact": "How is your beloved better than another beloved , you fairest among women? How is your beloved better than another beloved , that you do so adjure us? Beloved"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Que é o teu amado mais do que outro amado, ó tu, a mais formosa entre as mulheres? Que é o teu amado mais do que outro amado, para que assim nos conjures?"
+      }
+    }
+  },
+  {
+    "id": "sng-005-010",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My beloved's identity",
+        "fact": "My beloved is white and ruddy. The best among ten thousand ."
+      },
+      "pt-BR": {
+        "introduction": "Um meu",
+        "fact": "O meu amado é cândido e rubicundo, o primeiro entre dez mil."
+      }
+    }
+  },
+  {
+    "id": "sng-005-011",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "H's identity",
+        "fact": "His head is like the purest gold . His hair is bushy , black as a raven ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "A sua cabeça é como o ouro mais refinado, os seus cabelos são crespos, pretos como o corvo."
+      }
+    }
+  },
+  {
+    "id": "sng-005-012",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "His eyes' identity",
+        "fact": "His eyes are like doves beside the water brooks, washed with milk , mounted like jewels ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos seus olhos",
+        "fact": "Os seus olhos são como pombas junto às correntes das águas, lavados em leite, postos em engaste."
+      }
+    }
+  },
+  {
+    "id": "sng-005-013",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "His cheeks' identity",
+        "fact": "His cheeks are like a bed of spices with towers of perfumes. His lips are like lilies , dropping liquid myrrh ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de suas faces",
+        "fact": "As suas faces são como um canteiro de bálsamo, os montões de ervas aromáticas; e os seus lábios são como lírios que gotejam mirra."
+      }
+    }
+  },
+  {
+    "id": "sng-005-014",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "H's identity",
+        "fact": "His hands are like rings of gold set with beryl . His body is like ivory work overlaid with sapphires ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos seus braços",
+        "fact": "Os seus braços são como cilindros de ouro, guarnecidos de crisólitas; e o seu corpo é como obra de marfim, coberta de safiras."
+      }
+    }
+  },
+  {
+    "id": "sng-005-015",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "H's identity",
+        "fact": "His legs are like pillars of marble set on sockets of fine gold . His appearance is like Lebanon , excellent as the cedars."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "As suas pernas como colunas de mármore, colocadas sobre bases de ouro refinado; o seu semblante como o Líbano, excelente como os cedros."
+      }
+    }
+  },
+  {
+    "id": "sng-005-016",
+    "reference": {
+      "book": "SNG",
+      "chapter": 5,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "H's identity",
+        "fact": "His mouth is sweetness ; yes, he is altogether lovely . This is my beloved , and this is my friend , daughters of Jerusalem ."
+      },
+      "pt-BR": {
+        "introduction": "Um seu",
+        "fact": "O seu falar é muitíssimo suave; sim, ele é totalmente desejável. Tal é o meu amado, e tal o meu amigo, ó filhas de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "sng-006-001",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Where's possession",
+        "fact": "Where has your beloved gone , you fairest among women? Where has your beloved turned , that we may seek him with you ? Beloved"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de onde",
+        "fact": "Para onde foi o teu amado, ó tu, a mais formosa entre as mulheres? para onde se retirou o teu amado, a fim de que o busquemos juntamente contigo?"
       }
     }
   },
@@ -172,10 +1390,432 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The beloved's possession",
         "fact": "The beloved has gone down to his garden to gather lilies."
       },
       "pt-BR": {
+        "introduction": "O descida do amado",
         "fact": "O amado desceu ao jardim para colher lírios."
+      }
+    }
+  },
+  {
+    "id": "sng-006-003",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I am my beloved 's, and my beloved is mine. He browses among the lilies . Lover"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu sou do meu amado, e o meu amado é meu; ele apascenta o rebanho entre os lírios."
+      }
+    }
+  },
+  {
+    "id": "sng-006-004",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "You are beautiful , my love , as Tirzah , lovely as Jerusalem , awesome as an army with banners ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Formosa és, amada minha, como Tirza, aprazível como Jerusalém, imponente como um exército com bandeiras."
+      }
+    }
+  },
+  {
+    "id": "sng-006-005",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Turn away your eyes from me , for they have overcome me . Your hair is like a flock of goats , that lie along the side of Gilead ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Desvia de mim os teus olhos, porque eles me perturbam. O teu cabelo é como o rebanho de cabras que descem pelas colinas de Gileade."
+      }
+    }
+  },
+  {
+    "id": "sng-006-006",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your teeth's identity",
+        "fact": "Your teeth are like a flock of ewes , which have come up from the washing , of which every one has twins ; not one is bereaved among them ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de 0s teus dentes",
+        "fact": "0s teus dentes são como o rebanho de ovelhas que sobem do lavadouro, e das quais cada uma tem gêmeos, e nenhuma delas é desfilhada."
+      }
+    }
+  },
+  {
+    "id": "sng-006-007",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your temples' identity",
+        "fact": "Your temples are like a piece of a pomegranate behind your veil ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de tuas faces",
+        "fact": "As tuas faces são como as metades de uma romã, por detrás do teu véu."
+      }
+    }
+  },
+  {
+    "id": "sng-006-008",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "There are sixty queens , eighty concubines , and virgins without number ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Há sessenta rainhas, oitenta concubinas, e virgens sem número."
+      }
+    }
+  },
+  {
+    "id": "sng-006-009",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My dove's identity",
+        "fact": "My dove , my perfect one , is unique. She is her mother's only daughter . She is the favorite one of her who bore her . The daughters saw her , and called her blessed. The queens and the concubines saw her , and they praised her ."
+      },
+      "pt-BR": {
+        "introduction": "O nascimento",
+        "fact": "Mas uma só é a minha pomba, a minha imaculada; ela e a única de sua mãe, a escolhida da que a deu à luz. As filhas viram-na e lhe chamaram bem-aventurada; viram-na as rainhas e as concubinas, e louvaram-na."
+      }
+    }
+  },
+  {
+    "id": "sng-006-010",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's identity",
+        "fact": "Who is she who looks out as the morning , beautiful as the moon , clear as the sun , and awesome as an army with banners ?"
+      },
+      "pt-BR": {
+        "introduction": "A aparência de Quem é esta que",
+        "fact": "Quem é esta que aparece como a alva do dia, formosa como a lua, brilhante como o sol, imponente como um exército com bandeiras?"
+      }
+    }
+  },
+  {
+    "id": "sng-006-011",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A descent",
+        "fact": "I went down into the nut tree grove, to see the green plants of the valley , to see whether the vine budded , and the pomegranates were in flower."
+      },
+      "pt-BR": {
+        "introduction": "A situação",
+        "fact": "Desci ao jardim das nogueiras, para ver os renovos do vale, para ver se floresciam as vides e se as romanzeiras estavam em flor."
+      }
+    }
+  },
+  {
+    "id": "sng-006-012",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Without realizing it's placement",
+        "fact": "Without realizing it , my desire set me with my royal people 's chariots . Friends"
+      },
+      "pt-BR": {
+        "introduction": "A colocação de eu o sentir",
+        "fact": "Antes de eu o sentir, pôs-me a minha alma nos carros do meu nobre povo."
+      }
+    }
+  },
+  {
+    "id": "sng-006-013",
+    "reference": {
+      "book": "SNG",
+      "chapter": 6,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Return's possibility",
+        "fact": "Return, return, Shulammite! Return, return, that we may gaze at you. Lover Why do you desire to gaze at the Shulammite, as at the dance of Mahanaim?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Volta, volta, ó Sulamita; volta, volta, para que nós te vejamos. Por que quereis olhar para a Sulamita como para a dança de Maanaim?"
+      }
+    }
+  },
+  {
+    "id": "sng-007-001",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "How beautiful's identity",
+        "fact": "How beautiful are your feet in sandals, prince's daughter! Your rounded thighs are like jewels, the work of the hands of a skillful workman."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Quão formosos",
+        "fact": "Quão formosos são os teus pés nas sandálias, ó filha de príncipe! Os contornos das tuas coxas são como jóias, obra das mãos de artista."
+      }
+    }
+  },
+  {
+    "id": "sng-007-002",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your body's identity",
+        "fact": "Your body is like a round goblet, no mixed wine is wanting. Your waist is like a heap of wheat, set about with lilies."
+      },
+      "pt-BR": {
+        "introduction": "Um teu",
+        "fact": "O teu umbigo como uma taça redonda, a que não falta bebida; o teu ventre como montão de trigo, cercado de lírios."
+      }
+    }
+  },
+  {
+    "id": "sng-007-003",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your two breasts' identity",
+        "fact": "Your two breasts are like two fawns, that are twins of a roe."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos teus seios",
+        "fact": "Os teus seios são como dois filhos gêmeos da gazela."
+      }
+    }
+  },
+  {
+    "id": "sng-007-004",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your neck's identity",
+        "fact": "Your neck is like an ivory tower. Your eyes are like the pools in Heshbon by the gate of Bathrabbim. Your nose is like the tower of Lebanon which looks toward Damascus."
+      },
+      "pt-BR": {
+        "introduction": "Um teu",
+        "fact": "O teu pescoço como a torre de marfim; os teus olhos como as piscinas de Hesbom, junto à porta de Bate-Rabim; o teu nariz é como torre do Líbano, que olha para Damasco."
+      }
+    }
+  },
+  {
+    "id": "sng-007-005",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your head on you's identity",
+        "fact": "Your head on you is like Carmel. The hair of your head like purple. The king is held captive in its tresses."
+      },
+      "pt-BR": {
+        "introduction": "Uma tua",
+        "fact": "A tua cabeça sobre ti é como o monte Carmelo, e os cabelos da tua cabeça como a púrpura; o rei está preso pelas tuas tranças."
+      }
+    }
+  },
+  {
+    "id": "sng-007-006",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "How beautiful's identity",
+        "fact": "How beautiful and how pleasant you are , love, for delights!"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quão formosa, e quão aprazível és, ó amor em delícias!"
+      }
+    }
+  },
+  {
+    "id": "sng-007-007",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This , your stature, is like a palm tree, your breasts like its fruit."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Essa tua estatura é semelhante à palmeira, e os teus seios aos cachos de uvas."
+      }
+    }
+  },
+  {
+    "id": "sng-007-008",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "I said, \" I will climb up into the palm tree . I will take hold of its fruit.\" Let your breasts be like clusters of the vine, the smell of your breath like apples."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Disse eu: Subirei à palmeira, pegarei em seus ramos; então sejam os teus seios como os cachos da vide, e o cheiro do teu fôlego como o das maçãs,"
+      }
+    }
+  },
+  {
+    "id": "sng-007-009",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your mouth's identity",
+        "fact": "Your mouth is like the best wine, that goes down smoothly for my beloved, gliding through the lips of those who are asleep. Beloved"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e os teus beijos como o bom vinho para o meu amado, que se bebe suavemente, e se escoa pelos lábios e dentes."
+      }
+    }
+  },
+  {
+    "id": "sng-007-010",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I am my beloved 's. His desire is toward me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu sou do meu amado, e o seu amor é por mim."
       }
     }
   },
@@ -190,10 +1830,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A woman",
         "fact": "The woman invites her beloved to visit the vineyards early in the morning."
       },
       "pt-BR": {
+        "introduction": "Uma mulher",
         "fact": "A mulher convida o amado a visitar as vinhas de manhã cedo."
+      }
+    }
+  },
+  {
+    "id": "sng-007-013",
+    "reference": {
+      "book": "SNG",
+      "chapter": 7,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The mandrakes produce fragrance's identity",
+        "fact": "The mandrakes produce fragrance. At our doors are all kinds of precious fruits, new and old, which I have stored up for you , my beloved ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "As mandrágoras exalam perfume, e às nossas portas há toda sorte de excelentes frutos, novos e velhos; eu os guardei para ti, ó meu amado."
+      }
+    }
+  },
+  {
+    "id": "sng-008-001",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Oh that you's identity",
+        "fact": "Oh that you were like my brother, who nursed from the breasts of my mother! If I found you outside , I would kiss you ; yes , and no one would despise me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ah! quem me dera que foras como meu irmão, que mamou os seios de minha mãe! quando eu te encontrasse lá fora, eu te beijaria; e não me desprezariam!"
+      }
+    }
+  },
+  {
+    "id": "sng-008-002",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "I would lead you , bringing you into the house of my mother, who would instruct me . I would have you drink spiced wine , of the juice of my pomegranate ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu te levaria e te introduziria na casa de minha mãe, e tu me instruirias; eu te daria a beber vinho aromático, o mosto das minhas romãs."
+      }
+    }
+  },
+  {
+    "id": "sng-008-003",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "His left hand's possibility",
+        "fact": "His left hand would be under my head . His right hand would embrace me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma sua",
+        "fact": "A sua mão esquerda estaria debaixo da minha cabeça, e a sua direita me abraçaria."
+      }
+    }
+  },
+  {
+    "id": "sng-008-004",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I adjure you , daughters of Jerusalem , that you not stir up , nor awaken love , until it so desires . Friends"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Conjuro-vos, ó filhas de Jerusalém, que não acordeis nem desperteis o amor, até que ele o queira."
+      }
+    }
+  },
+  {
+    "id": "sng-008-005",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's identity",
+        "fact": "Who is this who comes up from the wilderness , leaning on her beloved ? Beloved Under the apple tree I awakened you . There your mother conceived you . There she was in labor and bore you ."
+      },
+      "pt-BR": {
+        "introduction": "O nascimento",
+        "fact": "Quem é esta que sobe do deserto, e vem encostada ao seu amado? Debaixo da macieira te despertei; ali esteve tua mãe com dores; ali esteve com dores aquela que te deu à luz."
       }
     }
   },
@@ -208,10 +1970,152 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Love's identity",
         "fact": "Love is described as stronger than floods that cannot sweep it away."
       },
       "pt-BR": {
+        "introduction": "Um amor",
         "fact": "O amor é descrito como mais forte que as enchentes que não conseguem arrastá-lo."
+      }
+    }
+  },
+  {
+    "id": "sng-008-008",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "We have a little sister. She has no breasts . What shall we do for our sister in the day when she is to be spoken for ?"
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Temos uma irmã pequena, que ainda não tem seios; que faremos por nossa irmã, no dia em que ela for pedida em casamento?"
+      }
+    }
+  },
+  {
+    "id": "sng-008-009",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "If she is a wall , we will build on her a turret of silver . If she is a door , we will enclose her with boards of cedar. Beloved"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se ela for um muro, edificaremos sobre ela uma torrezinha de prata; e, se ela for uma porta, cercá-la-emos com tábuas de cedro."
+      }
+    }
+  },
+  {
+    "id": "sng-008-010",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I am a wall's identity",
+        "fact": "I am a wall , and my breasts like towers , then I was in his eyes like one who found peace ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Eu era um muro, e os meus seios eram como as suas torres; então eu era aos seus olhos como aquela que acha paz."
+      }
+    }
+  },
+  {
+    "id": "sng-008-011",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Solomon's possession",
+        "fact": "Solomon had a vineyard at Baal Hamon. He leased out the vineyard to keepers . Each was to bring a thousand shekels of silver for its fruit ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Teve Salomão uma vinha em Baal-Hamom; arrendou essa vinha a uns guardas; e cada um lhe devia trazer pelo seu fruto mil peças de prata."
+      }
+    }
+  },
+  {
+    "id": "sng-008-012",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My own vineyard's identity",
+        "fact": "My own vineyard is before me . The thousand are for you , Solomon , two hundred for those who tend its fruit . Lover"
+      },
+      "pt-BR": {
+        "introduction": "Uma minha",
+        "fact": "A minha vinha que me pertence está diante de mim; tu, ó Salomão, terás as mil peças de prata, e os que guardam o fruto terão duzentas."
+      }
+    }
+  },
+  {
+    "id": "sng-008-013",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You who dwell in the gardens , with friends in attendance, let me hear your voice ! Beloved"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Ó tu",
+        "fact": "Ó tu, que habitas nos jardins, os companheiros estão atentos para ouvir a tua voz; faze-me, pois, também ouvi-la:"
+      }
+    }
+  },
+  {
+    "id": "sng-008-014",
+    "reference": {
+      "book": "SNG",
+      "chapter": 8,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Come away , my beloved ! Be like a gazelle or a young stag on the mountains of spices !"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vem depressa, amado meu, e faze-te semelhante ao gamo ou ao filho da gazela sobre os montes dos aromas."
       }
     }
   }

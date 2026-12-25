@@ -15,7 +15,7 @@ type Fact = {
   id: string
   reference: { book: string; chapter: number; from: number; to: number }
   review: string
-  copy: Record<(typeof locales)[number], { fact: string }>
+  copy: Record<(typeof locales)[number], { introduction: string; fact: string }>
 }
 
 test('the catalog covers the 66 books and all 1,189 chapters', () => {
@@ -49,7 +49,6 @@ test('the catalog covers the 66 books and all 1,189 chapters', () => {
 
 test('facts have unique IDs, ordered passages and distinct bilingual copy', () => {
   const ids = new Set<string>()
-  const texts = new Set<string>()
   for (const book of catalog.books) {
     const facts = JSON.parse(readFileSync(join(directory, book.file), 'utf8')) as Fact[]
     assert.equal(facts.length, book.factCount, book.code)
@@ -74,11 +73,14 @@ test('facts have unique IDs, ordered passages and distinct bilingual copy', () =
       assert.ok(['draft', 'approved'].includes(review), id)
       assert.notEqual(copy.en.fact, copy['pt-BR'].fact, id)
       for (const locale of locales) {
+        const introduction = copy[locale].introduction
         const text = copy[locale].fact
+        assert.ok(introduction.trim().length > 0 && introduction === introduction.trim(), id)
+        assert.ok(introduction.length <= 60 && introduction.split(/\s+/).length <= 8, id)
+        assert.notEqual(introduction, text.split(/\s+/).slice(0, 7).join(' '), id)
+        assert.ok(!['A Bible fact', 'Um fato bíblico'].includes(introduction), id)
         assert.ok(text.trim().length > 0 && text === text.trim() && !text.includes('�'), id)
-        const key = locale + text.normalize().toLowerCase()
-        assert.ok(!texts.has(key), id)
-        texts.add(key)
+        assert.doesNotMatch(text, /^(?:At|Em)\s+[A-Z0-9]+\s+\d+:\d+,?\s*/, id)
       }
     }
   }

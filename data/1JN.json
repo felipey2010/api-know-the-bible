@@ -1,5 +1,85 @@
 [
   {
+    "id": "1jn-001-001",
+    "reference": {
+      "book": "1JN",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "That which's identity",
+        "fact": "That which was from the beginning, that which we have heard, that which we have seen with our eyes , that which we saw , and our hands touched , concerning the Word of life"
+      },
+      "pt-BR": {
+        "introduction": "A identidade do que",
+        "fact": "O que era desde o princípio, o que ouvimos, o que vimos com os nossos olhos, o que contemplamos e as nossas mãos apalparam, a respeito do Verbo da vida"
+      }
+    }
+  },
+  {
+    "id": "1jn-001-002",
+    "reference": {
+      "book": "1JN",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "('s identity",
+        "fact": "( and the life was revealed , and we have seen , and testify , and declare to you the life , the eternal life , which was with the Father , and was revealed to us );"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de {pois a vida",
+        "fact": "{pois a vida foi manifestada, e nós a temos visto, e dela testificamos, e vos anunciamos a vida eterna, que estava com o Pai, e a nós foi manifestada};"
+      }
+    }
+  },
+  {
+    "id": "1jn-001-003",
+    "reference": {
+      "book": "1JN",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "that which we have seen and heard we declare to you , that you also may have fellowship with us . Yes , and our fellowship is with the Father and with his Son , Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sim, o que vimos e ouvimos, isso vos anunciamos, para que vós também tenhais comunhão conosco; e a nossa comunhão é com o Pai, e com seu Filho Jesus Cristo."
+      }
+    }
+  },
+  {
+    "id": "1jn-001-004",
+    "reference": {
+      "book": "1JN",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "And we write these things to you , that our joy may be fulfilled ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Estas coisas vos escrevemos, para que o nosso gozo seja completo."
+      }
+    }
+  },
+  {
     "id": "1jn-001-005",
     "reference": {
       "book": "1JN",
@@ -10,10 +90,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "God's identity",
         "fact": "God is described as light without any darkness."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Deus é descrito como luz sem nenhuma escuridão."
+      }
+    }
+  },
+  {
+    "id": "1jn-001-006",
+    "reference": {
+      "book": "1JN",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "If we say that we have fellowship with him and walk in the darkness , we lie and don' t tell the truth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se dissermos que temos comunhão com ele, e andarmos nas trevas, mentimos, e não praticamos a verdade;"
+      }
+    }
+  },
+  {
+    "id": "1jn-001-007",
+    "reference": {
+      "book": "1JN",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But if we walk in the light as he is in the light , we have fellowship with one another , and the blood of Jesus Christ his Son cleanses us from all sin."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "mas, se andarmos na luz, como ele na luz está, temos comunhão uns com os outros, e o sangue de Jesus seu Filho nos purifica de todo pecado."
+      }
+    }
+  },
+  {
+    "id": "1jn-001-008",
+    "reference": {
+      "book": "1JN",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "If we say that we have no sin, we deceive ourselves , and the truth is not in us ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se dissermos que não temos pecado nenhum, enganamo-nos a nós mesmos, e a verdade não está em nós."
       }
     }
   },
@@ -28,10 +170,192 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A letter",
         "fact": "The letter links confession of sins to forgiveness and cleansing."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta associa a confissão dos pecados ao perdão e à purificação."
+      }
+    }
+  },
+  {
+    "id": "1jn-001-010",
+    "reference": {
+      "book": "1JN",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "If we say that we haven' t sinned, we make him a liar , and his word is not in us ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se dissermos que não temos cometido pecado, fazemo-lo mentiroso, e a sua palavra não está em nós."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-001",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My little children's possibility",
+        "fact": "My little children , I write these things to you so that you may not sin. If anyone sins, we have a Counselor with the Father , Jesus Christ , the righteous ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Meus filhinhos, estas coisas vos escrevo, para que não pequeis; mas, se alguém pecar, temos um Advogado para com o Pai, Jesus Cristo, o justo."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-002",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "And he is the atoning sacrifice for our sins, and not for ours only , but also for the whole world ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E ele é a propiciação pelos nossos pecados, e não somente pelos nossos, mas também pelos de todo o mundo."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-003",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This is how we know that we know him : if we keep his commandments ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E nisto sabemos que o conhecemos; se guardamos os seus mandamentos."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-004",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "One who says' identity",
+        "fact": "One who says , \" I know him ,\" and doesn' t keep his commandments , is a liar , and the truth isn' t in him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Aquele que diz: Eu o conheço, e não guarda os seus mandamentos, é mentiroso, e nele não está a verdade;"
+      }
+    }
+  },
+  {
+    "id": "1jn-002-005",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "God 's love's possession",
+        "fact": "But God 's love has most certainly been perfected in whoever keeps his word . This is how we know that we are in him :"
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "mas qualquer que guarda a sua palavra, nele realmente se tem aperfeiçoado o amor de Deus. E nisto sabemos que estamos nele;"
+      }
+    }
+  },
+  {
+    "id": "1jn-002-006",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A journey",
+        "fact": "he who says he remains in him ought himself also to walk just like he walked ."
+      },
+      "pt-BR": {
+        "introduction": "A obrigação",
+        "fact": "aquele que diz estar nele, também deve andar como ele andou."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-007",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Brothers' possession",
+        "fact": "Brothers, I write no new commandment to you , but an old commandment which you had from the beginning. The old commandment is the word which you heard from the beginning."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Amados, não vos escrevo mandamento novo, mas um mandamento antigo, que tendes desde o princípio. Este mandamento antigo é a palavra que ouvistes."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-008",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Again's identity",
+        "fact": "Again , I write a new commandment to you , which is true in him and in you , because the darkness is passing away and the true light already shines ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Contudo é um novo mandamento que vos escrevo, o qual é verdadeiro nele e em vós; porque as trevas vão passando, e já brilha a verdadeira luz."
       }
     }
   },
@@ -46,10 +370,692 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "Hatred of a fellow believer is compared to walking in darkness."
       },
       "pt-BR": {
+        "introduction": "Um ódio",
         "fact": "O ódio ao irmão é comparado a andar na escuridão."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-012",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I write to you's identity",
+        "fact": "I write to you , little children , because your sins are forgiven you for his name 's sake ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Filhinhos",
+        "fact": "Filhinhos, eu vos escrevo, porque os vossos pecados são perdoados por amor do seu nome."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-013",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I write to you's identity",
+        "fact": "I write to you , fathers , because you know him who is from the beginning. I write to you , young men , because you have overcome the evil one . I write to you , little children , because you know the Father ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pais, eu vos escrevo, porque conheceis aquele que é desde o princípio. Jovens, eu vos escrevo, porque vencestes o Maligno."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-014",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I have written to you , fathers , because you know him who is from the beginning. I have written to you , young men , because you are strong , and the word of God remains in you , and you have overcome the evil one ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Eu vos escrevi, meninos, porque conheceis o Pai. Eu vos escrevi, pais, porque conheceis aquele que é desde o princípio. Eu escrevi, jovens, porque sois fortes, e a palavra de Deus permanece em vós, e já vencestes o Maligno."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-015",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Don' t love the world or the things that are in the world . If anyone loves the world , the Father 's love isn' t in him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não ameis o mundo, nem o que há no mundo. Se alguém ama o mundo, o amor do Pai não está nele."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-016",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "all that's identity",
+        "fact": "For all that is in the world — the lust of the flesh , the lust of the eyes , and the pride of life —isn' t the Father 's, but is the world 's."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque tudo o que há no mundo, a concupiscência da carne, a concupiscência dos olhos e a soberba da vida, não vem do Pai, mas sim do mundo."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-017",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The world's identity",
+        "fact": "The world is passing away with its lusts , but he who does God 's will remains forever ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, o mundo passa, e a sua concupiscência; mas aquele que faz a vontade de Deus, permanece para sempre."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-018",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Little children's identity",
+        "fact": "Little children , these are the end times, and as you heard that the Antichrist is coming , even now many antichrists have arisen. By this we know that it is the final hour ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Filhinhos",
+        "fact": "Filhinhos, esta é a última hora; e, conforme ouvistes que vem o anticristo, já muitos anticristos se têm levantado; por onde conhecemos que é a última hora."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-019",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A journey",
+        "fact": "They went out from us , but they didn't belong to us ; for if they had belonged to us , they would have continued with us . But they left , that they might be revealed that none of them belong to us ."
+      },
+      "pt-BR": {
+        "introduction": "A partida",
+        "fact": "Saíram dentre nós, mas não eram dos nossos; porque, se fossem dos nossos, teriam permanecido conosco; mas todos eles saíram para que se manifestasse que não são dos nossos."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-020",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You have an anointing from the Holy One , and you all have knowledge ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, vós tendes a unção da parte do Santo, e todos tendes conhecimento."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-021",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "I have not written to you because you don' t know the truth, but because you know it , and because no lie is of the truth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não vos escrevi porque não soubésseis a verdade, mas porque a sabeis, e porque nenhuma mentira vem da verdade."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-022",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's identity",
+        "fact": "Who is the liar but he who denies that Jesus is the Christ ? This is the Antichrist, he who denies the Father and the Son ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quem é o mentiroso, senão aquele que nega que Jesus é o Cristo? Esse mesmo é o anticristo, esse que nega o Pai e o Filho."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-023",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Whoever denies the Son doesn' t have the Father . He who confesses the Son has the Father also ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Qualquer que nega o Filho, também não tem o Pai; aquele que confessa o Filho, tem também o Pai."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-024",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore's message",
+        "fact": "Therefore , as for you , let that remain in you which you heard from the beginning. If that which you heard from the beginning remains in you , you also will remain in the Son , and in the Father ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, o que desde o princípio ouvistes, permaneça em vós. Se em vós permanecer o que desde o princípio ouvistes, também vós permanecereis no Filho e no Pai."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-025",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This is the promise which he promised us , the eternal life ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "E esta é a promessa que ele nos fez: a vida eterna."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-026",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "These things I have written to you concerning those who would lead you astray ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Estas coisas vos escrevo a respeito daqueles que vos querem enganar."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-027",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "for you's reception",
+        "fact": "As for you , the anointing which you received from him remains in you , and you don' t need for anyone to teach you . But as his anointing teaches you concerning all things , and is true , and is no lie , and even as it taught you , you will remain in him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E quanto a vós, a unção que dele recebestes fica em vós, e não tendes necessidade de que alguém vos ensine; mas, como a sua unção vos ensina a respeito de todas as coisas, e é verdadeira, e não é mentira, como vos ensinou ela, assim nele permanecei."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-028",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 28,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A appearance",
+        "fact": "Now , little children , remain in him , that when he appears , we may have boldness and not be ashamed before him at his coming ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E agora, filhinhos, permanecei nele; para que, quando ele se manifestar, tenhamos confiança, e não fiquemos confundidos diante dele na sua vinda."
+      }
+    }
+  },
+  {
+    "id": "1jn-002-029",
+    "reference": {
+      "book": "1JN",
+      "chapter": 2,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "you know that he's identity",
+        "fact": "If you know that he is righteous , you know that everyone who practices righteousness has been born of him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se sabeis que ele é justo, sabeis que todo aquele que pratica a justiça é nascido dele."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-001",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "See how great a love the Father has given to us , that we should be called children of God ! For this cause the world doesn' t know us , because it didn' t know him ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Vede que grande amor nos tem concedido o Pai: que fôssemos chamados filhos de Deus; e nós o somos. Por isso o mundo não nos conhece; porque não conheceu a ele."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-002",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Beloved's identity",
+        "fact": "Beloved, now we are children of God . It is not yet revealed what we will be ; but we know that when he is revealed , we will be like him , for we will see him just as he is ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Amados, agora somos filhos de Deus, e ainda não é manifesto o que havemos de ser. Mas sabemos que, quando ele se manifestar, seremos semelhantes a ele; porque assim como é, o veremos."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-003",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Everyone who's possession",
+        "fact": "Everyone who has this hope set on him purifies himself , even as he is pure."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de todo o que nele",
+        "fact": "E todo o que nele tem esta esperança, purifica-se a si mesmo, assim como ele é puro."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-004",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Everyone who sins also commits lawlessness. Sin is lawlessness."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todo aquele que vive habitualmente no pecado também vive na rebeldia, pois o pecado é rebeldia."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-005",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You know that he's identity",
+        "fact": "You know that he was revealed to take away our sins, and no sin is in him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E bem sabeis que ele se manifestou para tirar os pecados; e nele não há pecado."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-006",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Whoever remains in him doesn' t sin. Whoever sins hasn' t seen him and doesn' t know him ."
+      },
+      "pt-BR": {
+        "introduction": "A visão",
+        "fact": "Todo o que permanece nele não vive pecando; todo o que vive pecando não o viu nem o conhece."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-007",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Little children's identity",
+        "fact": "Little children , let no one lead you astray . He who does righteousness is righteous , even as he is righteous ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Filhinhos, ninguém vos engane; quem pratica a justiça é justo, assim como ele é justo;"
+      }
+    }
+  },
+  {
+    "id": "1jn-003-008",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "He who sins' identity",
+        "fact": "He who sins is of the devil , for the devil has been sinning from the beginning. To this end the Son of God was revealed : that he might destroy the works of the devil ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "quem comete pecado é do Diabo; porque o Diabo peca desde o princípio. Para isto o Filho de Deus se manifestou: para destruir as obras do Diabo."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-009",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Whoever's identity",
+        "fact": "Whoever is born of God doesn' t commit sin, because his seed remains in him , and he can ' t sin, because he is born of God ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade",
+        "fact": "Aquele que é nascido de Deus não peca habitualmente; porque a semente de Deus permanece nele, e não pode continuar no pecado, porque é nascido de Deus."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-010",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "In this the children of God are revealed , and the children of the devil . Whoever doesn' t do righteousness is not of God , neither is he who doesn' t love his brother."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Nisto",
+        "fact": "Nisto são manifestos os filhos de Deus, e os filhos do Diabo: quem não pratica a justiça não é de Deus, nem o que não ama a seu irmão."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-011",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "For this is the message which you heard from the beginning, that we should love one another —"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque esta é a mensagem que ouvistes desde o princípio, que nos amemos uns aos outros,"
+      }
+    }
+  },
+  {
+    "id": "1jn-003-012",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "unlike Cain's identity",
+        "fact": "unlike Cain , who was of the evil one and killed his brother. Why did he kill him ? Because his deeds were evil , and his brother's righteous ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de não sendo como Caim",
+        "fact": "não sendo como Caim, que era do Maligno, e matou a seu irmão. E por que o matou? Porque as suas obras eram más e as de seu irmão justas."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-013",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Don' t be surprised , my brothers, if the world hates you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Meus irmãos, não vos admireis se o mundo vos odeia."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-014",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A passing",
+        "fact": "We know that we have passed out of death into life , because we love the brothers. He who doesn' t love his brother remains in death ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nós sabemos que já passamos da morte para a vida, porque amamos os irmãos. Quem não ama permanece na morte."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-015",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Whoever hates h's identity",
+        "fact": "Whoever hates his brother is a murderer, and you know that no murderer has eternal life remaining in him ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Todo o que odeia a seu irmão é homicida; e vós sabeis que nenhum homicida tem a vida eterna permanecendo nele."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-016",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "By this we know love, because he laid down his life for us . And we ought to lay down our lives for the brothers."
+      },
+      "pt-BR": {
+        "introduction": "O dom de Nisto conhecemos o amor",
+        "fact": "Nisto conhecemos o amor: que Cristo deu a sua vida por nós; e nós devemos dar a vida pelos irmãos."
       }
     }
   },
@@ -64,10 +1070,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writer",
         "fact": "The writer urges practical help for a person in need as an expression of love."
       },
       "pt-BR": {
+        "introduction": "Um autor",
         "fact": "O autor recomenda ajuda concreta a quem precisa como expressão de amor."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-019",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "And by this we know that we are of the truth and persuade our hearts before him ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nisto conheceremos que somos da verdade, e diante dele tranqüilizaremos o nosso coração;"
+      }
+    }
+  },
+  {
+    "id": "1jn-003-020",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "because if our heart condemns us , God is greater than our heart , and knows all things ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque se o coração nos condena, maior é Deus do que o nosso coração, e conhece todas as coisas."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-021",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A place list",
+        "fact": "Beloved, if our hearts don' t condemn us , we have boldness toward God ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Amados, se o coração não nos condena, temos confiança para com Deus;"
+      }
+    }
+  },
+  {
+    "id": "1jn-003-022",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "whatever we ask's identity",
+        "fact": "so whatever we ask, we receive from him , because we keep his commandments and do the things that are pleasing in his sight ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e qualquer coisa que lhe pedirmos, dele a receberemos, porque guardamos os seus mandamentos, e fazemos o que é agradável à sua vista."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-023",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This is his commandment , that we should believe in the name of his Son , Jesus Christ , and love one another , even as he commanded ."
+      },
+      "pt-BR": {
+        "introduction": "A ordem",
+        "fact": "Ora, o seu mandamento é este, que creiamos no nome de seu Filho Jesus Cristo, e nos amemos uns aos outros, como ele nos ordenou."
+      }
+    }
+  },
+  {
+    "id": "1jn-003-024",
+    "reference": {
+      "book": "1JN",
+      "chapter": 3,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A gift",
+        "fact": "He who keeps his commandments remains in him , and he in him . By this we know that he remains in us , by the Spirit which he gave us ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Quem guarda os seus mandamentos, em Deus permanece e Deus nele. E nisto conhecemos que ele permanece em nós: pelo Espírito que nos tem dado."
       }
     }
   },
@@ -82,10 +1210,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A letter",
         "fact": "The letter urges believers to test the spirits because many false prophets have appeared."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta orienta os fiéis a examinar os espíritos porque surgiram muitos falsos profetas."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-002",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "By th's identity",
+        "fact": "By this you know the Spirit of God : every spirit who confesses that Jesus Christ has come in the flesh is of God ,"
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "Nisto conheceis o Espírito de Deus: todo espírito que confessa que Jesus Cristo veio em carne é de Deus;"
+      }
+    }
+  },
+  {
+    "id": "1jn-004-003",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "and every spirit who doesn' t confess that Jesus Christ has come in the flesh is not of God ; and this is the spirit of the Antichrist, of whom you have heard that it comes . Now it is in the world already ."
+      },
+      "pt-BR": {
+        "introduction": "A existência",
+        "fact": "e todo espírito que não confessa a Jesus não é de Deus; mas é o espírito do anticristo, a respeito do qual tendes ouvido que havia de vir; e agora já está no mundo."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-004",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "You are of God , little children , and have overcome them , because greater is he who is in you than he who is in the world ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Filhinhos, vós sois de Deus, e já os tendes vencido; porque maior é aquele que está em vós do que aquele que está no mundo."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-005",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "They are of the world . Therefore they speak of the world , and the world hears them ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Eles são do mundo, por isso falam como quem é do mundo, e o mundo os ouve."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-006",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "We are of God . He who knows God listens to us . He who is not of God doesn' t listen to us . By this we know the spirit of truth, and the spirit of error ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nós somos de Deus; quem conhece a Deus nos ouve; quem não é de Deus não nos ouve. assim é que conhecemos o espírito da verdade e o espírito do erro."
       }
     }
   },
@@ -100,10 +1330,192 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A identity",
         "fact": "The letter grounds love for one another in the declaration that God is love."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta fundamenta o amor mútuo na afirmação de que Deus é amor."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-009",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "By this God 's love was revealed in us , that God has sent his only born Son into the world that we might live through him ."
+      },
+      "pt-BR": {
+        "introduction": "O envio",
+        "fact": "Nisto se manifestou o amor de Deus para conosco: em que Deus enviou seu Filho unigênito ao mundo, para que por meio dele vivamos."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-010",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "In this is love, not that we loved God , but that he loved us , and sent his Son as the atoning sacrifice for our sins."
+      },
+      "pt-BR": {
+        "introduction": "O envio de Nisto está o amor",
+        "fact": "Nisto está o amor: não em que nós tenhamos amado a Deus, mas em que ele nos amou a nós, e enviou seu Filho como propiciação pelos nossos pecados."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-011",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A place list",
+        "fact": "Beloved, if God loved us in this way , we also ought to love one another ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Amados, se Deus assim nos amou, nós também devemos amar-nos uns aos outros."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-012",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "one's possession",
+        "fact": "No one has seen God at any time . If we love one another , God remains in us , and his love has been perfected in us ."
+      },
+      "pt-BR": {
+        "introduction": "A visão de Ninguém jamais",
+        "fact": "Ninguém jamais viu a Deus; e nos amamos uns aos outros, Deus permanece em nós, e o seu amor é em nós aperfeiçoado."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-013",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "By this we know that we remain in him and he in us , because he has given us of his Spirit ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nisto conhecemos que permanecemos nele, e ele em nós: por ele nos ter dado do seu Espírito."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-014",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "We have seen's possession",
+        "fact": "We have seen and testify that the Father has sent the Son as the Savior of the world ."
+      },
+      "pt-BR": {
+        "introduction": "O envio de nós temos visto",
+        "fact": "E nós temos visto, e testificamos que o Pai enviou seu Filho como Salvador do mundo."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-015",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Whoever confesses that Jesus' identity",
+        "fact": "Whoever confesses that Jesus is the Son of God , God remains in him , and he in God ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Qualquer que confessar que Jesus é o Filho de Deus, Deus permanece nele, e ele em Deus."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-016",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "We know's possession",
+        "fact": "We know and have believed the love which God has for us . God is love, and he who remains in love remains in God , and God remains in him ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de nós conhecemos",
+        "fact": "E nós conhecemos, e cremos no amor que Deus nos tem. Deus é amor; e quem permanece em amor, permanece em Deus, e Deus nele."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-017",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "In this , love has been made perfect among us , that we may have boldness in the day of judgment , because as he is , even so we are in this world ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nisto é aperfeiçoado em nós o amor, para que no dia do juízo tenhamos confiança; porque, qual ele é, somos também nós neste mundo."
       }
     }
   },
@@ -118,10 +1530,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Complete love's identity",
         "fact": "Complete love is described as driving out fear."
       },
       "pt-BR": {
+        "introduction": "Um amor",
         "fact": "O amor perfeito é descrito como aquele que expulsa o medo."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-019",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "We love him, because he first loved us ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nós amamos, porque ele nos amou primeiro."
       }
     }
   },
@@ -136,10 +1570,272 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writer",
         "fact": "The writer challenges anyone claiming to love an unseen God while hating a visible brother."
       },
       "pt-BR": {
+        "introduction": "Um autor",
         "fact": "O autor questiona quem diz amar a Deus, a quem não vê, mas odeia o irmão que vê."
+      }
+    }
+  },
+  {
+    "id": "1jn-004-021",
+    "reference": {
+      "book": "1JN",
+      "chapter": 4,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A instruction",
+        "fact": "This commandment we have from him , that he who loves God should also love his brother."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E dele temos este mandamento, que quem ama a Deus ame também a seu irmão."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-001",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Whoever believes that Jesus' identity",
+        "fact": "Whoever believes that Jesus is the Christ has been born of God . Whoever loves the Father also loves the child who is born of him ."
+      },
+      "pt-BR": {
+        "introduction": "O geração",
+        "fact": "Todo aquele que crê que Jesus é o Cristo, é o nascido de Deus; e todo aquele que ama ao que o gerou, ama também ao que dele é nascido."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-002",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "By this we know that we love the children of God , when we love God and keep his commandments ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nisto conhecemos que amamos os filhos de Deus, se amamos a Deus e guardamos os seus mandamentos."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-003",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "For this is loving God , that we keep his commandments . His commandments are not grievous."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Porque este é o amor de Deus, que guardemos os seus mandamentos; e os seus mandamentos não são penosos;"
+      }
+    }
+  },
+  {
+    "id": "1jn-005-004",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "whatever's identity",
+        "fact": "For whatever is born of God overcomes the world . This is the victory that has overcome the world : your faith ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque todo o que é nascido de Deus vence o mundo; e esta é a vitória que vence o mundo: a nossa fé."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-005",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's identity",
+        "fact": "Who is he who overcomes the world , but he who believes that Jesus is the Son of God ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quem é o que vence o mundo, senão aquele que crê que Jesus é o Filho de Deus?"
+      }
+    }
+  },
+  {
+    "id": "1jn-005-006",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This is he who came by water and blood, Jesus Christ ; not with the water only , but with the water and the blood. It is the Spirit who testifies , because the Spirit is the truth."
+      },
+      "pt-BR": {
+        "introduction": "A chegada de Este é aquele que",
+        "fact": "Este é aquele que veio por água e sangue, isto é, Jesus Cristo; não só pela água, mas pela água e pelo sangue."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-007",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "there's identity",
+        "fact": "For there are three who testify :"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E o Espírito é o que dá testemunho, porque o Espírito é a verdade."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-008",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A spirit",
+        "fact": "the Spirit , the water , and the blood; and the three agree as one ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de três",
+        "fact": "Porque três são os que dão testemunho: o Espírito, e a água, e o sangue; e estes três concordam."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-009",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "If we receive the witness of men , the witness of God is greater ; for this is God 's testimony which he has testified concerning his Son ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se recebemos o testemunho dos homens, o testemunho de Deus é este, que de seu Filho testificou."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-010",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He who believes in the Son of God has the testimony in himself . He who doesn' t believe God has made him a liar , because he has not believed in the testimony that God has given concerning his Son ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Quem crê no Filho de Deus, em si mesmo tem o testemunho; quem a Deus não crê, mentiroso o faz, porque não crê no testemunho que Deus de seu Filho dá."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-011",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The testimony's identity",
+        "fact": "The testimony is this : that God gave to us eternal life , and this life is in his Son ."
+      },
+      "pt-BR": {
+        "introduction": "O dom do testemunho é este",
+        "fact": "E o testemunho é este: Que Deus nos deu a vida eterna, e esta vida está em seu Filho."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-012",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "He who's possession",
+        "fact": "He who has the Son has the life . He who doesn' t have God ' s Son doesn' t have the life ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Quem",
+        "fact": "Quem tem o Filho tem a vida; quem não tem o Filho de Deus não tem a vida."
       }
     }
   },
@@ -154,10 +1850,152 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writer",
         "fact": "The writer wants believers to know that they have eternal life."
       },
       "pt-BR": {
+        "introduction": "A possessão",
         "fact": "O autor quer que os fiéis saibam que têm a vida eterna."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-014",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This is the boldness which we have toward him , that if we ask anything according to his will , he listens to us ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E esta é a confiança que temos nele, que se pedirmos alguma coisa segundo a sua vontade, ele nos ouve."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-015",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A request",
+        "fact": "And if we know that he listens to us , whatever we ask, we know that we have the petitions which we have asked of him ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e, se sabemos que nos ouve em tudo o que pedimos, sabemos que já alcançamos as coisas que lhe temos pedido."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-016",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "anyone sees h's identity",
+        "fact": "If anyone sees his brother sinning a sin not leading to death , he shall ask , and God will give him life for those who sin not leading to death . There is sin leading to death . I don' t say that he should make a request concerning this ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se alguém vir seu irmão cometer um pecado que não é para morte, pedirá, e Deus lhe dará a vida para aqueles que não pecam para a morte. Há pecado para morte, e por esse não digo que ore."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-017",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "All unrighteousness' identity",
+        "fact": "All unrighteousness is sin, and there is sin not leading to death ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Toda injustiça é pecado; e há pecado que não é para a morte."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-018",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "We know that whoever's identity",
+        "fact": "We know that whoever is born of God doesn' t sin, but he who was born of God keeps himself, and the evil one doesn' t touch him ."
+      },
+      "pt-BR": {
+        "introduction": "O nascimento",
+        "fact": "Sabemos que todo aquele que é nascido de Deus não vive pecando; antes o guarda aquele que nasceu de Deus, e o Maligno não lhe toca."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-019",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "We know that we's identity",
+        "fact": "We know that we are of God , and the whole world lies in the power of the evil one ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sabemos que somos de Deus, e que o mundo inteiro jaz no Maligno."
+      }
+    }
+  },
+  {
+    "id": "1jn-005-020",
+    "reference": {
+      "book": "1JN",
+      "chapter": 5,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "We know that the Son of God has come and has given us an understanding , that we know him who is true ; and we are in him who is true , in his Son Jesus Christ . This is the true God and eternal life ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada de Sabemos também que já",
+        "fact": "Sabemos também que já veio o Filho de Deus, e nos deu entendimento para conhecermos aquele que é verdadeiro; e nós estamos naquele que é verdadeiro, isto é, em seu Filho Jesus Cristo. Este é o verdadeiro Deus e a vida eterna."
       }
     }
   },
@@ -172,9 +2010,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A letter",
         "fact": "The letter ends with a warning against idols."
       },
       "pt-BR": {
+        "introduction": "Uma carta",
         "fact": "A carta termina com uma advertência contra os ídolos."
       }
     }

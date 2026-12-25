@@ -1,5 +1,45 @@
 [
   {
+    "id": "php-001-001",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Paul's identity",
+        "fact": "Paul and Timothy , servants of Jesus Christ , to all the saints in Christ Jesus who are at Philippi , with the overseers and servants :"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Paulo",
+        "fact": "Paulo e Timóteo, servos de Cristo Jesus, a todos os santos em Cristo Jesus que estão em Filipos, com os bispos e diáconos:"
+      }
+    }
+  },
+  {
+    "id": "php-001-002",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Grace to you and peace from God our Father and the Lord Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Graça a vós, e paz da parte de Deus nosso Pai, e do Senhor Jesus Cristo."
+      }
+    }
+  },
+  {
     "id": "php-001-003",
     "reference": {
       "book": "PHP",
@@ -10,10 +50,132 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul thanks God for the Philippians' partnership in the gospel."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo agradece a Deus pela cooperação dos filipenses no evangelho."
+      }
+    }
+  },
+  {
+    "id": "php-001-006",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A beginning",
+        "fact": "being confident of this very thing , that he who began a good work in you will complete it until the day of Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "O início",
+        "fact": "tendo por certo isto mesmo, que aquele que em vós começou a boa obra a aperfeiçoará até o dia de Cristo Jesus,"
+      }
+    }
+  },
+  {
+    "id": "php-001-007",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "It is even right for me to think this way on behalf of all of you , because I have you in my heart , because both in my bonds and in the defense and confirmation of the Good News , you all are partakers with me of grace ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "como tenho por justo sentir isto a respeito de vós todos, porque vos retenho em meu coração, pois todos vós sois participantes comigo da graça, tanto nas minhas prisões como na defesa e confirmação do evangelho."
+      }
+    }
+  },
+  {
+    "id": "php-001-008",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "God's identity",
+        "fact": "For God is my witness , how I long after all of you in the tender mercies of Christ Jesus ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois Deus me é testemunha de que tenho saudades de todos vós, na terna misericórdia de Cristo Jesus."
+      }
+    }
+  },
+  {
+    "id": "php-001-009",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "This I pray's possibility",
+        "fact": "This I pray , that your love may abound yet more and more in knowledge and all discernment,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E isto peço em oração: que o vosso amor aumente mais e mais no pleno conhecimento e em todo o discernimento,"
+      }
+    }
+  },
+  {
+    "id": "php-001-010",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that you's possibility",
+        "fact": "so that you may approve the things that are excellent , that you may be sincere and without offense to the day of Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para que aproveis as coisas excelentes, a fim de que sejais sinceros, e sem ofensa até o dia de Cristo;"
+      }
+    }
+  },
+  {
+    "id": "php-001-011",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "being filled with the fruits of righteousness which are through Jesus Christ , to the glory and praise of God ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "cheios do fruto de justiça, que vem por meio de Jesus Cristo, para glória e louvor de Deus."
       }
     }
   },
@@ -28,10 +190,372 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul says his imprisonment encouraged others to speak with greater courage."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo diz que sua prisão encorajou outros a falar com mais ousadia."
+      }
+    }
+  },
+  {
+    "id": "php-001-015",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Some indeed preach Christ even out of envy and strife , and some also out of good will ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Verdade é que alguns pregam a Cristo até por inveja e contenda, mas outros o fazem de boa mente;"
+      }
+    }
+  },
+  {
+    "id": "php-001-016",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A former",
+        "fact": "The former insincerely preach Christ from selfish ambition, thinking that they add affliction to my chains;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "estes por amor, sabendo que fui posto para defesa do evangelho;"
+      }
+    }
+  },
+  {
+    "id": "php-001-017",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "but the latter out of love, knowing that I am appointed for the defense of the Good News."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "mas aqueles por contenda anunciam a Cristo, não sinceramente, julgando suscitar aflição às minhas prisões."
+      }
+    }
+  },
+  {
+    "id": "php-001-018",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "What does it matter's identity",
+        "fact": "What does it matter? Only that in every way , whether in pretense or in truth, Christ is proclaimed . I rejoice in this , yes , and will rejoice ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas que importa? contanto que, de toda maneira, ou por pretexto ou de verdade, Cristo seja anunciado, nisto me regozijo, sim, e me regozijarei;"
+      }
+    }
+  },
+  {
+    "id": "php-001-019",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I know that this' future",
+        "fact": "For I know that this will turn out to my salvation through your prayers and the supply of the Spirit of Jesus Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque sei que isto me resultará em salvação, pela vossa súplica e pelo socorro do Espírito de Jesus Cristo,"
+      }
+    }
+  },
+  {
+    "id": "php-001-020",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "according to my earnest expectation and hope , that I will in no way be disappointed, but with all boldness , as always , now also Christ will be magnified in my body , whether by life or by death ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "segundo a minha ardente expectativa e esperança, de que em nada serei confundido; antes, com toda a ousadia, Cristo será, tanto agora como sempre, engrandecido no meu corpo, seja pela vida, seja pela morte."
+      }
+    }
+  },
+  {
+    "id": "php-001-021",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "to me to live's identity",
+        "fact": "For to me to live is Christ , and to die is gain ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque para mim o viver é Cristo, e o morrer é lucro."
+      }
+    }
+  },
+  {
+    "id": "php-001-022",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "But if I live on in the flesh , this will bring fruit from my work ; yet I don' t know what I will choose."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas, se o viver na carne resultar para mim em fruto do meu trabalho, não sei então o que hei de escolher."
+      }
+    }
+  },
+  {
+    "id": "php-001-023",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But I am hard pressed between the two , having the desire to depart and be with Christ , which is far better ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas de ambos os lados estou em aperto, tendo desejo de partir e estar com Cristo, porque isto é ainda muito melhor;"
+      }
+    }
+  },
+  {
+    "id": "php-001-024",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Yet to remain in the flesh is more needful for your sake ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "todavia, por causa de vós, julgo mais necessário permanecer na carne."
+      }
+    }
+  },
+  {
+    "id": "php-001-025",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Having this confidence's future",
+        "fact": "Having this confidence , I know that I will remain , yes, and remain with you all for your progress and joy in the faith ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E, tendo esta confiança, sei que ficarei, e permanecerei com todos vós para vosso progresso e gozo na fé;"
+      }
+    }
+  },
+  {
+    "id": "php-001-026",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that your boasting's possibility",
+        "fact": "that your boasting may abound in Christ Jesus in me through my presence with you again ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para que o motivo de vos gloriardes cresça por mim em Cristo Jesus, pela minha presença de novo convosco."
+      }
+    }
+  },
+  {
+    "id": "php-001-027",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Only let your way of life be worthy of the Good News of Christ , that whether I come and see you or am absent, I may hear of your state , that you stand firm in one spirit , with one soul striving for the faith of the Good News ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Somente portai-vos, dum modo digno do evangelho de Cristo, para que, quer vá e vos veja, quer esteja ausente, ouça acerca de vós que permaneceis firmes num só espírito, combatendo juntamente com uma só alma pela fé do evangelho;"
+      }
+    }
+  },
+  {
+    "id": "php-001-028",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 28,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "and in nothing frightened by the adversaries, which is for them a proof of destruction, but to you of salvation , and that from God ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e que em nada estais atemorizados pelos adversários, o que para eles é indício de perdição, mas para vós de salvação, e isso da parte de Deus;"
+      }
+    }
+  },
+  {
+    "id": "php-001-029",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Because it has been granted to you on behalf of Christ , not only to believe in him , but also to suffer on his behalf ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de vos",
+        "fact": "pois vos foi concedido, por amor de Cristo, não somente o crer nele, mas também o padecer por ele,"
+      }
+    }
+  },
+  {
+    "id": "php-001-030",
+    "reference": {
+      "book": "PHP",
+      "chapter": 1,
+      "from": 30,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A vision",
+        "fact": "having the same conflict which you saw in me and now hear is in me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "tendo o mesmo combate que já em mim tendes visto e agora ouvis que está em mim."
+      }
+    }
+  },
+  {
+    "id": "php-002-001",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "therefore there's identity",
+        "fact": "If therefore there is any exhortation in Christ , if any consolation of love, if any fellowship of the Spirit , if any tender mercies and compassion ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, se há alguma exortação em Cristo, se alguma consolação de amor, se alguma comunhão do Espírito, se alguns entranháveis afetos e compaixões,"
+      }
+    }
+  },
+  {
+    "id": "php-002-002",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "make my joy full by being like-minded, having the same love, being of one accord , of one mind ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "completai o meu gozo, para que tenhais o mesmo modo de pensar, tendo o mesmo amor, o mesmo ânimo, pensando a mesma coisa;"
       }
     }
   },
@@ -46,9 +570,11 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul urges readers to look beyond their own interests to those of others."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo incentiva os leitores a considerar também os interesses dos outros."
       }
     }
@@ -64,10 +590,332 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Christ's willingness to take a servant's position illustrates humility."
       },
       "pt-BR": {
+        "introduction": "Uma disposição",
         "fact": "A disposição de Cristo de assumir a condição de servo ilustra a humildade."
+      }
+    }
+  },
+  {
+    "id": "php-002-009",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A gift",
+        "fact": "Therefore God also highly exalted him , and gave to him the name which is above every name ,"
+      },
+      "pt-BR": {
+        "introduction": "O dom de que",
+        "fact": "Pelo que também Deus o exaltou soberanamente, e lhe deu o nome que é sobre todo nome;"
+      }
+    }
+  },
+  {
+    "id": "php-002-010",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A instruction",
+        "fact": "that at the name of Jesus every knee should bow , of those in heaven , those on earth , and those under the earth ,"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "para que ao nome de Jesus se dobre todo joelho dos que estão nos céus, e na terra, e debaixo da terra,"
+      }
+    }
+  },
+  {
+    "id": "php-002-011",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that every tongue's instruction",
+        "fact": "and that every tongue should confess that Jesus Christ is Lord , to the glory of God the Father ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e toda língua confesse que Jesus Cristo é Senhor, para glória de Deus Pai."
+      }
+    }
+  },
+  {
+    "id": "php-002-012",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "then's obedience",
+        "fact": "So then , my beloved, even as you have always obeyed , not only in my presence , but now much more in my absence, work out your own salvation with fear and trembling ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "De sorte que, meus amados, do modo como sempre obedecestes, não como na minha presença somente, mas muito mais agora na minha ausência, efetuai a vossa salvação com temor e tremor;"
+      }
+    }
+  },
+  {
+    "id": "php-002-013",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For it is God who works in you both to will and to work for his good pleasure ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque Deus é o que opera em vós tanto o querer como o efetuar, segundo a sua boa vontade."
+      }
+    }
+  },
+  {
+    "id": "php-002-014",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Do all things without complaining and arguing ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Fazei todas as coisas sem murmurações nem contendas;"
+      }
+    }
+  },
+  {
+    "id": "php-002-015",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that you's possibility",
+        "fact": "that you may become blameless and harmless, children of God without defect in the middle of a crooked and perverse generation , among whom you are seen as lights in the world ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para que vos torneis irrepreensíveis e sinceros, filhos de Deus imaculados no meio de uma geração corrupta e perversa, entre a qual resplandeceis como luminares no mundo,"
+      }
+    }
+  },
+  {
+    "id": "php-002-016",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "holding up the word of life , that I may have something to boast in the day of Christ that I didn't run in vain nor labor in vain ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "retendo a palavra da vida; para que no dia de Cristo eu tenha motivo de gloriar-me de que não foi em vão que corri nem em vão que trabalhei."
+      }
+    }
+  },
+  {
+    "id": "php-002-017",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A place list",
+        "fact": "Yes, and if I am poured out on the sacrifice and service of your faith , I am glad and rejoice with you all ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Contudo, ainda que eu seja derramado como libação sobre o sacrifício e serviço da vossa fé, folgo e me regozijo com todos vós;"
+      }
+    }
+  },
+  {
+    "id": "php-002-018",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the same way's instruction",
+        "fact": "In the same way, you also should be glad and rejoice with me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e pela mesma razão folgai vós também e regozijai-vos comigo."
+      }
+    }
+  },
+  {
+    "id": "php-002-019",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "But I hope in the Lord Jesus to send Timothy to you soon , that I also may be cheered up when I know how you are doing."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, espero no Senhor Jesus enviar-vos em breve Timóteo, para que também eu esteja de bom ânimo, sabendo as vossas notícias."
+      }
+    }
+  },
+  {
+    "id": "php-002-020",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For I have no one else like-minded, who will truly care about you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque nenhum outro tenho de igual sentimento, que sinceramente cuide do vosso bem-estar."
+      }
+    }
+  },
+  {
+    "id": "php-002-021",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For they all seek their own , not the things of Jesus Christ ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois todos buscam o que é seu, e não o que é de Cristo Jesus."
+      }
+    }
+  },
+  {
+    "id": "php-002-022",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "you know that he's possession",
+        "fact": "But you know that he has proved himself . As a child serves a father , so he served with me in furtherance of the Good News ."
+      },
+      "pt-BR": {
+        "introduction": "O dom de sabeis que provas",
+        "fact": "Mas sabeis que provas deu ele de si; que, como filho ao pai, serviu comigo a favor do evangelho."
+      }
+    }
+  },
+  {
+    "id": "php-002-023",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Therefore I hope to send him at once , as soon as I see how it will go with me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma este",
+        "fact": "A este, pois, espero enviar logo que eu tenha visto como há de ser o meu caso;"
+      }
+    }
+  },
+  {
+    "id": "php-002-024",
+    "reference": {
+      "book": "PHP",
+      "chapter": 2,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "But I trust in the Lord that I myself also will come shortly ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "confio, porém, no Senhor, que também eu mesmo em breve irei."
       }
     }
   },
@@ -82,10 +930,92 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Epaphroditus nearly's death",
         "fact": "Epaphroditus nearly died while serving in Christ's work."
       },
       "pt-BR": {
+        "introduction": "A morte de Epafrodito quase",
         "fact": "Epafrodito quase morreu enquanto servia na obra de Cristo."
+      }
+    }
+  },
+  {
+    "id": "php-003-001",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Finally's identity",
+        "fact": "Finally , my brothers, rejoice in the Lord ! To write the same things to you , to me indeed is not tiresome, but for you it is safe ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quanto ao mais, irmãos meus, regozijai-vos no Senhor. Não me é penoso a mim escrever-vos as mesmas coisas, e a vós vos dá segurança."
+      }
+    }
+  },
+  {
+    "id": "php-003-002",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Beware of the dogs ; beware of the evil workers ; beware of the false circumcision ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Acautelai-vos dos cães; acautelai-vos dos maus obreiros; acautelai-vos da falsa circuncisão."
+      }
+    }
+  },
+  {
+    "id": "php-003-003",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For we are the circumcision , who worship God in the Spirit , and rejoice in Christ Jesus , and have no confidence in the flesh ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque a circuncisão somos nós, que servimos a Deus em espírito, e nos gloriamos em Cristo Jesus, e não confiamos na carne."
+      }
+    }
+  },
+  {
+    "id": "php-003-004",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "though I myself's possibility",
+        "fact": "though I myself might have confidence even in the flesh . If any other man thinks that he has confidence in the flesh , I yet more :"
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de bem que eu",
+        "fact": "Se bem que eu poderia até confiar na carne. Se algum outro julga poder confiar na carne, ainda mais eu:"
       }
     }
   },
@@ -100,10 +1030,152 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Paul's identity",
         "fact": "Paul identifies himself as a member of the tribe of Benjamin."
       },
       "pt-BR": {
+        "introduction": "A identidade de Paulo se",
         "fact": "Paulo se identifica como membro da tribo de Benjamim."
+      }
+    }
+  },
+  {
+    "id": "php-003-006",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "concerning zeal's identity",
+        "fact": "concerning zeal , persecuting the assembly ; concerning the righteousness which is in the law , found blameless."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "quanto ao zelo, persegui a igreja; quanto à justiça que há na lei, fui irrepreensível."
+      }
+    }
+  },
+  {
+    "id": "php-003-007",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "However's identity",
+        "fact": "However, I consider those things that were gain to me as a loss for Christ ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade do que para mim",
+        "fact": "Mas o que para mim era lucro passei a considerá-lo como perda por amor de Cristo;"
+      }
+    }
+  },
+  {
+    "id": "php-003-008",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yes most certainly's possibility",
+        "fact": "Yes most certainly , and I count all things to be a loss for the excellency of the knowledge of Christ Jesus , my Lord , for whom I suffered the loss of all things , and count them nothing but refuse, that I may gain Christ"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sim, na verdade, tenho também como perda todas as coisas pela excelência do conhecimento de Cristo Jesus, meu Senhor; pelo qual sofri a perda de todas estas coisas, e as considero como refugo, para que possa ganhar a Cristo,"
+      }
+    }
+  },
+  {
+    "id": "php-003-009",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "be's discovery",
+        "fact": "and be found in him , not having a righteousness of my own , that which is of the law , but that which is through faith in Christ , the righteousness which is from God by faith ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e seja achado nele, não tendo como minha justiça a que vem da lei, mas a que vem pela fé em Cristo, a saber, a justiça que vem de Deus pela fé;"
+      }
+    }
+  },
+  {
+    "id": "php-003-010",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "that I's possibility",
+        "fact": "that I may know him and the power of his resurrection, and the fellowship of his sufferings , becoming conformed to his death ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para conhecê-lo, e o poder da sua ressurreição e a e a participação dos seus sofrimentos, conformando-me a ele na sua morte,"
+      }
+    }
+  },
+  {
+    "id": "php-003-011",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "by any means I's possibility",
+        "fact": "if by any means I may attain to the resurrection from the dead ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "para ver se de algum modo posso chegar à ressurreição dentre os mortos."
+      }
+    }
+  },
+  {
+    "id": "php-003-012",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A making",
+        "fact": "Not that I have already obtained , or am already made perfect ; but I press on , that I may take hold of that for which also I was taken hold of by Christ Jesus ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não que já a tenha alcançado, ou que seja perfeito; mas vou prosseguindo, para ver se poderei alcançar aquilo para o que fui também alcançado por Cristo Jesus."
       }
     }
   },
@@ -118,10 +1190,172 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul pictures himself reaching forward toward a prize."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo se retrata avançando em direção a um prêmio."
+      }
+    }
+  },
+  {
+    "id": "php-003-015",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Let us therefore's identity",
+        "fact": "Let us therefore , as many as are perfect , think this way . If in anything you think otherwise , God will also reveal that to you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo que todos quantos somos perfeitos tenhamos este sentimento; e, se sentis alguma coisa de modo diverso, Deus também vo-lo revelará."
+      }
+    }
+  },
+  {
+    "id": "php-003-016",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Nevertheless , to the extent that we have already attained , let's walk by the same rule. Let's be of the same mind."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas, naquela medida de perfeição a que já chegamos, nela prossigamos."
+      }
+    }
+  },
+  {
+    "id": "php-003-017",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A place list",
+        "fact": "Brothers, be imitators together of me , and note those who walk this way , even as you have us for an example ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Irmãos, sede meus imitadores, e atentai para aqueles que andam conforme o exemplo que tendes em nós;"
+      }
+    }
+  },
+  {
+    "id": "php-003-018",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "many walk's message",
+        "fact": "For many walk , of whom I told you often , and now tell you even weeping , as the enemies of the cross of Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "A mensagem de muitos há",
+        "fact": "porque muitos há, dos quais repetidas vezes vos disse, e agora vos digo até chorando, que são inimigos da cruz de Cristo;"
+      }
+    }
+  },
+  {
+    "id": "php-003-019",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "whose end's identity",
+        "fact": "whose end is destruction, whose god is the belly , and whose glory is in their shame, who think about earthly things ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "cujo fim é a perdição; cujo deus é o ventre; e cuja glória assenta no que é vergonhoso; os quais só cuidam das coisas terrenas."
+      }
+    }
+  },
+  {
+    "id": "php-003-020",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "our citizenship's identity",
+        "fact": "For our citizenship is in heaven , from where we also wait for a Savior , the Lord Jesus Christ ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas a nossa pátria está nos céus, donde também aguardamos um Salvador, o Senhor Jesus Cristo,"
+      }
+    }
+  },
+  {
+    "id": "php-003-021",
+    "reference": {
+      "book": "PHP",
+      "chapter": 3,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "who's future",
+        "fact": "who will change the body of our humiliation to be conformed to the body of his glory , according to the working by which he is able even to subject all things to himself ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "que transformará o corpo da nossa humilhação, para ser conforme ao corpo da sua glória, segundo o seu eficaz poder de até sujeitar a si todas as coisas."
+      }
+    }
+  },
+  {
+    "id": "php-004-001",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Therefore , my brothers, beloved and longed for , my joy and crown , stand firm in the Lord in this way , my beloved."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto, meus amados e saudosos irmãos, minha alegria e coroa, permanecei assim firmes no Senhor, amados."
       }
     }
   },
@@ -136,10 +1370,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul urges Euodia and Syntyche to reach agreement."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo incentiva Evódia e Síntique a entrar em acordo."
+      }
+    }
+  },
+  {
+    "id": "php-004-004",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Rejoice in the Lord always ! Again I will say , \" Rejoice !\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Regozijai-vos sempre no Senhor; outra vez digo, regozijai-vos."
+      }
+    }
+  },
+  {
+    "id": "php-004-005",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Let your gentleness be known to all men . The Lord is at hand ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Seja a vossa moderação conhecida de todos os homens. Perto está o Senhor."
       }
     }
   },
@@ -154,10 +1430,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul encourages prayer with thanksgiving in response to anxiety."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo recomenda oração com gratidão diante da ansiedade."
+      }
+    }
+  },
+  {
+    "id": "php-004-008",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Finally's identity",
+        "fact": "Finally , brothers, whatever things are true , whatever things are honorable , whatever things are just , whatever things are pure, whatever things are lovely , whatever things are of good report : if there is any virtue and if there is anything worthy of praise , think about these things ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quanto ao mais, irmãos, tudo o que é verdadeiro, tudo o que é honesto, tudo o que é justo, tudo o que é puro, tudo o que é amável, tudo o que é de boa fama, se há alguma virtude, e se há algum louvor, nisso pensai."
+      }
+    }
+  },
+  {
+    "id": "php-004-009",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A reception",
+        "fact": "Do the things which you learned , received , heard, and saw in me , and the God of peace will be with you ."
+      },
+      "pt-BR": {
+        "introduction": "Um que",
+        "fact": "O que também aprendestes, e recebestes, e ouvistes, e vistes em mim, isso praticai; e o Deus de paz será convosco."
+      }
+    }
+  },
+  {
+    "id": "php-004-010",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A action",
+        "fact": "But I rejoice in the Lord greatly that now at length you have revived your thought for me ; in which you did indeed take thought, but you lacked opportunity."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, muito me regozijo no Senhor por terdes finalmente renovado o vosso cuidado para comigo; do qual na verdade andáveis lembrados, mas vos faltava oportunidade."
       }
     }
   },
@@ -172,10 +1510,212 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Paul learned contentment both in abundance and in hunger."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Paulo aprendeu a viver contente tanto na fartura quanto na fome."
+      }
+    }
+  },
+  {
+    "id": "php-004-014",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "However you's action",
+        "fact": "However you did well that you shared in my affliction ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todavia fizestes bem em tomar parte na minha aflição."
+      }
+    }
+  },
+  {
+    "id": "php-004-015",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You yourselves also know , you Philippians , that in the beginning of the Good News , when I departed from Macedonia , no assembly shared with me in the matter of giving and receiving but you only ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Também vós sabeis, ó filipenses, que, no princípio do evangelho, quando parti da Macedônia, nenhuma igreja comunicou comigo no sentido de dar e de receber, senão vós somente;"
+      }
+    }
+  },
+  {
+    "id": "php-004-016",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "even in Thessalonica you's sending",
+        "fact": "For even in Thessalonica you sent once and again to my need ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "porque estando eu ainda em Tessalônica, não uma só vez, mas duas, mandastes suprir-me as necessidades."
+      }
+    }
+  },
+  {
+    "id": "php-004-017",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Not that I seek for the gift , but I seek for the fruit that increases to your account ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não que procure dádivas, mas procuro o fruto que cresça para a vossa conta."
+      }
+    }
+  },
+  {
+    "id": "php-004-018",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "I have all things' reception",
+        "fact": "But I have all things and abound . I am filled , having received from Epaphroditus the things that came from you , a sweet-smelling fragrance , an acceptable and well-pleasing sacrifice to God ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de tenho tudo",
+        "fact": "Mas tenho tudo; tenho-o até em abundância; cheio estou, depois que recebi de Epafrodito o que da vossa parte me foi enviado, como cheiro suave, como sacrifício aceitável e aprazível a Deus."
+      }
+    }
+  },
+  {
+    "id": "php-004-019",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "My God's future",
+        "fact": "My God will supply every need of yours according to his riches in glory in Christ Jesus ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Meu Deus suprirá todas as vossas necessidades segundo as suas riquezas na glória em Cristo Jesus."
+      }
+    }
+  },
+  {
+    "id": "php-004-020",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Now to our God and Father be the glory forever and ever ! Amen."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, a nosso Deus e Pai seja dada glória pelos séculos dos séculos. Amém."
+      }
+    }
+  },
+  {
+    "id": "php-004-021",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Greet every saint in Christ Jesus . The brothers who are with me greet you ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Saudai a cada um dos santos em Cristo Jesus. Os irmãos que estão comigo vos saúdam."
+      }
+    }
+  },
+  {
+    "id": "php-004-022",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "All the saints greet you , especially those who are of Caesar 's household ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Todos os santos vos saúdam, especialmente os que são da casa de César."
+      }
+    }
+  },
+  {
+    "id": "php-004-023",
+    "reference": {
+      "book": "PHP",
+      "chapter": 4,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Lord's grace",
+        "fact": "The grace of the Lord Jesus Christ be with you all . Amen."
+      },
+      "pt-BR": {
+        "introduction": "Uma graça",
+        "fact": "A graça do Senhor Jesus Cristo seja com o vosso espírito."
       }
     }
   }

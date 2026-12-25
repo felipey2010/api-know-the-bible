@@ -1,5 +1,85 @@
 [
   {
+    "id": "jas-001-001",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "James' identity",
+        "fact": "James , a servant of God and of the Lord Jesus Christ , to the twelve tribes which are in the Dispersion : Greetings ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tiago, servo de Deus e do Senhor Jesus Cristo, às doze tribos da Dispersão, saúde."
+      }
+    }
+  },
+  {
+    "id": "jas-001-002",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Count it all joy , my brothers, when you fall into various temptations ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Meus irmãos, tende por motivo de grande gozo o passardes por várias provações,"
+      }
+    }
+  },
+  {
+    "id": "jas-001-003",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "knowing that the testing of your faith produces endurance ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sabendo que a aprovação da vossa fé produz a perseverança;"
+      }
+    }
+  },
+  {
+    "id": "jas-001-004",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Let endurance have its perfect work , that you may be perfect and complete , lacking in nothing ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e a perseverança tenha a sua obra perfeita, para que sejais perfeitos e completos, não faltando em coisa alguma."
+      }
+    }
+  },
+  {
     "id": "jas-001-005",
     "reference": {
       "book": "JAS",
@@ -10,10 +90,272 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "James encourages anyone lacking wisdom to ask God for it."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Tiago incentiva quem precisa de sabedoria a pedi-la a Deus."
+      }
+    }
+  },
+  {
+    "id": "jas-001-006",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But let him ask in faith , without any doubting , for he who doubts is like a wave of the sea , driven by the wind and tossed ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Peça-a, porém, com fé, não duvidando; pois aquele que duvida é semelhante à onda do mar, que é sublevada e agitada pelo vento."
+      }
+    }
+  },
+  {
+    "id": "jas-001-007",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For that man shouldn' t think that he will receive anything from the Lord ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não pense tal homem que receberá do Senhor alguma coisa,"
+      }
+    }
+  },
+  {
+    "id": "jas-001-008",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "He is a double-minded man , unstable in all his ways ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "homem vacilante que é, e inconstante em todos os seus caminhos."
+      }
+    }
+  },
+  {
+    "id": "jas-001-009",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let the brother in humble circumstances glory in his high position ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas o irmão de condição humilde glorie-se na sua exaltação,"
+      }
+    }
+  },
+  {
+    "id": "jas-001-010",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the rich's identity",
+        "fact": "and the rich , in that he is made humble , because like the flower in the grass , he will pass away ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e o rico no seu abatimento; porque ele passará como a flor da erva."
+      }
+    }
+  },
+  {
+    "id": "jas-001-011",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "For the sun arises with the scorching wind and withers the grass ; and the flower in it falls , and the beauty of its appearance perishes. So the rich man will also fade away in his pursuits ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois o sol se levanta em seu ardor e faz secar a erva; a sua flor cai e a beleza do seu aspecto perece; assim murchará também o rico em seus caminhos."
+      }
+    }
+  },
+  {
+    "id": "jas-001-012",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A blessing",
+        "fact": "Blessed is a person who endures temptation , for when he has been approved , he will receive the crown of life which the Lord promised to those who love him ."
+      },
+      "pt-BR": {
+        "introduction": "A promessa",
+        "fact": "Bem-aventurado o homem que suporta a provação; porque, depois de aprovado, receberá a coroa da vida, que o Senhor prometeu aos que o amam."
+      }
+    }
+  },
+  {
+    "id": "jas-001-013",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Let no man say when he is tempted , \" I am tempted by God ,\" for God can ' t be tempted by evil , and he himself tempts no one ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de Ninguém",
+        "fact": "Ninguém, sendo tentado, diga: Sou tentado por Deus; porque Deus não pode ser tentado pelo mal e ele a ninguém tenta."
+      }
+    }
+  },
+  {
+    "id": "jas-001-014",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "each one's identity",
+        "fact": "But each one is tempted when he is drawn away by his own lust and enticed ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Cada um, porém, é tentado, quando atraído e engodado pela sua própria concupiscência;"
+      }
+    }
+  },
+  {
+    "id": "jas-001-015",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the lust's possession",
+        "fact": "Then the lust , when it has conceived , bears sin. The sin, when it is full grown, produces death ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "então a concupiscência, havendo concebido, dá à luz o pecado; e o pecado, sendo consumado, gera a morte."
+      }
+    }
+  },
+  {
+    "id": "jas-001-016",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Don't be deceived , my beloved brothers."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não vos enganeis, meus amados irmãos."
+      }
+    }
+  },
+  {
+    "id": "jas-001-017",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Every good gift's identity",
+        "fact": "Every good gift and every perfect gift is from above , coming down from the Father of lights , with whom can be no variation nor turning shadow."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Toda boa dádiva e todo dom perfeito vêm do alto, descendo do Pai das luzes, em quem não há mudança nem sombra de variação."
+      }
+    }
+  },
+  {
+    "id": "jas-001-018",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Of his own's future",
+        "fact": "Of his own will he gave birth to us by the word of truth, that we should be a kind of first fruits of his creatures ."
+      },
+      "pt-BR": {
+        "introduction": "O geração",
+        "fact": "Segundo a sua própria vontade, ele nos gerou pela palavra da verdade, para que fôssemos como que primícias das suas criaturas."
       }
     }
   },
@@ -28,10 +370,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "James advises being quick to listen and slow to speak or become angry."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Tiago aconselha prontidão para ouvir e calma para falar e se irar."
+      }
+    }
+  },
+  {
+    "id": "jas-001-020",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "for the anger of man doesn't produce the righteousness of God ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque a ira do homem não opera a justiça de Deus."
+      }
+    }
+  },
+  {
+    "id": "jas-001-021",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Therefore's identity",
+        "fact": "Therefore , putting away all filthiness and overflowing of wickedness , receive with humility the implanted word , which is able to save your souls ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo que, despojando-vos de toda sorte de imundícia e de todo vestígio do mal, recebei com mansidão a palavra em vós implantada, a qual é poderosa para salvar as vossas almas."
       }
     }
   },
@@ -46,10 +430,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "Hearing without acting's identity",
         "fact": "Hearing without acting is compared to looking in a mirror and forgetting one's appearance."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Ouvir sem praticar é comparado a olhar no espelho e esquecer a própria aparência."
+      }
+    }
+  },
+  {
+    "id": "jas-001-026",
+    "reference": {
+      "book": "JAS",
+      "chapter": 1,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "If anyone among you thinks himself to be religious while he doesn' t bridle his tongue , but deceives his heart , this man 's religion is worthless ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Se alguém cuida ser religioso e não refreia a sua língua, mas engana o seu coração, a sua religião é vã."
       }
     }
   },
@@ -64,10 +470,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "James' list",
         "fact": "James includes caring for orphans and widows in his description of pure religion."
       },
       "pt-BR": {
+        "introduction": "A lista de Tiago",
         "fact": "Tiago inclui o cuidado com órfãos e viúvas em sua descrição da religião pura."
+      }
+    }
+  },
+  {
+    "id": "jas-002-001",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "My brothers, don' t hold the faith of our glorious Lord Jesus Christ with partiality ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Meus irmãos, não tenhais a fé em nosso Senhor Jesus Cristo, Senhor da glória, em acepção de pessoas."
       }
     }
   },
@@ -82,10 +510,212 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "James challenges giving a better seat to a richly dressed visitor than to a poor one."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Tiago questiona dar um lugar melhor ao visitante bem vestido do que ao pobre."
+      }
+    }
+  },
+  {
+    "id": "jas-002-005",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Listen's identity",
+        "fact": "Listen, my beloved brothers. Didn' t God choose those who are poor in this world to be rich in faith and heirs of the Kingdom which he promised to those who love him ?"
+      },
+      "pt-BR": {
+        "introduction": "O escolha de Ouvi",
+        "fact": "Ouvi, meus amados irmãos. Não escolheu Deus os que são pobres quanto ao mundo para fazê-los ricos na fé e herdeiros do reino que prometeu aos que o amam?"
+      }
+    }
+  },
+  {
+    "id": "jas-002-006",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But you have dishonored the poor man . Don' t the rich oppress you and personally drag you before the courts ?"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de vós desonrastes o pobre",
+        "fact": "Mas vós desonrastes o pobre. Porventura não são os ricos os que vos oprimem e os que vos arrastam aos tribunais?"
+      }
+    }
+  },
+  {
+    "id": "jas-002-007",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Don' t they blaspheme the honorable name by which you are called ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não blasfemam eles o bom nome pelo qual sois chamados?"
+      }
+    }
+  },
+  {
+    "id": "jas-002-008",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "However's future",
+        "fact": "However , if you fulfill the royal law according to the Scripture , \" You shall love your neighbor as yourself ,\" you do well ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todavia, se estais cumprindo a lei real segundo a escritura: Amarás ao teu próximo como a ti mesmo, fazeis bem."
+      }
+    }
+  },
+  {
+    "id": "jas-002-009",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But if you show partiality , you commit sin, being convicted by the law as transgressors ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas se fazeis acepção de pessoas, cometeis pecado, sendo por isso condenados pela lei como transgressores."
+      }
+    }
+  },
+  {
+    "id": "jas-002-010",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "For whoever keeps the whole law , and yet stumbles in one point, he has become guilty of all ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Pois qualquer que guardar toda a lei, mas tropeçar em um só ponto, tem-se tornado culpado de todos."
+      }
+    }
+  },
+  {
+    "id": "jas-002-011",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "he who's message",
+        "fact": "For he who said , \" Do not commit adultery ,\" also said , \" Do not commit murder .\" Now if you do not commit adultery but do murder , you have become a transgressor of the law ."
+      },
+      "pt-BR": {
+        "introduction": "A mensagem do mesmo que",
+        "fact": "Porque o mesmo que disse: Não adulterarás, também disse: Não matarás. Ora, se não cometes adultério, mas és homicida, te hás tornado transgressor da lei."
+      }
+    }
+  },
+  {
+    "id": "jas-002-012",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "speak's identity",
+        "fact": "So speak and so do as men who are to be judged by the law of freedom ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Falai de tal maneira e de tal maneira procedei, como havendo de ser julgados pela lei da liberdade."
+      }
+    }
+  },
+  {
+    "id": "jas-002-013",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "judgment's identity",
+        "fact": "For judgment is without mercy to him who has shown no mercy . Mercy triumphs over judgment ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque o juízo será sem misericórdia para aquele que não usou de misericórdia; a misericórdia triunfa sobre o juízo."
+      }
+    }
+  },
+  {
+    "id": "jas-002-014",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "What good's identity",
+        "fact": "What good is it , my brothers, if a man says he has faith , but has no works ? Can faith save him ?"
+      },
+      "pt-BR": {
+        "introduction": "A possessão de proveito há",
+        "fact": "Que proveito há, meus irmãos se alguém disser que tem fé e não tiver obras? Porventura essa fé pode salvá-lo?"
       }
     }
   },
@@ -100,10 +730,232 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A offering",
         "fact": "James illustrates faith without deeds by describing kind words offered without food or clothing."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Tiago ilustra a fé sem obras com palavras gentis que não vêm acompanhadas de comida nem roupa."
+      }
+    }
+  },
+  {
+    "id": "jas-002-018",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yes' future",
+        "fact": "Yes, a man will say , \" You have faith , and I have works .\" Show me your faith without works , and I will show you my faith by my works ."
+      },
+      "pt-BR": {
+        "introduction": "A revelação de dirá alguém",
+        "fact": "Mas dirá alguém: Tu tens fé, e eu tenho obras; mostra-me a tua fé sem as obras, e eu te mostrarei a minha fé pelas minhas obras."
+      }
+    }
+  },
+  {
+    "id": "jas-002-019",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You believe that God's identity",
+        "fact": "You believe that God is one . You do well . The demons also believe — and shudder ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Crês tu que Deus é um só? Fazes bem; os demônios também o crêem, e estremecem."
+      }
+    }
+  },
+  {
+    "id": "jas-002-020",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "you want to know's identity",
+        "fact": "But do you want to know , vain man, that faith apart from works is dead?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas queres saber, ó homem insensato, que a fé sem as obras é inútil?"
+      }
+    }
+  },
+  {
+    "id": "jas-002-021",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A offering",
+        "fact": "Wasn' t Abraham our father justified by works , in that he offered up Isaac his son on the altar ?"
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Porventura não",
+        "fact": "Porventura não foi pelas obras que nosso pai Abraão foi justificado quando ofereceu sobre o altar seu filho Isaque?"
+      }
+    }
+  },
+  {
+    "id": "jas-002-022",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "You see that faith worked with his works , and by works faith was perfected ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Vês que a fé cooperou com as suas obras, e que pelas obras a fé foi aperfeiçoada."
+      }
+    }
+  },
+  {
+    "id": "jas-002-023",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 23,
+      "to": 23
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Scripture's identity",
+        "fact": "So the Scripture was fulfilled which says , \" Abraham believed God , and it was accounted to him as righteousness ,\" and he was called the friend of God ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "E se cumpriu a escritura que diz: E creu Abraão em Deus, e isso lhe foi imputado como justiça, e foi chamado amigo de Deus."
+      }
+    }
+  },
+  {
+    "id": "jas-002-024",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "You see then that by works a man is justified , and not only by faith ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vedes então que é pelas obras que o homem é justificado, e não somente pela fé."
+      }
+    }
+  },
+  {
+    "id": "jas-002-025",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 25,
+      "to": 25
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the same way's reception",
+        "fact": "In the same way , wasn' t Rahab the prostitute also justified by works when she received the messengers and sent them out another way ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma jornada",
+        "fact": "E de igual modo não foi a meretriz Raabe também justificada pelas obras, quando acolheu os espias, e os fez sair por outro caminho?"
+      }
+    }
+  },
+  {
+    "id": "jas-002-026",
+    "reference": {
+      "book": "JAS",
+      "chapter": 2,
+      "from": 26,
+      "to": 26
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For as the body apart from the spirit is dead , even so faith apart from works is dead ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque, assim como o corpo sem o espírito está morto, assim também a fé sem obras é morta."
+      }
+    }
+  },
+  {
+    "id": "jas-003-001",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Let not many of you be teachers , my brothers, knowing that we will receive heavier judgment ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Meus irmãos, não sejais muitos de vós mestres, sabendo que receberemos um juízo mais severo."
+      }
+    }
+  },
+  {
+    "id": "jas-003-002",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For we all stumble in many things . Anyone who doesn' t stumble in word is a perfect person , able to bridle the whole body also ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todos tropeçamos em muitas coisas. Se alguém não tropeça em palavra, esse é homem perfeito, e capaz de refrear também todo o corpo."
       }
     }
   },
@@ -118,10 +970,72 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "A horse's bit and a ship's rudder illustrate the power of the small tongue."
       },
       "pt-BR": {
+        "introduction": "Um freio",
         "fact": "O freio do cavalo e o leme do navio ilustram o poder da pequena língua."
+      }
+    }
+  },
+  {
+    "id": "jas-003-006",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the tongue's identity",
+        "fact": "And the tongue is a fire . The world of iniquity among our members is the tongue , which defiles the whole body , and sets on fire the course of nature , and is set on fire by Gehenna."
+      },
+      "pt-BR": {
+        "introduction": "Uma língua",
+        "fact": "A língua também é um fogo; sim, a língua, qual mundo de iniqüidade, colocada entre os nossos membros, contamina todo o corpo, e inflama o curso da natureza, sendo por sua vez inflamada pelo inferno."
+      }
+    }
+  },
+  {
+    "id": "jas-003-007",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "every kind of animal's identity",
+        "fact": "For every kind of animal, bird , creeping thing , and sea creature is tamed , and has been tamed by mankind;"
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Pois toda espécie tanto de feras, como de aves, tanto de répteis como de animais do mar, se doma, e tem sido domada pelo gênero humano,"
+      }
+    }
+  },
+  {
+    "id": "jas-003-008",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "nobody's possibility",
+        "fact": "but nobody can tame the tongue . It is a restless evil , full of deadly poison ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade da língua",
+        "fact": "mas a língua, nenhum homem a pode domar. É um mal irrefreável; está cheia de peçonha mortal."
       }
     }
   },
@@ -136,10 +1050,412 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "James objects to using the same mouth to bless God and curse people."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Tiago condena usar a mesma boca para bendizer a Deus e amaldiçoar pessoas."
+      }
+    }
+  },
+  {
+    "id": "jas-003-011",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Does a spring send out from the same opening fresh and bitter water?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porventura a fonte deita da mesma abertura água doce e água amargosa?"
+      }
+    }
+  },
+  {
+    "id": "jas-003-012",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Can a fig tree , my brothers, yield olives , or a vine figs ? Thus no spring yields both salt water and fresh water ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de Meus irmãos",
+        "fact": "Meus irmãos, pode acaso uma figueira produzir azeitonas, ou uma videira figos? Nem tampouco pode uma fonte de água salgada dar água doce."
+      }
+    }
+  },
+  {
+    "id": "jas-003-013",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's identity",
+        "fact": "Who is wise and understanding among you ? Let him show by his good conduct that his deeds are done in gentleness of wisdom ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quem dentre vós é sábio e entendido? Mostre pelo seu bom procedimento as suas obras em mansidão de sabedoria."
+      }
+    }
+  },
+  {
+    "id": "jas-003-014",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But if you have bitter jealousy and selfish ambition in your heart , don' t boast and don' t lie against the truth."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas, se tendes amargo ciúme e sentimento faccioso em vosso coração, não vos glorieis, nem mintais contra a verdade."
+      }
+    }
+  },
+  {
+    "id": "jas-003-015",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Th's identity",
+        "fact": "This wisdom is not that which comes down from above, but is earthly , sensual , and demonic ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Essa não é a sabedoria que vem do alto, mas é terrena, animal e diabólica."
+      }
+    }
+  },
+  {
+    "id": "jas-003-016",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "where jealousy's identity",
+        "fact": "For where jealousy and selfish ambition are , there is confusion and every evil deed ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque onde há ciúme e sentimento faccioso, aí há confusão e toda obra má."
+      }
+    }
+  },
+  {
+    "id": "jas-003-017",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the w's identity",
+        "fact": "But the wisdom that is from above is first pure, then peaceful , gentle , reasonable , full of mercy and good fruits , without partiality, and without hypocrisy."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas a sabedoria que vem do alto é, primeiramente, pura, depois pacífica, moderada, tratável, cheia de misericórdia e de bons frutos, sem parcialidade, e sem hipocrisia."
+      }
+    }
+  },
+  {
+    "id": "jas-003-018",
+    "reference": {
+      "book": "JAS",
+      "chapter": 3,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the fruit of righteousness' identity",
+        "fact": "Now the fruit of righteousness is sown in peace by those who make peace ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ora, o fruto da justiça semeia-se em paz para aqueles que promovem a paz."
+      }
+    }
+  },
+  {
+    "id": "jas-004-001",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Where do wars and fightings among you come from ? Don' t they come from your pleasures that war in your members ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Donde vêm as guerras e contendas entre vós? Porventura não vêm disto, dos vossos deleites, que nos vossos membros guerreiam?"
+      }
+    }
+  },
+  {
+    "id": "jas-004-002",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You lust's possibility",
+        "fact": "You lust , and don' t have . You murder and covet , and can ' t obtain . You fight and make war . You don' t have , because you don' t ask."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Cobiçais e nada tendes; logo matais. Invejais, e não podeis alcançar; logo combateis e fazeis guerras. Nada tendes, porque não pedis."
+      }
+    }
+  },
+  {
+    "id": "jas-004-003",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You ask's possibility",
+        "fact": "You ask, and don' t receive , because you ask with wrong motives , so that you may spend it on your pleasures ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pedis e não recebeis, porque pedis mal, para o gastardes em vossos deleites."
+      }
+    }
+  },
+  {
+    "id": "jas-004-004",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You adulterers' identity",
+        "fact": "You adulterers and adulteresses , don' t you know that friendship with the world is hostility toward God ? Whoever therefore wants to be a friend of the world makes himself an enemy of God ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Infiéis, não sabeis que a amizade do mundo é inimizade contra Deus? Portanto qualquer que quiser ser amigo do mundo constitui-se inimigo de Deus."
+      }
+    }
+  },
+  {
+    "id": "jas-004-005",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Or do you think that the Scripture says in vain , \" The Spirit who lives in us yearns jealously \"?"
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Ou pensais que em vão diz a escritura: O Espírito que ele fez habitar em nós anseia por nós até o ciúme?"
+      }
+    }
+  },
+  {
+    "id": "jas-004-006",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But he gives more grace . Therefore it says , \" God resists the proud , but gives grace to the humble .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todavia, dá maior graça. Portanto diz: Deus resiste aos soberbos; dá, porém, graça aos humildes."
+      }
+    }
+  },
+  {
+    "id": "jas-004-007",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Be subject therefore to God . Resist the devil , and he will flee from you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sujeitai-vos, pois, a Deus; mas resisti ao Diabo, e ele fugirá de vós."
+      }
+    }
+  },
+  {
+    "id": "jas-004-008",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Draw near to God's future",
+        "fact": "Draw near to God , and he will draw near to you . Cleanse your hands , you sinners. Purify your hearts , you double-minded ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Chegai-vos para Deus, e ele se chegará para vós. Limpai as mãos, pecadores; e, vós de espírito vacilante, purificai os corações."
+      }
+    }
+  },
+  {
+    "id": "jas-004-009",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A place list",
+        "fact": "Lament, mourn , and weep . Let your laughter be turned to mourning and your joy to gloom ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Senti as vossas misérias, lamentai e chorai; torne-se o vosso riso em pranto, e a vossa alegria em tristeza."
+      }
+    }
+  },
+  {
+    "id": "jas-004-010",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "Humble yourselves in the sight of the Lord , and he will exalt you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Humilhai-vos perante o Senhor, e ele vos exaltará."
+      }
+    }
+  },
+  {
+    "id": "jas-004-011",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Don' t speak against one another , brothers. He who speaks against a brother and judges his brother, speaks against the law and judges the law . But if you judge the law , you are not a doer of the law but a judge ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Irmãos, não faleis mal uns dos outros. Quem fala mal de um irmão, e julga a seu irmão, fala mal da lei, e julga a lei; ora, se julgas a lei, não és observador da lei, mas juiz."
+      }
+    }
+  },
+  {
+    "id": "jas-004-012",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Only one's identity",
+        "fact": "Only one is the lawgiver , who is able to save and to destroy. But who are you to judge another ?"
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de Há um só legislador",
+        "fact": "Há um só legislador e juiz, aquele que pode salvar e destruir; tu, porém, quem és, que julgas ao próximo?"
       }
     }
   },
@@ -154,10 +1470,172 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "James compares the brevity of life to mist that quickly disappears."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Tiago compara a brevidade da vida a uma neblina que logo desaparece."
+      }
+    }
+  },
+  {
+    "id": "jas-004-016",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But now you glory in your boasting . All such boasting is evil ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas agora vos jactais das vossas presunções; toda jactância tal como esta é maligna."
+      }
+    }
+  },
+  {
+    "id": "jas-004-017",
+    "reference": {
+      "book": "JAS",
+      "chapter": 4,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "To him therefore who knows to do good and doesn't do it , to him it is sin."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Aquele, pois, que sabe fazer o bem e não o faz, comete pecado."
+      }
+    }
+  },
+  {
+    "id": "jas-005-001",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Come now's identity",
+        "fact": "Come now , you rich , weep and howl for your miseries that are coming on you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "E agora, vós ricos, chorai e pranteai, por causa das desgraças que vos sobrevirão."
+      }
+    }
+  },
+  {
+    "id": "jas-005-002",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your riches' identity",
+        "fact": "Your riches are corrupted and your garments are moth-eaten ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de vossas riquezas",
+        "fact": "As vossas riquezas estão apodrecidas, e as vossas vestes estão roídas pela traça."
+      }
+    }
+  },
+  {
+    "id": "jas-005-003",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Your gold's identity",
+        "fact": "Your gold and your silver are corroded, and their corrosion will be for a testimony against you and will eat your flesh like fire . You have laid up your treasure in the last days ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade do vosso ouro",
+        "fact": "O vosso ouro e a vossa prata estão enferrujados; e a sua ferrugem dará testemunho contra vós, e devorará as vossas carnes como fogo. Entesourastes para os últimos dias."
+      }
+    }
+  },
+  {
+    "id": "jas-005-004",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's keeping",
+        "fact": "Behold , the wages of the laborers who mowed your fields , which you have kept back by fraud, cry out ; and the cries of those who reaped have entered into the ears of the Lord of Armies."
+      },
+      "pt-BR": {
+        "introduction": "A possessão",
+        "fact": "Eis que o salário que fraudulentamente retivestes aos trabalhadores que ceifaram os vossos campos clama, e os clamores dos ceifeiros têm chegado aos ouvidos do Senhor dos exércitos."
+      }
+    }
+  },
+  {
+    "id": "jas-005-005",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You have's life",
+        "fact": "You have lived in luxury on the earth , and taken your pleasure . You have nourished your hearts as in a day of slaughter ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Deliciosamente vivestes sobre a terra, e vos deleitastes; cevastes os vossos corações no dia da matança."
+      }
+    }
+  },
+  {
+    "id": "jas-005-006",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You have condemned and you have murdered the righteous one . He doesn' t resist you ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Condenastes e matastes o justo; ele não vos resiste."
       }
     }
   },
@@ -172,10 +1650,192 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "James uses a farmer waiting for rain as an example of patience."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Tiago usa o agricultor que espera a chuva como exemplo de paciência."
+      }
+    }
+  },
+  {
+    "id": "jas-005-008",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You also be patient's identity",
+        "fact": "You also be patient . Establish your hearts , for the coming of the Lord is at hand ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Sede vós também pacientes; fortalecei os vossos corações, porque a vinda do Senhor está próxima."
+      }
+    }
+  },
+  {
+    "id": "jas-005-009",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Don' t grumble's judgment",
+        "fact": "Don' t grumble , brothers, against one another , so that you won' t be judged . Behold , the judge stands at the door ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não vos queixeis, irmãos, uns dos outros, para que não sejais julgados. Eis que o juiz está à porta."
+      }
+    }
+  },
+  {
+    "id": "jas-005-010",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Take's message",
+        "fact": "Take , brothers, for an example of suffering and of perseverance , the prophets who spoke in the name of the Lord ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Irmãos, tomai como exemplo de sofrimento e paciência os profetas que falaram em nome do Senhor."
+      }
+    }
+  },
+  {
+    "id": "jas-005-011",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Behold's blessing",
+        "fact": "Behold , we call them blessed who endured . You have heard of the perseverance of Job and have seen the Lord in the outcome , and how the Lord is full of compassion and mercy ."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "Eis que chamamos bem-aventurados os que suportaram aflições. Ouvistes da paciência de Jó, e vistes o fim que o Senhor lhe deu, porque o Senhor é cheio de misericórdia e compaixão."
+      }
+    }
+  },
+  {
+    "id": "jas-005-012",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "But above all things , my brothers, don' t swear — not by heaven , or by the earth , or by any other oath ; but let your \" yes \" be \" yes \", and your \" no \", \" no \", so that you don' t fall into hypocrisy."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Mas, sobretudo, meus irmãos, não jureis, nem pelo céu, nem pela terra, nem façais qualquer outro juramento; seja, porém, o vosso sim, sim, e o vosso não, não, para não cairdes em condenação."
+      }
+    }
+  },
+  {
+    "id": "jas-005-013",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Is any among you suffering ? Let him pray . Is any cheerful ? Let him sing praises ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Está aflito alguém entre vós? Ore. Está alguém contente? Cante louvores."
+      }
+    }
+  },
+  {
+    "id": "jas-005-014",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Is any among you sick? Let him call for the elders of the assembly , and let them pray over him , anointing him with oil in the name of the Lord ;"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Está doente algum de vós? Chame os anciãos da igreja, e estes orem sobre ele, ungido-o com óleo em nome do Senhor;"
+      }
+    }
+  },
+  {
+    "id": "jas-005-015",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the prayer of faith's future",
+        "fact": "and the prayer of faith will heal him who is sick , and the Lord will raise him up . If he has committed sins, he will be forgiven."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "e a oração da fé salvará o doente, e o Senhor o levantará; e, se houver cometido pecados, ser-lhe-ão perdoados."
+      }
+    }
+  },
+  {
+    "id": "jas-005-016",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "Confess your sins to one another and pray for one another , that you may be healed . The insistent prayer of a righteous person is powerfully effective ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade de Confessai",
+        "fact": "Confessai, portanto, os vossos pecados uns aos outros, e orai uns pelos outros, para serdes curados. A súplica de um justo pode muito na sua atuação."
       }
     }
   },
@@ -190,10 +1850,52 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "James recalls Elijah praying first for a drought and later for rain."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Tiago recorda Elias orando primeiro para que não chovesse e depois para que chovesse."
+      }
+    }
+  },
+  {
+    "id": "jas-005-019",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A place list",
+        "fact": "Brothers, if any among you wanders from the truth and someone turns him back ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Meus irmãos, se alguém dentre vós se desviar da verdade e alguém o converter,"
+      }
+    }
+  },
+  {
+    "id": "jas-005-020",
+    "reference": {
+      "book": "JAS",
+      "chapter": 5,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "let him know that he who turns a sinner from the error of his way will save a soul from death and will cover a multitude of sins."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "sabei que aquele que fizer converter um pecador do erro do seu caminho salvará da morte uma alma, e cobrirá uma multidão de pecados."
       }
     }
   }

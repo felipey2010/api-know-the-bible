@@ -10,10 +10,592 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "crowded Jerusalem's identity",
         "fact": "Once crowded Jerusalem is pictured as a lonely widow."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Jerusalém, antes populosa, é retratada como uma viúva solitária."
+      }
+    }
+  },
+  {
+    "id": "lam-001-003",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Judah's possession",
+        "fact": "Judah has gone into captivity because of affliction and because of great servitude . She dwells among the nations . She finds no rest . All her persecutors overtook her in her distress ."
+      },
+      "pt-BR": {
+        "introduction": "Uma jornada",
+        "fact": "Judá foi para o cativeiro para sofrer aflição e dura servidão; ela habita entre as nações, não acha descanso; todos os seus perseguidores a alcançaram nas suas angústias."
+      }
+    }
+  },
+  {
+    "id": "lam-001-004",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The roads to Zion mourn, because no one comes to the solemn assembly . All her gates are desolate . Her priests sigh. Her virgins are afflicted , and she herself is in bitterness ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Os caminhos de Sião pranteiam, porque não há quem venha à assembléia solene; todas as suas portas estão desoladas; os seus sacerdotes suspiram; as suas virgens estão tristes, e ela mesma sofre amargamente."
+      }
+    }
+  },
+  {
+    "id": "lam-001-005",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Her adversaries have become the head . Her enemies prosper ; for Yahweh has afflicted her for the multitude of her transgressions . Her young children have gone into captivity before the adversary ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os seus adversários a dominam, os seus inimigos prosperam; porque o Senhor a afligiu por causa da multidão das suas transgressões; os seus filhinhos marcharam para o cativeiro adiante do adversário."
+      }
+    }
+  },
+  {
+    "id": "lam-001-006",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "All majesty's possession",
+        "fact": "All majesty has departed from the daughter of Zion. Her princes have become like deer that find no pasture . They have gone without strength before the pursuer ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "E da filha de Sião já se foi todo o seu esplendor; os seus príncipes ficaram sendo como cervos que não acham pasto e caminham sem força adiante do perseguidor."
+      }
+    }
+  },
+  {
+    "id": "lam-001-007",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Jerusalem remembers in the days of her affliction and of her miseries all her pleasant things that were from the days of old ; when her people fell into the hand of the adversary , and no one helped her . The adversaries saw her . They mocked at her desolations."
+      },
+      "pt-BR": {
+        "introduction": "A existência de Lembra-se Jerusalém",
+        "fact": "Lembra-se Jerusalém, nos dias da sua aflição e dos seus exílios, de todas as suas preciosas coisas, que tivera desde os tempos antigos; quando caía o seu povo na mão do adversário, e não havia quem a socorresse, os adversários a viram, e zombaram da sua ruína."
+      }
+    }
+  },
+  {
+    "id": "lam-001-008",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Jerusalem's possession",
+        "fact": "Jerusalem has grievously sinned . Therefore she has become unclean . All who honored her despise her , because they have seen her nakedness . Yes , she sighs and turns backward."
+      },
+      "pt-BR": {
+        "introduction": "O feito de Jerusalém gravemente pecou",
+        "fact": "Jerusalém gravemente pecou, por isso se fez imunda; todos os que a honravam a desprezam, porque lhe viram a nudez; ela também suspira e se volta para trás."
+      }
+    }
+  },
+  {
+    "id": "lam-001-009",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Her filthiness' identity",
+        "fact": "Her filthiness was in her skirts . She didn't remember her latter end. Therefore she has come down astoundingly. She has no comforter . \" See , Yahweh , my affliction ; for the enemy has magnified himself .\""
+      },
+      "pt-BR": {
+        "introduction": "A situação da sua imundícia",
+        "fact": "A sua imundícia estava nas suas fraldas; não se lembrava do seu fim; por isso foi espantosamente abatida; não há quem a console; vê, Senhor, a minha aflição; pois o inimigo se tem engrandecido."
+      }
+    }
+  },
+  {
+    "id": "lam-001-010",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The adversary's possession",
+        "fact": "The adversary has spread out his hand on all her pleasant things ; for she has seen that the nations have entered into her sanctuary , concerning whom you commanded that they should not enter into your assembly ."
+      },
+      "pt-BR": {
+        "introduction": "A visão",
+        "fact": "Estendeu o adversário a sua mão a todas as coisas preciosas dela; pois ela viu entrar no seu santuário as nações, acerca das quais ordenaste que não entrassem na tua congregação."
+      }
+    }
+  },
+  {
+    "id": "lam-001-011",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "All her people sigh. They seek bread . They have given their pleasant things for food to refresh their soul . \" Look , Yahweh , and see , for I have become despised .\""
+      },
+      "pt-BR": {
+        "introduction": "A doação",
+        "fact": "Todo o seu povo anda gemendo, buscando o pão; deram as suas coisas mais preciosas a troco de mantimento para refazerem as suas forças. Vê, Senhor, e contempla, pois me tornei desprezível."
+      }
+    }
+  },
+  {
+    "id": "lam-001-012",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\"'s identity",
+        "fact": "\" Is it nothing to you , all you who pass by ? Look , and see if there is any sorrow like my sorrow , which is brought on me , with which Yahweh has afflicted me in the day of his fierce anger ."
+      },
+      "pt-BR": {
+        "introduction": "A chegada",
+        "fact": "Não vos comove isto a todos vós que passais pelo caminho? Atendei e vede se há dor igual a minha dor, que veio sobre mim, com que o Senhor me afligiu, no dia do furor da sua ira."
+      }
+    }
+  },
+  {
+    "id": "lam-001-013",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" From on high's possession",
+        "fact": "\" From on high has he sent fire into my bones , and it prevails against them . He has spread a net for my feet . He has turned me back . He has made me desolate and I faint all day long ."
+      },
+      "pt-BR": {
+        "introduction": "O envio de Desde o alto",
+        "fact": "Desde o alto enviou fogo que entra nos meus ossos, o qual se assenhoreou deles; estendeu uma rede aos meus pés, fez-me voltar para trás, tornou-me desolada e desfalecida o dia todo."
+      }
+    }
+  },
+  {
+    "id": "lam-001-014",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "\" The yoke of my transgressions is bound by his hand . They are knit together . They have come up on my neck . He made my strength fail . The Lord has delivered me into their hands , against whom I am not able to stand ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "O jugo das minhas transgressões foi atado; pela sua mão elas foram entretecidas e postas sobre o meu pescoço; ele abateu a minha força; entregou-me o Senhor nas mãos daqueles a quem eu não posso resistir."
+      }
+    }
+  },
+  {
+    "id": "lam-001-015",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" The Lord's possession",
+        "fact": "\" The Lord has set at nothing all my mighty men within me . He has called a solemn assembly against me to crush my young men . The Lord has trodden the virgin daughter of Judah as in a wine press ."
+      },
+      "pt-BR": {
+        "introduction": "Um Senhor",
+        "fact": "O Senhor desprezou todos os meus valentes no meio de mim; convocou contra mim uma assembléia para esmagar os meus mancebos; o Senhor pisou como num lagar a virgem filha de Judá."
+      }
+    }
+  },
+  {
+    "id": "lam-001-016",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A instruction",
+        "fact": "\" For these things I weep . My eye , my eye runs down with water , because the comforter who should refresh my soul is far from me . My children are desolate , because the enemy has prevailed .\""
+      },
+      "pt-BR": {
+        "introduction": "A identidade de estas coisas vou chorando",
+        "fact": "Por estas coisas vou chorando; os meus olhos, os meus olhos se desfazem em águas; porque está longe de mim um consolador que pudesse renovar o meu ânimo; os meus filhos estão desolados, porque prevaleceu o inimigo."
+      }
+    }
+  },
+  {
+    "id": "lam-001-017",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "Zion spreads out her hands . There is no one to comfort her . Yahweh has commanded concerning Jacob , that those who are around him should be his adversaries . Jerusalem is among them as an unclean thing ."
+      },
+      "pt-BR": {
+        "introduction": "A ordem",
+        "fact": "Estende Sião as suas mãos, não há quem a console; ordenou o Senhor acerca de Jacó que fossem inimigos os que estão em redor dele; Jerusalém se tornou entre eles uma coisa imunda."
+      }
+    }
+  },
+  {
+    "id": "lam-001-018",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Yahweh's identity",
+        "fact": "\" Yahweh is righteous , for I have rebelled against his commandment . Please hear all you peoples , and see my sorrow . My virgins and my young men have gone into captivity ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Justo é o Senhor",
+        "fact": "Justo é o Senhor, pois me rebelei contra os seus mandamentos; ouvi, rogo-vos, todos os povos, e vede a minha dor; para o cativeiro foram-se as minhas virgens e os meus mancebos."
+      }
+    }
+  },
+  {
+    "id": "lam-001-019",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" I's calling",
+        "fact": "\" I called for my lovers, but they deceived me . My priests and my elders gave up the spirit in the city , while they sought food for themselves to refresh their souls ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Chamei os meus amantes, mas eles me enganaram; os meus sacerdotes e os meus anciãos expiraram na cidade, enquanto buscavam para si mantimento, para refazerem as suas forças."
+      }
+    }
+  },
+  {
+    "id": "lam-001-020",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Look's identity",
+        "fact": "\" Look , Yahweh ; for I am in distress . My heart is troubled . My heart turns over within me , for I have grievously rebelled . Abroad , the sword bereaves. At home , it is like death ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Olha",
+        "fact": "Olha, Senhor, porque estou angustiada; turbadas estão as minhas entranhas; o meu coração está transtornado dentro de mim; porque gravemente me rebelei. Na rua me desfilha a espada, em casa é como a morte."
+      }
+    }
+  },
+  {
+    "id": "lam-001-021",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" They have's message",
+        "fact": "\" They have heard that I sigh. There is no one to comfort me . All my enemies have heard of my trouble . They are glad that you have done it . You will bring the day that you have proclaimed , and they will be like me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouviram como estou gemendo; mas não há quem me console; todos os meus inimigos souberam do meu mal; alegram-se de que tu o determinaste; mas, em trazendo tu o dia que anunciaste, eles se tornarão semelhantes a mim."
+      }
+    }
+  },
+  {
+    "id": "lam-001-022",
+    "reference": {
+      "book": "LAM",
+      "chapter": 1,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "\"Let all their wickedness come before you . Do to them as you have done to me for all my transgressions . For my sighs are many , and my heart is faint ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Venha toda a sua maldade para a tua presença, e faze-lhes como me fizeste a mim por causa de todas as minhas transgressões; pois muitos são os meus gemidos, e desfalecido está o meu coração."
+      }
+    }
+  },
+  {
+    "id": "lam-002-001",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "How's possession",
+        "fact": "How has the Lord covered the daughter of Zion with a cloud in his anger! He has cast the beauty of Israel down from heaven to the earth , and hasn't remembered his footstool in the day of his anger."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Como cobriu o Senhor de nuvens na sua ira a filha de Sião! derrubou do céu à terra a glória de Israel, e no dia da sua ira não se lembrou do escabelo de seus pés."
+      }
+    }
+  },
+  {
+    "id": "lam-002-002",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The Lord's possession",
+        "fact": "The Lord has swallowed up all the dwellings of Jacob without pity . He has thrown down in his wrath the strongholds of the daughter of Judah . He has brought them down to the ground. He has profaned the kingdom and its princes ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Devorou o Senhor sem piedade todas as moradas de Jacó; derrubou no seu furor as fortalezas da filha de Judá; abateu-as até a terra. Tratou como profanos o reino e os seus príncipes."
+      }
+    }
+  },
+  {
+    "id": "lam-002-003",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has cut off all the horn of Israel in fierce anger . He has drawn back his right hand from before the enemy. He has burned up Jacob like a flaming fire, which devours all around ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "No furor da sua ira cortou toda a força de Israel; retirou para trás a sua destra de diante do inimigo; e ardeu contra Jacó, como labareda de fogo que tudo consome em redor."
+      }
+    }
+  },
+  {
+    "id": "lam-002-004",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has bent his bow like an enemy . He has stood with his right hand as an adversary . He has killed all that were pleasant to the eye . In the tent of the daughter of Zion , he has poured out his wrath like fire."
+      },
+      "pt-BR": {
+        "introduction": "A morte",
+        "fact": "Armou o seu arco como inimigo, firmou a sua destra como adversário, e matou todo o que era formoso aos olhos; derramou a sua indignação como fogo na tenda da filha de Sião."
+      }
+    }
+  },
+  {
+    "id": "lam-002-005",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The Lord's possession",
+        "fact": "The Lord has become as an enemy. He has swallowed up Israel . He has swallowed up all her palaces. He has destroyed his strongholds . He has multiplied mourning and lamentation in the daughter of Judah ."
+      },
+      "pt-BR": {
+        "introduction": "A mudança",
+        "fact": "Tornou-se o Senhor como inimigo; devorou a Israel, devorou todos os seus palácios, destruiu as suas fortalezas, e multiplicou na filha de Judá o pranto e a lamentação."
+      }
+    }
+  },
+  {
+    "id": "lam-002-006",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has violently taken away his tabernacle , as if it were a garden . He has destroyed his place of assembly . Yahweh has caused solemn assembly and Sabbath to be forgotten in Zion . In the indignation of his anger , he has despised the king and the priest ."
+      },
+      "pt-BR": {
+        "introduction": "A destruição",
+        "fact": "E arrancou a sua cabana com violência, como se fosse a de uma horta; destruiu o seu lugar de assembléia; o Senhor entregou ao esquecimento em Sião a assembléia solene e o sábado; e na indignação da sua ira rejeitou com desprezo o rei e o sacerdote."
+      }
+    }
+  },
+  {
+    "id": "lam-002-007",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The Lord's possession",
+        "fact": "The Lord has cast off his altar . He has abhorred his sanctuary . He has given the walls of her palaces into the hand of the enemy. They have made a noise in Yahweh 's house , as in the day of a solemn assembly ."
+      },
+      "pt-BR": {
+        "introduction": "O entrega",
+        "fact": "Desprezou o Senhor o seu altar, detestou o seu santuário; entregou na mão do inimigo os muros dos seus palácios; deram-se gritos na casa do Senhor, como em dia de reunião solene."
+      }
+    }
+  },
+  {
+    "id": "lam-002-008",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh's possession",
+        "fact": "Yahweh has purposed to destroy the wall of the daughter of Zion . He has stretched out the line . He has not withdrawn his hand from destroying ; He has made the rampart and wall lament. They languish together ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Resolveu o Senhor destruir o muro da filha de Sião; estendeu o cordel, não reteve a sua mão de fazer estragos; fez gemer o antemuro e o muro; eles juntamente se enfraquecem."
+      }
+    }
+  },
+  {
+    "id": "lam-002-009",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Her gates have sunk into the ground. He has destroyed and broken her bars . Her king and her princes are among the nations where the law is not . Yes , her prophets find no vision from Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Sepultadas na terra",
+        "fact": "Sepultadas na terra estão as suas portas; ele destruiu e despedaçou os ferrolhos dela; o seu rei e os seus príncipes estão entre as nações; não há lei; também os seus profetas não recebem visão alguma da parte do Senhor."
       }
     }
   },
@@ -28,10 +610,172 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Zion's elders sit silently on the ground with dust on their heads."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Os anciãos de Sião se sentam em silêncio no chão com pó sobre a cabeça."
+      }
+    }
+  },
+  {
+    "id": "lam-002-011",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "My eyes fail with tears . My heart is troubled . My bile is poured on the earth, because of the destruction of the daughter of my people , because the young children and the infants swoon in the streets of the city ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Já se consumiram os meus olhos com lágrimas, turbada está a minha alma, o meu coração se derrama de tristeza por causa do quebrantamento da filha do meu povo; porquanto desfalecem os meninos e as crianças de peito pelas ruas da cidade."
+      }
+    }
+  },
+  {
+    "id": "lam-002-012",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "They ask their mothers' identity",
+        "fact": "They ask their mothers, \"Where is grain and wine ?\" when they swoon as the wounded in the streets of the city , when their soul is poured out into their mothers' bosom ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ao desfalecerem, como feridos, pelas ruas da cidade, ao exalarem as suas almas no regaço de suas mães, perguntam a elas: Onde está o trigo e o vinho?"
+      }
+    }
+  },
+  {
+    "id": "lam-002-013",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "What's future",
+        "fact": "What shall I testify to you ? What shall I liken to you , daughter of Jerusalem ? What shall I compare to you , that I may comfort you , virgin daughter of Zion ? For your breach is as big as the sea . Who can heal you ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Que testemunho te darei, a que te compararei, ó filha de Jerusalém? A quem te assemelharei, para te consolar, ó virgem filha de Sião? pois grande como o mar é a tua ferida; quem te poderá curar?"
+      }
+    }
+  },
+  {
+    "id": "lam-002-014",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Your prophets have seen false and foolish visions for you . They have not uncovered your iniquity , to reverse your captivity , but have seen for you false revelations and causes of banishment ."
+      },
+      "pt-BR": {
+        "introduction": "A tomada",
+        "fact": "Os teus profetas viram para ti visões falsas e insensatas; e não manifestaram a tua iniqüidade, para te desviarem do cativeiro; mas viram para ti profecias vãs e coisas que te levaram ao exílio."
+      }
+    }
+  },
+  {
+    "id": "lam-002-015",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "All that pass by clap their hands at you . They hiss and wag their head at the daughter of Jerusalem , saying, \" Is this the city that men called ‘ The perfection of beauty , the joy of the whole earth'?\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todos os que passam pelo caminho batem palmas contra ti; eles assobiam e meneiam a cabeça sobre a filha de Jerusalém, dizendo: E esta a cidade que denominavam a perfeição da formosura, o gozo da terra toda?"
+      }
+    }
+  },
+  {
+    "id": "lam-002-016",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "All your enemies have's opening",
+        "fact": "All your enemies have opened their mouth wide against you . They hiss and gnash their teeth . They say , \" We have swallowed her up . Certainly this is the day that we looked for . We have found it . We have seen it .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todos os teus inimigos abrem as suas bocas contra ti, assobiam, e rangem os dentes; dizem: Devoramo-la; certamente este e o dia que esperávamos; achamo-lo, vimo-lo."
+      }
+    }
+  },
+  {
+    "id": "lam-002-017",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh's possession",
+        "fact": "Yahweh has done that which he planned . He has fulfilled his word that he commanded in the days of old . He has thrown down , and has not pitied . He has caused the enemy to rejoice over you . He has exalted the horn of your adversaries ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Fez o Senhor o que intentou; cumpriu a sua palavra, que ordenou desde os dias da antigüidade; derrubou, e não se apiedou; fez que o inimigo se alegrasse por tua causa, exaltou o poder dos teus adversários."
+      }
+    }
+  },
+  {
+    "id": "lam-002-018",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Their heart cried to the Lord. O wall of the daughter of Zion , let tears run down like a river day and night . Give yourself no relief . Don't let your eyes rest ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Clama ao Senhor, ó filha de Sião; corram as tuas lágrimas, como um ribeiro, de dia e de noite; não te dês repouso, nem descansem os teus olhos."
       }
     }
   },
@@ -46,10 +790,492 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A poet",
         "fact": "The poet urges people to pour out their hearts like water and pray for hungry children."
       },
       "pt-BR": {
+        "introduction": "Um poeta",
         "fact": "O poeta pede que as pessoas derramem o coração como água e orem pelas crianças famintas."
+      }
+    }
+  },
+  {
+    "id": "lam-002-020",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Look's instruction",
+        "fact": "\" Look , Yahweh , and see to whom you have done thus ! Should the women eat their offspring , the children that they held and bounced on their knees? Should the priest and the prophet be killed in the sanctuary of the Lord ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Vê, ó Senhor, e considera a quem assim tens tratado! Acaso comerão as mulheres o fruto de si mesmas, as crianças que trazem nos braços? ou matar-se-á no santuário do Senhor o sacerdote e o profeta?"
+      }
+    }
+  },
+  {
+    "id": "lam-002-021",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" The youth's death",
+        "fact": "\" The youth and the old man lie on the ground in the streets . My virgins and my young men have fallen by the sword . You have killed them in the day of your anger. You have slaughtered , and not pitied ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Jazem por terra nas ruas o moço e o velho; as minhas virgens e os meus jovens vieram a cair à espada; tu os mataste no dia da tua ira; trucidaste-os sem misericórdia."
+      }
+    }
+  },
+  {
+    "id": "lam-002-022",
+    "reference": {
+      "book": "LAM",
+      "chapter": 2,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" You have's calling",
+        "fact": "\" You have called , as in the day of a solemn assembly , my terrors on every side . There was no one that escaped or remained in the day of Yahweh 's anger. My enemy has consumed those whom I have cared for and brought up ."
+      },
+      "pt-BR": {
+        "introduction": "A trazida",
+        "fact": "Convocaste de toda a parte os meus terrores, como no dia de assembléia solene; não houve no dia da ira do Senhor quem escapasse ou ficasse; aqueles que eu trouxe nas mãos e criei, o meu inimigo os consumiu."
+      }
+    }
+  },
+  {
+    "id": "lam-003-001",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "I am the man who has seen affliction by the rod of his wrath ."
+      },
+      "pt-BR": {
+        "introduction": "A visão",
+        "fact": "Eu sou o homem que viu a aflição causada pela vara do seu furor."
+      }
+    }
+  },
+  {
+    "id": "lam-003-002",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has led me and caused me to walk in darkness , and not in light."
+      },
+      "pt-BR": {
+        "introduction": "O feito de Ele me guiou",
+        "fact": "Ele me guiou e me fez andar em trevas e não na luz."
+      }
+    }
+  },
+  {
+    "id": "lam-003-003",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Surely he turns his hand against me again and again all day long ."
+      },
+      "pt-BR": {
+        "introduction": "O feito de Deveras",
+        "fact": "Deveras fez virar e revirar a sua mão contra mim o dia todo."
+      }
+    }
+  },
+  {
+    "id": "lam-003-004",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 4,
+      "to": 4
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has made my flesh and my skin old . He has broken my bones ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Fez envelhecer a minha carne e a minha pele; quebrou-me os ossos."
+      }
+    }
+  },
+  {
+    "id": "lam-003-005",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has built against me , and surrounded me with bitterness and hardship ."
+      },
+      "pt-BR": {
+        "introduction": "O levante",
+        "fact": "Levantou trincheiras contra mim, e me cercou de fel e trabalho."
+      }
+    }
+  },
+  {
+    "id": "lam-003-006",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has made me dwell in dark places , as those who have been long dead ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Fez-me habitar em lugares tenebrosos, como os que estavam mortos há muito."
+      }
+    }
+  },
+  {
+    "id": "lam-003-007",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has walled me about , so that I can 't go out . He has made my chain heavy ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Cercou-me de uma sebe de modo que não posso sair; agravou os meus grilhões."
+      }
+    }
+  },
+  {
+    "id": "lam-003-008",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Yes , when I cry , and call for help , he shuts out my prayer ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ainda quando grito e clamo por socorro, ele exclui a minha oração."
+      }
+    }
+  },
+  {
+    "id": "lam-003-009",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has walled up my ways with cut stone . He has made my paths crooked ."
+      },
+      "pt-BR": {
+        "introduction": "O fechamento",
+        "fact": "Fechou os meus caminhos com pedras lavradas, fez tortuosas as minhas veredas."
+      }
+    }
+  },
+  {
+    "id": "lam-003-010",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "He is to me as a bear lying in wait, as a lion in hiding ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Fez-se-me como urso de emboscada, um leão em esconderijos."
+      }
+    }
+  },
+  {
+    "id": "lam-003-011",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has turned away my path , and pulled me in pieces . He has made me desolate ."
+      },
+      "pt-BR": {
+        "introduction": "O feito de Desviou os meus caminhos",
+        "fact": "Desviou os meus caminhos, e fez-me em pedaços; deixou-me desolado."
+      }
+    }
+  },
+  {
+    "id": "lam-003-012",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has bent his bow , and set me as a mark for the arrow ."
+      },
+      "pt-BR": {
+        "introduction": "A colocação de Armou o seu arco",
+        "fact": "Armou o seu arco, e me pôs como alvo à flecha."
+      }
+    }
+  },
+  {
+    "id": "lam-003-013",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has caused the shafts of his quiver to enter into my kidneys ."
+      },
+      "pt-BR": {
+        "introduction": "O feito",
+        "fact": "Fez entrar nos meus rins as flechas da sua aljava."
+      }
+    }
+  },
+  {
+    "id": "lam-003-014",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "I have become a derision to all my people , and their song all day long ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Fui feito um objeto de escárnio para todo o meu povo, e a sua canção o dia todo."
+      }
+    }
+  },
+  {
+    "id": "lam-003-015",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has filled me with bitterness . He has stuffed me with wormwood ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Encheu-me de amarguras, fartou-me de absinto."
+      }
+    }
+  },
+  {
+    "id": "lam-003-016",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "He has also broken my teeth with gravel . He has covered me with ashes."
+      },
+      "pt-BR": {
+        "introduction": "A ruptura",
+        "fact": "Quebrou com pedrinhas de areia os meus dentes, cobriu-me de cinza."
+      }
+    }
+  },
+  {
+    "id": "lam-003-017",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You have removed my soul far away from peace . I forgot prosperity ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Alongaste da paz a minha alma; esqueci-me do que seja a felicidade."
+      }
+    }
+  },
+  {
+    "id": "lam-003-018",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "I said, \" My strength has perished, along with my expectation from Yahweh .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Digo, pois: Já pereceu a minha força, como também a minha esperança no Senhor."
+      }
+    }
+  },
+  {
+    "id": "lam-003-019",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Remember my affliction and my misery , the wormwood and the bitterness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Lembra-te da minha aflição e amargura, do absinto e do fel."
+      }
+    }
+  },
+  {
+    "id": "lam-003-020",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "My soul still remembers them , and is bowed down within me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Minha alma ainda os conserva na memória, e se abate dentro de mim."
+      }
+    }
+  },
+  {
+    "id": "lam-003-021",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "This I recall to my mind ; therefore I have hope ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Torno a trazer isso à mente, portanto tenho esperança."
       }
     }
   },
@@ -64,10 +1290,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A writer",
         "fact": "The writer finds hope in God's compassion renewed each morning."
       },
       "pt-BR": {
+        "introduction": "Um autor",
         "fact": "O autor encontra esperança na compaixão de Deus renovada a cada manhã."
+      }
+    }
+  },
+  {
+    "id": "lam-003-024",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 24,
+      "to": 24
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Yahweh's identity",
+        "fact": "\" Yahweh is my portion ,\" says my soul . \" Therefore I will hope in him .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma minha",
+        "fact": "A minha porção é o Senhor, diz a minha alma; portanto esperarei nele."
       }
     }
   },
@@ -82,10 +1330,272 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The writer's description",
         "fact": "The writer describes quietly waiting for the Lord's help as something good."
       },
       "pt-BR": {
+        "introduction": "A descrição do autor",
         "fact": "O autor descreve como algo bom esperar em silêncio pelo socorro do Senhor."
+      }
+    }
+  },
+  {
+    "id": "lam-003-027",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 27,
+      "to": 27
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "It is good for a man that he bear the yoke in his youth ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Bom é para o homem suportar o jugo na sua mocidade."
+      }
+    }
+  },
+  {
+    "id": "lam-003-028",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 28,
+      "to": 28
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Let him sit alone's possession",
+        "fact": "Let him sit alone and keep silence , because he has laid it on him ."
+      },
+      "pt-BR": {
+        "introduction": "A colocação de se assente ele",
+        "fact": "Que se assente ele, sozinho, e fique calado, porquanto Deus o pôs sobre ele."
+      }
+    }
+  },
+  {
+    "id": "lam-003-029",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 29,
+      "to": 29
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Let him put h's identity",
+        "fact": "Let him put his mouth in the dust , if it is so that there may be hope ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ponha a sua boca no pó; talvez ainda haja esperança."
+      }
+    }
+  },
+  {
+    "id": "lam-003-030",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 30,
+      "to": 30
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let him give his cheek to him who strikes him . Let him be filled full of reproach ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Dê a sua face ao que o fere; farte-se de afronta."
+      }
+    }
+  },
+  {
+    "id": "lam-003-031",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 31,
+      "to": 31
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the Lord's future",
+        "fact": "For the Lord will not cast off forever ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pois o Senhor não rejeitará para sempre."
+      }
+    }
+  },
+  {
+    "id": "lam-003-032",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 32,
+      "to": 32
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "though he causes grief's future",
+        "fact": "For though he causes grief , yet he will have compassion according to the multitude of his loving kindnesses ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Embora entristeça a alguém, contudo terá compaixão segundo a grandeza da sua misericórdia."
+      }
+    }
+  },
+  {
+    "id": "lam-003-033",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 33,
+      "to": 33
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "For he does not afflict willingly , nor grieve the children of men ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Porque não aflige nem entristece de bom grado os filhos dos homens."
+      }
+    }
+  },
+  {
+    "id": "lam-003-034",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 34,
+      "to": 34
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "To crush under foot all the prisoners of the earth,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pisar debaixo dos pés a todos os presos da terra,"
+      }
+    }
+  },
+  {
+    "id": "lam-003-035",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 35,
+      "to": 35
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "to turn away the right of a man before the face of the Most High ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "perverter o direito do homem perante a face do Altíssimo,"
+      }
+    }
+  },
+  {
+    "id": "lam-003-036",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 36,
+      "to": 36
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "to subvert a man in his cause , the Lord doesn't approve ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "subverter o homem no seu pleito, não são do agrado do senhor."
+      }
+    }
+  },
+  {
+    "id": "lam-003-037",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 37,
+      "to": 37
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Who's identity",
+        "fact": "Who is he who says, and it comes to pass , when the Lord doesn't command it ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Quem é aquele que manda, e assim acontece, sem que o Senhor o tenha ordenado?"
+      }
+    }
+  },
+  {
+    "id": "lam-003-038",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 38,
+      "to": 38
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Doesn't evil and good come out of the mouth of the Most High ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não sai da boca do Altíssimo tanto o mal como o bem?"
+      }
+    }
+  },
+  {
+    "id": "lam-003-039",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 39,
+      "to": 39
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Why's instruction",
+        "fact": "Why should a living man complain, a man for the punishment of his sins ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por que se queixaria o homem vivente, o varão por causa do castigo dos seus pecados?"
       }
     }
   },
@@ -100,10 +1610,592 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "The people's identity",
         "fact": "The people are invited to examine their ways and return to the Lord."
       },
       "pt-BR": {
+        "introduction": "Um povo",
         "fact": "O povo é convidado a examinar seus caminhos e voltar ao Senhor."
+      }
+    }
+  },
+  {
+    "id": "lam-003-041",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 41,
+      "to": 41
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Let's lift up our heart with our hands to God \" (Elohim). in the heavens ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Levantemos os nossos corações com as mãos para Deus no céu dizendo;"
+      }
+    }
+  },
+  {
+    "id": "lam-003-042",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 42,
+      "to": 42
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "\" We have transgressed and have rebelled . You have not pardoned ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nós transgredimos, e fomos rebeldes, e não perdoaste,"
+      }
+    }
+  },
+  {
+    "id": "lam-003-043",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 43,
+      "to": 43
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A death",
+        "fact": "\" You have covered us with anger and pursued us. You have killed . You have not pitied ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Cobriste-te de ira, e nos perseguiste; mataste, não te apiedaste."
+      }
+    }
+  },
+  {
+    "id": "lam-003-044",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 44,
+      "to": 44
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possibility",
+        "fact": "You have covered yourself with a cloud , so that no prayer can pass through ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Cobriste-te de nuvens, para que não passe a nossa oração."
+      }
+    }
+  },
+  {
+    "id": "lam-003-045",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 45,
+      "to": 45
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You have's making",
+        "fact": "You have made us an off-scouring and refuse in the middle of the peoples ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Como escória e refugo nos puseste no meio dos povos."
+      }
+    }
+  },
+  {
+    "id": "lam-003-046",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 46,
+      "to": 46
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A opening",
+        "fact": "\" All our enemies have opened their mouth wide against us ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Todos os nossos inimigos abriram contra nós a sua boca."
+      }
+    }
+  },
+  {
+    "id": "lam-003-047",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 47,
+      "to": 47
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Terror and the pit have come on us , devastation and destruction .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Temor e cova vieram sobre nós, assolação e destruição."
+      }
+    }
+  },
+  {
+    "id": "lam-003-048",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 48,
+      "to": 48
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "My eye runs down with streams of water , for the destruction of the daughter of my people ."
+      },
+      "pt-BR": {
+        "introduction": "Uma linhagem",
+        "fact": "Torrentes de águas correm dos meus olhos, por causa da destruição da filha do meu povo."
+      }
+    }
+  },
+  {
+    "id": "lam-003-049",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 49,
+      "to": 49
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "My eye pours down and doesn't cease , without any intermission ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os meus olhos derramam lágrimas, e não cessam, sem haver intermissão,"
+      }
+    }
+  },
+  {
+    "id": "lam-003-050",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 50,
+      "to": 50
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "until Yahweh looks down , and sees from heaven ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "até que o Senhor atente e veja desde o céu."
+      }
+    }
+  },
+  {
+    "id": "lam-003-051",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 51,
+      "to": 51
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "My eye affects my soul , because of all the daughters of my city ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os meus olhos me afligem, por causa de todas as filhas da minha cidade."
+      }
+    }
+  },
+  {
+    "id": "lam-003-052",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 52,
+      "to": 52
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "They have chased me relentlessly like a bird , those who are my enemies without cause ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Como ave me caçaram os que, sem causa, são meus inimigos."
+      }
+    }
+  },
+  {
+    "id": "lam-003-053",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 53,
+      "to": 53
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "They have cut off my life in the dungeon, and have cast a stone on me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Atiraram-me vivo na masmorra, e lançaram pedras sobre mim."
+      }
+    }
+  },
+  {
+    "id": "lam-003-054",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 54,
+      "to": 54
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "Waters flowed over my head . I said, \" I am cut off .\""
+      },
+      "pt-BR": {
+        "introduction": "A mensagem",
+        "fact": "Águas correram sobre a minha cabeça; eu disse: Estou cortado."
+      }
+    }
+  },
+  {
+    "id": "lam-003-055",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 55,
+      "to": 55
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A calling",
+        "fact": "I called on your name , Yahweh , out of the lowest dungeon."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Invoquei o teu nome, Senhor, desde a profundeza da masmorra."
+      }
+    }
+  },
+  {
+    "id": "lam-003-056",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 56,
+      "to": 56
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A message",
+        "fact": "You heard my voice : \"Don't hide your ear from my sighing, and my cry .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouviste a minha voz; não escondas o teu ouvido ao meu suspiro, ao meu clamor."
+      }
+    }
+  },
+  {
+    "id": "lam-003-057",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 57,
+      "to": 57
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A arrival",
+        "fact": "You came near in the day that I called on you . You said , \"Don't be afraid .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu te aproximaste no dia em que te invoquei; disseste: Não temas."
+      }
+    }
+  },
+  {
+    "id": "lam-003-058",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 58,
+      "to": 58
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A place list",
+        "fact": "Lord, you have pleaded the causes of my soul . You have redeemed my life ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pleiteaste, Senhor, a minha causa; remiste a minha vida."
+      }
+    }
+  },
+  {
+    "id": "lam-003-059",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 59,
+      "to": 59
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Yahweh , you have seen my wrong . Judge my cause ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Viste, Senhor, a injustiça que sofri; julga tu a minha causa."
+      }
+    }
+  },
+  {
+    "id": "lam-003-060",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 60,
+      "to": 60
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You have seen all their vengeance and all their plans against me ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Viste toda a sua vingança, todos os seus desígnios contra mim."
+      }
+    }
+  },
+  {
+    "id": "lam-003-061",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 61,
+      "to": 61
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "You have's message",
+        "fact": "You have heard their reproach , Yahweh , and all their plans against me ,"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Ouviste as suas afrontas, Senhor, todos os seus desígnios contra mim,"
+      }
+    }
+  },
+  {
+    "id": "lam-003-062",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 62,
+      "to": 62
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A rise",
+        "fact": "the lips of those that rose up against me , and their plots against me all day long ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "os lábios e os pensamentos dos que se levantam contra mim o dia todo."
+      }
+    }
+  },
+  {
+    "id": "lam-003-063",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 63,
+      "to": 63
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "You see their sitting down and their rising up . I am their song ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Observa-os ao assentarem-se e ao levantarem-se; eu sou a sua canção."
+      }
+    }
+  },
+  {
+    "id": "lam-003-064",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 64,
+      "to": 64
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You will pay them back , Yahweh , according to the work of their hands ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu lhes darás a recompensa, Senhor, conforme a obra das suas mãos."
+      }
+    }
+  },
+  {
+    "id": "lam-003-065",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 65,
+      "to": 65
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You will give them hardness of heart , your curse to them ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu lhes darás dureza de coração, maldição tua sobre eles."
+      }
+    }
+  },
+  {
+    "id": "lam-003-066",
+    "reference": {
+      "book": "LAM",
+      "chapter": 3,
+      "from": 66,
+      "to": 66
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A future",
+        "fact": "You will pursue them in anger, and destroy them from under the heavens of Yahweh ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Na tua ira os perseguirás, e os destruirás de debaixo dos teus céus, ó Senhor."
+      }
+    }
+  },
+  {
+    "id": "lam-004-001",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "How the gold's possession",
+        "fact": "How the gold has become dim ! The most pure gold has changed ! The stones of the sanctuary are poured out at the head of every street ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Como se escureceu o ouro! como se mudou o ouro puríssimo! como estão espalhadas as pedras do santuário pelas esquinas de todas as ruas!"
+      }
+    }
+  },
+  {
+    "id": "lam-004-002",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The precious sons of Zion , comparable to fine gold , how they are esteemed as earthen pitchers , the work of the hands of the potter !"
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Os preciosos filhos de Sião, comparáveis a ouro puro, como são agora reputados por vasos de barro, obra das mãos de oleiro!"
+      }
+    }
+  },
+  {
+    "id": "lam-004-003",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A possession",
+        "fact": "Even the jackals offer their breast . They nurse their young ones . But the daughter of my people has become cruel, like the ostriches in the wilderness ."
+      },
+      "pt-BR": {
+        "introduction": "A mudança",
+        "fact": "Até os chacais abaixam o peito, dão de mamar aos seus filhos; mas a filha do meu povo tornou-se cruel como os avestruzes no deserto."
       }
     }
   },
@@ -118,10 +2210,432 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A name list",
         "fact": "Thirsty infants and children asking for bread illustrate the famine."
       },
       "pt-BR": {
+        "introduction": "Uma lista de nomes",
         "fact": "Bebês sedentos e crianças pedindo pão retratam a fome."
+      }
+    }
+  },
+  {
+    "id": "lam-004-005",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Those who's meal",
+        "fact": "Those who ate delicacies are desolate in the streets . Those who were brought up in purple embrace dunghills."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os que comiam iguarias delicadas desfalecem nas ruas; os que se criavam em escarlata abraçam monturos."
+      }
+    }
+  },
+  {
+    "id": "lam-004-006",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "For the iniquity of the daughter of my people is greater than the sin of Sodom , which was overthrown as in a moment . No hands were laid on her ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Pois maior é a iniqüidade da filha do meu povo do que o pecado de Sodoma, a qual foi subvertida como num momento, sem que mão alguma lhe tocasse."
+      }
+    }
+  },
+  {
+    "id": "lam-004-007",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Her nobles' identity",
+        "fact": "Her nobles were purer than snow . They were whiter than milk . They were more ruddy in body than rubies . Their polishing was like sapphire ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos seus nobres",
+        "fact": "Os seus nobres eram mais alvos do que a neve, mais brancos do que o leite, eram mais ruivos de corpo do que o coral, e a sua formosura era como a de safira."
+      }
+    }
+  },
+  {
+    "id": "lam-004-008",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Their appearance's identity",
+        "fact": "Their appearance is blacker than a coal . They are not known in the streets . Their skin clings to their bones . It is withered . It has become like wood ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Mas agora escureceu-se o seu parecer mais do que o negrume; eles não são reconhecidos nas ruas; a sua pele se lhes pegou aos ossos; secou-se, tornou-se como um pau. ."
+      }
+    }
+  },
+  {
+    "id": "lam-004-009",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Those who's identity",
+        "fact": "Those who are killed with the sword are better than those who are killed with hunger ; for these pine away , stricken through , for lack of the fruits of the field ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos mortos à espada",
+        "fact": "Os mortos à espada eram mais ditosos do que os mortos à fome, pois estes se esgotavam, como traspassados, por falta dos frutos dos campos."
+      }
+    }
+  },
+  {
+    "id": "lam-004-010",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The hands of the pitiful women have boiled their own children . They were their food in the destruction of the daughter of my people ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "As mãos das mulheres compassivas cozeram os próprios filhos; estes lhes serviram de alimento na destruição da filha do meu povo."
+      }
+    }
+  },
+  {
+    "id": "lam-004-011",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh's possession",
+        "fact": "Yahweh has accomplished his wrath . He has poured out his fierce anger . He has kindled a fire in Zion , which has devoured its foundations ."
+      },
+      "pt-BR": {
+        "introduction": "O dom",
+        "fact": "Deu o Senhor cumprimento ao seu furor, derramou o ardor da sua ira; e acendeu um fogo em Sião, que consumiu os seus fundamentos."
+      }
+    }
+  },
+  {
+    "id": "lam-004-012",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A action",
+        "fact": "The kings of the earth didn't believe, neither did all the inhabitants of the world , that the adversary and the enemy would enter into the gates of Jerusalem ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Não creram os reis da terra, bem como nenhum dos moradores do mundo, que adversário ou inimigo pudesse entrar pelas portas de Jerusalém."
+      }
+    }
+  },
+  {
+    "id": "lam-004-013",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "It is because of the sins of her prophets and the iniquities of her priests , that have shed the blood of the just in the middle of her ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "Isso foi por causa dos pecados dos seus profetas e das iniqüidades dos seus sacerdotes, que derramaram no meio dela o sangue dos justos."
+      }
+    }
+  },
+  {
+    "id": "lam-004-014",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "They wander as blind men in the streets . They are polluted with blood , So that men can 't touch their garments ."
+      },
+      "pt-BR": {
+        "introduction": "A possibilidade",
+        "fact": "Vagueiam como cegos pelas ruas; andam contaminados de sangue, de tal sorte que não se lhes pode tocar nas roupas."
+      }
+    }
+  },
+  {
+    "id": "lam-004-015",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 15,
+      "to": 15
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "\" Go away's flight",
+        "fact": "\" Go away !\" they cried to them . \" Unclean ! Go away ! Go away ! Don't touch ! When they fled away and wandered , men said among the nations , \" They can 't live here any more .\""
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Desviai-vos! imundo! gritavam-lhes; desviai-vos, desviai-vos, não toqueis! Quando fugiram, e andaram, vagueando, dizia-se entre as nações: Nunca mais morarão aqui."
+      }
+    }
+  },
+  {
+    "id": "lam-004-016",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Yahweh 's anger's possession",
+        "fact": "Yahweh 's anger has scattered them . He will not pay attention to them any more . They didn't respect the persons of the priests . They didn't favor the elders ."
+      },
+      "pt-BR": {
+        "introduction": "Uma ira",
+        "fact": "A ira do Senhor os espalhou; ele nunca mais tornará a olhar para eles; não respeitaram a pessoa dos sacerdotes, nem se compadeceram dos velhos."
+      }
+    }
+  },
+  {
+    "id": "lam-004-017",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Our eyes still fail's possibility",
+        "fact": "Our eyes still fail , looking in vain for our help . In our watching we have watched for a nation that could not save ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os nossos olhos desfaleciam, esperando o nosso vão socorro. em vigiando olhávamos para uma nação, que não podia, livrai."
+      }
+    }
+  },
+  {
+    "id": "lam-004-018",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "They hunt our steps' possibility",
+        "fact": "They hunt our steps , so that we can't go in our streets . Our end is near . Our days are fulfilled , for our end has come ."
+      },
+      "pt-BR": {
+        "introduction": "A situação de Espiaram os nossos passos",
+        "fact": "Espiaram os nossos passos, de maneira que não podíamos andar pelas nossas ruas; o nosso fim estava perto; estavam contados os nossos dias, porque era chegado o nosso fim."
+      }
+    }
+  },
+  {
+    "id": "lam-004-019",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Our pursuers' identity",
+        "fact": "Our pursuers were swifter than the eagles of the sky . They chased us on the mountains . They set an ambush for us in the wilderness ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos nossos perseguidores",
+        "fact": "Os nossos perseguidores foram mais ligeiros do que as águias do céu; sobre os montes nos perseguiram, no deserto nos armaram ciladas."
+      }
+    }
+  },
+  {
+    "id": "lam-004-020",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "The breath of our nostrils, the anointed of Yahweh , was taken in their pits ; of whom we said, under his shadow we will live among the nations ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "O fôlego da nossa vida, o ungido do Senhor, foi preso nas covas deles, o mesmo de quem dizíamos: Debaixo da sua sombra viveremos entre as nações."
+      }
+    }
+  },
+  {
+    "id": "lam-004-021",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 21,
+      "to": 21
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Rejoice's future",
+        "fact": "Rejoice and be glad , daughter of Edom, who dwells in the land of Uz . The cup will pass through to you also . You will be drunken , and will make yourself naked ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Regozija-te, e alegra-te, ó filha de Edom, que habitas na terra de Uz; o cálice te passará a ti também; embebedar-te-ás, e te descobrirás."
+      }
+    }
+  },
+  {
+    "id": "lam-004-022",
+    "reference": {
+      "book": "LAM",
+      "chapter": 4,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The pun's identity",
+        "fact": "The punishment of your iniquity is accomplished , daughter of Zion . He will no more carry you away into captivity . He will visit your iniquity , daughter of Edom. He will uncover your sins ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Já se cumpriu o castigo da tua iniqüidade, ó filha de Sião; ele nunca mais te levará para o cativeiro; ele visitará a tua iniqüidade, ó filha de Edom; descobrirá os teus pecados."
+      }
+    }
+  },
+  {
+    "id": "lam-005-001",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 1,
+      "to": 1
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Remember's possession",
+        "fact": "Remember , Yahweh , what has come on us . Look , and see our reproach ."
+      },
+      "pt-BR": {
+        "introduction": "A possessão de Lembra-te",
+        "fact": "Lembra-te, Senhor, do que nos tem sucedido; considera, e olha para o nosso opróbrio."
+      }
+    }
+  },
+  {
+    "id": "lam-005-002",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 2,
+      "to": 2
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Our inheritance's possession",
+        "fact": "Our inheritance has been turned over to strangers , our houses to aliens ."
+      },
+      "pt-BR": {
+        "introduction": "Uma nossa",
+        "fact": "A nossa herdade passou a estranhos, e as nossas casas a forasteiros."
+      }
+    }
+  },
+  {
+    "id": "lam-005-003",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 3,
+      "to": 3
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "We are orphans and fatherless . Our mothers are as widows."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de órfãos somos sem pai",
+        "fact": "órfãos somos sem pai, nossas mães são como viuvas."
       }
     }
   },
@@ -136,10 +2650,212 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A people",
         "fact": "The people lament paying for their own water and firewood."
       },
       "pt-BR": {
+        "introduction": "Um povo",
         "fact": "O povo lamenta ter de pagar pela própria água e lenha."
+      }
+    }
+  },
+  {
+    "id": "lam-005-005",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 5,
+      "to": 5
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Our pursuers' identity",
+        "fact": "Our pursuers are on our necks . We are weary , and have no rest ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade dos nossos perseguidores",
+        "fact": "Os nossos perseguidores estão sobre os nossos pescoços; estamos cansados, e não temos descanso."
+      }
+    }
+  },
+  {
+    "id": "lam-005-006",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 6,
+      "to": 6
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "We have given our hands to the Egyptians , and to the Assyrians, to be satisfied with bread ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Aos egípcios e aos assírios estendemos as mãos, para nos fartarmos de pão."
+      }
+    }
+  },
+  {
+    "id": "lam-005-007",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 7,
+      "to": 7
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Our fathers sinned's identity",
+        "fact": "Our fathers sinned , and are no more. We have borne their iniquities ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nossos pais pecaram, e já não existem; e nós levamos as suas iniqüidades."
+      }
+    }
+  },
+  {
+    "id": "lam-005-008",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 8,
+      "to": 8
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Servants rule over us' identity",
+        "fact": "Servants rule over us . There is no one to deliver us out of their hand ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Escravos dominam sobre nós; ninguém há que nos arranque da sua mão."
+      }
+    }
+  },
+  {
+    "id": "lam-005-009",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 9,
+      "to": 9
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "We get our bread at the peril of our lives , because of the sword in the wilderness ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Com perigo de nossas vidas obtemos o nosso pão, por causa da espada do deserto."
+      }
+    }
+  },
+  {
+    "id": "lam-005-010",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 10,
+      "to": 10
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Our skin's identity",
+        "fact": "Our skin is black like an oven , because of the burning heat of famine ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Nossa pele está abraseada como um forno, por causa do ardor da fome."
+      }
+    }
+  },
+  {
+    "id": "lam-005-011",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 11,
+      "to": 11
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "They ravished the women in Zion , the virgins in the cities of Judah ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Forçaram as mulheres em Sião, as virgens nas cidades de Judá."
+      }
+    }
+  },
+  {
+    "id": "lam-005-012",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 12,
+      "to": 12
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "Princes' identity",
+        "fact": "Princes were hanged up by their hands . The faces of elders were not honored."
+      },
+      "pt-BR": {
+        "introduction": "A identidade de Príncipes",
+        "fact": "Príncipes foram enforcados pelas mãos deles; as faces dos anciãos não foram respeitadas."
+      }
+    }
+  },
+  {
+    "id": "lam-005-013",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 13,
+      "to": 13
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A young",
+        "fact": "The young men carry millstones. The children stumbled under loads of wood ."
+      },
+      "pt-BR": {
+        "introduction": "A tomada de Mancebos",
+        "fact": "Mancebos levaram a mó; meninos tropeçaram sob fardos de lenha."
+      }
+    }
+  },
+  {
+    "id": "lam-005-014",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 14,
+      "to": 14
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A elders",
+        "fact": "The elders have ceased from the gate , and the young men from their music ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Os velhos já não se assentam nas portas, os mancebos já não cantam."
       }
     }
   },
@@ -154,10 +2870,112 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A people",
         "fact": "The people describe joy leaving their hearts and dancing turning into mourning."
       },
       "pt-BR": {
+        "introduction": "A descrição do povo",
         "fact": "O povo descreve a alegria saindo do coração e a dança se transformando em luto."
+      }
+    }
+  },
+  {
+    "id": "lam-005-016",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 16,
+      "to": 16
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "The crown's possession",
+        "fact": "The crown has fallen from our head . Woe to us , for we have sinned !"
+      },
+      "pt-BR": {
+        "introduction": "O queda",
+        "fact": "Caiu a coroa da nossa cabeça; ai de nós. porque pecamos."
+      }
+    }
+  },
+  {
+    "id": "lam-005-017",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 17,
+      "to": 17
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "th's identity",
+        "fact": "For this our heart is faint . For these things our eyes are dim :"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Portanto desmaiou o nosso coração; por isso se escureceram os nossos olhos."
+      }
+    }
+  },
+  {
+    "id": "lam-005-018",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 18,
+      "to": 18
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "the mountain of Zion's identity",
+        "fact": "for the mountain of Zion , which is desolate . The foxes walk on it ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Pelo monte de Sião, que está assolado, andam os chacais."
+      }
+    }
+  },
+  {
+    "id": "lam-005-019",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 19,
+      "to": 19
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "You , Yahweh , remain forever . Your throne is from generation to generation ."
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Tu, Senhor, permaneces eternamente; e o teu trono subsiste de geração em geração."
+      }
+    }
+  },
+  {
+    "id": "lam-005-020",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 20,
+      "to": 20
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A name list",
+        "fact": "Why do you forget us forever , and forsake us for so long a time ?"
+      },
+      "pt-BR": {
+        "introduction": "Uma lista de nomes",
+        "fact": "Por que te esquecerias de nós para sempre, por que nos desampararias por tanto tempo?"
       }
     }
   },
@@ -172,10 +2990,32 @@
     "review": "draft",
     "copy": {
       "en": {
+        "introduction": "A final",
         "fact": "The final prayer asks the Lord to restore the people and renew their days."
       },
       "pt-BR": {
+        "introduction": "Uma oração",
         "fact": "A oração final pede ao Senhor que restaure o povo e renove seus dias."
+      }
+    }
+  },
+  {
+    "id": "lam-005-022",
+    "reference": {
+      "book": "LAM",
+      "chapter": 5,
+      "from": 22,
+      "to": 22
+    },
+    "review": "draft",
+    "copy": {
+      "en": {
+        "introduction": "A identity",
+        "fact": "But you have utterly rejected us . You are very angry against us ."
+      },
+      "pt-BR": {
+        "introduction": "A identidade",
+        "fact": "se é que não nos tens de todo rejeitado, se é que não estás sobremaneira irado contra nos."
       }
     }
   }

@@ -1,0 +1,9 @@
+# Scripture fact editing in batches
+
+Apply these rules when cleaning existing book JSON arrays. They take precedence over extraction instructions for this task.
+
+1. Preserve every item's `id`, `reference` (`book`, `chapter`, `from`, `to`), `review` and optional top-level fields such as `kind`. Keep `copy.en` and `copy["pt-BR"]` with `introduction`, `fact` and optional `quote`.
+2. Start with the factual claim in each locale's `fact`. Verify the whole claim against the cited Bible passage and its context. Check the inclusive range, especially multi-verse entries. Reconcile the introduction and any quotation with the verified claim. Correct typos, OCR errors, mistranslations, raw templates, literal glosses and slash alternatives such as “brincando/zombando” or “flagstone/house of God”. Keep facts concise, neutral and accurate.
+3. Match meaning and scope in English and Brazilian Portuguese for every field. Use consistent biblical names, including Abimelech and Abimeleque, Beersheba and Beer-Seba, Yahweh and Senhor. If one locale has a quotation, supply the corresponding verse quotation in the other. Otherwise omit both unless clarity requires a quotation.
+4. Remove weak or repetitive material by editing for distinct details supported by the citation. Never invent IDs or silently discard entries. Document any unavoidable duplicate, proposed removal or reference conflict separately for review when it cannot be resolved while preserving metadata. No fact quota applies.
+5. Work in manageable chapter or ID batches. Preserve order and formatted UTF-8 JSON, escape internal double quotes and validate brackets and commas. Reopen each batch and compare metadata and IDs with the input. Keep commentary out of the JSON and return only formatted JSON when asked for the entries unless commentary is requested.
